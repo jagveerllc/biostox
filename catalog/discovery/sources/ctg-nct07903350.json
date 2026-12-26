@@ -1,0 +1,71 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07903350",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=RNA&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "f03be8109a311811ce048d9873e9d3ac896e537854bade9607ec7dabe522dd36",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07903350",
+      "briefTitle": "BRAVO is a Phased Outbreak-response Study in the DRC Evaluating ERVEBO® Vaccination in ~20,000 Frontline Workers During the 2026 BDV Outbreak, Step A Assesses Real-world Effectiveness, Safety, and Impact on Severe Disease and Mortality, While Generating Evidence for Future BDV Vaccination Strategies"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-29",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Epicentre",
+      "class": "OTHER"
+    },
+    "conditions": [
+      "Ebola",
+      "Bundibugyo Virus Disease (BVD)"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "BIOLOGICAL",
+        "name": "ERVEBO Vaccination"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Laboratoire Provincial de Santé et CTE",
+        "city": "Bunia",
+        "country": "Democratic Republic of the Congo",
+        "geoPoint": {
+          "lat": 1.55941,
+          "lon": 30.25224
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07903350, first posted 2026-10-29; sponsor: Epicentre. Phase 4. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Bunia, Democratic Republic of the Congo",
+      "latitude": 1.55941,
+      "longitude": 30.25224,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 1 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

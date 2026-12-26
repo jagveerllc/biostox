@@ -1,0 +1,202 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07872423",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=monoclonal+antibody&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "37f41f6fff6ea5834fb1f27c84790549f1b54efb1b928ebfd1d554fb8b690202",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07872423",
+      "briefTitle": "Phase III Trial of VDJ001 In Patients With Idiopathic Multicentric Castleman Disease"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Beijing VDJBio Co., LTD.",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Anti IL-6R",
+      "Castleman's Disease, Multicentric"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Recombinant Humanized Anti-Interleukin-6 Receptor Monoclonal Antibody Injection"
+      },
+      {
+        "type": "DRUG",
+        "name": "Placebo"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Peking Union Medical College Hospital",
+        "city": "Beijing",
+        "state": "Beijing Municipality",
+        "country": "China",
+        "geoPoint": {
+          "lat": 39.9075,
+          "lon": 116.39723
+        }
+      },
+      {
+        "facility": "Xiamen Branch，Zhongshan hospital，Fudan University",
+        "city": "Xiamen",
+        "state": "Fujian",
+        "country": "China",
+        "geoPoint": {
+          "lat": 24.47979,
+          "lon": 118.08187
+        }
+      },
+      {
+        "facility": "Union Hospital, Tongji Medical College, Huazhong University of Science and Technology",
+        "city": "Wuhan",
+        "state": "Hubei",
+        "country": "China",
+        "geoPoint": {
+          "lat": 30.58333,
+          "lon": 114.26667
+        }
+      },
+      {
+        "facility": "Jiangsu Province Hospital",
+        "city": "Nanjing",
+        "state": "Jiangsu",
+        "country": "China",
+        "geoPoint": {
+          "lat": 32.06167,
+          "lon": 118.77778
+        }
+      },
+      {
+        "facility": "The Second Affiliated Hospital of Nanchang University",
+        "city": "Nanchang",
+        "state": "Jiangxi",
+        "country": "China",
+        "geoPoint": {
+          "lat": 28.68396,
+          "lon": 115.85306
+        }
+      },
+      {
+        "facility": "Shanxi Bethune Hospital",
+        "city": "Taiyuan",
+        "state": "Shanxi",
+        "country": "China",
+        "geoPoint": {
+          "lat": 37.86944,
+          "lon": 112.56028
+        }
+      },
+      {
+        "facility": "Suncy0618@163.Com",
+        "city": "Chengdu",
+        "state": "Sichuan",
+        "country": "China",
+        "geoPoint": {
+          "lat": 30.66667,
+          "lon": 104.06667
+        }
+      },
+      {
+        "facility": "The First Affiliated Hospital of Zhejiang University School of Medicine",
+        "city": "Hangzhou",
+        "state": "Zhejiang",
+        "country": "China",
+        "geoPoint": {
+          "lat": 30.29365,
+          "lon": 120.16142
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07872423, first posted 2026-10-13; sponsor: Beijing VDJBio Co., LTD.. Phase 3. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Beijing, Beijing Municipality, China",
+      "latitude": 39.9075,
+      "longitude": 116.39723,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 8 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Xiamen, Fujian, China",
+      "latitude": 24.47979,
+      "longitude": 118.08187,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 8 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Wuhan, Hubei, China",
+      "latitude": 30.58333,
+      "longitude": 114.26667,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 8 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[2].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Nanjing, Jiangsu, China",
+      "latitude": 32.06167,
+      "longitude": 118.77778,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 8 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[3].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Nanchang, Jiangxi, China",
+      "latitude": 28.68396,
+      "longitude": 115.85306,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 8 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[4].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Taiyuan, Shanxi, China",
+      "latitude": 37.86944,
+      "longitude": 112.56028,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 8 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[5].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Chengdu, Sichuan, China",
+      "latitude": 30.66667,
+      "longitude": 104.06667,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 8 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[6].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Hangzhou, Zhejiang, China",
+      "latitude": 30.29365,
+      "longitude": 120.16142,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 8 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[7].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

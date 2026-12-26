@@ -1,0 +1,99 @@
+:host {
+  display: block;
+  scroll-margin-top: 56px;
+}
+.discovery {
+  background: var(--color-canvas);
+}
+.discovery-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(340px, 29vw, 410px);
+  height: max(580px, calc(100dvh - 260px));
+}
+.visual-workspace {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-canvas);
+  overflow: auto;
+}
+.visual-stage {
+  position: relative;
+  flex: 1;
+  min-height: 480px;
+}
+.lens-view {
+  display: block;
+  position: absolute;
+  inset: 0;
+  height: 100%;
+}
+.visual-stage.network-stage {
+  min-height: 0;
+  flex: none;
+}
+.hide-results .discovery-workspace {
+  grid-template-columns: minmax(0, 1fr);
+}
+.hide-results aside,
+.immersive footer {
+  display: none;
+}
+.mobile-dock {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  padding-bottom: max(8px, env(safe-area-inset-bottom));
+  border-top: 1px solid var(--color-line-strong);
+}
+@media (max-width: 1160px) {
+  .discovery-workspace {
+    height: max(580px, calc(100dvh - 290px));
+  }
+}
+@media (min-width: 851px) {
+  .immersive .discovery-workspace {
+    height: max(580px, calc(100dvh - 170px));
+  }
+}
+@media (max-width: 850px) {
+  .discovery-workspace {
+    grid-template-columns: minmax(0, 1fr);
+    height: auto;
+  }
+  .visual-stage {
+    height: 580px;
+    flex: none;
+  }
+  .visual-stage.model-stage,
+  .visual-stage.network-stage,
+  .visual-stage:has(app-discovery-markets) {
+    height: auto;
+    min-height: 0;
+  }
+  .model-stage > .lens-view,
+  .visual-stage > app-discovery-markets {
+    position: relative;
+    height: auto;
+  }
+  .discovery:not([data-panel='lenses']) #discovery-views,
+  .discovery:not([data-panel='tools']) app-explore-metrics:not(.enabled),
+  .discovery.reading .visual-workspace,
+  .immersive :is(.mobile-dock, app-explore-journeys, app-explore-metrics) {
+    display: none;
+  }
+  .discovery:is(
+      [data-panel='filters'],
+      [data-panel='lenses'],
+      [data-panel='tools'],
+      [data-panel='search']
+    )
+    .mobile-dock {
+    position: static;
+  }
+}
+@media (max-width: 365px) {
+  .mobile-dock svg {
+    display: none;
+  }
+}

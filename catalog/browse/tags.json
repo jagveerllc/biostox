@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "revision": "2026-12-26.1",
+  "about": "Catalogs tag vocabulary. labels: the display label of each tag whose label isn't its slug with spaces and a capital first letter (acronyms and hyphenated words). aliases: retired slugs and the tag that replaced them; the builders refuse a retired slug, and the backend maps one to its replacement (curators' tags, tag filters).",
+  "labels": {
+    "digital-pcr": "Digital PCR",
+    "dna-synthesis": "DNA synthesis",
+    "dose-response-analysis": "Dose-response analysis",
+    "long-read-sequencing": "Long-read sequencing",
+    "mrna": "mRNA",
+    "rna-biology": "RNA biology",
+    "single-cell": "Single-cell"
+  },
+  "aliases": {
+    "agriculture": "agricultural-biotech",
+    "automation": "lab-automation",
+    "industrial-biotechnology": "industrial-biotech",
+    "visualization": "data-visualization"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07905131",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=gene+therapy&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "19fdbb4f781a18afd3e0733aea9131acd00ba15673e5f793077d74161c75003e",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07905131",
+      "briefTitle": "A Study of Perioperative Navlimetostat Combined With Modified FOLFIRINOX in Patients With MTAP-Deleted Pancreatic Cancer"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Daniel Nussbaum, M.D.",
+      "class": "OTHER"
+    },
+    "conditions": [
+      "Pancreatic Ductal Adenocarcinoma (PDAC)"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Navlimetostat"
+      },
+      {
+        "type": "DRUG",
+        "name": "mFOLFIRINOX Treatment Regimen"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Duke University",
+        "city": "Durham",
+        "state": "North Carolina",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 35.99403,
+          "lon": -78.89862
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07905131, first posted 2026-10-29; sponsor: Daniel Nussbaum, M.D.. Phase 1, Phase 2. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [
+    {
+      "structureId": "pancreas",
+      "role": "Study topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Clinical registry context; no efficacy finding is implied.",
+      "explanation": "The source title explicitly names “Pancreatic”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "protocolSection.identificationModule.briefTitle"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Durham, North Carolina, United States",
+      "latitude": 35.99403,
+      "longitude": -78.89862,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 1 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

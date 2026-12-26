@@ -1,0 +1,80 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://reporter.nih.gov/project-details/11353986",
+  "publisher": "NIH RePORTER",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.reporter.nih.gov/v2/projects/search",
+  "apiRequestBody": {
+    "criteria": {
+      "fiscal_years": [
+        2025,
+        2026
+      ],
+      "advanced_text_search": {
+        "operator": "and",
+        "search_field": "projecttitle",
+        "search_text": "RNA"
+      }
+    },
+    "limit": 35,
+    "include_fields": [
+      "ApplId",
+      "FiscalYear",
+      "ProjectNum",
+      "CoreProjectNum",
+      "ProjectTitle",
+      "Organization",
+      "AwardNoticeDate",
+      "ProjectStartDate",
+      "ProjectDetailUrl"
+    ]
+  },
+  "responseSha256": "8a11c70903806c2202bdc9b11c14a2728f295f0972bf40bf4e7d256cfa4182b5",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "appl_id": 11353986,
+    "fiscal_year": 2026,
+    "project_num": "5R35GM149290-04",
+    "core_project_num": "R35GM149290",
+    "project_title": "Mechanisms of messenger RNA splicing and RNA processing regulation",
+    "project_start_date": "2023-07-18T00:00:00",
+    "award_notice_date": "2026-06-12T00:00:00",
+    "project_detail_url": "https://reporter.nih.gov/project-details/11353986",
+    "organization": {
+      "org_name": "UNIVERSITY OF CALIFORNIA LOS ANGELES",
+      "org_city": "LOS ANGELES",
+      "org_state": "CA",
+      "org_country": "UNITED STATES"
+    }
+  },
+  "editorialSummary": "NIH RePORTER lists award 5R35GM149290-04 to UNIVERSITY OF CALIFORNIA LOS ANGELES, with award notice dated 2026-06-12. This is funded research, not evidence that the project has achieved its aims.",
+  "associationBasis": [
+    {
+      "structureId": "cell-rna",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “RNA”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "RePORTER Project API: project_title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Los Angeles, CA, United States",
+      "latitude": 34.019394,
+      "longitude": -118.410825,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Los Angeles city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "organization.org_city/org_state; Census 2025 Places GEOID 0644000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "CA",
+      "GEOID": "0644000",
+      "NAME": "Los Angeles city",
+      "INTPTLAT": "34.019394",
+      "INTPTLONG": "-118.410825"
+    }
+  ]
+}

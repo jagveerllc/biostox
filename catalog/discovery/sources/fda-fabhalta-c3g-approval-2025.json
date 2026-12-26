@@ -1,0 +1,119 @@
+{
+  "captureFormat": "biostox-bounded-source-extraction-v1",
+  "captureKind": "BoundedExtraction",
+  "sourceUrl": "https://www.fda.gov/news-events/press-announcements/fda-roundup-march-21-2025",
+  "sourceTitle": "FDA Roundup: March 21, 2025",
+  "publisher": "U.S. Food and Drug Administration",
+  "publishedAt": "2025-03-21",
+  "retrievedAt": "2026-11-02",
+  "license": "FDA government-authored web text is public domain unless otherwise marked. Only bounded excerpts, bibliographic facts and editorial summaries retained; no third-party media.",
+  "captureNote": "This file retains selected passages and a curator-authored extraction. It is not a complete page capture. Its SHA-256 identifies these exact retained bytes only.",
+  "editorialSummary": "FDA’s March 21 roundup reports approval the preceding Thursday of iptacopan for adults with complement 3 glomerulopathy to reduce proteinuria.",
+  "selectedPassages": [
+    {
+      "locator": "First news item",
+      "text": "C3G is a rare disease that causes inflammation and damage to the kidney glomeruli"
+    }
+  ],
+  "associationBasis": [
+    {
+      "structureId": "kidneys",
+      "role": "Indication",
+      "context": "Human adults; complement 3 glomerulopathy",
+      "explanation": "FDA identifies damage to kidney glomeruli and the approved endpoint of reducing proteinuria.",
+      "locator": "First news item"
+    }
+  ],
+  "supplementalSources": [
+    {
+      "kind": "ReviewedApplicantGeography",
+      "itemId": "fda-fabhalta-c3g-approval-2025",
+      "city": "East Hanover",
+      "state": "NJ",
+      "organization": "Novartis Pharmaceuticals Corporation",
+      "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218276Orig1d004ltr.pdf",
+      "locator": "PDF page 1, applicant address block",
+      "role": "Regulatory applicant location",
+      "reviewedOn": "2026-11-03",
+      "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+      "context": "FDA correspondence identifies Novartis Pharmaceuticals Corporation in East Hanover, NJ. This is the applicant mailing locality, not an inferred trial or manufacturing site.",
+      "coordinateSource": {
+        "USPS": "NJ",
+        "GEOID": "3402719210",
+        "NAME": "East Hanover township",
+        "INTPTLAT": "40.818553",
+        "INTPTLONG": "-74.363742",
+        "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_cousubs_national.zip",
+        "archiveSha256": "5e498edbf27e2426ec6661415851ea42c6a635f3cc3a2b79eccc2c3c19b2892e"
+      }
+    }
+  ],
+  "geography": [
+    {
+      "label": "East Hanover, NJ, United States",
+      "latitude": 40.818553,
+      "longitude": -74.363742,
+      "role": "Regulatory applicant location",
+      "context": "FDA correspondence identifies Novartis Pharmaceuticals Corporation in East Hanover, NJ. This is the applicant mailing locality, not an inferred trial or manufacturing site. Coordinate is the Census 2025 representative point for East Hanover township, not a facility position.",
+      "locator": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218276Orig1d004ltr.pdf; PDF page 1, applicant address block; Census GEOID 3402719210, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "notes": [
+    "Event date is March 20, 2025: the March 21 release explicitly says approval occurred on Thursday."
+  ],
+  "geographyReviewNote": "FDA applicant locality verified from the cited original correspondence. Place/township coordinates are representative points from the cited Census gazetteer. No street address, personal addressee or copied PDF prose is retained.",
+  "publicCompanies": [
+    {
+      "symbol": "NVS",
+      "exchange": "NYSE",
+      "name": "Novartis AG",
+      "role": "Product developer",
+      "sourceUrl": "https://www.novartis.com/news/media-releases/novartis-receives-third-fda-approval-oral-fabhalta-iptacopan-first-and-only-treatment-approved-c3-glomerulopathy-c3g",
+      "locator": "Opening approval paragraph and Transforming care in kidney disease: discovered by Novartis"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "NVS",
+      "exchange": "NYSE",
+      "name": "Novartis AG",
+      "cik": "0001114448",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/R39.htm",
+      "identityLocator": "2025 Form 20-F, Note 31, United States row: Novartis Pharmaceuticals Corporation, 100% equity interest",
+      "identityNote": "Novartis Pharmaceuticals is the registry sponsor label. The legal subsidiary Novartis Pharmaceuticals Corporation is controlled by Novartis AG; this maps the sponsor group to NVS, not a separate listing.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = NVS",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "NOVARTIS AG"
+      },
+      "aliasEvidence": [
+        {
+          "aliases": [
+            "Novartis Pharmaceuticals",
+            "Novartis Pharmaceuticals Corporation"
+          ],
+          "relationship": "Controlled subsidiary",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/R39.htm",
+          "locator": "2025 Form 20-F, Note 31, United States row: Novartis Pharmaceuticals Corporation, 100% equity interest",
+          "note": "Novartis Pharmaceuticals is the registry sponsor label. The legal subsidiary Novartis Pharmaceuticals Corporation is controlled by Novartis AG; this maps the sponsor group to NVS, not a separate listing."
+        }
+      ],
+      "itemEvidence": {
+        "itemId": "fda-fabhalta-c3g-approval-2025",
+        "role": "Product developer",
+        "sourceUrl": "https://www.novartis.com/news/media-releases/novartis-receives-third-fda-approval-oral-fabhalta-iptacopan-first-and-only-treatment-approved-c3-glomerulopathy-c3g",
+        "locator": "Opening approval paragraph and Transforming care in kidney disease: discovered by Novartis",
+        "note": "Novartis identifies Fabhalta as its product; this supplements the FDA announcement with the issuer connection."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

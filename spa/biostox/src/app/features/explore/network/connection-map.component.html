@@ -1,0 +1,87 @@
+<section aria-label="Interactive graph of subjects named together">
+  <header>
+    <strong>Connection map</strong>
+    @if (pages() > 1) {
+      <div class="controls">
+        <button
+          type="button"
+          aria-label="Previous connections"
+          [disabled]="page() === 0"
+          (click)="turn(-1)"
+        >
+          ‹
+        </button>
+        <span aria-live="polite">{{ page() + 1 }} / {{ pages() }}</span>
+        <button
+          type="button"
+          aria-label="Next connections"
+          [disabled]="page() + 1 === pages()"
+          (click)="turn(1)"
+        >
+          ›
+        </button>
+      </div>
+    }
+  </header>
+  <div class="map" [class.sparse]="nodes().length <= 2" [style.--hub]="hubColor()">
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      @for (n of nodes(); track n.id) {
+        <g
+          [attr.opacity]="!active() || active() === n.id ? 1 : 0.25"
+          [attr.stroke]="n.color"
+          fill="none"
+        >
+          <path
+            [attr.d]="n.path"
+            [attr.stroke-width]="n.width + 8"
+            opacity=".085"
+            vector-effect="non-scaling-stroke"
+          />
+          <path
+            [attr.d]="n.path"
+            [attr.stroke-width]="n.width"
+            [attr.opacity]="active() === n.id ? 1 : 0.58"
+            vector-effect="non-scaling-stroke"
+          />
+        </g>
+      }
+    </svg>
+    <button
+      type="button"
+      class="hub"
+      (click)="read.emit()"
+      [title]="focus().label"
+      [attr.aria-label]="'See developments for ' + focus().label"
+    >
+      <span>{{ focus().label }}</span><small>Results ↗</small>
+    </button>
+    @for (n of nodes(); track n.id) {
+      <button
+        class="node"
+        type="button"
+        [style.--type]="n.color"
+        [style.left.%]="n.x"
+        [style.top.%]="n.y"
+        [attr.title]="n.label + ' · ' + n.count + ' shared'"
+        [attr.aria-label]="'Explore ' + n.label + ', ' + n.count + ' shared developments'"
+        (focus)="active.set(n.id)"
+        (blur)="active.set('')"
+        (pointerenter)="active.set(n.id)"
+        (pointerleave)="active.set('')"
+        (click)="picked.emit(n.id)"
+      >
+        <small>{{ kindNames[n.kind] }}</small><span>{{ n.label }}</span
+        ><strong>{{ n.value }}</strong>
+      </button>
+    }
+  </div>
+  <footer>
+    @if (highlighted(); as node) {
+      <strong>{{ node.label }}</strong> · {{ node.count | regionNumber }} shared
+      {{ node.count === 1 ? 'record' : 'records' }}
+    } @else {
+      {{ metrics?.active() ? metrics?.title() : 'Shared records' }} · Select a subject to move it to
+      the center.
+    }
+  </footer>
+</section>

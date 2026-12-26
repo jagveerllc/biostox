@@ -1,0 +1,113 @@
+{
+  "captureFormat": "biostox-bounded-source-extraction-v1",
+  "captureKind": "BoundedExtraction",
+  "sourceUrl": "https://www.fda.gov/news-events/press-announcements/fda-converts-novel-alzheimers-disease-treatment-traditional-approval",
+  "sourceTitle": "FDA Converts Novel Alzheimer’s Disease Treatment to Traditional Approval",
+  "publisher": "U.S. Food and Drug Administration",
+  "publishedAt": "2023-07-06",
+  "retrievedAt": "2026-11-02",
+  "license": "FDA government-authored web text is public domain unless otherwise marked. Only bounded excerpts, bibliographic facts and editorial summaries retained; no third-party media.",
+  "captureNote": "This file retains selected passages and a curator-authored extraction. It is not a complete page capture. Its SHA-256 identifies these exact retained bytes only.",
+  "editorialSummary": "FDA converted lecanemab to traditional approval for Alzheimer’s disease after reviewing a confirmatory trial. The announcement concerns adults with early symptomatic disease; it does not establish a cure.",
+  "selectedPassages": [
+    {
+      "locator": "Opening approval paragraphs; disease description; Study 301 population",
+      "text": "The drug works by reducing amyloid plaques that form in the brain, a defining pathophysiological feature of the disease."
+    }
+  ],
+  "associationBasis": [
+    {
+      "structureId": "brain",
+      "role": "Indication",
+      "context": "Human; Alzheimer’s disease, mild cognitive impairment or mild dementia stage",
+      "explanation": "FDA describes Alzheimer’s as a progressive brain disorder and identifies the population studied.",
+      "locator": "Disease description and Study 301 paragraph"
+    },
+    {
+      "structureId": "brain",
+      "role": "Reported mechanism",
+      "context": "Human; amyloid beta plaques",
+      "explanation": "FDA reports that lecanemab reduces amyloid plaques in the brain.",
+      "locator": "Second approval paragraph"
+    }
+  ],
+  "supplementalSources": [
+    {
+      "kind": "ReviewedApplicantGeography",
+      "itemId": "fda-leqembi-traditional-approval-2023",
+      "city": "Nutley",
+      "state": "NJ",
+      "organization": "Eisai Inc.",
+      "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/761269Orig1s000ltr.pdf",
+      "locator": "PDF page 1, applicant address block",
+      "role": "Regulatory applicant location",
+      "reviewedOn": "2026-11-03",
+      "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+      "context": "FDA correspondence identifies Eisai Inc. in Nutley, NJ. This is the applicant mailing locality, not an inferred trial or manufacturing site. Address comes from the January 2023 original approval letter, not the later traditional-approval letter.",
+      "coordinateSource": {
+        "USPS": "NJ",
+        "GEOID": "3401353680",
+        "NAME": "Nutley township",
+        "INTPTLAT": "40.820616",
+        "INTPTLONG": "-74.15625",
+        "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_cousubs_national.zip",
+        "archiveSha256": "5e498edbf27e2426ec6661415851ea42c6a635f3cc3a2b79eccc2c3c19b2892e"
+      }
+    }
+  ],
+  "geography": [
+    {
+      "label": "Nutley, NJ, United States",
+      "latitude": 40.820616,
+      "longitude": -74.15625,
+      "role": "Regulatory applicant location",
+      "context": "FDA correspondence identifies Eisai Inc. in Nutley, NJ. This is the applicant mailing locality, not an inferred trial or manufacturing site. Address comes from the January 2023 original approval letter, not the later traditional-approval letter. Coordinate is the Census 2025 representative point for Nutley township, not a facility position.",
+      "locator": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/761269Orig1s000ltr.pdf; PDF page 1, applicant address block; Census GEOID 3401353680, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "notes": [],
+  "geographyReviewNote": "FDA applicant locality verified from the cited original correspondence. Place/township coordinates are representative points from the cited Census gazetteer. No street address, personal addressee or copied PDF prose is retained.",
+  "publicCompanies": [
+    {
+      "symbol": "BIIB",
+      "exchange": "Nasdaq",
+      "name": "Biogen Inc.",
+      "role": "Co-commercialization partner",
+      "sourceUrl": "https://investors.biogen.com/news-releases/news-release-details/fda-grants-traditional-approval-leqembir-lecanemab-irmb",
+      "locator": "July 6, 2023 release; opening paragraph and About the Collaboration between Eisai and Biogen"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "BIIB",
+      "exchange": "Nasdaq",
+      "name": "Biogen Inc.",
+      "cik": "0000875045",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = BIIB; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = BIIB",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "BIOGEN INC."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": {
+        "itemId": "fda-leqembi-traditional-approval-2023",
+        "role": "Co-commercialization partner",
+        "sourceUrl": "https://investors.biogen.com/news-releases/news-release-details/fda-grants-traditional-approval-leqembir-lecanemab-irmb",
+        "locator": "July 6, 2023 release; opening paragraph and About the Collaboration between Eisai and Biogen",
+        "note": "Eisai leads development and regulatory submissions; Biogen co-commercializes/co-promotes. BIIB is a partner connection, not a replacement for Eisai as approval recipient."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

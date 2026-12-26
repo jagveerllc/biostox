@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2433146",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=biofuel&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "60c3d2b1d40118d430297f8ad748ff5477c2ac30156ad0921b3154d07063cdc5",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2433146",
+    "title": "Alder-associated Frankia bacteria as drivers of host plant chemical phenotype and above-ground interactions",
+    "date": "07/24/2025",
+    "startDate": "08/15/2025",
+    "awardeeName": "Portland State University",
+    "awardeeCity": "PORTLAND",
+    "awardeeStateCode": "OR",
+    "awardeeCountryCode": "US",
+    "perfCity": "PORTLAND",
+    "perfStateCode": "OR",
+    "perfCountryCode": "US",
+    "program": "UNDERGRADUATE EDUCATION",
+    "fundProgramName": "Plant-Biotic Interactions"
+  },
+  "editorialSummary": "NSF award 2433146, recorded 2025-07-24, supports Portland State University. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Portland, OR, United States",
+      "latitude": 45.536951,
+      "longitude": -122.649971,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Portland city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 4159000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "OR",
+      "GEOID": "4159000",
+      "NAME": "Portland city",
+      "INTPTLAT": "45.536951",
+      "INTPTLONG": "-122.649971"
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+<div class="page" data-testid="company-page">
+  <nav class="crumbs" aria-label="Company">
+    <a [routerLink]="['/w', slug(), 'explore']" [queryParams]="{ lens: 'markets' }">← Markets</a>
+    @if (issuer(); as issuer) {
+      <span class="crumb-actions">
+        <a
+          [routerLink]="['/w', slug(), 'explore']"
+          [queryParams]="{ lens: 'markets', company: issuer.symbol }"
+          >Open in Explore →</a
+        >
+        <app-ask
+          [slug]="slug()"
+          [context]="{ filters: { company: issuer.symbol, since: 'all' } }"
+          [contextLabel]="'About: ' + issuer.symbol + ' · ' + issuer.name"
+          label="Ask about this company"
+        />
+      </span>
+    }
+  </nav>
+
+  @switch (status()) {
+    @case ('ready') {
+      @if (issuer(); as issuer) {
+        <header class="head">
+          <div>
+            <p class="eyebrow">Public company · {{ issuer.exchange }}</p>
+            <h1>{{ issuer.name }}</h1>
+            <p class="ticker">
+              <strong>{{ issuer.symbol }}</strong>
+              <app-follow-button
+                kind="company"
+                [targetId]="issuer.symbol"
+                [label]="issuer.symbol + ' · ' + issuer.name"
+                compact
+              />
+              @if (sourceUrl(); as url) {
+                <a class="minor" [href]="url" target="_blank" rel="noopener noreferrer"
+                  >Listing identity source ↗</a
+                >
+              }
+            </p>
+          </div>
+          @if (detail().value?.quote; as quote) {
+            <div class="quote" data-testid="company-quote">
+              <strong
+                >{{ price(quote.price, quote.currency) }}
+                <small>{{ quote.currency }}</small></strong
+              >
+              <span [class.down]="quote.changePercent < 0"
+                >{{ percent(quote.changePercent) }} 1D</span
+              >
+              <span>{{ quote.provider }} · {{ asOf(quote.asOf) }}</span>
+            </div>
+          }
+        </header>
+
+        @if (detail().value?.bars?.length) {
+          <section
+            class="chart"
+            [attr.aria-label]="
+              period() === 6 ? 'Six months of closes' : period() + 'M price history'
+            "
+          >
+            <div class="chart-controls" role="group" aria-label="Price history controls">
+              @for (n of periods; track n) {
+                <button type="button" [attr.aria-pressed]="period() === n" (click)="period.set(n)">
+                  {{ n }}M
+                </button>
+              }
+              <label
+                ><input
+                  type="checkbox"
+                  [checked]="showEvents()"
+                  (change)="showEvents.set(!showEvents())"
+                />
+                Show records</label
+              >
+            </div>
+            <app-market-price-chart
+              [history]="detail().value!.bars!"
+              [period]="period()"
+              [events]="showEvents() ? (fundamentals().value?.events ?? []) : []"
+              [inspectable]="true"
+              [symbol]="issuer.symbol"
+              [currency]="issuer.currency"
+            />
+            <p class="note">Daily closes · {{ detail().value?.barsProvider }}</p>
+            @if (showEvents()) {
+              <p class="note">
+                Gold markers show source dates from the company timeline. Timing alone cannot
+                explain a price change.
+              </p>
+            }
+          </section>
+        } @else if (!marketData) {
+          <p class="note">
+            Market data isn’t configured on this instance, so there is no price here.
+          </p>
+        }
+
+        @if (fundamentals().value; as data) {
+          <app-company-facts [slug]="slug()" [data]="data" />
+        } @else if (fundamentals().status === 'error') {
+          <app-load-error
+            compact
+            message="Financials and timeline could not be loaded."
+            (retry)="retry()"
+          />
+        }
+        <section aria-labelledby="records-heading">
+          <h2 id="records-heading">Records</h2>
+          @if (kinds().length) {
+            <ul class="kinds">
+              @for (k of kinds(); track k.kind) {
+                <li>
+                  <a
+                    [routerLink]="['/w', slug(), 'explore']"
+                    [queryParams]="{ lens: 'markets', company: issuer.symbol, kinds: k.kind }"
+                    ><strong>{{ k.count | regionNumber }}</strong> {{ k.label }}</a
+                  >
+                </li>
+              }
+            </ul>
+            <p class="note">
+              <a [routerLink]="['/w', slug(), 'quarter']" [queryParams]="{ company: issuer.symbol }"
+                >What changed this quarter →</a
+              >
+            </p>
+          } @else {
+            <p class="note">No records name this company yet.</p>
+          }
+        </section>
+
+        @if (ahead().length) {
+          <section aria-labelledby="upcoming-heading" data-testid="company-upcoming">
+            <h2 id="upcoming-heading">Due within a year</h2>
+            <p class="note">
+              Active studies by their primary completion date (else their completion date), as the
+              registry last gave it, and the FDA’s decisions and meetings.
+              <a
+                [routerLink]="['/w', slug(), 'calendar']"
+                [queryParams]="{ company: issuer.symbol, within: 365 }"
+                >Calendar for {{ issuer.symbol }} →</a
+              >
+            </p>
+            <ol class="studies">
+              @for (item of ahead(); track item.id) {
+                <li>
+                  @if (item.due; as due) {
+                    <span class="due" [title]="full(due.date)">
+                      {{ day(due.date) }}
+                      <small>{{ due.label }}</small>
+                    </span>
+                  }
+                  @if (item.fdaDate; as date) {
+                    <app-fda-date-row [date]="date" [slug]="slug()" />
+                  } @else if (item.study; as study) {
+                    <app-study-row [study]="study" [slug]="slug()" />
+                  }
+                </li>
+              }
+            </ol>
+          </section>
+        }
+
+        @if (pipeline()?.studyCount) {
+          <section aria-labelledby="landscape-heading" data-testid="landscape">
+            <h2 id="landscape-heading">What it is testing</h2>
+            <app-landscape
+              [slug]="slug()"
+              [of]="{ company: issuer.symbol }"
+              [name]="issuer.name"
+              [choices]="['Intervention', 'Condition']"
+              [usual]="[]"
+            />
+          </section>
+        }
+
+        <section aria-labelledby="pipeline-heading" data-testid="company-pipeline">
+          <h2 id="pipeline-heading">Clinical studies by stage</h2>
+          @if (groups().length) {
+            @if (pipeline()!.studyCount > pipeline()!.studies.length) {
+              <p class="note">
+                The newest {{ pipeline()!.studies.length }} of
+                {{ pipeline()!.studyCount | regionNumber }} studies.
+              </p>
+            }
+            <ul class="bars" aria-label="Studies per stage">
+              @for (group of groups(); track group.stage) {
+                <li>
+                  <span class="bar-label">{{ group.label }}</span>
+                  <span class="bar" [style.width.%]="(group.studies.length / largest()) * 100">
+                    @for (c of group.counts; track c.id) {
+                      @if (c.count) {
+                        <span
+                          [class]="'seg ' + c.id"
+                          [style.flex-grow]="c.count"
+                          [title]="c.count + ' ' + c.label.toLowerCase()"
+                        ></span>
+                      }
+                    }
+                  </span>
+                  <span class="bar-count"
+                    >{{ group.studies.length }}
+                    <span class="sr-only">
+                      @for (c of group.counts; track c.id) {
+                        @if (c.count) {
+                          , {{ c.count }} {{ c.label.toLowerCase() }}
+                        }
+                      }
+                    </span>
+                  </span>
+                </li>
+              }
+            </ul>
+            <p class="legend" aria-hidden="true">
+              <span class="seg active"></span> Active <span class="seg completed"></span> Completed
+              <span class="seg stopped"></span> Stopped <span class="seg other"></span> Other
+            </p>
+            @for (group of groups(); track group.stage) {
+              <h3>
+                {{ group.label }} <small>{{ group.studies.length }}</small>
+              </h3>
+              <ul class="studies">
+                @for (
+                  study of expanded().has(group.stage)
+                    ? group.studies
+                    : group.studies.slice(0, shown);
+                  track study.id
+                ) {
+                  <li>
+                    <app-study-row [study]="study" [slug]="slug()" />
+                  </li>
+                }
+              </ul>
+              @if (group.studies.length > shown) {
+                <button type="button" class="more" (click)="toggle(group.stage)">
+                  {{
+                    expanded().has(group.stage)
+                      ? 'Show fewer'
+                      : 'Show all ' +
+                        group.studies.length +
+                        ' ' +
+                        group.label.toLowerCase() +
+                        ' studies'
+                  }}
+                </button>
+              }
+            }
+          } @else {
+            <p class="note">No clinical studies name this company yet.</p>
+          }
+        </section>
+
+        @if (pipeline()?.changes?.length) {
+          <section aria-labelledby="changes-heading" data-testid="company-changes">
+            <h2 id="changes-heading">Recent changes</h2>
+            <ul class="changes">
+              @for (c of pipeline()!.changes; track $index) {
+                <li>
+                  <time [attr.datetime]="c.detectedAt" [title]="full(c.detectedAt)">{{
+                    day(c.detectedAt)
+                  }}</time>
+                  <a [routerLink]="['/w', slug(), 'd', c.developmentId]">{{ c.title }}</a>
+                  @let parts = changeParts(c.field, c.before, c.after);
+                  <span
+                    >{{ parts.label }}:
+                    @if (parts.before !== null) {
+                      {{ parts.before }} →
+                    }
+                    {{ parts.after }}</span
+                  >
+                </li>
+              }
+            </ul>
+          </section>
+        }
+        <p class="note foot">
+          Studies, statuses and dates come from ClinicalTrials.gov as it last answered; studies
+          registered before this instance began ingesting may be missing.
+        </p>
+      }
+    }
+    @case ('error') {
+      @if (notFound()) {
+        <div class="message" role="alert">
+          <h1>This company isn’t available</h1>
+          <p>No public company with that symbol is listed here.</p>
+          <a [routerLink]="['/w', slug(), 'explore']" [queryParams]="{ lens: 'markets' }"
+            >Browse companies →</a
+          >
+        </div>
+      } @else {
+        <app-load-error message="The company could not be loaded." (retry)="retry()" />
+      }
+    }
+    @default {
+      <p class="message" role="status">Loading the company…</p>
+    }
+  }
+</div>

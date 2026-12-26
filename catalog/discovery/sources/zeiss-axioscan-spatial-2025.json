@@ -1,0 +1,50 @@
+{
+  "captureFormat": "biostox-factual-announcement-extraction-v1",
+  "sourceUrl": "https://www.zeiss.com/microscopy/en/about-us/newsroom/press-releases/2025/axioscan-spatial-biology.html",
+  "sourceTitle": "ZEISS supports the transition of spatial biology to clinical research",
+  "publisher": "ZEISS Research Microscopy Solutions",
+  "publishedAt": "2025-04-25",
+  "retrievedAt": "2026-11-04T03:35:31Z",
+  "captureNote": "Primary company announcements read through web research. Only factual fields and independently authored summaries retained; no article prose, media or contacts. MycoWorks is the named release issuer on PR Newswire.",
+  "facts": {
+    "instrument": "Axioscan 7 spatial biology",
+    "instrumentType": "Slide scanner for fluorescence and brightfield imaging",
+    "application": "Spatial biology in clinical research",
+    "workflowFeatures": [
+      "Multiplex immunofluorescence imaging",
+      "Automated scanning",
+      "Staining reagents"
+    ],
+    "reagentPartner": "Ultivue"
+  },
+  "editorialSummary": "ZEISS announced Axioscan 7 spatial biology, a slide-scanning workflow for research using fluorescence and brightfield imaging. The release also describes automated scanning and partner staining reagents. Research use is not a clinical diagnostic approval.",
+  "associationBasis": [
+    {
+      "structureId": "lab-microscopy",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The source describes fluorescence and brightfield slide imaging for spatial biology research.",
+      "locator": "April 25, 2025 release; launch, automated scanning and mIF staining reagent sections"
+    },
+    {
+      "structureId": "lab-automation",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The release explicitly describes automated slide scanning and workflow operation.",
+      "locator": "April 25, 2025 release; launch, automated scanning and mIF staining reagent sections"
+    },
+    {
+      "structureId": "lab-benches",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The release identifies Ultivue OmniVUE staining reagents as part of sample preparation for the imaging workflow.",
+      "locator": "April 25, 2025 release; launch, automated scanning and mIF staining reagent sections"
+    }
+  ],
+  "geography": [],
+  "geographyNote": "Place names in the announcement are retained as facts where supplied; no verified coordinate binding was added.",
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

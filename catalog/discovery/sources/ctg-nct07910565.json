@@ -1,0 +1,77 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07910565",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=gene+therapy&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "19fdbb4f781a18afd3e0733aea9131acd00ba15673e5f793077d74161c75003e",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07910565",
+      "briefTitle": "Prospective Study to Evaluate the Clinical Utility of ctDNA Tumor Fraction (TF) for Detection of ESR1 Mutations in HR+/HER2- Metastatic Breast Cancer (MBC)"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Yale University",
+      "class": "OTHER"
+    },
+    "conditions": [
+      "Breast Cancer",
+      "Metastatic Breast Cancer",
+      "HR+/HER- Metastatic Breast Cancer"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DIAGNOSTIC_TEST",
+        "name": "FoundationOne® Liquid CDx (F1LCDx)"
+      },
+      {
+        "type": "DIAGNOSTIC_TEST",
+        "name": "Reflex tissue biopsy"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Yale New Haven Hospital - Yale Cancer Center",
+        "city": "New Haven",
+        "state": "Connecticut",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 41.30815,
+          "lon": -72.92816
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07910565, first posted 2026-11-02; sponsor: Yale University. NA. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "New Haven, Connecticut, United States",
+      "latitude": 41.30815,
+      "longitude": -72.92816,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 1 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

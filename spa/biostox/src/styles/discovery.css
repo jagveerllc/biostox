@@ -1,0 +1,667 @@
+/*
+ * Biostox's own pages (Explore with its lenses and aside, New, Catalogs) share these rules, so each component's
+ * stylesheet keeps only its own and stays within angular.json's budget (4 kB a component). Product styling: not a
+ * shared file. A page opts in with `bx-surface` on its root and `bx-heading` on its heading.
+ *
+ * Colours are the kit's tokens, so pages follow the theme. Only the 3D views are always dark: `dark-area` on the
+ * element that holds one, where the kit's tokens are its dark ones and a colour may be fixed.
+ *
+ * In the components layer: a component's own rules (unlayered) and Tailwind's utilities override it.
+ */
+@layer components {
+  .bx-surface {
+    min-height: calc(100dvh - 56px);
+    color: var(--color-fg);
+    background: var(--color-canvas);
+  }
+  .bx-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 28px 32px 24px;
+    border-bottom: 1px solid var(--color-line);
+  }
+  .bx-heading h1 {
+    font: 500 30px/1.2 var(--font-display);
+    margin: 7px 0 9px;
+    letter-spacing: -0.04em;
+  }
+  .bx-heading h1 > span {
+    color: var(--accent-fg);
+  }
+  .bx-heading .intro {
+    font-size: 13px;
+    color: var(--color-fg-3);
+  }
+
+  /* A panel from the right over the page: Ask and Sources. The host element carries `bx-drawer`. */
+  .bx-drawer {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    display: flex;
+    justify-content: flex-end;
+  }
+  .bx-drawer > .backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgb(0 0 0 / 0.65);
+    animation: var(--animate-fade);
+  }
+  .bx-drawer > .drawer {
+    position: relative;
+    height: 100%;
+    background: var(--color-surface);
+    border-left: 1px solid var(--color-line);
+    box-shadow: var(--shadow-pop);
+    color: var(--color-fg);
+    animation: var(--animate-enter);
+  }
+  .bx-drawer header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 16px;
+  }
+  .bx-drawer header h2 {
+    font: 500 24px/1.3 var(--font-display);
+    margin-top: 8px;
+  }
+  .bx-drawer header .close {
+    font-size: 22px;
+    line-height: 1;
+    padding: 4px 8px;
+    color: var(--accent-fg);
+  }
+
+  /* Toggle chips with a count: Explore's domains and kinds, New's follows. */
+  .bx-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .bx-chips button {
+    padding: 7px 11px;
+    font-size: 11px;
+    border: 1px solid var(--color-line);
+    border-radius: 20px;
+    color: var(--color-fg-2);
+  }
+  .bx-chips button:hover {
+    border-color: var(--color-accent-line);
+  }
+  .bx-chips button[aria-pressed='true'] {
+    background: var(--color-accent-soft);
+    border-color: var(--color-accent-line);
+    color: var(--color-fg);
+  }
+  .bx-chips button > span {
+    font: 10px var(--font-mono);
+    margin-left: 7px;
+    color: var(--color-fg-3);
+  }
+
+  /* Result cards: Explore's results and New. */
+  .bx-surface .result-list {
+    display: grid;
+    gap: 10px;
+  }
+  .bx-surface .result-card {
+    display: grid;
+    gap: 12px;
+    padding: 18px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-line);
+    border-radius: 6px;
+  }
+  .bx-surface .result-card:hover {
+    border-color: var(--color-accent-line);
+    background: var(--color-surface-2);
+  }
+  .bx-surface .result-date {
+    display: flex;
+    gap: 8px;
+    justify-content: space-between;
+    font: 10px var(--font-mono);
+    color: var(--color-fg-3);
+  }
+  .bx-surface .result-date span {
+    max-width: 60%;
+    text-align: right;
+  }
+  .bx-surface .result-card strong {
+    font: 500 16px/1.45 var(--font-display);
+    color: var(--color-fg);
+  }
+  .bx-surface .match-reason {
+    font-size: 12px;
+    line-height: 1.65;
+    color: var(--color-fg-3);
+  }
+  .bx-surface .result-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 12px;
+    font-size: 10px;
+    color: var(--color-fg-3);
+  }
+  .bx-surface .result-footer > span {
+    white-space: nowrap;
+    color: var(--accent-fg);
+  }
+  .bx-surface .more {
+    display: grid;
+    justify-items: center;
+    gap: 10px;
+    font-size: 11px;
+    color: var(--color-fg-3);
+  }
+  .bx-surface .more button {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid var(--color-line);
+    border-radius: 5px;
+    font-size: 12px;
+    color: var(--accent-fg);
+  }
+  .bx-surface .more button:disabled {
+    opacity: 0.6;
+    cursor: default;
+  }
+
+  /* The 3D lenses (Body, Cell, Systems): `bx-lens` on the lens's root. */
+  .bx-lens {
+    height: 100%;
+    min-width: 0;
+    background: var(--color-canvas);
+    color: var(--color-fg);
+  }
+  .bx-lens .scene-column {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: radial-gradient(
+      ellipse at 50% 48%,
+      var(--scene-glow, #194450) 0%,
+      #0d1e29 50%,
+      #0a141e 80%
+    );
+  }
+  .bx-lens .bx-stage {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    min-height: 350px;
+  }
+  .bx-lens .bx-stage::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+      linear-gradient(#82d7ec0b 1px, transparent 1px),
+      linear-gradient(90deg, #82d7ec0b 1px, transparent 1px);
+    background-size: 32px 32px;
+    background-position: center;
+    mask-image: radial-gradient(ellipse, black 40%, transparent 78%);
+  }
+  .bx-lens .scene-hint {
+    position: absolute;
+    bottom: 15px;
+    left: 20px;
+    max-width: calc(100% - 136px);
+    pointer-events: none;
+    font-size: 11px;
+    color: #a8bfcb;
+    text-shadow: 0 1px 2px #06101b;
+  }
+  .bx-lens .scene-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px 22px 2px;
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+  .bx-lens h2 {
+    margin: 4px 0 0;
+    font: 500 23px/1.2 var(--font-display);
+    letter-spacing: -0.035em;
+  }
+  /* A lens's structure guide, beside the model. */
+  .bx-lens > aside {
+    min-width: 0;
+    border-left: 1px solid var(--color-line-strong);
+    padding: 20px 16px;
+    background: var(--color-surface);
+    overflow: auto;
+  }
+  .bx-lens aside h3 {
+    margin: 5px 0 8px;
+    font-size: 18px;
+    line-height: 1.3;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+  }
+  /* What the model is, beside the lens's title. */
+  .bx-tag {
+    flex: none;
+    padding: 5px 9px;
+    border: 1px solid #718d8f40;
+    border-radius: 6px;
+    color: #abc3cc;
+    font-size: 10px;
+    white-space: nowrap;
+  }
+  .bx-lens .scene-message {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 35px;
+    text-align: center;
+    font-size: 12px;
+    color: #a9bebb;
+  }
+  .bx-lens .scene-host {
+    position: absolute;
+    inset: 0;
+  }
+  .bx-lens .scene-labels {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  .bx-lens .scene-label {
+    pointer-events: auto;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    transform: translate(-50%, -50%);
+    padding: 7px 9px;
+    border: 1px solid #789aaa70;
+    border-radius: 7px;
+    background: #091923ed;
+    color: #e3f0f5;
+    white-space: nowrap;
+    font-size: 11px;
+    font-weight: 500;
+    box-shadow: 0 4px 15px #040a1440;
+  }
+  .bx-lens .scene-label[aria-pressed='true'] {
+    z-index: 1;
+    border-color: #ffe0a3;
+    background: #383b2ff5;
+    color: #fff3d8;
+    box-shadow:
+      0 0 0 2px #ffe0a326,
+      0 0 24px #ffd48a40;
+  }
+  .bx-lens .zoom-controls {
+    position: absolute;
+    bottom: 9px;
+    right: 20px;
+    display: flex;
+    gap: 4px;
+  }
+  .bx-lens .zoom-controls button {
+    width: 34px;
+    height: 34px;
+    font-size: 18px;
+    color: #c5d5d5;
+    border: 1px solid #829e9d40;
+    background: #0c1927eb;
+    border-radius: 6px;
+  }
+  .bx-lens .zoom-controls button:hover {
+    background: #38514e;
+  }
+  .bx-lens .view-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 12px 20px;
+    border-top: 1px solid var(--color-line);
+    font-size: 12px;
+    color: #c5d6e2;
+  }
+  .bx-lens .view-controls label {
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+    white-space: nowrap;
+  }
+  .bx-lens .view-controls input {
+    accent-color: var(--lens-accent, var(--accent));
+    width: 14px;
+    height: 14px;
+    margin: 0;
+  }
+  .bx-lens .view-controls button {
+    border: 1px solid var(--color-line-strong);
+    border-radius: 6px;
+    padding: 7px 10px;
+  }
+  .bx-lens .view-controls button:not(:disabled):hover {
+    background: #3d5750;
+  }
+  .bx-lens button:disabled {
+    opacity: 0.4;
+    cursor: default;
+  }
+  .bx-lens .view-controls button:first-of-type {
+    margin-left: auto;
+  }
+  .bx-count {
+    flex: none;
+    padding: 3px 6px;
+    border-radius: 5px;
+    margin-left: auto;
+    background: var(--color-surface-2);
+    color: var(--color-fg);
+    font: 11px/1.4 var(--font-mono);
+  }
+  .bx-option[aria-pressed='true'] .bx-count {
+    background: color-mix(in srgb, var(--color-warning-fg) 14%, transparent);
+    color: var(--color-warning-fg);
+  }
+  /* A lens's structure list: one option per structure, pressed when chosen. */
+  .bx-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    text-align: left;
+    border: 1px solid var(--color-line);
+    border-radius: 8px;
+    background: var(--color-surface);
+    color: var(--color-fg);
+    transition:
+      background 0.18s,
+      border-color 0.18s;
+  }
+  .bx-option:hover {
+    background: var(--color-surface-3);
+    border-color: var(--color-accent-line);
+  }
+  .bx-option[aria-pressed='true'] {
+    border-color: var(--color-warning-fg);
+    background: color-mix(in srgb, var(--color-warning-fg) 10%, transparent);
+    box-shadow: inset 3px 0 var(--color-warning-fg);
+  }
+  @media (max-width: 760px) {
+    .bx-lens {
+      height: auto;
+    }
+    .bx-lens .bx-stage {
+      flex: none;
+    }
+    .bx-lens > aside {
+      border-left: 0;
+      border-top: 1px solid var(--color-line);
+      overflow: visible;
+    }
+    .bx-lens .view-controls {
+      padding: 10px 14px;
+      gap: 8px 12px;
+    }
+    .bx-lens .view-controls button:first-of-type {
+      margin-left: 0;
+    }
+    .bx-lens .scene-heading {
+      padding: 15px 16px 0;
+    }
+    .bx-lens h2 {
+      font-size: 20px;
+    }
+    .bx-lens .scene-hint {
+      left: 12px;
+      font-size: 10px;
+    }
+    .bx-lens .scene-label {
+      padding: 6px;
+      gap: 4px;
+      font-size: 10px;
+    }
+  }
+  /* Explore's rows of buttons on a phone. */
+  .bx-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--color-line-strong);
+    background: var(--color-surface);
+  }
+  .bx-bar button {
+    display: inline-flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 44px;
+    padding: 4px;
+    border-radius: 8px;
+    color: var(--color-fg-2);
+    font-size: 13px;
+    font-weight: 500;
+  }
+  .bx-bar button[aria-expanded='true'] {
+    background: color-mix(in srgb, var(--accent-fg) 10%, transparent);
+    color: var(--accent-fg);
+  }
+  .bx-bar button.primary {
+    flex: 1.6;
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+    font-weight: 600;
+  }
+  .bx-bar button:disabled {
+    opacity: 0.5;
+  }
+  .bx-bar svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.8;
+  }
+  @media (max-width: 365px) {
+    .bx-bar {
+      gap: 4px;
+      padding-inline: 8px;
+    }
+  }
+  /* A lens's notes on its model (a <details>). */
+  .bx-notes {
+    margin-top: 20px;
+    padding-top: 14px;
+    border-top: 1px solid var(--color-line-strong);
+    color: var(--color-fg-3);
+    font-size: 10px;
+    line-height: 1.7;
+  }
+  .bx-notes summary {
+    cursor: pointer;
+    color: var(--color-fg-2);
+  }
+  .bx-notes p {
+    margin: 9px 0;
+  }
+  .bx-notes a {
+    color: var(--accent-fg);
+  }
+  .bx-spinner {
+    width: 20px;
+    height: 20px;
+    border: 1px solid var(--color-line-strong);
+    border-top-color: var(--color-fg);
+    border-radius: 50%;
+    animation: bx-turn 1.3s linear infinite;
+  }
+}
+/*
+ * Outside the layer: the kit's own `eyebrow` (the light pages' small caps) is a Tailwind utility, and utilities beat
+ * the components layer; a component's own `a` colour would beat the filled button's. A component's own `.eyebrow`
+ * rules still come later and win.
+ */
+/* Catalogs' filled button (Try again, Clear filters, an entry's website link). */
+.bx-surface .primary-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  border-radius: 4px;
+  background: var(--accent-fg);
+  color: var(--color-on-accent);
+  padding: 10px 15px;
+  font-size: 12px;
+}
+.bx-surface .eyebrow {
+  font: 10px var(--font-mono);
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--color-fg-3);
+}
+.bx-lens .scene-heading .eyebrow {
+  color: var(--lens-accent, var(--accent-fg));
+}
+.bx-lens > aside > .eyebrow {
+  color: var(--accent-fg);
+}
+@keyframes bx-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bx-spinner {
+    animation: none;
+  }
+}
+
+/* Explore toggles a structure guide without tearing down the canvas and its camera. */
+.discovery.hide-guide .bx-lens {
+  grid-template-columns: minmax(0, 1fr);
+}
+.discovery.hide-guide .bx-lens:not(.guide-only) > aside {
+  display: none;
+}
+
+/* Keep model controls and structure lists available one at a time on a phone. */
+@media (max-width: 850px) {
+  /* Toasts live outside Explore. Reserve the dock only while it is mounted.
+     The shared stack adds the device inset and the gap above the controls. */
+  app-root:has(.discovery:not(.immersive) .mobile-dock) > app-toast-container {
+    --toast-bottom-offset: max(62px, 4rem);
+  }
+  /* On a phone a model's zoom row sits just above the dock. */
+  @media (min-height: 560px) {
+    app-root:has(.discovery:not(.immersive) .mobile-dock):has(.model-lens .zoom-controls)
+      > app-toast-container {
+      --toast-bottom-offset: max(126px, 8rem);
+    }
+  }
+  /* A drag in the model rotates it. Leave both edges available for scrolling
+     the page, especially when a short landscape screen is filled by a canvas. */
+  .discovery :is(.scene-host, .globe-canvas)::before,
+  .discovery :is(.scene-host, .globe-canvas)::after {
+    content: '';
+    position: absolute;
+    inset-block: 0;
+    width: 24px;
+    touch-action: pan-y pinch-zoom;
+  }
+  .discovery :is(.scene-host, .globe-canvas)::before {
+    left: 0;
+  }
+  .discovery :is(.scene-host, .globe-canvas)::after {
+    right: 0;
+  }
+  .discovery:not([data-panel='controls']) .bx-lens .view-controls {
+    display: none;
+  }
+  .discovery .bx-lens {
+    display: block;
+    min-height: 0;
+    height: auto;
+  }
+  .discovery .bx-lens .scene-heading {
+    align-items: center;
+    padding: 14px 14px 4px;
+  }
+  .discovery .bx-lens .scene-heading .eyebrow {
+    display: none;
+  }
+  .discovery .bx-lens h2 {
+    margin: 0;
+    font-size: 20px;
+  }
+  /* Leave room for the first row of selections above the model and the dock below. */
+  .discovery:has(.query-bar.active-filters) {
+    --filter-row: 52px;
+  }
+  .discovery .bx-lens .bx-stage {
+    flex: none;
+    height: clamp(350px, min(120vw, 100svh - 260px - var(--filter-row, 0px)), 600px);
+    min-height: 350px;
+  }
+  .discovery .model-lens .bx-stage {
+    height: clamp(350px, 100svh - 226px - var(--filter-row, 0px), 650px);
+  }
+  /* Reserve space for a selected record or a placement notice above the visual. */
+  .discovery:has(.lens-empty) {
+    --status-row: 38px;
+  }
+  .discovery:has(.item-continuity) {
+    --status-row: 116px;
+  }
+  .discovery:has(.lens-empty, .item-continuity) .model-lens .bx-stage {
+    height: clamp(245px, 100svh - 226px - var(--filter-row, 0px) - var(--status-row), 600px);
+    min-height: 245px;
+  }
+  .discovery.immersive .bx-lens .bx-stage {
+    height: max(350px, 100svh - 166px);
+  }
+  .discovery .bx-lens .view-controls {
+    gap: 6px 16px;
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+  .discovery .bx-lens .view-controls :is(label, button),
+  .discovery .bx-lens .zoom-controls button {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* Keep the image and its projected label anchors in the same coordinate space. */
+.bx-lens.diagram-only .bx-stage {
+  container-type: size;
+}
+.bx-lens .scene-labels.diagram {
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  width: min(100cqw, 100cqh * var(--diagram-ratio));
+}
+.scene-labels.diagram img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.scene-labels.diagram .scene-label {
+  min-height: 37px;
+}
+.discovery.bx-surface:has(.guide-only)
+  button:is([aria-label='Structure guide'], [data-toggle='guide'], [data-toggle='controls']),
+.discovery:has(.diagram-only) .mobile-dock button[data-toggle='controls'] {
+  display: none;
+}

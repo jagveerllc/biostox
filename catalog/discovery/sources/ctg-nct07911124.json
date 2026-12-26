@@ -1,0 +1,83 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07911124",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=kidney+disease&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "0b8d8278bb7a25afa2a99f0dd9f4a2d9b2ef199207caf8a6ca824a8cd51c5def",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07911124",
+      "briefTitle": "Ticagrelor for Inflammation and Cardiovascular Risk in Patients With Chronic Kidney Disease"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "University of Arkansas",
+      "class": "OTHER"
+    },
+    "conditions": [
+      "Chronic Kidney Disease (CKD)"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Ticagrelor: an oral, direct-acting, reversibly binding P2Y12 receptor antagonist"
+      },
+      {
+        "type": "DRUG",
+        "name": "Placebo"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "University of Arkansas for Medical Sciences",
+        "city": "Little Rock",
+        "state": "Arkansas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 34.74648,
+          "lon": -92.28959
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07911124, first posted 2026-11-02; sponsor: University of Arkansas. Phase 2. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [
+    {
+      "structureId": "kidneys",
+      "role": "Study topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Clinical registry context; no efficacy finding is implied.",
+      "explanation": "The source title explicitly names “Kidney”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "protocolSection.identificationModule.briefTitle"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Little Rock, Arkansas, United States",
+      "latitude": 34.74648,
+      "longitude": -92.28959,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 1 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

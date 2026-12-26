@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2527512",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=bioremediation&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "c07cc71c7f6a6e02fffe91619de37ad3a9c35d0ba0f8279baf26707e416389d0",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2527512",
+    "title": "Self-Biased Microparticles to Increase Reaction Rates in Microbial Electrochemistry",
+    "date": "08/01/2025",
+    "startDate": "11/01/2025",
+    "awardeeName": "University of Minnesota-Twin Cities",
+    "awardeeCity": "MINNEAPOLIS",
+    "awardeeStateCode": "MN",
+    "awardeeCountryCode": "US",
+    "perfCity": "MINNEAPOLIS",
+    "perfStateCode": "MN",
+    "perfCountryCode": "US",
+    "program": "Optoelectronic devices, Bioelectronics",
+    "fundProgramName": "EPMQD: Electronic, Photonic, M"
+  },
+  "editorialSummary": "NSF award 2527512, recorded 2025-08-01, supports University of Minnesota-Twin Cities. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Minneapolis, MN, United States",
+      "latitude": 44.963324,
+      "longitude": -93.26832,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Minneapolis city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 2743000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "MN",
+      "GEOID": "2743000",
+      "NAME": "Minneapolis city",
+      "INTPTLAT": "44.963324",
+      "INTPTLONG": "-93.26832"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+<section
+  class="discovery bx-surface"
+  data-testid="atlas-discovery"
+  [class.immersive]="layout.immersive()"
+  [attr.data-panel]="layout.panel()"
+  [class.reading]="layout.compact() && layout.reading()"
+  [class.hide-guide]="layout.compact() ? layout.panel() !== 'guide' : !layout.visible().guide"
+  [class.hide-results]="layout.compact() ? !layout.reading() : !layout.visible().results"
+  [style.--lens-accent]="lensAccent[data.lens()]"
+>
+  <app-explore-header />
+  @if (view.journeysOpen()) {
+    <app-explore-journeys
+      [slug]="data.slug() ?? ''"
+      [firstTitle]="data.items()[0]?.title"
+      [view]="view.url()"
+      [name]="view.itemTitle() ?? (data.filtered() ? view.heading() : view.lensLabel())"
+      [structures]="data.structures()"
+      [(linked)]="view.linkedJourney"
+      [(making)]="view.makingJourney"
+      (step)="view.startStep($event)"
+      (shown)="view.show($event)"
+      (opened)="view.openFirst()"
+      (closed)="view.finishJourney($event)"
+    />
+  }
+  <nav
+    appLensPicker
+    id="discovery-views"
+    aria-label="Connected discovery views"
+    [lenses]="lenses"
+    [counts]="data.facets()?.lenses"
+    [selected]="data.lens()"
+    (picked)="view.openLens($event)"
+  ></nav>
+  <app-explore-filters />
+  <div class="discovery-workspace">
+    <section
+      #visualWorkspace
+      class="visual-workspace"
+      aria-label="Explore connections and structures"
+    >
+      <app-lens-status />
+      <app-explore-metrics [class.enabled]="metrics.enabled()" />
+      <div
+        class="visual-stage"
+        [class.network-stage]="data.lens() === 'network'"
+        [class.model-stage]="model().length"
+      >
+        @for (id of model(); track id) {
+          <app-model-lens class="lens-view" [lens]="id" />
+        }
+        @switch (data.lens()) {
+          @case ('markets') {
+            <app-discovery-markets
+              class="lens-view"
+              [companies]="data.companies()"
+              [slug]="data.slug()"
+              [selectedSymbol]="data.currentFilters().company"
+              [followingSymbols]="followingCompanies()"
+              (companySelected)="data.discoverCompany($event)"
+            />
+          }
+          @case ('network') {
+            <app-discovery-network
+              [slug]="data.slug() ?? ''"
+              [directory]="data.subjectDirectory()"
+              [subject]="data.subjectNode()"
+              [connections]="data.connections()"
+              [connectionsLoading]="data.connectionsStatus() === 'loading'"
+              [item]="data.selectedItem()"
+              [total]="data.matches()"
+              [search]="data.subjectSearch()"
+              [kind]="data.subjectKind()"
+              (subjectSelected)="data.selectSubject($event)"
+              (searchChanged)="data.subjectSearch.set($event)"
+              (kindChanged)="data.subjectKind.set($event)"
+              (moreRequested)="data.loadMoreSubjects()"
+              (resultsRequested)="layout.showResults()"
+            />
+          }
+          @case ('globe') {
+            <app-atlas-globe
+              class="lens-view"
+              [sites]="sites()"
+              [selectedId]="data.selectedSite()"
+              [developments]="data.places()?.located ?? null"
+              (siteSelected)="data.openCellKey.set($event)"
+            />
+            @if (data.placesStatus() === 'ready' && !sites().length) {
+              <app-globe-unmapped (networkRequested)="view.openLens('network')" />
+            }
+          }
+        }
+      </div>
+      @if (data.lens() === 'globe') {
+        <app-globe-places [siteCount]="sites().length" />
+      }
+    </section>
+    <aside appExploreResults></aside>
+    @if (layout.compact() && !layout.reading()) {
+      <div class="mobile-dock bx-bar" role="group" aria-label="View options">
+        @if (model().length) {
+          <button
+            type="button"
+            data-toggle="guide"
+            [attr.aria-expanded]="layout.panel() === 'guide'"
+            (click)="layout.togglePanel('guide')"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 6h2m4 0h10M4 12h2m4 0h10M4 18h2m4 0h10" />
+            </svg>
+            Guide
+          </button>
+          <button
+            type="button"
+            data-toggle="controls"
+            [attr.aria-expanded]="layout.panel() === 'controls'"
+            (click)="layout.togglePanel('controls')"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M2 7h4m4 0h12M2 17h12m4 0h4" />
+              <circle cx="8" cy="7" r="2" />
+              <circle cx="16" cy="17" r="2" />
+            </svg>
+            Controls
+          </button>
+        }
+        <button
+          type="button"
+          class="mobile-results primary"
+          aria-controls="discovery-results"
+          (click)="layout.showResults()"
+        >
+          @if (data.selectedItemId()) {
+            Evidence
+          } @else if (data.status() === 'ready') {
+            {{ data.total() | regionNumber }}
+            {{ data.total() === 1 ? 'result' : 'results' }}
+          } @else {
+            Results
+          }
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6" /></svg>
+        </button>
+      </div>
+    }
+  </div>
+  <footer>
+    <app-explore-coverage />
+  </footer>
+</section>

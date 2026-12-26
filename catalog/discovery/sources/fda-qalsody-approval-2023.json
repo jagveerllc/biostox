@@ -1,0 +1,114 @@
+{
+  "captureFormat": "biostox-bounded-source-extraction-v1",
+  "captureKind": "BoundedExtraction",
+  "sourceUrl": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-treatment-amyotrophic-lateral-sclerosis-associated-mutation-sod1-gene",
+  "sourceTitle": "FDA approves treatment of amyotrophic lateral sclerosis associated with a mutation in the SOD1 gene",
+  "publisher": "U.S. Food and Drug Administration",
+  "publishedAt": "2024-08-09",
+  "retrievedAt": "2026-11-02",
+  "license": "FDA government-authored web text is public domain unless otherwise marked. Only bounded excerpts, bibliographic facts and editorial summaries retained; no third-party media.",
+  "captureNote": "This file retains selected passages and a curator-authored extraction. It is not a complete page capture. Its SHA-256 identifies these exact retained bytes only.",
+  "editorialSummary": "FDA granted accelerated approval to tofersen for ALS associated with SOD1 mutations, using a biomarker reduction as the basis. The announcement says a confirmatory trial was ongoing at that time.",
+  "selectedPassages": [
+    {
+      "locator": "Action; Effectiveness",
+      "text": "Qalsody is an antisense oligonucleotide that targets SOD1 mRNA to reduce the synthesis of SOD1 protein."
+    }
+  ],
+  "associationBasis": [
+    {
+      "structureId": "cell-rna",
+      "role": "Reported mechanism",
+      "context": "Human SOD1-ALS; antisense targeting of SOD1 messenger RNA",
+      "explanation": "FDA explicitly identifies SOD1 mRNA as the target of tofersen. This is an RNA-level association and does not claim ribosomal localization.",
+      "locator": "Action, first paragraph"
+    }
+  ],
+  "supplementalSources": [
+    {
+      "url": "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-qalsody",
+      "title": "Drug Trials Snapshots: QALSODY",
+      "locator": "Original Approval date",
+      "editorialSummary": "FDA identifies April 25, 2023 as the original approval date."
+    },
+    {
+      "kind": "ReviewedApplicantGeography",
+      "itemId": "fda-qalsody-approval-2023",
+      "city": "Cambridge",
+      "state": "MA",
+      "organization": "Biogen Inc.",
+      "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/215887Orig1s000Correctedltr.pdf",
+      "locator": "PDF page 1, applicant address block",
+      "role": "Regulatory applicant location",
+      "reviewedOn": "2026-11-03",
+      "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+      "context": "FDA correspondence identifies Biogen Inc. in Cambridge, MA. This is the applicant mailing locality, not an inferred trial or manufacturing site.",
+      "coordinateSource": {
+        "USPS": "MA",
+        "GEOID": "2511000",
+        "NAME": "Cambridge city",
+        "INTPTLAT": "42.376043",
+        "INTPTLONG": "-71.11868",
+        "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+        "archiveSha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29"
+      }
+    }
+  ],
+  "geography": [
+    {
+      "label": "Cambridge, MA, United States",
+      "latitude": 42.376043,
+      "longitude": -71.11868,
+      "role": "Regulatory applicant location",
+      "context": "FDA correspondence identifies Biogen Inc. in Cambridge, MA. This is the applicant mailing locality, not an inferred trial or manufacturing site. Coordinate is the Census 2025 representative point for Cambridge city, not a facility position.",
+      "locator": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/215887Orig1s000Correctedltr.pdf; PDF page 1, applicant address block; Census GEOID 2511000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "notes": [
+    "Source HTML article:published_time is 2024-08-09; its displayed content date is 2023-04-25. The event date is the original approval date."
+  ],
+  "geographyReviewNote": "FDA applicant locality verified from the cited original correspondence. Place/township coordinates are representative points from the cited Census gazetteer. No street address, personal addressee or copied PDF prose is retained.",
+  "publicCompanies": [
+    {
+      "symbol": "BIIB",
+      "exchange": "Nasdaq",
+      "name": "Biogen Inc.",
+      "role": "Application sponsor",
+      "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/215887Orig1s000RiskR.pdf",
+      "locator": "Page 1, Name of Applicant: Biogen Inc."
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "BIIB",
+      "exchange": "Nasdaq",
+      "name": "Biogen Inc.",
+      "cik": "0000875045",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = BIIB; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = BIIB",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "BIOGEN INC."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": {
+        "itemId": "fda-qalsody-approval-2023",
+        "role": "Application sponsor",
+        "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/215887Orig1s000RiskR.pdf",
+        "locator": "Page 1, Name of Applicant: Biogen Inc.",
+        "note": "FDA’s review identifies Biogen Inc. as the Qalsody applicant."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2605022",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=aquaculture&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "ef9daa91325d2066c2962055ded8bb4f14313b03663ef90e0af3138e756c9f38",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2605022",
+    "title": "STTR Phase I: Smart Imaging for Intelligent and Efficient Aquaculture",
+    "date": "08/18/2026",
+    "startDate": "10/01/2026",
+    "awardeeName": "LIGHTTHOUGHT LLC",
+    "awardeeCity": "CLOSTER",
+    "awardeeStateCode": "NJ",
+    "awardeeCountryCode": "US",
+    "perfCity": "CLOSTER",
+    "perfStateCode": "NJ",
+    "perfCountryCode": "US",
+    "program": "ARTIFICIAL INTELL & COGNIT SCI",
+    "fundProgramName": "STTR Phase I"
+  },
+  "editorialSummary": "NSF award 2605022, recorded 2026-08-18, supports LIGHTTHOUGHT LLC. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "water",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Aquaculture”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Closter, NJ, United States",
+      "latitude": 40.97289,
+      "longitude": -73.960315,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Closter borough, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 3413810, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "NJ",
+      "GEOID": "3413810",
+      "NAME": "Closter borough",
+      "INTPTLAT": "40.97289",
+      "INTPTLONG": "-73.960315"
+    }
+  ]
+}

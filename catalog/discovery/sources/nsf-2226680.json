@@ -1,0 +1,55 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2226680",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22soil+microbiome%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "759fe3c798f51450dda1b86d135af695e6a499dc024a34d6de1e7b415b70fe1a",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2226680",
+    "title": "SitS: Electrochemical signals to monitor soil microbiome structure and function",
+    "date": "09/09/2022",
+    "startDate": "01/01/2023",
+    "awardeeName": "Washington State University",
+    "awardeeCity": "PULLMAN",
+    "awardeeStateCode": "WA",
+    "awardeeCountryCode": "US",
+    "perfCity": "PULLMAN",
+    "perfStateCode": "WA",
+    "perfCountryCode": "US",
+    "program": "Multiple Environmental Stressors, URoL-Understanding Rules of Life, SENSORS AND SENSING SYSTEMS, USGCRP, Sensor Technology",
+    "fundProgramName": "ANS-Arctic Natural Sciences, Special Initiatives, XC-Crosscutting Activities Pro"
+  },
+  "editorialSummary": "NSF award 2226680, recorded 2022-09-09, supports Washington State University. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "soil",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “soil”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Pullman, WA, United States",
+      "latitude": 46.733126,
+      "longitude": -117.168277,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Pullman city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 5356625, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "WA",
+      "GEOID": "5356625",
+      "NAME": "Pullman city",
+      "INTPTLAT": "46.733126",
+      "INTPTLONG": "-117.168277"
+    }
+  ]
+}

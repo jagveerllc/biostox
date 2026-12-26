@@ -1,0 +1,80 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://reporter.nih.gov/project-details/11142309",
+  "publisher": "NIH RePORTER",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.reporter.nih.gov/v2/projects/search",
+  "apiRequestBody": {
+    "criteria": {
+      "fiscal_years": [
+        2025,
+        2026
+      ],
+      "advanced_text_search": {
+        "operator": "and",
+        "search_field": "projecttitle",
+        "search_text": "protein trafficking"
+      }
+    },
+    "limit": 35,
+    "include_fields": [
+      "ApplId",
+      "FiscalYear",
+      "ProjectNum",
+      "CoreProjectNum",
+      "ProjectTitle",
+      "Organization",
+      "AwardNoticeDate",
+      "ProjectStartDate",
+      "ProjectDetailUrl"
+    ]
+  },
+  "responseSha256": "5d1740d7b79b52952fbeedbd48f2cdb101f56b6eee834213d64a87618358df64",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "appl_id": 11142309,
+    "fiscal_year": 2026,
+    "project_num": "5F31AI186315-02",
+    "core_project_num": "F31AI186315",
+    "project_title": "The One Ring to Rule Them All: How ICP0’s Ring Finger in Alliance with the Host Protein CIN85 Regulates Protein Trafficking and Communication",
+    "project_start_date": "2025-01-03T00:00:00",
+    "award_notice_date": "2026-01-22T00:00:00",
+    "project_detail_url": "https://reporter.nih.gov/project-details/11142309",
+    "organization": {
+      "org_name": "UNIVERSITY OF KANSAS MEDICAL CENTER",
+      "org_city": "KANSAS CITY",
+      "org_state": "KS",
+      "org_country": "UNITED STATES"
+    }
+  },
+  "editorialSummary": "NIH RePORTER lists award 5F31AI186315-02 to UNIVERSITY OF KANSAS MEDICAL CENTER, with award notice dated 2026-01-22. This is funded research, not evidence that the project has achieved its aims.",
+  "associationBasis": [
+    {
+      "structureId": "cell-trafficking",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Protein Trafficking”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "RePORTER Project API: project_title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Kansas City, KS, United States",
+      "latitude": 39.122539,
+      "longitude": -94.741781,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Kansas City city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "organization.org_city/org_state; Census 2025 Places GEOID 2036000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "KS",
+      "GEOID": "2036000",
+      "NAME": "Kansas City city",
+      "INTPTLAT": "39.122539",
+      "INTPTLONG": "-94.741781"
+    }
+  ]
+}

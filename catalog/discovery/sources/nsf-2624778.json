@@ -1,0 +1,55 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624778",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22food+safety%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "74fbaf3f807ad773646f09cdf901471b267a6d709bed36136248dcd8eb1faa63",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2624778",
+    "title": "Leveraging Natural History Collections to Advance Biodiversity Knowledge and Riverscape Genetic Patterns in Freshwater Ray-Finned Fishes of the Afrotropical (River Niger) Basin",
+    "date": "07/13/2026",
+    "startDate": "08/01/2026",
+    "awardeeName": "Howard University",
+    "awardeeCity": "WASHINGTON",
+    "awardeeStateCode": "DC",
+    "awardeeCountryCode": "US",
+    "perfCity": "WASHINGTON",
+    "perfStateCode": "DC",
+    "perfCountryCode": "US",
+    "program": "Biotechnology",
+    "fundProgramName": "Evo Patterns & Processes"
+  },
+  "editorialSummary": "NSF award 2624778, recorded 2026-07-13, supports Howard University. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "water",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Freshwater”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Washington, DC, United States",
+      "latitude": 38.904243,
+      "longitude": -77.016524,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Washington city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 1150000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "DC",
+      "GEOID": "1150000",
+      "NAME": "Washington city",
+      "INTPTLAT": "38.904243",
+      "INTPTLONG": "-77.016524"
+    }
+  ]
+}

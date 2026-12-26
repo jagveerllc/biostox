@@ -1,0 +1,227 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07870330",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=RNA&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "941b38bb40ad22a2735524a3e5eec3a8335f35ce5085d891208276eb4312323d",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07870330",
+      "briefTitle": "A Study to Evaluate the Safety, Reactogenicity, and Immunogenicity of mRNA-1010 in Healthy Children"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-28",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "ModernaTX, Inc.",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Seasonal Influenza"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "BIOLOGICAL",
+        "name": "mRNA-1010"
+      },
+      {
+        "type": "BIOLOGICAL",
+        "name": "Fluarix Trivalent"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Paradigm Clinical Research Centers, LLC",
+        "city": "Modesto",
+        "state": "California",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 37.6391,
+          "lon": -120.99688
+        }
+      },
+      {
+        "facility": "Paradigm Clinical Research Centers, LLC",
+        "city": "Aurora",
+        "state": "Colorado",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 39.72943,
+          "lon": -104.83192
+        }
+      },
+      {
+        "facility": "Clinical Research Institute, Inc",
+        "city": "Minneapolis",
+        "state": "Minnesota",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 44.97997,
+          "lon": -93.26384
+        }
+      },
+      {
+        "facility": "Senders Pediatrics",
+        "city": "South Euclid",
+        "state": "Ohio",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 41.52311,
+          "lon": -81.51846
+        }
+      },
+      {
+        "facility": "West Houston Clinical Research Service",
+        "city": "Houston",
+        "state": "Texas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 29.76328,
+          "lon": -95.36327
+        }
+      },
+      {
+        "facility": "Clinical Research Partners, LLC.",
+        "city": "Richmond",
+        "state": "Virginia",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 37.55376,
+          "lon": -77.46026
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07870330, first posted 2026-10-13; sponsor: ModernaTX, Inc.. Phase 1. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [
+    {
+      "structureId": "cell-rna",
+      "role": "Study topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Clinical registry context; no efficacy finding is implied.",
+      "explanation": "The source title explicitly names “mRNA”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "protocolSection.identificationModule.briefTitle"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Modesto, California, United States",
+      "latitude": 37.6391,
+      "longitude": -120.99688,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 6 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Aurora, Colorado, United States",
+      "latitude": 39.72943,
+      "longitude": -104.83192,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 6 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Minneapolis, Minnesota, United States",
+      "latitude": 44.97997,
+      "longitude": -93.26384,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 6 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[2].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "South Euclid, Ohio, United States",
+      "latitude": 41.52311,
+      "longitude": -81.51846,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 6 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[3].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Houston, Texas, United States",
+      "latitude": 29.76328,
+      "longitude": -95.36327,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 6 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[4].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Richmond, Virginia, United States",
+      "latitude": 37.55376,
+      "longitude": -77.46026,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 6 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[5].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": [],
+  "publicCompanies": [
+    {
+      "symbol": "MRNA",
+      "exchange": "Nasdaq",
+      "name": "Moderna, Inc.",
+      "role": "Parent of lead sponsor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07870330",
+      "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = ModernaTX, Inc.; retained snapshot facts.sponsor.name"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "MRNA",
+      "exchange": "Nasdaq",
+      "name": "Moderna, Inc.",
+      "cik": "0001682852",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/exhibit211subsidiaries1231.htm",
+      "identityLocator": "Exhibit 21.1, subsidiaries as of December 31, 2025; ModernaTX, Inc. row",
+      "identityNote": "ModernaTX, Inc. is listed among Moderna, Inc. subsidiaries. MRNA identifies the listed parent, not a separate ModernaTX share.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = MRNA",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "Moderna, Inc."
+      },
+      "aliasEvidence": [
+        {
+          "aliases": [
+            "ModernaTX, Inc."
+          ],
+          "relationship": "Parent of sponsor",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/exhibit211subsidiaries1231.htm",
+          "locator": "Exhibit 21.1, subsidiaries as of December 31, 2025; ModernaTX, Inc. row",
+          "note": "ModernaTX, Inc. is listed among Moderna, Inc. subsidiaries. MRNA identifies the listed parent, not a separate ModernaTX share."
+        }
+      ],
+      "itemEvidence": {
+        "itemId": "ctg-nct07870330",
+        "role": "Parent of lead sponsor",
+        "sourceUrl": "https://clinicaltrials.gov/study/NCT07870330",
+        "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = ModernaTX, Inc.; retained snapshot facts.sponsor.name",
+        "sourceOrganization": "ModernaTX, Inc.",
+        "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

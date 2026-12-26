@@ -1,0 +1,403 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07491172",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=CRISPR&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "266b15bff034046ccb2086926f373970ce3041ab8d76ef119a6be67022dea365",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07491172",
+      "briefTitle": "A Safety and Tolerability Trial Evaluating CTX310 in Participants With Refractory Dyslipidemias"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-03-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-18",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "CRISPR Therapeutics AG",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Cardiovascular",
+      "Metabolic Disease",
+      "Dyslipidemias",
+      "Lipid Disorder",
+      "Hypertriglyceridemia",
+      "Heterozygous Familial Hypercholesterolemia (HeFH)",
+      "Homozygous Familial Hypercholesterolemia (HoFH)",
+      "Severe Hypertriglyceridemia (sHTG)",
+      "Mixed Hyperlipemia",
+      "Hypercholesterolaemia"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "CTX310"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Integrity Clinical Research",
+        "city": "Hialeah",
+        "state": "Florida",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 25.8576,
+          "lon": -80.27811
+        }
+      },
+      {
+        "facility": "Jacksonville Center for Clinical Research",
+        "city": "Jacksonville",
+        "state": "Florida",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 30.33218,
+          "lon": -81.65565
+        }
+      },
+      {
+        "facility": "Flourish Orlando",
+        "city": "Orlando",
+        "state": "Florida",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 28.53834,
+          "lon": -81.37924
+        }
+      },
+      {
+        "facility": "United Medical Research",
+        "city": "Port Orange",
+        "state": "Florida",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 29.13832,
+          "lon": -80.99561
+        }
+      },
+      {
+        "facility": "University of Rochester",
+        "city": "Rochester",
+        "state": "New York",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 43.15478,
+          "lon": -77.61556
+        }
+      },
+      {
+        "facility": "Duke Early Phase Clinical Research",
+        "city": "Durham",
+        "state": "North Carolina",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 35.99403,
+          "lon": -78.89862
+        }
+      },
+      {
+        "facility": "Peters Medical Research",
+        "city": "High Point",
+        "state": "North Carolina",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 35.95569,
+          "lon": -80.00532
+        }
+      },
+      {
+        "facility": "Oregon Health & Science University (OHSU)",
+        "city": "Portland",
+        "state": "Oregon",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 45.52345,
+          "lon": -122.67621
+        }
+      },
+      {
+        "facility": "Royal Adelaide",
+        "city": "Adelaide",
+        "country": "Australia",
+        "geoPoint": {
+          "lat": -34.92866,
+          "lon": 138.59863
+        }
+      },
+      {
+        "facility": "CORE Research",
+        "city": "Brisbane",
+        "country": "Australia",
+        "geoPoint": {
+          "lat": -27.46794,
+          "lon": 153.02809
+        }
+      },
+      {
+        "facility": "Royal Prince Alfred Hospital",
+        "city": "Camperdown",
+        "country": "Australia",
+        "geoPoint": {
+          "lat": -33.88965,
+          "lon": 151.17642
+        }
+      },
+      {
+        "facility": "Austin Health",
+        "city": "Heidelberg",
+        "country": "Australia",
+        "geoPoint": {
+          "lat": -37.75,
+          "lon": 145.06667
+        }
+      },
+      {
+        "facility": "Monash Medical Center",
+        "city": "Melbourne",
+        "country": "Australia",
+        "geoPoint": {
+          "lat": -37.814,
+          "lon": 144.96332
+        }
+      },
+      {
+        "facility": "Aotearoa",
+        "city": "Auckland",
+        "country": "New Zealand",
+        "geoPoint": {
+          "lat": -36.84853,
+          "lon": 174.76349
+        }
+      },
+      {
+        "facility": "NZCR",
+        "city": "Christchurch",
+        "country": "New Zealand",
+        "geoPoint": {
+          "lat": -43.53333,
+          "lon": 172.63333
+        }
+      },
+      {
+        "facility": "Royal Papworth Hospital",
+        "city": "Cambridge",
+        "country": "United Kingdom",
+        "geoPoint": {
+          "lat": 52.2,
+          "lon": 0.11667
+        }
+      },
+      {
+        "facility": "Richmond Pharmacology",
+        "city": "London",
+        "country": "United Kingdom",
+        "geoPoint": {
+          "lat": 51.50853,
+          "lon": -0.12574
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07491172, first posted 2026-03-24; sponsor: CRISPR Therapeutics AG. Phase 1. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Hialeah, Florida, United States",
+      "latitude": 25.8576,
+      "longitude": -80.27811,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Jacksonville, Florida, United States",
+      "latitude": 30.33218,
+      "longitude": -81.65565,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Orlando, Florida, United States",
+      "latitude": 28.53834,
+      "longitude": -81.37924,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[2].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Port Orange, Florida, United States",
+      "latitude": 29.13832,
+      "longitude": -80.99561,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[3].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Rochester, New York, United States",
+      "latitude": 43.15478,
+      "longitude": -77.61556,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[4].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Durham, North Carolina, United States",
+      "latitude": 35.99403,
+      "longitude": -78.89862,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[5].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "High Point, North Carolina, United States",
+      "latitude": 35.95569,
+      "longitude": -80.00532,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[6].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Portland, Oregon, United States",
+      "latitude": 45.52345,
+      "longitude": -122.67621,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[7].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Adelaide, Australia",
+      "latitude": -34.92866,
+      "longitude": 138.59863,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[8].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Brisbane, Australia",
+      "latitude": -27.46794,
+      "longitude": 153.02809,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[9].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Camperdown, Australia",
+      "latitude": -33.88965,
+      "longitude": 151.17642,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[10].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Heidelberg, Australia",
+      "latitude": -37.75,
+      "longitude": 145.06667,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[11].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Melbourne, Australia",
+      "latitude": -37.814,
+      "longitude": 144.96332,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[12].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Auckland, New Zealand",
+      "latitude": -36.84853,
+      "longitude": 174.76349,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[13].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Christchurch, New Zealand",
+      "latitude": -43.53333,
+      "longitude": 172.63333,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[14].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Cambridge, United Kingdom",
+      "latitude": 52.2,
+      "longitude": 0.11667,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[15].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "London, United Kingdom",
+      "latitude": 51.50853,
+      "longitude": -0.12574,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[16].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": [],
+  "publicCompanies": [
+    {
+      "symbol": "CRSP",
+      "exchange": "Nasdaq",
+      "name": "CRISPR Therapeutics AG",
+      "role": "Lead sponsor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07491172",
+      "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = CRISPR Therapeutics AG; retained snapshot facts.sponsor.name"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "CRSP",
+      "exchange": "Nasdaq",
+      "name": "CRISPR Therapeutics AG",
+      "cik": "0001674416",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = CRSP; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = CRSP",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "CRISPR Therapeutics AG"
+      },
+      "aliasEvidence": [],
+      "itemEvidence": {
+        "itemId": "ctg-nct07491172",
+        "role": "Lead sponsor",
+        "sourceUrl": "https://clinicaltrials.gov/study/NCT07491172",
+        "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = CRISPR Therapeutics AG; retained snapshot facts.sponsor.name",
+        "sourceOrganization": "CRISPR Therapeutics AG",
+        "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

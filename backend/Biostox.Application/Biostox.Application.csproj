@@ -1,0 +1,54 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Biostox.Domain\Biostox.Domain.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Biostox.Domain" />
+    <Using Include="Jagveer.Platform.Contracts.Problems" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Jagveer.Platform.Runtime" Version="[0.1.0-rc.37]" />
+    <PackageReference Include="MediatR" Version="12.5.0" />
+    <PackageReference Include="FluentValidation" Version="11.12.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.16" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Biostox.Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../../catalog/research/organization-identities.json" LogicalName="Biostox.Programs.organizations.json" />
+    <EmbeddedResource Include="../../catalog/research/programs.json" LogicalName="Biostox.Programs.registry.json" />
+    <EmbeddedResource Include="../../catalog/research/issuer-aliases.json" LogicalName="Biostox.Programs.aliases.json" />
+    <EmbeddedResource Include="../../catalog/discovery/collection.json"
+                      LogicalName="Biostox.Explore.Seed.collection.json" />
+    <EmbeddedResource Include="../../catalog/discovery/policy.json"
+                      LogicalName="Biostox.Explore.Seed.policy.json" />
+    <EmbeddedResource Include="../../catalog/discovery/sources/**/*"
+                      LogicalName="Biostox.Explore.Seed.sources/%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../../catalog/names/names.tsv" LogicalName="Biostox.Explore.names.tsv" />
+    <EmbeddedResource Include="../../catalog/research/regulatory.json" LogicalName="Biostox.Markets.regulatory.json" />
+    <EmbeddedResource Include="../../catalog/research/issuer-directory.json"
+                      LogicalName="Biostox.Explore.Seed.issuers.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../../catalog/gazetteer/us-places.csv"
+                      LogicalName="Biostox.Ingestion.us-places.csv" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../../catalog/browse/collection.json"
+                      LogicalName="Biostox.Catalogs.collection.json" />
+    <EmbeddedResource Include="../../catalog/browse/biodev.json"
+                      LogicalName="Biostox.Catalogs.biodev.json" />
+    <EmbeddedResource Include="../../catalog/browse/biotools-edam.json"
+                      LogicalName="Biostox.Catalogs.biotools-edam.json" />
+    <EmbeddedResource Include="../../catalog/browse/tags.json"
+                      LogicalName="Biostox.Catalogs.tags.json" />
+  </ItemGroup>
+</Project>

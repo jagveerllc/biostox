@@ -1,0 +1,778 @@
+{
+  "schemaVersion": 1,
+  "revision": "2026-12-07.1",
+  "about": "EDAM topics and operations that bio.tools entries are tagged with in Catalogs. Terms not listed add no tag. Labels are EDAM's, for review; the backend matches the id.",
+  "fallbackTag": "bioinformatics",
+  "topics": {
+    "topic_0078": {
+      "label": "Proteins",
+      "tag": "protein-analysis"
+    },
+    "topic_0080": {
+      "label": "Sequence analysis",
+      "tag": "sequence-analysis"
+    },
+    "topic_0081": {
+      "label": "Structure analysis",
+      "tag": "structural-biology"
+    },
+    "topic_0082": {
+      "label": "Structure prediction",
+      "tag": "structure-prediction"
+    },
+    "topic_0084": {
+      "label": "Phylogeny",
+      "tag": "phylogenetics"
+    },
+    "topic_0089": {
+      "label": "Ontology and terminology",
+      "tag": "ontologies"
+    },
+    "topic_0092": {
+      "label": "Data visualisation",
+      "tag": "data-visualization"
+    },
+    "topic_0099": {
+      "label": "RNA",
+      "tag": "rna-biology"
+    },
+    "topic_0102": {
+      "label": "Mapping",
+      "tag": "read-mapping"
+    },
+    "topic_0121": {
+      "label": "Proteomics",
+      "tag": "proteomics"
+    },
+    "topic_0128": {
+      "label": "Protein interactions",
+      "tag": "molecular-interactions"
+    },
+    "topic_0130": {
+      "label": "Protein folding, stability and design",
+      "tag": "protein-design"
+    },
+    "topic_0154": {
+      "label": "Small molecules",
+      "tag": "cheminformatics"
+    },
+    "topic_0176": {
+      "label": "Molecular dynamics",
+      "tag": "molecular-simulation"
+    },
+    "topic_0196": {
+      "label": "Sequence assembly",
+      "tag": "sequence-assembly"
+    },
+    "topic_0199": {
+      "label": "Genetic variation",
+      "tag": "genetic-variation"
+    },
+    "topic_0202": {
+      "label": "Pharmacology",
+      "tag": "pharmacology"
+    },
+    "topic_0203": {
+      "label": "Gene expression",
+      "tag": "gene-expression"
+    },
+    "topic_0204": {
+      "label": "Gene regulation",
+      "tag": "gene-regulation"
+    },
+    "topic_0209": {
+      "label": "Medicinal chemistry",
+      "tag": "drug-discovery"
+    },
+    "topic_0218": {
+      "label": "Natural language processing",
+      "tag": "text-mining"
+    },
+    "topic_0219": {
+      "label": "Data submission, annotation and curation",
+      "tag": "scientific-data-management"
+    },
+    "topic_0593": {
+      "label": "NMR",
+      "tag": "structural-biology"
+    },
+    "topic_0602": {
+      "label": "Molecular interactions, pathways and networks",
+      "tag": "molecular-interactions"
+    },
+    "topic_0611": {
+      "label": "Electron microscopy",
+      "tag": "microscopy"
+    },
+    "topic_0621": {
+      "label": "Model organisms",
+      "tag": "model-organisms"
+    },
+    "topic_0622": {
+      "label": "Genomics",
+      "tag": "genomics"
+    },
+    "topic_0625": {
+      "label": "Genotype and phenotype",
+      "tag": "phenotyping"
+    },
+    "topic_0632": {
+      "label": "Probes and primers",
+      "tag": "molecular-cloning"
+    },
+    "topic_0637": {
+      "label": "Taxonomy",
+      "tag": "phylogenetics"
+    },
+    "topic_0659": {
+      "label": "Functional, regulatory and non-coding RNA",
+      "tag": "rna-biology"
+    },
+    "topic_0736": {
+      "label": "Protein folds and structural domains",
+      "tag": "structural-biology"
+    },
+    "topic_0749": {
+      "label": "Transcription factors and regulatory sites",
+      "tag": "gene-regulation"
+    },
+    "topic_0769": {
+      "label": "Workflows",
+      "tag": "workflow-management"
+    },
+    "topic_0780": {
+      "label": "Plant biology",
+      "tag": "plant-science"
+    },
+    "topic_0781": {
+      "label": "Virology",
+      "tag": "microbiology"
+    },
+    "topic_0797": {
+      "label": "Comparative genomics",
+      "tag": "genomics"
+    },
+    "topic_0804": {
+      "label": "Immunology",
+      "tag": "immunology"
+    },
+    "topic_0821": {
+      "label": "Enzymes",
+      "tag": "enzymes"
+    },
+    "topic_1317": {
+      "label": "Structural biology",
+      "tag": "structural-biology"
+    },
+    "topic_2229": {
+      "label": "Cell biology",
+      "tag": "cell-biology"
+    },
+    "topic_2258": {
+      "label": "Cheminformatics",
+      "tag": "cheminformatics"
+    },
+    "topic_2259": {
+      "label": "Systems biology",
+      "tag": "systems-biology"
+    },
+    "topic_2269": {
+      "label": "Statistics and probability",
+      "tag": "statistics"
+    },
+    "topic_2275": {
+      "label": "Molecular modelling",
+      "tag": "molecular-modeling"
+    },
+    "topic_2640": {
+      "label": "Oncology",
+      "tag": "oncology"
+    },
+    "topic_2814": {
+      "label": "Protein structure analysis",
+      "tag": "structural-biology"
+    },
+    "topic_2828": {
+      "label": "X-ray diffraction",
+      "tag": "structural-biology"
+    },
+    "topic_2830": {
+      "label": "Immunoproteins and antigens",
+      "tag": "immunology"
+    },
+    "topic_2840": {
+      "label": "Toxicology",
+      "tag": "toxicology"
+    },
+    "topic_2885": {
+      "label": "DNA polymorphism",
+      "tag": "genetic-variation"
+    },
+    "topic_3053": {
+      "label": "Genetics",
+      "tag": "genetics"
+    },
+    "topic_3056": {
+      "label": "Population genetics",
+      "tag": "population-genetics"
+    },
+    "topic_3063": {
+      "label": "Medical informatics",
+      "tag": "clinical-research"
+    },
+    "topic_3068": {
+      "label": "Literature and language",
+      "tag": "text-mining"
+    },
+    "topic_3071": {
+      "label": "Data management",
+      "tag": "scientific-data-management"
+    },
+    "topic_3168": {
+      "label": "Sequencing",
+      "tag": "sequencing"
+    },
+    "topic_3169": {
+      "label": "ChIP-seq",
+      "tag": "epigenetics"
+    },
+    "topic_3170": {
+      "label": "RNA-Seq",
+      "tag": "transcriptomics"
+    },
+    "topic_3172": {
+      "label": "Metabolomics",
+      "tag": "metabolomics"
+    },
+    "topic_3173": {
+      "label": "Epigenomics",
+      "tag": "epigenetics"
+    },
+    "topic_3174": {
+      "label": "Metagenomics",
+      "tag": "metagenomics"
+    },
+    "topic_3175": {
+      "label": "Structural variation",
+      "tag": "genetic-variation"
+    },
+    "topic_3293": {
+      "label": "Phylogenetics",
+      "tag": "phylogenetics"
+    },
+    "topic_3295": {
+      "label": "Epigenetics",
+      "tag": "epigenetics"
+    },
+    "topic_3297": {
+      "label": "Biotechnology",
+      "tag": "industrial-biotech"
+    },
+    "topic_3299": {
+      "label": "Evolutionary biology",
+      "tag": "phylogenetics"
+    },
+    "topic_3301": {
+      "label": "Microbiology",
+      "tag": "microbiology"
+    },
+    "topic_3304": {
+      "label": "Neurobiology",
+      "tag": "neuroscience"
+    },
+    "topic_3305": {
+      "label": "Public health and epidemiology",
+      "tag": "epidemiology"
+    },
+    "topic_3306": {
+      "label": "Biophysics",
+      "tag": "biophysics"
+    },
+    "topic_3308": {
+      "label": "Transcriptomics",
+      "tag": "transcriptomics"
+    },
+    "topic_3320": {
+      "label": "RNA splicing",
+      "tag": "rna-biology"
+    },
+    "topic_3324": {
+      "label": "Infectious disease",
+      "tag": "infectious-disease"
+    },
+    "topic_3334": {
+      "label": "Neurology",
+      "tag": "neuroscience"
+    },
+    "topic_3336": {
+      "label": "Drug discovery",
+      "tag": "drug-discovery"
+    },
+    "topic_3343": {
+      "label": "Compound libraries and screening",
+      "tag": "drug-discovery"
+    },
+    "topic_3360": {
+      "label": "Biomarkers",
+      "tag": "biomarkers"
+    },
+    "topic_3373": {
+      "label": "Drug development",
+      "tag": "drug-discovery"
+    },
+    "topic_3375": {
+      "label": "Drug metabolism",
+      "tag": "pharmacology"
+    },
+    "topic_3379": {
+      "label": "Preclinical and clinical studies",
+      "tag": "clinical-research"
+    },
+    "topic_3382": {
+      "label": "Imaging",
+      "tag": "imaging"
+    },
+    "topic_3383": {
+      "label": "Bioimaging",
+      "tag": "imaging"
+    },
+    "topic_3384": {
+      "label": "Medical imaging",
+      "tag": "medical-imaging"
+    },
+    "topic_3444": {
+      "label": "MRI",
+      "tag": "medical-imaging"
+    },
+    "topic_3452": {
+      "label": "Tomography",
+      "tag": "medical-imaging"
+    },
+    "topic_3474": {
+      "label": "Machine learning",
+      "tag": "machine-learning"
+    },
+    "topic_3489": {
+      "label": "Database management",
+      "tag": "scientific-data-management"
+    },
+    "topic_3512": {
+      "label": "Gene transcripts",
+      "tag": "transcriptomics"
+    },
+    "topic_3517": {
+      "label": "GWAS study",
+      "tag": "genetic-variation"
+    },
+    "topic_3518": {
+      "label": "Microarray experiment",
+      "tag": "gene-expression"
+    },
+    "topic_3519": {
+      "label": "PCR experiment",
+      "tag": "molecular-cloning"
+    },
+    "topic_3520": {
+      "label": "Proteomics experiment",
+      "tag": "proteomics"
+    },
+    "topic_3534": {
+      "label": "Protein binding sites",
+      "tag": "molecular-interactions"
+    },
+    "topic_3577": {
+      "label": "Personalised medicine",
+      "tag": "precision-medicine"
+    },
+    "topic_3673": {
+      "label": "Whole genome sequencing",
+      "tag": "genomics"
+    },
+    "topic_3674": {
+      "label": "Methylated DNA immunoprecipitation",
+      "tag": "epigenetics"
+    },
+    "topic_3676": {
+      "label": "Exome sequencing",
+      "tag": "sequencing"
+    },
+    "topic_3697": {
+      "label": "Microbial ecology",
+      "tag": "microbiology"
+    },
+    "topic_3810": {
+      "label": "Agricultural science",
+      "tag": "agricultural-biotech"
+    },
+    "topic_3837": {
+      "label": "Metagenomic sequencing",
+      "tag": "metagenomics"
+    },
+    "topic_3912": {
+      "label": "Genetic engineering",
+      "tag": "synthetic-biology"
+    },
+    "topic_3934": {
+      "label": "Cytometry",
+      "tag": "flow-cytometry"
+    },
+    "topic_3940": {
+      "label": "Chromosome conformation capture",
+      "tag": "epigenetics"
+    },
+    "topic_3958": {
+      "label": "Copy number variation",
+      "tag": "genetic-variation"
+    },
+    "topic_4021": {
+      "label": "Multiomics",
+      "tag": "multiomics"
+    },
+    "topic_4028": {
+      "label": "Single-cell sequencing",
+      "tag": "single-cell"
+    },
+    "topic_4056": {
+      "label": "Long-read sequencing",
+      "tag": "long-read-sequencing"
+    }
+  },
+  "operations": {
+    "operation_0224": {
+      "label": "Query and retrieval",
+      "tag": "data-retrieval"
+    },
+    "operation_0267": {
+      "label": "Protein secondary structure prediction",
+      "tag": "structure-prediction"
+    },
+    "operation_0292": {
+      "label": "Sequence alignment",
+      "tag": "sequence-alignment"
+    },
+    "operation_0303": {
+      "label": "Fold recognition",
+      "tag": "structure-prediction"
+    },
+    "operation_0306": {
+      "label": "Text mining",
+      "tag": "text-mining"
+    },
+    "operation_0308": {
+      "label": "PCR primer design",
+      "tag": "molecular-cloning"
+    },
+    "operation_0310": {
+      "label": "Sequence assembly",
+      "tag": "sequence-assembly"
+    },
+    "operation_0314": {
+      "label": "Gene expression profiling",
+      "tag": "gene-expression"
+    },
+    "operation_0321": {
+      "label": "Protein structure validation",
+      "tag": "structural-biology"
+    },
+    "operation_0323": {
+      "label": "Phylogenetic inference",
+      "tag": "phylogenetics"
+    },
+    "operation_0331": {
+      "label": "Variant effect prediction",
+      "tag": "variant-annotation"
+    },
+    "operation_0337": {
+      "label": "Visualisation",
+      "tag": "data-visualization"
+    },
+    "operation_0338": {
+      "label": "Sequence database search",
+      "tag": "sequence-search"
+    },
+    "operation_0346": {
+      "label": "Sequence similarity search",
+      "tag": "sequence-search"
+    },
+    "operation_0362": {
+      "label": "Genome annotation",
+      "tag": "genome-annotation"
+    },
+    "operation_0474": {
+      "label": "Protein structure prediction",
+      "tag": "structure-prediction"
+    },
+    "operation_0477": {
+      "label": "Protein modelling",
+      "tag": "structure-prediction"
+    },
+    "operation_0478": {
+      "label": "Molecular docking",
+      "tag": "molecular-docking"
+    },
+    "operation_0482": {
+      "label": "Protein-ligand docking",
+      "tag": "molecular-docking"
+    },
+    "operation_0484": {
+      "label": "SNP detection",
+      "tag": "variant-calling"
+    },
+    "operation_0492": {
+      "label": "Multiple sequence alignment",
+      "tag": "sequence-alignment"
+    },
+    "operation_0524": {
+      "label": "De-novo assembly",
+      "tag": "sequence-assembly"
+    },
+    "operation_0525": {
+      "label": "Genome assembly",
+      "tag": "sequence-assembly"
+    },
+    "operation_0570": {
+      "label": "Structure visualisation",
+      "tag": "structural-biology"
+    },
+    "operation_1781": {
+      "label": "Gene regulatory network analysis",
+      "tag": "network-analysis"
+    },
+    "operation_2238": {
+      "label": "Statistical calculation",
+      "tag": "statistics"
+    },
+    "operation_2406": {
+      "label": "Protein structure analysis",
+      "tag": "structural-biology"
+    },
+    "operation_2421": {
+      "label": "Database search",
+      "tag": "data-retrieval"
+    },
+    "operation_2422": {
+      "label": "Data retrieval",
+      "tag": "data-retrieval"
+    },
+    "operation_2426": {
+      "label": "Modelling and simulation",
+      "tag": "modeling-and-simulation"
+    },
+    "operation_2429": {
+      "label": "Mapping",
+      "tag": "read-mapping"
+    },
+    "operation_2436": {
+      "label": "Gene-set enrichment analysis",
+      "tag": "enrichment-analysis"
+    },
+    "operation_2454": {
+      "label": "Gene prediction",
+      "tag": "genome-annotation"
+    },
+    "operation_2476": {
+      "label": "Molecular dynamics",
+      "tag": "molecular-simulation"
+    },
+    "operation_2479": {
+      "label": "Protein sequence analysis",
+      "tag": "protein-analysis"
+    },
+    "operation_2492": {
+      "label": "Protein interaction prediction",
+      "tag": "molecular-interactions"
+    },
+    "operation_2495": {
+      "label": "Expression analysis",
+      "tag": "gene-expression"
+    },
+    "operation_2497": {
+      "label": "Pathway or network analysis",
+      "tag": "network-analysis"
+    },
+    "operation_2575": {
+      "label": "Binding site prediction",
+      "tag": "molecular-interactions"
+    },
+    "operation_3192": {
+      "label": "Sequence trimming",
+      "tag": "quality-control"
+    },
+    "operation_3196": {
+      "label": "Genotyping",
+      "tag": "genotyping"
+    },
+    "operation_3197": {
+      "label": "Genetic variation analysis",
+      "tag": "genetic-variation"
+    },
+    "operation_3198": {
+      "label": "Read mapping",
+      "tag": "read-mapping"
+    },
+    "operation_3200": {
+      "label": "DNA barcoding",
+      "tag": "taxonomic-classification"
+    },
+    "operation_3204": {
+      "label": "Methylation analysis",
+      "tag": "epigenetics"
+    },
+    "operation_3208": {
+      "label": "Genome visualisation",
+      "tag": "data-visualization"
+    },
+    "operation_3214": {
+      "label": "Spectral analysis",
+      "tag": "mass-spectrometry"
+    },
+    "operation_3218": {
+      "label": "Sequencing quality control",
+      "tag": "quality-control"
+    },
+    "operation_3219": {
+      "label": "Read pre-processing",
+      "tag": "quality-control"
+    },
+    "operation_3222": {
+      "label": "Peak calling",
+      "tag": "epigenetics"
+    },
+    "operation_3223": {
+      "label": "Differential gene expression profiling",
+      "tag": "gene-expression"
+    },
+    "operation_3225": {
+      "label": "Variant classification",
+      "tag": "variant-annotation"
+    },
+    "operation_3226": {
+      "label": "Variant prioritisation",
+      "tag": "variant-annotation"
+    },
+    "operation_3227": {
+      "label": "Variant calling",
+      "tag": "variant-calling"
+    },
+    "operation_3258": {
+      "label": "Transcriptome assembly",
+      "tag": "sequence-assembly"
+    },
+    "operation_3280": {
+      "label": "Named-entity and concept recognition",
+      "tag": "text-mining"
+    },
+    "operation_3432": {
+      "label": "Clustering",
+      "tag": "clustering"
+    },
+    "operation_3439": {
+      "label": "Pathway or network prediction",
+      "tag": "network-analysis"
+    },
+    "operation_3443": {
+      "label": "Image analysis",
+      "tag": "image-analysis"
+    },
+    "operation_3454": {
+      "label": "Phasing",
+      "tag": "genotyping"
+    },
+    "operation_3460": {
+      "label": "Taxonomic classification",
+      "tag": "taxonomic-classification"
+    },
+    "operation_3482": {
+      "label": "Antimicrobial resistance prediction",
+      "tag": "antimicrobial-resistance"
+    },
+    "operation_3501": {
+      "label": "Enrichment analysis",
+      "tag": "enrichment-analysis"
+    },
+    "operation_3552": {
+      "label": "Microscope image visualisation",
+      "tag": "microscopy"
+    },
+    "operation_3553": {
+      "label": "Image annotation",
+      "tag": "image-analysis"
+    },
+    "operation_3557": {
+      "label": "Imputation",
+      "tag": "genotyping"
+    },
+    "operation_3631": {
+      "label": "Peptide identification",
+      "tag": "mass-spectrometry"
+    },
+    "operation_3646": {
+      "label": "Peptide database search",
+      "tag": "mass-spectrometry"
+    },
+    "operation_3659": {
+      "label": "Regression analysis",
+      "tag": "statistics"
+    },
+    "operation_3660": {
+      "label": "Metabolic network modelling",
+      "tag": "metabolic-modeling"
+    },
+    "operation_3672": {
+      "label": "Gene functional annotation",
+      "tag": "genome-annotation"
+    },
+    "operation_3680": {
+      "label": "RNA-Seq analysis",
+      "tag": "transcriptomics"
+    },
+    "operation_3767": {
+      "label": "Protein identification",
+      "tag": "mass-spectrometry"
+    },
+    "operation_3798": {
+      "label": "Read binning",
+      "tag": "metagenomics"
+    },
+    "operation_3799": {
+      "label": "Quantification",
+      "tag": "quantification"
+    },
+    "operation_3800": {
+      "label": "RNA-Seq quantification",
+      "tag": "quantification"
+    },
+    "operation_3891": {
+      "label": "Essential dynamics",
+      "tag": "molecular-simulation"
+    },
+    "operation_3899": {
+      "label": "Protein-protein docking",
+      "tag": "molecular-docking"
+    },
+    "operation_3927": {
+      "label": "Network analysis",
+      "tag": "network-analysis"
+    },
+    "operation_3929": {
+      "label": "Metabolic pathway prediction",
+      "tag": "metabolic-modeling"
+    },
+    "operation_3935": {
+      "label": "Dimensionality reduction",
+      "tag": "dimensionality-reduction"
+    },
+    "operation_3938": {
+      "label": "Virtual screening",
+      "tag": "drug-discovery"
+    },
+    "operation_4008": {
+      "label": "Protein design",
+      "tag": "protein-design"
+    },
+    "operation_4009": {
+      "label": "Small molecule design",
+      "tag": "drug-discovery"
+    }
+  }
+}

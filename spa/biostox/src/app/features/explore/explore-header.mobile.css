@@ -1,0 +1,79 @@
+.mobile-lenses {
+  flex: 1.7;
+  padding-inline: 10px;
+  color: var(--accent-fg);
+  background: color-mix(in srgb, var(--accent-fg) 10%, transparent);
+  font: 500 16px var(--font-display);
+}
+.mobile-lenses svg:last-child {
+  margin-left: auto;
+}
+.mobile-toolbar button[aria-expanded='true'] {
+  box-shadow: inset 0 0 0 1px var(--accent-fg);
+}
+@media (max-width: 850px) {
+  /* The bar opens these one at a time. An open Ask stays. */
+  :host(:not([data-panel='search'])) form,
+  :host(:not([data-panel='tools'])) :is(.freshness, .layout-tools),
+  :host(:not([data-panel='tools'])) app-ask:not(:has(app-ask-panel)),
+  :host(.immersive) .mobile-toolbar [data-toggle]:not(.mobile-lenses),
+  .layout-tools button:not(.journeys-toggle, .focus-toggle),
+  .title-detail,
+  .source-label {
+    display: none;
+  }
+  .source-short {
+    display: inline;
+  }
+  .exit-mobile {
+    flex: 1.5;
+  }
+  .explore-heading {
+    padding: 0;
+  }
+  :host(:is([data-panel='tools'], [data-panel='search'])) .explore-heading {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+  .explore-heading > div:first-child {
+    flex: 0 0 auto;
+  }
+  .freshness {
+    margin: 0;
+  }
+  form {
+    max-width: none;
+    flex-basis: 100%;
+  }
+  input {
+    font-size: 16px;
+  }
+  .layout-tools {
+    margin-left: 0;
+    gap: 8px;
+    flex: 1;
+  }
+  .layout-tools button,
+  .freshness,
+  form button {
+    min-height: 40px;
+    padding-inline: 8px;
+    font-size: 13px;
+  }
+  .layout-tools .focus-toggle span {
+    display: inline;
+  }
+}
+@media (max-width: 520px) {
+  .mobile-toolbar button:not(.mobile-lenses) {
+    flex-direction: column;
+    gap: 2px;
+    font-size: 12px;
+    line-height: 1.25;
+  }
+}
+@media (max-width: 365px) {
+  .mobile-lenses svg:first-child {
+    display: none;
+  }
+}

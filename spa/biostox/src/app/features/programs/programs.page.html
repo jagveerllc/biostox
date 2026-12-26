@@ -1,0 +1,234 @@
+<div class="programs bx-surface" data-testid="programs-page">
+  @if (detail().value; as detail) {
+    @let program = detail.program;
+    <nav><a [routerLink]="['/w', slug(), 'programs']">← All programs</a></nav>
+    <header>
+      <p class="kicker">{{ program.category }}</p>
+      <div class="heading">
+        <h1>{{ program.name }}</h1>
+        <app-follow-button kind="program" [targetId]="program.id" [label]="program.name" />
+      </div>
+      @if (program.aliases.length) {
+        <p class="aliases">{{ program.aliases.join(' · ') }}</p>
+      }
+      <p class="intro">Follow this program to see updates to linked records in New.</p>
+    </header>
+    <div class="detail">
+      <section aria-labelledby="timeline-heading">
+        <h2 id="timeline-heading">Evidence timeline</h2>
+        @if (program.applications.length > 1) {
+          <div class="toggle" role="group" aria-label="Filter timeline by application">
+            <button
+              type="button"
+              [attr.aria-pressed]="!application()"
+              (click)="filter({ application: null })"
+            >
+              All
+            </button>
+            @for (scope of program.applications; track scope) {
+              <button
+                type="button"
+                [attr.aria-pressed]="scope === application()"
+                (click)="filter({ application: scope })"
+              >
+                {{ scope }}
+              </button>
+            }
+          </div>
+        }
+        <ol aria-live="polite">
+          @for (event of timeline(); track $index) {
+            <li>
+              <div class="stamp">
+                <time [attr.datetime]="event.date">{{ day(event.date) }}</time>
+                <span>{{ event.role }}</span>
+              </div>
+              <h3>
+                @if (event.developmentId && event.role !== 'PubMed study link') {
+                  <a [routerLink]="['/w', slug(), 'd', event.developmentId]">{{ event.title }}</a>
+                } @else {
+                  {{ event.title }}
+                }
+              </h3>
+              <p>{{ event.application }}</p>
+              @if (event.study; as study) {
+                <p class="status">
+                  {{ phasesLabel(study.phases) }}
+                  @if (study.status) {
+                    · {{ study.status.toLowerCase().replaceAll('_', ' ') }}
+                  }
+                  @if (study.primaryCompletionDate) {
+                    · Primary completion {{ day(study.primaryCompletionDate) }}
+                    @if (study.primaryCompletionDateType === 'ESTIMATED') {
+                      (estimated)
+                    }
+                  }
+                </p>
+              }
+              @for (party of event.parties; track $index) {
+                <p>{{ party.role }} · {{ party.name }}</p>
+              }
+              <div class="links">
+                @if (safeUrl(event.url); as url) {
+                  <a [href]="url" target="_blank" rel="noopener noreferrer">{{
+                    sourceLabel(event.publisher, url)
+                  }}</a>
+                }
+                @if (event.openAlexId) {
+                  <a
+                    [href]="'https://openalex.org/' + event.openAlexId"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >OpenAlex</a
+                  >
+                }
+                @if (event.developmentId && event.role === 'PubMed study link') {
+                  <a [routerLink]="['/w', slug(), 'd', event.developmentId]">Linked study →</a>
+                }
+              </div>
+            </li>
+          } @empty {
+            <li>No evidence in this selection.</li>
+          }
+        </ol>
+      </section>
+      <aside>
+        <h2>About this program</h2>
+        <p>
+          Reviewed {{ day(detail.reviewedOn) }}. Each link is based on a specific source record. A
+          name alone can refer to several programs.
+        </p>
+        @if (program.category === 'Therapeutics' || program.category === 'Vaccines') {
+          <p>
+            Study dates show when registrations were posted. A registration does not establish
+            efficacy. Check the approved labeling for any treatment indication.
+          </p>
+        } @else {
+          <p>
+            Supplier announcements describe reported uses. Performance and availability may change.
+          </p>
+        }
+        @if (detail.references.length) {
+          <h3>Primary sources</h3>
+          @for (reference of detail.references; track reference.url) {
+            @if (safeUrl(reference.url); as url) {
+              <a class="ref" [href]="url" target="_blank" rel="noopener noreferrer">{{
+                reference.label
+              }}</a>
+            }
+          }
+        }
+        @if (organizations().length) {
+          <h3>Organizations</h3>
+          @for (organization of organizations(); track organization.name) {
+            <div class="organization">
+              <strong>{{ organization.name }}</strong>
+              <p>{{ organization.roles.join(' · ') }}</p>
+              @if (organization.identity; as identity) {
+                @if (safeUrl(identity.sourceUrl); as url) {
+                  <a
+                    [href]="url"
+                    [title]="identity.locator"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {{ identity.relationship === 'spelling' ? 'Identity' : 'Issuer link' }} ·
+                    {{ identity.symbol || 'ROR' }}
+                  </a>
+                }
+              }
+            </div>
+          }
+        }
+        <h3>Research searches</h3>
+        <p>Search by program name. Results can include unrelated work with the same name.</p>
+        <a
+          class="ref"
+          [href]="'https://cordis.europa.eu/search?q=' + researchQuery()"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Search CORDIS projects</a
+        >
+        <a
+          class="ref"
+          [href]="'https://openalex.org/works?search=' + researchQuery()"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Search OpenAlex works</a
+        >
+      </aside>
+    </div>
+  } @else if (list().value; as programs) {
+    <header>
+      <p class="kicker">Reviewed collection</p>
+      <h1>Programs</h1>
+      <p class="intro">
+        Track a therapy, technology or product through its studies, announcements and regulatory
+        history.
+      </p>
+    </header>
+    <div class="tools">
+      <input
+        type="search"
+        aria-label="Search programs"
+        placeholder="Name, application or organization"
+        [value]="search()"
+        (input)="searchFor($any($event.target).value)"
+      />
+      <select
+        aria-label="Program category"
+        [value]="category()"
+        (change)="filter({ category: $any($event.target).value || null })"
+      >
+        <option value="">All categories</option>
+        @for (group of categories(); track group) {
+          <option [value]="group">{{ group }}</option>
+        }
+      </select>
+      <button
+        type="button"
+        [attr.aria-pressed]="followingOnly()"
+        (click)="filter({ following: followingOnly() ? null : '1' })"
+      >
+        Following
+      </button>
+      <span role="status">{{ filtered().length }} of {{ programs.length }}</span>
+    </div>
+    <ul class="directory">
+      @for (p of filtered(); track p.id) {
+        <li>
+          <a [routerLink]="['/w', slug(), 'programs', p.id]">
+            <span class="title"
+              ><small>{{ p.category }}</small
+              ><strong>{{ p.name }}</strong></span
+            >
+            <span class="scope"
+              >{{ p.applications.join(' · ')
+              }}<small>{{ p.organizations.join(' · ') }}</small></span
+            >
+            <span class="count"
+              >{{ p.evidenceCount }} {{ p.evidenceCount === 1 ? 'entry' : 'entries' }} →</span
+            >
+          </a>
+          <app-follow-button kind="program" [targetId]="p.id" [label]="p.name" compact />
+        </li>
+      } @empty {
+        <li class="empty">
+          No programs match this selection.
+          <button type="button" (click)="reset()">Clear filters</button>
+        </li>
+      }
+    </ul>
+  } @else if (status() === 'error') {
+    @if (missing()) {
+      <div role="alert">
+        <h1>Program unavailable</h1>
+        <a [routerLink]="['/w', slug(), 'programs']">Browse all programs</a>
+      </div>
+    } @else {
+      <app-load-error message="Programs could not be loaded." (retry)="retry()" />
+    }
+  } @else {
+    <p role="status">Loading programs…</p>
+  }
+</div>

@@ -1,0 +1,148 @@
+:host {
+  display: block;
+}
+.explore-heading {
+  align-items: center;
+  gap: 12px;
+  padding: 16px 2vw;
+  border: 0;
+}
+h1 {
+  margin: 0;
+  font-size: 26px;
+}
+.title-detail {
+  color: inherit;
+}
+.freshness {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+  font: 11px var(--font-mono);
+  color: var(--color-fg-3);
+}
+.freshness:hover {
+  color: var(--accent-fg);
+}
+.freshness-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  color: var(--accent);
+  background: currentColor;
+  box-shadow: 0 0 8px currentColor;
+}
+.failing .freshness-dot {
+  color: var(--color-warning-fg);
+}
+.source-short {
+  display: none;
+}
+form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+  max-width: 460px;
+  flex: 1;
+  min-width: 0;
+  padding: 4px 4px 4px 12px;
+  border: 1px solid var(--color-line-strong);
+  border-radius: 8px;
+  background: var(--color-surface-2);
+  color: var(--color-fg-2);
+  font-size: 13px;
+}
+form:has(input:focus-visible) {
+  outline: 2px solid var(--accent-fg);
+}
+input {
+  outline: none;
+  flex: 1;
+  min-width: 0;
+  color: var(--color-fg);
+}
+input::placeholder {
+  color: var(--color-fg-3);
+}
+form button {
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+  border-radius: 5px;
+  padding: 6px 16px;
+}
+form button:hover {
+  background: var(--accent-hover);
+}
+.layout-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-left: auto;
+}
+.layout-tools button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 34px;
+  min-height: 34px;
+  padding: 6px;
+  color: var(--color-fg-3);
+  border: 1px solid var(--color-line-strong);
+  border-radius: 7px;
+  font-size: 12px;
+}
+.layout-tools svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.layout-tools .journeys-toggle,
+.layout-tools .focus-toggle {
+  padding-inline: 10px;
+  color: var(--accent-fg);
+}
+.layout-tools button[aria-pressed='true'],
+.layout-tools button[aria-expanded='true'] {
+  color: var(--accent-fg);
+  background: color-mix(in srgb, var(--accent-fg) 9%, transparent);
+  border-color: color-mix(in srgb, var(--accent-fg) 30%, transparent);
+}
+.layout-tools button:disabled {
+  opacity: 0.55;
+}
+.layout-tools button:hover:not(:disabled) {
+  border-color: var(--accent-fg);
+}
+:host(.immersive) .explore-heading {
+  padding-block: 8px;
+}
+:host(.immersive) h1 {
+  font-size: 20px;
+}
+:host(.immersive) .freshness,
+:host(.hide-search) form {
+  display: none;
+}
+@media (max-width: 1100px) {
+  .layout-tools .focus-toggle span {
+    display: none;
+  }
+  .layout-tools .focus-toggle {
+    padding: 6px;
+  }
+  .explore-heading {
+    flex-wrap: wrap;
+  }
+  form {
+    flex: 1 1 210px;
+  }
+}

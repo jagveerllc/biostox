@@ -1,0 +1,1494 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07867080",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=gene+therapy&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "666358374a5cf1b30ff1ca1a8acb80c5627866599ecfa1e625f3914a63c636f3",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07867080",
+      "briefTitle": "A Phase 3 Trial for Intravitreal Injection of 4D-150 in Adults With Diabetic Macular Edema (DME)."
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-09",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-30",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "4D Molecular Therapeutics",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Diabetic Macular Edema (DME)"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "BIOLOGICAL",
+        "name": "4D-150 IVT (3x10^10 vg)"
+      },
+      {
+        "type": "BIOLOGICAL",
+        "name": "EYELEA ® (aflibercept) Injection 2 mg (0.05mL)"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Research Network Arizona",
+        "city": "Scottsdale",
+        "state": "Arizona",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 33.50921,
+          "lon": -111.89903
+        }
+      },
+      {
+        "facility": "The Retina Partners",
+        "city": "Encino",
+        "state": "California",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 34.15917,
+          "lon": -118.50119
+        }
+      },
+      {
+        "facility": "Retina Consultants of Orange County",
+        "city": "Fullerton",
+        "state": "California",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 33.87029,
+          "lon": -117.92534
+        }
+      },
+      {
+        "facility": "Retinal Consultants Medical Group Inc.",
+        "city": "Sacramento",
+        "state": "California",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 38.58157,
+          "lon": -121.4944
+        }
+      },
+      {
+        "facility": "Retina Consultants San Diego",
+        "city": "San Diego",
+        "state": "California",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 32.71571,
+          "lon": -117.16472
+        }
+      },
+      {
+        "facility": "Retina Institute of New England",
+        "city": "San Mateo",
+        "state": "California",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 37.56299,
+          "lon": -122.32553
+        }
+      },
+      {
+        "facility": "Bay Area Retina Associates - Walnut Creek",
+        "city": "Walnut Creek",
+        "state": "California",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 37.90631,
+          "lon": -122.06496
+        }
+      },
+      {
+        "facility": "Retina Specialists of Colorado - Aurora",
+        "city": "Aurora",
+        "state": "Colorado",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 39.72943,
+          "lon": -104.83192
+        }
+      },
+      {
+        "facility": "Retina Consultants of Southern Colorado P.C.",
+        "city": "Colorado Springs",
+        "state": "Colorado",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 38.83388,
+          "lon": -104.82136
+        }
+      },
+      {
+        "facility": "Southwest Retina Consultants",
+        "city": "Durango",
+        "state": "Colorado",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 37.27528,
+          "lon": -107.88007
+        }
+      },
+      {
+        "facility": "Coastal Eye- Greenwich",
+        "city": "Greenwich",
+        "state": "Connecticut",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 41.02649,
+          "lon": -73.62846
+        }
+      },
+      {
+        "facility": "Retina Institute of New England, PC",
+        "city": "Waterford",
+        "state": "Connecticut",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 41.3417,
+          "lon": -72.13597
+        }
+      },
+      {
+        "facility": "Florida Retina Institute",
+        "city": "Orlando",
+        "state": "Florida",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 28.53834,
+          "lon": -81.37924
+        }
+      },
+      {
+        "facility": "Retinal Specialty Institute",
+        "city": "Pensacola",
+        "state": "Florida",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 30.42131,
+          "lon": -87.21691
+        }
+      },
+      {
+        "facility": "Fort Lauderdale Eye Institute (FLEI)-Plantation",
+        "city": "Plantation",
+        "state": "Florida",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 26.13421,
+          "lon": -80.23184
+        }
+      },
+      {
+        "facility": "Retina Vitreous Associates of Florida",
+        "city": "Tampa",
+        "state": "Florida",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 27.94752,
+          "lon": -82.45843
+        }
+      },
+      {
+        "facility": "Retina Associates, Ltd.",
+        "city": "Elmhurst",
+        "state": "Illinois",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 41.89947,
+          "lon": -87.94034
+        }
+      },
+      {
+        "facility": "University Retina and Macula Associates",
+        "city": "Oak Forest",
+        "state": "Illinois",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 41.60281,
+          "lon": -87.74394
+        }
+      },
+      {
+        "facility": "Illinois Retina Associates",
+        "city": "Oak Park",
+        "state": "Illinois",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 41.88503,
+          "lon": -87.7845
+        }
+      },
+      {
+        "facility": "Springfield Clinic",
+        "city": "Springfield",
+        "state": "Illinois",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 39.80172,
+          "lon": -89.64371
+        }
+      },
+      {
+        "facility": "Midwest Eye Institute",
+        "city": "Carmel",
+        "state": "Indiana",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 39.97837,
+          "lon": -86.11804
+        }
+      },
+      {
+        "facility": "The Retina Group of Washington",
+        "city": "Chevy Chase",
+        "state": "Maryland",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 39.00287,
+          "lon": -77.07115
+        }
+      },
+      {
+        "facility": "Cumberland Valley Retina Consultants",
+        "city": "Hagerstown",
+        "state": "Maryland",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 39.64176,
+          "lon": -77.71999
+        }
+      },
+      {
+        "facility": "Mid Atlantic Retina Specialist",
+        "city": "Hagerstown",
+        "state": "Maryland",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 39.64176,
+          "lon": -77.71999
+        }
+      },
+      {
+        "facility": "Mississippi Retina Associates",
+        "city": "Madison",
+        "state": "Mississippi",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 32.46181,
+          "lon": -90.11536
+        }
+      },
+      {
+        "facility": "Deep Blue Retina Clinical Research, PLLC",
+        "city": "Southaven",
+        "state": "Mississippi",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 34.98898,
+          "lon": -90.01259
+        }
+      },
+      {
+        "facility": "The Retina Institute",
+        "city": "St Louis",
+        "state": "Missouri",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 38.62727,
+          "lon": -90.19789
+        }
+      },
+      {
+        "facility": "Sierra Eye Associates",
+        "city": "Reno",
+        "state": "Nevada",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 39.52963,
+          "lon": -119.8138
+        }
+      },
+      {
+        "facility": "Envision Ocular, LLC",
+        "city": "Bloomfield",
+        "state": "New Jersey",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 40.80677,
+          "lon": -74.18542
+        }
+      },
+      {
+        "facility": "NJ Retina",
+        "city": "Edison",
+        "state": "New Jersey",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 40.51872,
+          "lon": -74.4121
+        }
+      },
+      {
+        "facility": "NYU Langone Health",
+        "city": "New York",
+        "state": "New York",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 40.71427,
+          "lon": -74.00597
+        }
+      },
+      {
+        "facility": "Retina Vitreous Surgeons of CNY, PC",
+        "city": "New York",
+        "state": "New York",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 40.71427,
+          "lon": -74.00597
+        }
+      },
+      {
+        "facility": "Vitreoretinal Consultants of New York (VRCNY)",
+        "city": "Westbury",
+        "state": "New York",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 40.75566,
+          "lon": -73.58763
+        }
+      },
+      {
+        "facility": "Asheville Eye Associates - Retina Division",
+        "city": "Asheville",
+        "state": "North Carolina",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 35.60095,
+          "lon": -82.55402
+        }
+      },
+      {
+        "facility": "North Carolina Retina Associates - Cary Office",
+        "city": "Cary",
+        "state": "North Carolina",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 35.79154,
+          "lon": -78.78112
+        }
+      },
+      {
+        "facility": "North Carolina Retina Associates- Wake Forest",
+        "city": "Wake Forest",
+        "state": "North Carolina",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 35.97987,
+          "lon": -78.50972
+        }
+      },
+      {
+        "facility": "Retina Associates of Cleveland",
+        "city": "Middleburg Heights",
+        "state": "Ohio",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 41.36144,
+          "lon": -81.81291
+        }
+      },
+      {
+        "facility": "Retina Vitreous Center",
+        "city": "Edmund",
+        "state": "Oklahoma",
+        "country": "United States"
+      },
+      {
+        "facility": "EyeHealth Northwest",
+        "city": "Portland",
+        "state": "Oregon",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 45.52345,
+          "lon": -122.67621
+        }
+      },
+      {
+        "facility": "Mid Atlantic Retina",
+        "city": "Bethlehem",
+        "state": "Pennsylvania",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 40.62593,
+          "lon": -75.37046
+        }
+      },
+      {
+        "facility": "Mid Atlantic Retina - Philadelphia",
+        "city": "Philadelphia",
+        "state": "Pennsylvania",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 39.95238,
+          "lon": -75.16362
+        }
+      },
+      {
+        "facility": "Black Hills Regional Eye Institute",
+        "city": "Rapid City",
+        "state": "South Dakota",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 44.08054,
+          "lon": -103.23101
+        }
+      },
+      {
+        "facility": "Tennessee Retina",
+        "city": "Nashville",
+        "state": "Tennessee",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 36.16589,
+          "lon": -86.78444
+        }
+      },
+      {
+        "facility": "West Texas Retina Consultants",
+        "city": "Abilene",
+        "state": "Texas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 32.44874,
+          "lon": -99.73314
+        }
+      },
+      {
+        "facility": "Austin Clinical Research",
+        "city": "Austin",
+        "state": "Texas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 30.26715,
+          "lon": -97.74306
+        }
+      },
+      {
+        "facility": "Texas Retina Associate",
+        "city": "Dallas",
+        "state": "Texas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 32.78306,
+          "lon": -96.80667
+        }
+      },
+      {
+        "facility": "Texas Retina Center",
+        "city": "Houston",
+        "state": "Texas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 29.76328,
+          "lon": -95.36327
+        }
+      },
+      {
+        "facility": "Retina Consultants of Texas - Katy",
+        "city": "Katy",
+        "state": "Texas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 29.78579,
+          "lon": -95.8244
+        }
+      },
+      {
+        "facility": "Retina Consultants of Texas",
+        "city": "The Woodlands",
+        "state": "Texas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 30.15799,
+          "lon": -95.48938
+        }
+      },
+      {
+        "facility": "Tyler Retina Consultants",
+        "city": "Tyler",
+        "state": "Texas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 32.35126,
+          "lon": -95.30106
+        }
+      },
+      {
+        "facility": "The Retina Group of Washington",
+        "city": "Fairfax",
+        "state": "Virginia",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 38.84622,
+          "lon": -77.30637
+        }
+      },
+      {
+        "facility": "Piedmont Eye Center",
+        "city": "Lynchburg",
+        "state": "Virginia",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 37.41375,
+          "lon": -79.14225
+        }
+      },
+      {
+        "facility": "Eye Clinic of Wisconsin",
+        "city": "Wausau",
+        "state": "Wisconsin",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 44.95914,
+          "lon": -89.63012
+        }
+      },
+      {
+        "facility": "Beijing Tongren Hospital",
+        "city": "Beijing",
+        "country": "China",
+        "geoPoint": {
+          "lat": 39.9075,
+          "lon": 116.39723
+        }
+      },
+      {
+        "facility": "The Second Hospital of Jilin University",
+        "city": "Changchun",
+        "country": "China",
+        "geoPoint": {
+          "lat": 43.88,
+          "lon": 125.32278
+        }
+      },
+      {
+        "facility": "The Second Xiangya Hospital of Central South University",
+        "city": "Changsha",
+        "country": "China",
+        "geoPoint": {
+          "lat": 28.19874,
+          "lon": 112.97087
+        }
+      },
+      {
+        "facility": "The Second Affiliated Hospital of Harbin Medical University",
+        "city": "Haerbin",
+        "country": "China"
+      },
+      {
+        "facility": "Zhejiang Provincial People's Hospital",
+        "city": "Hangzhou",
+        "country": "China",
+        "geoPoint": {
+          "lat": 30.29365,
+          "lon": 120.16142
+        }
+      },
+      {
+        "facility": "Eye Hospital of Shandong First Medical University",
+        "city": "Jinan",
+        "country": "China",
+        "geoPoint": {
+          "lat": 36.66833,
+          "lon": 116.99722
+        }
+      },
+      {
+        "facility": "Zhengzhou Second Peoples Hospital",
+        "city": "Jinan",
+        "country": "China",
+        "geoPoint": {
+          "lat": 36.66833,
+          "lon": 116.99722
+        }
+      },
+      {
+        "facility": "Lanzhou University Second Hospital",
+        "city": "Lanzhou",
+        "country": "China",
+        "geoPoint": {
+          "lat": 36.05701,
+          "lon": 103.83987
+        }
+      },
+      {
+        "facility": "Nanchang University Affiliated Eye Hospital",
+        "city": "Nanchang",
+        "country": "China",
+        "geoPoint": {
+          "lat": 28.68396,
+          "lon": 115.85306
+        }
+      },
+      {
+        "facility": "Fudan University - Eye & ENT Hospital",
+        "city": "Shanghai",
+        "country": "China",
+        "geoPoint": {
+          "lat": 31.22222,
+          "lon": 121.45806
+        }
+      },
+      {
+        "facility": "Shanghai First People's Hospital",
+        "city": "Shanghai",
+        "country": "China",
+        "geoPoint": {
+          "lat": 31.22222,
+          "lon": 121.45806
+        }
+      },
+      {
+        "facility": "Shanxi Academy of Medical Sciences - Shanxi Bethune Hospital",
+        "city": "Taiyuan",
+        "country": "China",
+        "geoPoint": {
+          "lat": 37.86944,
+          "lon": 112.56028
+        }
+      },
+      {
+        "facility": "Taizhou Hospital of Zhejiang Province",
+        "city": "Taizhou",
+        "country": "China",
+        "geoPoint": {
+          "lat": 32.49069,
+          "lon": 119.90812
+        }
+      },
+      {
+        "facility": "Tianjin Medical University Eye Hospital",
+        "city": "Tianjin",
+        "country": "China",
+        "geoPoint": {
+          "lat": 39.14222,
+          "lon": 117.17667
+        }
+      },
+      {
+        "facility": "Weifang Eye Hospital",
+        "city": "Weifang",
+        "country": "China",
+        "geoPoint": {
+          "lat": 36.71,
+          "lon": 119.10194
+        }
+      },
+      {
+        "facility": "Huazhong University of Science and Technology-Tongji Medical College-The Central Hospital of Wuhan",
+        "city": "Wuhan",
+        "country": "China",
+        "geoPoint": {
+          "lat": 30.58333,
+          "lon": 114.26667
+        }
+      },
+      {
+        "facility": "Wuhan University Renmin Hospital (Hubei General Hospital)",
+        "city": "Wuhan",
+        "country": "China",
+        "geoPoint": {
+          "lat": 30.58333,
+          "lon": 114.26667
+        }
+      },
+      {
+        "facility": "Henan Eye Hospital, Henan Provincial People's Hospital",
+        "city": "Zhengzhou",
+        "country": "China",
+        "geoPoint": {
+          "lat": 34.75778,
+          "lon": 113.64861
+        }
+      },
+      {
+        "facility": "Kozawa Eye Hospital and Diabetes Center",
+        "city": "Mito",
+        "state": "Ibaraki",
+        "country": "Japan",
+        "geoPoint": {
+          "lat": 36.35,
+          "lon": 140.45
+        }
+      },
+      {
+        "facility": "Hyogo Prefectural Amagasaki General Medical Center (Hyogo AGMC)",
+        "city": "Amagasaki-shi",
+        "country": "Japan"
+      },
+      {
+        "facility": "Hayashi Eye Hospital",
+        "city": "Fukuoka",
+        "country": "Japan",
+        "geoPoint": {
+          "lat": 33.6,
+          "lon": 130.41667
+        }
+      },
+      {
+        "facility": "Kyushu University Hospital",
+        "city": "Fukuoka",
+        "country": "Japan",
+        "geoPoint": {
+          "lat": 33.6,
+          "lon": 130.41667
+        }
+      },
+      {
+        "facility": "Fukushima Medical University Hospital",
+        "city": "Fukushima",
+        "country": "Japan",
+        "geoPoint": {
+          "lat": 37.75,
+          "lon": 140.46667
+        }
+      },
+      {
+        "facility": "Tokyo Medical University Hachioji Medical Center",
+        "city": "Hachioji-shi",
+        "country": "Japan"
+      },
+      {
+        "facility": "Kagoshima University Hospital",
+        "city": "Kagoshima",
+        "country": "Japan",
+        "geoPoint": {
+          "lat": 31.56667,
+          "lon": 130.55
+        }
+      },
+      {
+        "facility": "Kagawa University Hospital",
+        "city": "Kita-Gun",
+        "country": "Japan"
+      },
+      {
+        "facility": "Kobe City Eye Hospital",
+        "city": "Kobe",
+        "country": "Japan",
+        "geoPoint": {
+          "lat": 34.6913,
+          "lon": 135.183
+        }
+      },
+      {
+        "facility": "Kyoto University Hospital",
+        "city": "Kyoto",
+        "country": "Japan",
+        "geoPoint": {
+          "lat": 35.02107,
+          "lon": 135.75385
+        }
+      },
+      {
+        "facility": "Kyorin University - Kyorin University Hospital - Mitaka",
+        "city": "Mitaka-shi",
+        "country": "Japan"
+      },
+      {
+        "facility": "University of Miyazaki Hospital",
+        "city": "Miyazaki",
+        "country": "Japan",
+        "geoPoint": {
+          "lat": 31.91667,
+          "lon": 131.41667
+        }
+      },
+      {
+        "facility": "Nagoya University Hospital",
+        "city": "Nagoya",
+        "country": "Japan",
+        "geoPoint": {
+          "lat": 35.18147,
+          "lon": 136.90641
+        }
+      },
+      {
+        "facility": "Toho University Sakura Medical Center",
+        "city": "Sakura-shi",
+        "country": "Japan"
+      },
+      {
+        "facility": "Juntendo University Hospital",
+        "city": "Tokyo",
+        "country": "Japan",
+        "geoPoint": {
+          "lat": 35.6895,
+          "lon": 139.69171
+        }
+      },
+      {
+        "facility": "National Hospital Organization Tokyo Medical Center",
+        "city": "Tokyo",
+        "country": "Japan",
+        "geoPoint": {
+          "lat": 35.6895,
+          "lon": 139.69171
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07867080, first posted 2026-10-09; sponsor: 4D Molecular Therapeutics. Phase 3. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Scottsdale, Arizona, United States",
+      "latitude": 33.50921,
+      "longitude": -111.89903,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Encino, California, United States",
+      "latitude": 34.15917,
+      "longitude": -118.50119,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Fullerton, California, United States",
+      "latitude": 33.87029,
+      "longitude": -117.92534,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[2].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Sacramento, California, United States",
+      "latitude": 38.58157,
+      "longitude": -121.4944,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[3].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "San Diego, California, United States",
+      "latitude": 32.71571,
+      "longitude": -117.16472,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[4].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "San Mateo, California, United States",
+      "latitude": 37.56299,
+      "longitude": -122.32553,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[5].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Walnut Creek, California, United States",
+      "latitude": 37.90631,
+      "longitude": -122.06496,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[6].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Aurora, Colorado, United States",
+      "latitude": 39.72943,
+      "longitude": -104.83192,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[7].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Colorado Springs, Colorado, United States",
+      "latitude": 38.83388,
+      "longitude": -104.82136,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[8].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Durango, Colorado, United States",
+      "latitude": 37.27528,
+      "longitude": -107.88007,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[9].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Greenwich, Connecticut, United States",
+      "latitude": 41.02649,
+      "longitude": -73.62846,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[10].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Waterford, Connecticut, United States",
+      "latitude": 41.3417,
+      "longitude": -72.13597,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[11].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Orlando, Florida, United States",
+      "latitude": 28.53834,
+      "longitude": -81.37924,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[12].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Pensacola, Florida, United States",
+      "latitude": 30.42131,
+      "longitude": -87.21691,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[13].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Plantation, Florida, United States",
+      "latitude": 26.13421,
+      "longitude": -80.23184,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[14].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Tampa, Florida, United States",
+      "latitude": 27.94752,
+      "longitude": -82.45843,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[15].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Elmhurst, Illinois, United States",
+      "latitude": 41.89947,
+      "longitude": -87.94034,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[16].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Oak Forest, Illinois, United States",
+      "latitude": 41.60281,
+      "longitude": -87.74394,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[17].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Oak Park, Illinois, United States",
+      "latitude": 41.88503,
+      "longitude": -87.7845,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[18].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Springfield, Illinois, United States",
+      "latitude": 39.80172,
+      "longitude": -89.64371,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[19].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Carmel, Indiana, United States",
+      "latitude": 39.97837,
+      "longitude": -86.11804,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[20].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Chevy Chase, Maryland, United States",
+      "latitude": 39.00287,
+      "longitude": -77.07115,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[21].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Hagerstown, Maryland, United States",
+      "latitude": 39.64176,
+      "longitude": -77.71999,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[22,23].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Madison, Mississippi, United States",
+      "latitude": 32.46181,
+      "longitude": -90.11536,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[24].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Southaven, Mississippi, United States",
+      "latitude": 34.98898,
+      "longitude": -90.01259,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[25].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "St Louis, Missouri, United States",
+      "latitude": 38.62727,
+      "longitude": -90.19789,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[26].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Reno, Nevada, United States",
+      "latitude": 39.52963,
+      "longitude": -119.8138,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[27].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Bloomfield, New Jersey, United States",
+      "latitude": 40.80677,
+      "longitude": -74.18542,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[28].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Edison, New Jersey, United States",
+      "latitude": 40.51872,
+      "longitude": -74.4121,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[29].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "New York, New York, United States",
+      "latitude": 40.71427,
+      "longitude": -74.00597,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[30,31].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Westbury, New York, United States",
+      "latitude": 40.75566,
+      "longitude": -73.58763,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[32].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Asheville, North Carolina, United States",
+      "latitude": 35.60095,
+      "longitude": -82.55402,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[33].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Cary, North Carolina, United States",
+      "latitude": 35.79154,
+      "longitude": -78.78112,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[34].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Wake Forest, North Carolina, United States",
+      "latitude": 35.97987,
+      "longitude": -78.50972,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[35].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Middleburg Heights, Ohio, United States",
+      "latitude": 41.36144,
+      "longitude": -81.81291,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[36].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Portland, Oregon, United States",
+      "latitude": 45.52345,
+      "longitude": -122.67621,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[38].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Bethlehem, Pennsylvania, United States",
+      "latitude": 40.62593,
+      "longitude": -75.37046,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[39].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Philadelphia, Pennsylvania, United States",
+      "latitude": 39.95238,
+      "longitude": -75.16362,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[40].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Rapid City, South Dakota, United States",
+      "latitude": 44.08054,
+      "longitude": -103.23101,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[41].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Nashville, Tennessee, United States",
+      "latitude": 36.16589,
+      "longitude": -86.78444,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[42].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Abilene, Texas, United States",
+      "latitude": 32.44874,
+      "longitude": -99.73314,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[43].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Austin, Texas, United States",
+      "latitude": 30.26715,
+      "longitude": -97.74306,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[44].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Dallas, Texas, United States",
+      "latitude": 32.78306,
+      "longitude": -96.80667,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[45].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Houston, Texas, United States",
+      "latitude": 29.76328,
+      "longitude": -95.36327,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[46].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Katy, Texas, United States",
+      "latitude": 29.78579,
+      "longitude": -95.8244,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[47].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "The Woodlands, Texas, United States",
+      "latitude": 30.15799,
+      "longitude": -95.48938,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[48].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Tyler, Texas, United States",
+      "latitude": 32.35126,
+      "longitude": -95.30106,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[49].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Fairfax, Virginia, United States",
+      "latitude": 38.84622,
+      "longitude": -77.30637,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[50].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Lynchburg, Virginia, United States",
+      "latitude": 37.41375,
+      "longitude": -79.14225,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[51].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Wausau, Wisconsin, United States",
+      "latitude": 44.95914,
+      "longitude": -89.63012,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[52].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Beijing, China",
+      "latitude": 39.9075,
+      "longitude": 116.39723,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[53].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Changchun, China",
+      "latitude": 43.88,
+      "longitude": 125.32278,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[54].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Changsha, China",
+      "latitude": 28.19874,
+      "longitude": 112.97087,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[55].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Hangzhou, China",
+      "latitude": 30.29365,
+      "longitude": 120.16142,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[57].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Jinan, China",
+      "latitude": 36.66833,
+      "longitude": 116.99722,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[58,59].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Lanzhou, China",
+      "latitude": 36.05701,
+      "longitude": 103.83987,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[60].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Nanchang, China",
+      "latitude": 28.68396,
+      "longitude": 115.85306,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[61].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Shanghai, China",
+      "latitude": 31.22222,
+      "longitude": 121.45806,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[62,63].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Taiyuan, China",
+      "latitude": 37.86944,
+      "longitude": 112.56028,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[64].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Taizhou, China",
+      "latitude": 32.49069,
+      "longitude": 119.90812,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[65].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Tianjin, China",
+      "latitude": 39.14222,
+      "longitude": 117.17667,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[66].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Weifang, China",
+      "latitude": 36.71,
+      "longitude": 119.10194,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[67].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Wuhan, China",
+      "latitude": 30.58333,
+      "longitude": 114.26667,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[68,69].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Zhengzhou, China",
+      "latitude": 34.75778,
+      "longitude": 113.64861,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[70].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Mito, Ibaraki, Japan",
+      "latitude": 36.35,
+      "longitude": 140.45,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[71].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Fukuoka, Japan",
+      "latitude": 33.6,
+      "longitude": 130.41667,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[73,74].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Fukushima, Japan",
+      "latitude": 37.75,
+      "longitude": 140.46667,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[75].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Kagoshima, Japan",
+      "latitude": 31.56667,
+      "longitude": 130.55,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[77].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Kobe, Japan",
+      "latitude": 34.6913,
+      "longitude": 135.183,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[79].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Kyoto, Japan",
+      "latitude": 35.02107,
+      "longitude": 135.75385,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[80].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Miyazaki, Japan",
+      "latitude": 31.91667,
+      "longitude": 131.41667,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[82].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Nagoya, Japan",
+      "latitude": 35.18147,
+      "longitude": 136.90641,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[83].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Tokyo, Japan",
+      "latitude": 35.6895,
+      "longitude": 139.69171,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 87 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[85,86].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": [],
+  "publicCompanies": [
+    {
+      "symbol": "FDMT",
+      "exchange": "Nasdaq",
+      "name": "4D Molecular Therapeutics, Inc.",
+      "role": "Lead sponsor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07867080",
+      "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = 4D Molecular Therapeutics; retained snapshot facts.sponsor.name"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "FDMT",
+      "exchange": "Nasdaq",
+      "name": "4D Molecular Therapeutics, Inc.",
+      "cik": "0001650648",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = FDMT; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = FDMT",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "4D Molecular Therapeutics, Inc."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": {
+        "itemId": "ctg-nct07867080",
+        "role": "Lead sponsor",
+        "sourceUrl": "https://clinicaltrials.gov/study/NCT07867080",
+        "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = 4D Molecular Therapeutics; retained snapshot facts.sponsor.name",
+        "sourceOrganization": "4D Molecular Therapeutics",
+        "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

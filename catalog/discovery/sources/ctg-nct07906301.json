@@ -1,0 +1,72 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07906301",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=lung+cancer&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "b5a7383534f3f179e4777c66350a5db08e605000ee20f6e89fb9a798192941c6",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07906301",
+      "briefTitle": "Organoid Drug Sensitivity-Guided Therapy for Refractory Tumors"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-30",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Tianjin Medical University Second Hospital",
+      "class": "OTHER"
+    },
+    "conditions": [
+      "Refractory Tumors",
+      "Organoid"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Organoid drug sensitivity-guided treatment"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Tianjin Medical University Second Hospital",
+        "city": "Tianjin",
+        "state": "Tianjin Municipality",
+        "country": "China",
+        "geoPoint": {
+          "lat": 39.14222,
+          "lon": 117.17667
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07906301, first posted 2026-10-30; sponsor: Tianjin Medical University Second Hospital. NA. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Tianjin, Tianjin Municipality, China",
+      "latitude": 39.14222,
+      "longitude": 117.17667,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 1 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

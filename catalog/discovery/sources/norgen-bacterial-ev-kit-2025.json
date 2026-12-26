@@ -1,0 +1,30 @@
+{
+  "captureFormat": "biostox-factual-announcement-extraction-v1",
+  "sourceUrl": "https://norgenbiotek.com/node/2943",
+  "sourceTitle": "Norgen Biotek Launches Another Novel First-of-Its-Kind Kit for Bacterial Extracellular Vesicles Isolation",
+  "publisher": "Norgen Biotek",
+  "publishedAt": "2025-10-29",
+  "retrievedAt": "2026-11-04T03:35:31Z",
+  "captureNote": "Primary company announcements read through web research. Only factual fields and independently authored summaries retained; no article prose, media or contacts. MycoWorks is the named release issuer on PR Newswire.",
+  "facts": {
+    "product": "Bacterial EV Isolation Kit",
+    "application": "Isolating extracellular vesicles from bacterial samples",
+    "sourceDate": "2025-10-29"
+  },
+  "editorialSummary": "Norgen Biotek announced a kit for isolating extracellular vesicles from bacterial samples. This is a sample-preparation product announcement; the record does not independently establish comparative performance or the supplier’s priority claim.",
+  "associationBasis": [
+    {
+      "structureId": "lab-benches",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The announced kit is a bench sample-preparation tool for bacterial extracellular vesicles.",
+      "locator": "October 29, 2025 announcement; opening product and sample-type paragraph"
+    }
+  ],
+  "geography": [],
+  "geographyNote": "Place names in the announcement are retained as facts where supplied; no verified coordinate binding was added.",
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

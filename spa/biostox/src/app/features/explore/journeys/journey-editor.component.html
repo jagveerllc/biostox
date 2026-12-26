@@ -1,0 +1,91 @@
+<section aria-labelledby="journey-heading" data-testid="journey-editor">
+  <div class="side">
+    <h2 id="journey-heading">Your journey</h2>
+    <label for="journey-title">Name</label>
+    <input
+      id="journey-title"
+      class="input"
+      [maxLength]="max.title"
+      placeholder="CAR-T, from the lab to approval"
+      [value]="journey().title"
+      (input)="rename($any($event.target).value)"
+    />
+    <ol aria-label="Stops">
+      @for (stop of journey().stops; track $index) {
+        <li>
+          <button
+            type="button"
+            class="btn btn-secondary btn-sm"
+            [attr.aria-current]="$index === index() ? 'step' : null"
+            (click)="show($index)"
+          >
+            {{ $index + 1 }}. {{ stop.title || 'Untitled' }}
+          </button>
+        </li>
+      }
+    </ol>
+    <button type="button" class="btn btn-primary btn-sm" [disabled]="full()" (click)="add()">
+      Add this view as a stop
+    </button>
+  </div>
+  <div class="main">
+    @if (current(); as stop) {
+      <label for="stop-title">Title of stop {{ index() + 1 }}</label>
+      <input
+        id="stop-title"
+        class="input"
+        [maxLength]="max.title"
+        [value]="stop.title"
+        (input)="edit({ title: $any($event.target).value })"
+      />
+      <label for="stop-hint">What to look for</label>
+      <textarea
+        id="stop-hint"
+        class="textarea"
+        rows="3"
+        [maxLength]="max.hint"
+        placeholder="What should people notice here? Which record should they open?"
+        [value]="stop.hint"
+        (input)="edit({ hint: $any($event.target).value })"
+      ></textarea>
+      <p>Shows {{ describe(stop) }}</p>
+      <div class="actions">
+        <button
+          type="button"
+          class="btn btn-secondary btn-sm"
+          [disabled]="same()"
+          (click)="edit({ view: view() })"
+        >
+          Show the current view instead
+        </button>
+        <button type="button" class="btn btn-ghost btn-sm" [disabled]="!index()" (click)="move(-1)">
+          Move earlier
+        </button>
+        <button
+          type="button"
+          class="btn btn-ghost btn-sm"
+          [disabled]="index() === journey().stops.length - 1"
+          (click)="move(1)"
+        >
+          Move later
+        </button>
+        <button type="button" class="btn btn-danger-subtle btn-sm" (click)="remove()">
+          Remove stop
+        </button>
+      </div>
+      <app-copy-field label="Link to your journey" [text]="link()" testId="journey" [hint]="hint" />
+    } @else {
+      <p>
+        Set up Explore below the way people should see it: a view, a search, filters or an open
+        record. Then add it as a stop, and write what to look for. A journey has up to
+        {{ max.stops }} stops.
+      </p>
+    }
+    <div class="actions">
+      <button type="button" class="btn btn-secondary btn-sm" (click)="closed.emit()">Close</button>
+      @if (current()) {
+        <button type="button" class="btn btn-ghost btn-sm" (click)="startOver()">Start over</button>
+      }
+    </div>
+  </div>
+</section>

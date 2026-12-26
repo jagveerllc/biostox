@@ -1,0 +1,55 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07902817",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=kidney+disease&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "0b8d8278bb7a25afa2a99f0dd9f4a2d9b2ef199207caf8a6ca824a8cd51c5def",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07902817",
+      "briefTitle": "A Phase 3 Blinded Study of JADE101 in Participants With Immunoglobulin A Nephropathy"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-29",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Jade Biosciences, Inc.",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "IgA Nephropathy (IgAN)"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "JADE101"
+      },
+      {
+        "type": "DRUG",
+        "name": "Placebo"
+      }
+    ],
+    "locations": []
+  },
+  "editorialSummary": "Registry record NCT07902817, first posted 2026-10-29; sponsor: Jade Biosciences, Inc.. Phase 3. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [],
+  "geographySources": []
+}

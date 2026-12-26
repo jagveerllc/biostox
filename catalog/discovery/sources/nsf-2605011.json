@@ -1,0 +1,55 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2605011",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=biomanufacturing&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "915dbb8c6a647029951353a911ad39f798a682c072390333134342dfb5f1649d",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2605011",
+    "title": "STTR Phase II: A Plasmonic Nanopore Sensor Device to Quantify DNA Loading Efficiency of Single Adeno-associated Virus (AAV) Particles",
+    "date": "08/24/2026",
+    "startDate": "09/01/2026",
+    "awardeeName": "ADAVANCE NANOLYTICS INC",
+    "awardeeCity": "DALLAS",
+    "awardeeStateCode": "TX",
+    "awardeeCountryCode": "US",
+    "perfCity": "DALLAS",
+    "perfStateCode": "TX",
+    "perfCountryCode": "US",
+    "program": "BIOMEDICAL ENG AND DIAGNOSTICS",
+    "fundProgramName": "STTR Phase II"
+  },
+  "editorialSummary": "NSF award 2605011, recorded 2026-08-24, supports ADAVANCE NANOLYTICS INC. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "cell-genome",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “DNA”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Dallas, TX, United States",
+      "latitude": 32.793333,
+      "longitude": -96.766513,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Dallas city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 4819000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "TX",
+      "GEOID": "4819000",
+      "NAME": "Dallas city",
+      "INTPTLAT": "32.793333",
+      "INTPTLONG": "-96.766513"
+    }
+  ]
+}

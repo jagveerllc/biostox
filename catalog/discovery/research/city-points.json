@@ -1,0 +1,826 @@
+{
+  "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+  "retrievedAt": "2026-11-03",
+  "archiveSha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29",
+  "rows": [
+    {
+      "USPS": "AL",
+      "GEOID": "0103076",
+      "NAME": "Auburn city",
+      "INTPTLAT": "32.607122",
+      "INTPTLONG": "-85.490959"
+    },
+    {
+      "USPS": "AL",
+      "GEOID": "0107000",
+      "NAME": "Birmingham city",
+      "INTPTLAT": "33.527174",
+      "INTPTLONG": "-86.797036"
+    },
+    {
+      "USPS": "AL",
+      "GEOID": "0151000",
+      "NAME": "Montgomery city",
+      "INTPTLAT": "32.348503",
+      "INTPTLONG": "-86.267307"
+    },
+    {
+      "USPS": "AZ",
+      "GEOID": "0423620",
+      "NAME": "Flagstaff city",
+      "INTPTLAT": "35.185212",
+      "INTPTLONG": "-111.620698"
+    },
+    {
+      "USPS": "AZ",
+      "GEOID": "0465000",
+      "NAME": "Scottsdale city",
+      "INTPTLAT": "33.684272",
+      "INTPTLONG": "-111.861448"
+    },
+    {
+      "USPS": "CA",
+      "GEOID": "0606000",
+      "NAME": "Berkeley city",
+      "INTPTLAT": "37.865673",
+      "INTPTLONG": "-122.298725"
+    },
+    {
+      "USPS": "CA",
+      "GEOID": "0618100",
+      "NAME": "Davis city",
+      "INTPTLAT": "38.556147",
+      "INTPTLONG": "-121.737793"
+    },
+    {
+      "USPS": "CA",
+      "GEOID": "0636770",
+      "NAME": "Irvine city",
+      "INTPTLAT": "33.678399",
+      "INTPTLONG": "-117.771254"
+    },
+    {
+      "USPS": "CA",
+      "GEOID": "0644000",
+      "NAME": "Los Angeles city",
+      "INTPTLAT": "34.019394",
+      "INTPTLONG": "-118.410825"
+    },
+    {
+      "USPS": "CA",
+      "GEOID": "0656000",
+      "NAME": "Pasadena city",
+      "INTPTLAT": "34.160602",
+      "INTPTLONG": "-118.137954"
+    },
+    {
+      "USPS": "CA",
+      "GEOID": "0662000",
+      "NAME": "Riverside city",
+      "INTPTLAT": "33.938143",
+      "INTPTLONG": "-117.393168"
+    },
+    {
+      "USPS": "CA",
+      "GEOID": "0666000",
+      "NAME": "San Diego city",
+      "INTPTLAT": "32.830391",
+      "INTPTLONG": "-117.120923"
+    },
+    {
+      "USPS": "CA",
+      "GEOID": "0667000",
+      "NAME": "San Francisco city",
+      "INTPTLAT": "37.727239",
+      "INTPTLONG": "-123.032229"
+    },
+    {
+      "USPS": "CA",
+      "GEOID": "0673906",
+      "NAME": "Stanford CDP",
+      "INTPTLAT": "37.426933",
+      "INTPTLONG": "-122.167741"
+    },
+    {
+      "USPS": "CA",
+      "GEOID": "0686328",
+      "NAME": "Woodland city",
+      "INTPTLAT": "38.67137",
+      "INTPTLONG": "-121.749025"
+    },
+    {
+      "USPS": "CO",
+      "GEOID": "0804000",
+      "NAME": "Aurora city",
+      "INTPTLAT": "39.709537",
+      "INTPTLONG": "-104.720509"
+    },
+    {
+      "USPS": "CO",
+      "GEOID": "0807850",
+      "NAME": "Boulder city",
+      "INTPTLAT": "40.024431",
+      "INTPTLONG": "-105.251251"
+    },
+    {
+      "USPS": "CO",
+      "GEOID": "0820000",
+      "NAME": "Denver city",
+      "INTPTLAT": "39.76185",
+      "INTPTLONG": "-104.881105"
+    },
+    {
+      "USPS": "CO",
+      "GEOID": "0827425",
+      "NAME": "Fort Collins city",
+      "INTPTLAT": "40.548216",
+      "INTPTLONG": "-105.064833"
+    },
+    {
+      "USPS": "CO",
+      "GEOID": "0870525",
+      "NAME": "Silverthorne town",
+      "INTPTLAT": "39.659909",
+      "INTPTLONG": "-106.089107"
+    },
+    {
+      "USPS": "CT",
+      "GEOID": "0952000",
+      "NAME": "New Haven city",
+      "INTPTLAT": "41.310809",
+      "INTPTLONG": "-72.924953"
+    },
+    {
+      "USPS": "DE",
+      "GEOID": "1050670",
+      "NAME": "Newark city",
+      "INTPTLAT": "39.677649",
+      "INTPTLONG": "-75.757479"
+    },
+    {
+      "USPS": "DC",
+      "GEOID": "1150000",
+      "NAME": "Washington city",
+      "INTPTLAT": "38.904243",
+      "INTPTLONG": "-77.016524"
+    },
+    {
+      "USPS": "FL",
+      "GEOID": "1225175",
+      "NAME": "Gainesville city",
+      "INTPTLAT": "29.679537",
+      "INTPTLONG": "-82.346793"
+    },
+    {
+      "USPS": "FL",
+      "GEOID": "1253000",
+      "NAME": "Orlando city",
+      "INTPTLAT": "28.472818",
+      "INTPTLONG": "-81.320242"
+    },
+    {
+      "USPS": "FL",
+      "GEOID": "1271000",
+      "NAME": "Tampa city",
+      "INTPTLAT": "27.970086",
+      "INTPTLONG": "-82.479673"
+    },
+    {
+      "USPS": "GA",
+      "GEOID": "1303440",
+      "NAME": "Athens-Clarke County unified government (balance)",
+      "INTPTLAT": "33.949597",
+      "INTPTLONG": "-83.370088"
+    },
+    {
+      "USPS": "GA",
+      "GEOID": "1304000",
+      "NAME": "Atlanta city",
+      "INTPTLAT": "33.762909",
+      "INTPTLONG": "-84.422675"
+    },
+    {
+      "USPS": "GA",
+      "GEOID": "1304204",
+      "NAME": "Augusta-Richmond County consolidated government (balance)",
+      "INTPTLAT": "33.365531",
+      "INTPTLONG": "-82.073422"
+    },
+    {
+      "USPS": "HI",
+      "GEOID": "1571550",
+      "NAME": "Urban Honolulu CDP",
+      "INTPTLAT": "21.324347",
+      "INTPTLONG": "-157.84764"
+    },
+    {
+      "USPS": "ID",
+      "GEOID": "1664090",
+      "NAME": "Pocatello city",
+      "INTPTLAT": "42.871367",
+      "INTPTLONG": "-112.461776"
+    },
+    {
+      "USPS": "IL",
+      "GEOID": "1714000",
+      "NAME": "Chicago city",
+      "INTPTLAT": "41.837045",
+      "INTPTLONG": "-87.684939"
+    },
+    {
+      "USPS": "IL",
+      "GEOID": "1719161",
+      "NAME": "DeKalb city",
+      "INTPTLAT": "41.928186",
+      "INTPTLONG": "-88.747585"
+    },
+    {
+      "USPS": "IL",
+      "GEOID": "1724582",
+      "NAME": "Evanston city",
+      "INTPTLAT": "42.046391",
+      "INTPTLONG": "-87.694352"
+    },
+    {
+      "USPS": "IL",
+      "GEOID": "1777005",
+      "NAME": "Urbana city",
+      "INTPTLAT": "40.110126",
+      "INTPTLONG": "-88.197323"
+    },
+    {
+      "USPS": "IN",
+      "GEOID": "1836003",
+      "NAME": "Indianapolis city (balance)",
+      "INTPTLAT": "39.776664",
+      "INTPTLONG": "-86.145935"
+    },
+    {
+      "USPS": "IN",
+      "GEOID": "1851876",
+      "NAME": "Muncie city",
+      "INTPTLAT": "40.198826",
+      "INTPTLONG": "-85.395059"
+    },
+    {
+      "USPS": "IA",
+      "GEOID": "1901855",
+      "NAME": "Ames city",
+      "INTPTLAT": "42.026327",
+      "INTPTLONG": "-93.621264"
+    },
+    {
+      "USPS": "IA",
+      "GEOID": "1938595",
+      "NAME": "Iowa City city",
+      "INTPTLAT": "41.655654",
+      "INTPTLONG": "-91.530863"
+    },
+    {
+      "USPS": "KS",
+      "GEOID": "2036000",
+      "NAME": "Kansas City city",
+      "INTPTLAT": "39.122539",
+      "INTPTLONG": "-94.741781"
+    },
+    {
+      "USPS": "KS",
+      "GEOID": "2038900",
+      "NAME": "Lawrence city",
+      "INTPTLAT": "38.959551",
+      "INTPTLONG": "-95.265468"
+    },
+    {
+      "USPS": "KS",
+      "GEOID": "2044250",
+      "NAME": "Manhattan city",
+      "INTPTLAT": "39.188307",
+      "INTPTLONG": "-96.605864"
+    },
+    {
+      "USPS": "KY",
+      "GEOID": "2118442",
+      "NAME": "Crestview Hills city",
+      "INTPTLAT": "39.024344",
+      "INTPTLONG": "-84.569906"
+    },
+    {
+      "USPS": "KY",
+      "GEOID": "2146027",
+      "NAME": "Lexington-Fayette urban county",
+      "INTPTLAT": "38.040678",
+      "INTPTLONG": "-84.458272"
+    },
+    {
+      "USPS": "LA",
+      "GEOID": "2205000",
+      "NAME": "Baton Rouge city",
+      "INTPTLAT": "30.442174",
+      "INTPTLONG": "-91.130894"
+    },
+    {
+      "USPS": "LA",
+      "GEOID": "2255000",
+      "NAME": "New Orleans city",
+      "INTPTLAT": "30.05342",
+      "INTPTLONG": "-89.934502"
+    },
+    {
+      "USPS": "LA",
+      "GEOID": "2270000",
+      "NAME": "Shreveport city",
+      "INTPTLAT": "32.466879",
+      "INTPTLONG": "-93.792193"
+    },
+    {
+      "USPS": "ME",
+      "GEOID": "2302830",
+      "NAME": "Bar Harbor CDP",
+      "INTPTLAT": "44.381307",
+      "INTPTLONG": "-68.211131"
+    },
+    {
+      "USPS": "MD",
+      "GEOID": "2404000",
+      "NAME": "Baltimore city",
+      "INTPTLAT": "39.300032",
+      "INTPTLONG": "-76.610476"
+    },
+    {
+      "USPS": "MD",
+      "GEOID": "2418750",
+      "NAME": "College Park city",
+      "INTPTLAT": "38.996276",
+      "INTPTLONG": "-76.935594"
+    },
+    {
+      "USPS": "MA",
+      "GEOID": "2507000",
+      "NAME": "Boston city",
+      "INTPTLAT": "42.338551",
+      "INTPTLONG": "-71.018253"
+    },
+    {
+      "USPS": "MA",
+      "GEOID": "2511000",
+      "NAME": "Cambridge city",
+      "INTPTLAT": "42.376043",
+      "INTPTLONG": "-71.11868"
+    },
+    {
+      "USPS": "MA",
+      "GEOID": "2539835",
+      "NAME": "Medford city",
+      "INTPTLAT": "42.423844",
+      "INTPTLONG": "-71.109231"
+    },
+    {
+      "USPS": "MA",
+      "GEOID": "2546330",
+      "NAME": "Northampton city",
+      "INTPTLAT": "42.327044",
+      "INTPTLONG": "-72.67463"
+    },
+    {
+      "USPS": "MA",
+      "GEOID": "2562535",
+      "NAME": "Somerville city",
+      "INTPTLAT": "42.390445",
+      "INTPTLONG": "-71.101033"
+    },
+    {
+      "USPS": "MI",
+      "GEOID": "2603000",
+      "NAME": "Ann Arbor city",
+      "INTPTLAT": "42.276147",
+      "INTPTLONG": "-83.73086"
+    },
+    {
+      "USPS": "MI",
+      "GEOID": "2622000",
+      "NAME": "Detroit city",
+      "INTPTLAT": "42.383037",
+      "INTPTLONG": "-83.102237"
+    },
+    {
+      "USPS": "MI",
+      "GEOID": "2624120",
+      "NAME": "East Lansing city",
+      "INTPTLAT": "42.748913",
+      "INTPTLONG": "-84.482442"
+    },
+    {
+      "USPS": "MI",
+      "GEOID": "2634000",
+      "NAME": "Grand Rapids city",
+      "INTPTLAT": "42.961156",
+      "INTPTLONG": "-85.65557"
+    },
+    {
+      "USPS": "MN",
+      "GEOID": "2743000",
+      "NAME": "Minneapolis city",
+      "INTPTLAT": "44.963324",
+      "INTPTLONG": "-93.26832"
+    },
+    {
+      "USPS": "MN",
+      "GEOID": "2746924",
+      "NAME": "Northfield city",
+      "INTPTLAT": "44.455645",
+      "INTPTLONG": "-93.170311"
+    },
+    {
+      "USPS": "MN",
+      "GEOID": "2754880",
+      "NAME": "Rochester city",
+      "INTPTLAT": "44.014299",
+      "INTPTLONG": "-92.478592"
+    },
+    {
+      "USPS": "MO",
+      "GEOID": "2915670",
+      "NAME": "Columbia city",
+      "INTPTLAT": "38.94729",
+      "INTPTLONG": "-92.326387"
+    },
+    {
+      "USPS": "MO",
+      "GEOID": "2965000",
+      "NAME": "St. Louis city",
+      "INTPTLAT": "38.635699",
+      "INTPTLONG": "-90.244582"
+    },
+    {
+      "USPS": "NE",
+      "GEOID": "3128000",
+      "NAME": "Lincoln city",
+      "INTPTLAT": "40.810284",
+      "INTPTLONG": "-96.674856"
+    },
+    {
+      "USPS": "NE",
+      "GEOID": "3137000",
+      "NAME": "Omaha city",
+      "INTPTLAT": "41.262705",
+      "INTPTLONG": "-96.053475"
+    },
+    {
+      "USPS": "NV",
+      "GEOID": "3260600",
+      "NAME": "Reno city",
+      "INTPTLAT": "39.549097",
+      "INTPTLONG": "-119.849907"
+    },
+    {
+      "USPS": "NH",
+      "GEOID": "3333780",
+      "NAME": "Hanover CDP",
+      "INTPTLAT": "43.71159",
+      "INTPTLONG": "-72.273144"
+    },
+    {
+      "USPS": "NJ",
+      "GEOID": "3413810",
+      "NAME": "Closter borough",
+      "INTPTLAT": "40.97289",
+      "INTPTLONG": "-73.960315"
+    },
+    {
+      "USPS": "NJ",
+      "GEOID": "3451000",
+      "NAME": "Newark city",
+      "INTPTLAT": "40.72422",
+      "INTPTLONG": "-74.172574"
+    },
+    {
+      "USPS": "NM",
+      "GEOID": "3539380",
+      "NAME": "Las Cruces city",
+      "INTPTLAT": "32.326444",
+      "INTPTLONG": "-106.789695"
+    },
+    {
+      "USPS": "NY",
+      "GEOID": "3601000",
+      "NAME": "Albany city",
+      "INTPTLAT": "42.665745",
+      "INTPTLONG": "-73.798353"
+    },
+    {
+      "USPS": "NY",
+      "GEOID": "3606607",
+      "NAME": "Binghamton city",
+      "INTPTLAT": "42.101331",
+      "INTPTLONG": "-75.909369"
+    },
+    {
+      "USPS": "NY",
+      "GEOID": "3638077",
+      "NAME": "Ithaca city",
+      "INTPTLAT": "42.443937",
+      "INTPTLONG": "-76.503055"
+    },
+    {
+      "USPS": "NY",
+      "GEOID": "3651000",
+      "NAME": "New York city",
+      "INTPTLAT": "40.662712",
+      "INTPTLONG": "-73.938677"
+    },
+    {
+      "USPS": "NY",
+      "GEOID": "3663000",
+      "NAME": "Rochester city",
+      "INTPTLAT": "43.169927",
+      "INTPTLONG": "-77.616891"
+    },
+    {
+      "USPS": "NY",
+      "GEOID": "3675484",
+      "NAME": "Troy city",
+      "INTPTLAT": "42.735812",
+      "INTPTLONG": "-73.675321"
+    },
+    {
+      "USPS": "NC",
+      "GEOID": "3711800",
+      "NAME": "Chapel Hill town",
+      "INTPTLAT": "35.928328",
+      "INTPTLONG": "-79.041375"
+    },
+    {
+      "USPS": "NC",
+      "GEOID": "3712000",
+      "NAME": "Charlotte city",
+      "INTPTLAT": "35.209045",
+      "INTPTLONG": "-80.83099"
+    },
+    {
+      "USPS": "NC",
+      "GEOID": "3719000",
+      "NAME": "Durham city",
+      "INTPTLAT": "35.977928",
+      "INTPTLONG": "-78.898109"
+    },
+    {
+      "USPS": "NC",
+      "GEOID": "3728000",
+      "NAME": "Greensboro city",
+      "INTPTLAT": "36.09485",
+      "INTPTLONG": "-79.823624"
+    },
+    {
+      "USPS": "NC",
+      "GEOID": "3755000",
+      "NAME": "Raleigh city",
+      "INTPTLAT": "35.831868",
+      "INTPTLONG": "-78.641042"
+    },
+    {
+      "USPS": "ND",
+      "GEOID": "3825700",
+      "NAME": "Fargo city",
+      "INTPTLAT": "46.8647",
+      "INTPTLONG": "-96.82908"
+    },
+    {
+      "USPS": "ND",
+      "GEOID": "3827700",
+      "NAME": "Fort Totten CDP",
+      "INTPTLAT": "47.970499",
+      "INTPTLONG": "-99.016593"
+    },
+    {
+      "USPS": "OH",
+      "GEOID": "3915000",
+      "NAME": "Cincinnati city",
+      "INTPTLAT": "39.140183",
+      "INTPTLONG": "-84.505829"
+    },
+    {
+      "USPS": "OH",
+      "GEOID": "3918000",
+      "NAME": "Columbus city",
+      "INTPTLAT": "39.985531",
+      "INTPTLONG": "-82.985594"
+    },
+    {
+      "USPS": "OK",
+      "GEOID": "4055000",
+      "NAME": "Oklahoma City city",
+      "INTPTLAT": "35.467079",
+      "INTPTLONG": "-97.513657"
+    },
+    {
+      "USPS": "OR",
+      "GEOID": "4115800",
+      "NAME": "Corvallis city",
+      "INTPTLAT": "44.569949",
+      "INTPTLONG": "-123.278285"
+    },
+    {
+      "USPS": "OR",
+      "GEOID": "4123850",
+      "NAME": "Eugene city",
+      "INTPTLAT": "44.056848",
+      "INTPTLONG": "-123.119019"
+    },
+    {
+      "USPS": "OR",
+      "GEOID": "4159000",
+      "NAME": "Portland city",
+      "INTPTLAT": "45.536951",
+      "INTPTLONG": "-122.649971"
+    },
+    {
+      "USPS": "PA",
+      "GEOID": "4260000",
+      "NAME": "Philadelphia city",
+      "INTPTLAT": "40.009376",
+      "INTPTLONG": "-75.133346"
+    },
+    {
+      "USPS": "PA",
+      "GEOID": "4261000",
+      "NAME": "Pittsburgh city",
+      "INTPTLAT": "40.439936",
+      "INTPTLONG": "-79.975676"
+    },
+    {
+      "USPS": "RI",
+      "GEOID": "4438980",
+      "NAME": "Kingston CDP",
+      "INTPTLAT": "41.473179",
+      "INTPTLONG": "-71.524124"
+    },
+    {
+      "USPS": "SC",
+      "GEOID": "4514950",
+      "NAME": "Clemson city",
+      "INTPTLAT": "34.683564",
+      "INTPTLONG": "-82.810575"
+    },
+    {
+      "USPS": "SD",
+      "GEOID": "4652980",
+      "NAME": "Rapid City city",
+      "INTPTLAT": "44.071071",
+      "INTPTLONG": "-103.217924"
+    },
+    {
+      "USPS": "TN",
+      "GEOID": "4740000",
+      "NAME": "Knoxville city",
+      "INTPTLAT": "35.97068",
+      "INTPTLONG": "-83.94927"
+    },
+    {
+      "USPS": "TN",
+      "GEOID": "4752006",
+      "NAME": "Nashville-Davidson metropolitan government (balance)",
+      "INTPTLAT": "36.1718",
+      "INTPTLONG": "-86.785002"
+    },
+    {
+      "USPS": "TX",
+      "GEOID": "4804000",
+      "NAME": "Arlington city",
+      "INTPTLAT": "32.700708",
+      "INTPTLONG": "-97.124691"
+    },
+    {
+      "USPS": "TX",
+      "GEOID": "4815976",
+      "NAME": "College Station city",
+      "INTPTLAT": "30.58516",
+      "INTPTLONG": "-96.29636"
+    },
+    {
+      "USPS": "TX",
+      "GEOID": "4819000",
+      "NAME": "Dallas city",
+      "INTPTLAT": "32.793333",
+      "INTPTLONG": "-96.766513"
+    },
+    {
+      "USPS": "TX",
+      "GEOID": "4828068",
+      "NAME": "Galveston city",
+      "INTPTLAT": "29.186328",
+      "INTPTLONG": "-94.965758"
+    },
+    {
+      "USPS": "TX",
+      "GEOID": "4835000",
+      "NAME": "Houston city",
+      "INTPTLAT": "29.785743",
+      "INTPTLONG": "-95.388806"
+    },
+    {
+      "USPS": "TX",
+      "GEOID": "4845000",
+      "NAME": "Lubbock city",
+      "INTPTLAT": "33.561901",
+      "INTPTLONG": "-101.888883"
+    },
+    {
+      "USPS": "TX",
+      "GEOID": "4865600",
+      "NAME": "San Marcos city",
+      "INTPTLAT": "29.87361",
+      "INTPTLONG": "-97.936725"
+    },
+    {
+      "USPS": "UT",
+      "GEOID": "4967000",
+      "NAME": "Salt Lake City city",
+      "INTPTLAT": "40.776928",
+      "INTPTLONG": "-111.930991"
+    },
+    {
+      "USPS": "VA",
+      "GEOID": "5107784",
+      "NAME": "Blacksburg town",
+      "INTPTLAT": "37.231264",
+      "INTPTLONG": "-80.426745"
+    },
+    {
+      "USPS": "VA",
+      "GEOID": "5114968",
+      "NAME": "Charlottesville city",
+      "INTPTLAT": "38.037658",
+      "INTPTLONG": "-78.485381"
+    },
+    {
+      "USPS": "VA",
+      "GEOID": "5127440",
+      "NAME": "Farmville town",
+      "INTPTLAT": "37.296115",
+      "INTPTLONG": "-78.400447"
+    },
+    {
+      "USPS": "VA",
+      "GEOID": "5131616",
+      "NAME": "Gloucester Point CDP",
+      "INTPTLAT": "37.270274",
+      "INTPTLONG": "-76.497368"
+    },
+    {
+      "USPS": "VA",
+      "GEOID": "5167000",
+      "NAME": "Richmond city",
+      "INTPTLAT": "37.531399",
+      "INTPTLONG": "-77.476009"
+    },
+    {
+      "USPS": "VA",
+      "GEOID": "5168000",
+      "NAME": "Roanoke city",
+      "INTPTLAT": "37.278458",
+      "INTPTLONG": "-79.958174"
+    },
+    {
+      "USPS": "WA",
+      "GEOID": "5356625",
+      "NAME": "Pullman city",
+      "INTPTLAT": "46.733126",
+      "INTPTLONG": "-117.168277"
+    },
+    {
+      "USPS": "WA",
+      "GEOID": "5363000",
+      "NAME": "Seattle city",
+      "INTPTLAT": "47.619335",
+      "INTPTLONG": "-122.351538"
+    },
+    {
+      "USPS": "WI",
+      "GEOID": "5548000",
+      "NAME": "Madison city",
+      "INTPTLAT": "43.087815",
+      "INTPTLONG": "-89.429856"
+    },
+    {
+      "USPS": "WI",
+      "GEOID": "5553000",
+      "NAME": "Milwaukee city",
+      "INTPTLAT": "43.063348",
+      "INTPTLONG": "-87.966695"
+    },
+    {
+      "USPS": "WY",
+      "GEOID": "5645050",
+      "NAME": "Laramie city",
+      "INTPTLAT": "41.311544",
+      "INTPTLONG": "-105.606884"
+    },
+    {
+      "USPS": "PR",
+      "GEOID": "7276770",
+      "NAME": "San Juan zona urbana",
+      "INTPTLAT": "18.404559",
+      "INTPTLONG": "-66.063746"
+    }
+  ]
+}

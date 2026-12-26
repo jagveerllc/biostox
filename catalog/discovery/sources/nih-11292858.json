@@ -1,0 +1,80 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://reporter.nih.gov/project-details/11292858",
+  "publisher": "NIH RePORTER",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.reporter.nih.gov/v2/projects/search",
+  "apiRequestBody": {
+    "criteria": {
+      "fiscal_years": [
+        2025,
+        2026
+      ],
+      "advanced_text_search": {
+        "operator": "and",
+        "search_field": "projecttitle",
+        "search_text": "brain"
+      }
+    },
+    "limit": 35,
+    "include_fields": [
+      "ApplId",
+      "FiscalYear",
+      "ProjectNum",
+      "CoreProjectNum",
+      "ProjectTitle",
+      "Organization",
+      "AwardNoticeDate",
+      "ProjectStartDate",
+      "ProjectDetailUrl"
+    ]
+  },
+  "responseSha256": "8862cbf7c3bb9f337df0611d5a5ddbc3e7ccc292587c59ed0fd2e04c1d66e735",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "appl_id": 11292858,
+    "fiscal_year": 2026,
+    "project_num": "5R37DA031389-15",
+    "core_project_num": "R37DA031389",
+    "project_title": "Imaging neuromodulation in the brain",
+    "project_start_date": "2022-01-01T00:00:00",
+    "award_notice_date": "2026-02-26T00:00:00",
+    "project_detail_url": "https://reporter.nih.gov/project-details/11292858",
+    "organization": {
+      "org_name": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "org_city": "PASADENA",
+      "org_state": "CA",
+      "org_country": "UNITED STATES"
+    }
+  },
+  "editorialSummary": "NIH RePORTER lists award 5R37DA031389-15 to CALIFORNIA INSTITUTE OF TECHNOLOGY, with award notice dated 2026-02-26. This is funded research, not evidence that the project has achieved its aims.",
+  "associationBasis": [
+    {
+      "structureId": "brain",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “brain”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "RePORTER Project API: project_title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Pasadena, CA, United States",
+      "latitude": 34.160602,
+      "longitude": -118.137954,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Pasadena city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "organization.org_city/org_state; Census 2025 Places GEOID 0656000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "CA",
+      "GEOID": "0656000",
+      "NAME": "Pasadena city",
+      "INTPTLAT": "34.160602",
+      "INTPTLONG": "-118.137954"
+    }
+  ]
+}

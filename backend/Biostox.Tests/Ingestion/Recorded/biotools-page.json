@@ -1,0 +1,429 @@
+{
+ "count": 35562,
+ "next": "?page=2",
+ "previous": null,
+ "list": [
+  {
+   "biotoolsID": "19andme",
+   "name": "19andMe",
+   "description": "19 and Me: COVID-19 Risk Score Calculator is a tool that synthesizes reported COVID-19 geographic case data and rapidly evolving scientific research to help you ballpark how much risk this disease poses to you.",
+   "homepage": "https://19andme.covid19.mathematica.org",
+   "license": "MIT",
+   "cost": null,
+   "toolType": [
+    "Web application",
+    "Web API"
+   ],
+   "topic": [
+    {
+     "uri": "http://edamontology.org/topic_3305",
+     "term": "Public health and epidemiology"
+    },
+    {
+     "uri": "http://edamontology.org/topic_0634",
+     "term": "Pathology"
+    }
+   ],
+   "function": [
+    {
+     "operation": [
+      {
+       "uri": "http://edamontology.org/operation_2428",
+       "term": "Validation"
+      },
+      {
+       "uri": "http://edamontology.org/operation_3503",
+       "term": "Incident curve plotting"
+      },
+      {
+       "uri": "http://edamontology.org/operation_3283",
+       "term": "Anonymisation"
+      }
+     ]
+    }
+   ],
+   "credit": [
+    {
+     "name": "Mathematica",
+     "typeEntity": "Institute",
+     "typeRole": [
+      "Support"
+     ]
+    }
+   ],
+   "lastUpdate": "2021-08-09T08:54:23Z",
+   "maturity": null
+  },
+  {
+   "biotoolsID": "prodigy",
+   "name": "PRODIGY",
+   "description": "Predict the binding affinity in protein-protein, protein-ligand complexes and check for biological vs crystallographic interfaces",
+   "homepage": "https://bianca.science.uu.nl/prodigy/",
+   "license": "Apache-2.0",
+   "cost": null,
+   "toolType": [
+    "Web application"
+   ],
+   "topic": [
+    {
+     "uri": "http://edamontology.org/topic_2275",
+     "term": "Molecular modelling"
+    },
+    {
+     "uri": "http://edamontology.org/topic_0128",
+     "term": "Protein interactions"
+    },
+    {
+     "uri": "http://edamontology.org/topic_0602",
+     "term": "Molecular interactions, pathways and networks"
+    }
+   ],
+   "function": [
+    {
+     "operation": [
+      {
+       "uri": "http://edamontology.org/operation_2423",
+       "term": "Prediction and recognition"
+      }
+     ]
+    }
+   ],
+   "credit": [
+    {
+     "name": "Bonvin Lab",
+     "typeEntity": "Institute",
+     "typeRole": [
+      "Developer",
+      "Maintainer",
+      "Provider"
+     ]
+    }
+   ],
+   "lastUpdate": "2024-11-24T15:23:03.244059Z",
+   "maturity": "Mature"
+  },
+  {
+   "biotoolsID": "16s-itgdb",
+   "name": "16S-ITGDB",
+   "description": "16S-ITGDB is an integrated database for improving taxonomic classification of 16S ribosomal RNA (rRNA) sequences.",
+   "homepage": "https://github.com/yphsieh/ItgDB",
+   "license": "CC-BY-NC-SA-4.0",
+   "cost": null,
+   "toolType": [
+    "Database portal"
+   ],
+   "topic": [
+    {
+     "uri": "http://edamontology.org/topic_0659",
+     "term": "Functional, regulatory and non-coding RNA"
+    },
+    {
+     "uri": "http://edamontology.org/topic_0637",
+     "term": "Taxonomy"
+    },
+    {
+     "uri": "http://edamontology.org/topic_2229",
+     "term": "Cell biology"
+    },
+    {
+     "uri": "http://edamontology.org/topic_3174",
+     "term": "Metagenomics"
+    },
+    {
+     "uri": "http://edamontology.org/topic_3168",
+     "term": "Sequencing"
+    }
+   ],
+   "function": [
+    {
+     "operation": [
+      {
+       "uri": "http://edamontology.org/operation_3460",
+       "term": "Taxonomic classification"
+      },
+      {
+       "uri": "http://edamontology.org/operation_3192",
+       "term": "Sequence trimming"
+      },
+      {
+       "uri": "http://edamontology.org/operation_0310",
+       "term": "Sequence assembly"
+      }
+     ]
+    }
+   ],
+   "credit": [],
+   "lastUpdate": "2024-11-24T15:17:34.101736Z",
+   "maturity": null
+  },
+  {
+   "biotoolsID": "2d-page",
+   "name": "2D-PAGE",
+   "description": "2D-PAGE database.",
+   "homepage": "http://www.bio-mol.unisi.it/cgi-bin/2d/2d.cgi",
+   "license": null,
+   "cost": null,
+   "toolType": [
+    "Database portal"
+   ],
+   "topic": [
+    {
+     "uri": "http://edamontology.org/topic_0121",
+     "term": "Proteomics"
+    }
+   ],
+   "function": [
+    {
+     "operation": [
+      {
+       "uri": "http://edamontology.org/operation_0224",
+       "term": "Query and retrieval"
+      }
+     ]
+    }
+   ],
+   "credit": [
+    {
+     "name": "University of Siena, Italy",
+     "typeEntity": "Institute",
+     "typeRole": [
+      "Provider"
+     ]
+    },
+    {
+     "name": "DRCAT",
+     "typeEntity": "Project",
+     "typeRole": [
+      "Documentor"
+     ]
+    }
+   ],
+   "lastUpdate": "2024-11-25T14:17:26.650772Z",
+   "maturity": null
+  },
+  {
+   "biotoolsID": "flowvision",
+   "name": "FlowVision",
+   "description": "FlowVision is flow cytometry analysis software for Windows and macOS that runs on your own computer; FCS files are never uploaded. It opens FCS 2.0 to 3.2 files from conventional and spectral cytometers. Suggest gates proposes the main populations on your data, and every gate shows things to check. Every change reports how many numbers moved, with one-click undo. Axes start from the instrument range, with fit to data in one click. Includes compensation, spectral unmixing from single-stain controls, UMAP and FlowSOM clustering, batch analysis with templates, normal ranges, an audit trail, gating import from other programs and Gating-ML 2.0, and a report layout editor. Free 30-day trial; research use only.",
+   "homepage": "https://flowvision.io",
+   "license": "Proprietary",
+   "cost": "Commercial",
+   "toolType": [
+    "Desktop application"
+   ],
+   "topic": [
+    {
+     "uri": "http://edamontology.org/topic_3934",
+     "term": "Cytometry"
+    },
+    {
+     "uri": "http://edamontology.org/topic_3070",
+     "term": "Biology"
+    },
+    {
+     "uri": "http://edamontology.org/topic_4019",
+     "term": "Biosciences"
+    }
+   ],
+   "function": [
+    {
+     "operation": [
+      {
+       "uri": "http://edamontology.org/operation_0337",
+       "term": "Visualisation"
+      },
+      {
+       "uri": "http://edamontology.org/operation_2238",
+       "term": "Statistical calculation"
+      },
+      {
+       "uri": "http://edamontology.org/operation_3695",
+       "term": "Data filtering"
+      }
+     ]
+    },
+    {
+     "operation": [
+      {
+       "uri": "http://edamontology.org/operation_3935",
+       "term": "Dimensionality reduction"
+      }
+     ]
+    }
+   ],
+   "credit": [],
+   "lastUpdate": "2026-11-12T15:49:10.817354Z",
+   "maturity": "Emerging"
+  },
+  {
+   "biotoolsID": "npx_explore",
+   "name": "NPX Explore",
+   "description": "Suite of tools for analysis and quality control of Olink NGS data.",
+   "homepage": "https://olink.com/software/npx-software",
+   "license": null,
+   "cost": "Commercial",
+   "toolType": [],
+   "topic": [
+    {
+     "uri": "http://edamontology.org/topic_0121",
+     "term": "Proteomics"
+    },
+    {
+     "uri": "http://edamontology.org/topic_3168",
+     "term": "Sequencing"
+    }
+   ],
+   "function": [
+    {
+     "operation": [
+      {
+       "uri": "http://edamontology.org/operation_2428",
+       "term": "Validation"
+      },
+      {
+       "uri": "http://edamontology.org/operation_0571",
+       "term": "Expression data visualisation"
+      }
+     ]
+    }
+   ],
+   "credit": [],
+   "lastUpdate": "2024-11-23T13:02:23.851728Z",
+   "maturity": "Mature"
+  },
+  {
+   "biotoolsID": "aurocch",
+   "name": "(AU)ROC(CH)",
+   "description": "Receiver Operating Characteristic curve with convex hull, plus areas under ROC and ROCCH.",
+   "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/22641-au-roc-ch",
+   "license": null,
+   "cost": "Free of charge (with restrictions)",
+   "toolType": [
+    "Library"
+   ],
+   "topic": [
+    {
+     "uri": "http://edamontology.org/topic_3315",
+     "term": "Mathematics"
+    }
+   ],
+   "function": [],
+   "credit": [],
+   "lastUpdate": "2021-05-20T20:26:44Z",
+   "maturity": null
+  },
+  {
+   "biotoolsID": "2dkd",
+   "name": "2DKD",
+   "description": "A toolkit for content-based local image search.",
+   "homepage": "http://github.com/kiharalab/2DKD",
+   "license": "GPL-3.0",
+   "cost": null,
+   "toolType": [
+    "Suite"
+   ],
+   "topic": [
+    {
+     "uri": "http://edamontology.org/topic_3382",
+     "term": "Imaging"
+    },
+    {
+     "uri": "http://edamontology.org/topic_0634",
+     "term": "Pathology"
+    },
+    {
+     "uri": "http://edamontology.org/topic_0108",
+     "term": "Protein expression"
+    }
+   ],
+   "function": [
+    {
+     "operation": [
+      {
+       "uri": "http://edamontology.org/operation_2421",
+       "term": "Database search"
+      },
+      {
+       "uri": "http://edamontology.org/operation_2422",
+       "term": "Data retrieval"
+      },
+      {
+       "uri": "http://edamontology.org/operation_3443",
+       "term": "Image analysis"
+      }
+     ]
+    }
+   ],
+   "credit": [],
+   "lastUpdate": "2021-01-19T10:35:17Z",
+   "maturity": null
+  },
+  {
+   "biotoolsID": "bioconductor-flowcut",
+   "name": "flowCut",
+   "description": "Common techinical complications such as clogging can result in spurious events and fluorescence intensity shifting, flowCut is designed to detect and remove technical artifacts from your data by removing segments that show statistical differences from other segments.",
+   "homepage": "https://bioconductor.org/packages/flowCut",
+   "license": "Artistic-2.0",
+   "cost": null,
+   "toolType": [
+    "Command-line tool",
+    "Library"
+   ],
+   "topic": [],
+   "function": [],
+   "credit": [],
+   "lastUpdate": "2026-11-29T01:53:22.990666Z",
+   "maturity": null
+  },
+  {
+   "biotoolsID": "iblast",
+   "name": "iBLAST",
+   "description": "iBLAST is tool which performs incremental BLAST of new sequences via automated e-value correction.",
+   "homepage": "https://github.com/vtsynergy/iBLAST",
+   "license": "CC0-1.0",
+   "cost": null,
+   "toolType": [
+    "Command-line tool"
+   ],
+   "topic": [
+    {
+     "uri": "http://edamontology.org/topic_3071",
+     "term": "Biological databases"
+    },
+    {
+     "uri": "http://edamontology.org/topic_0080",
+     "term": "Sequence analysis"
+    },
+    {
+     "uri": "http://edamontology.org/topic_3308",
+     "term": "Transcriptomics"
+    },
+    {
+     "uri": "http://edamontology.org/topic_0121",
+     "term": "Proteomics"
+    }
+   ],
+   "function": [
+    {
+     "operation": [
+      {
+       "uri": "http://edamontology.org/operation_2421",
+       "term": "Database search"
+      },
+      {
+       "uri": "http://edamontology.org/operation_2422",
+       "term": "Data retrieval"
+      },
+      {
+       "uri": "http://edamontology.org/operation_0292",
+       "term": "Sequence alignment"
+      }
+     ]
+    }
+   ],
+   "credit": [],
+   "lastUpdate": "2021-09-27T07:24:13.284609Z",
+   "maturity": null
+  }
+ ]
+}

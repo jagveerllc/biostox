@@ -1,0 +1,112 @@
+@if (status() === 'error') {
+  <app-load-error compact message="The awards could not be added up." (retry)="retry()" />
+} @else if (funding(); as funding) {
+  @if (funding.awards) {
+    <p class="note" role="status">
+      <a [routerLink]="['/w', slug(), 'explore']" [queryParams]="awards()"
+        >{{ funding.awards | regionNumber }}
+        {{ funding.awards === 1 ? 'research award' : 'research awards' }}</a
+      >{{ sumOnly() ? ',' : '' }}&ngsp;
+      @if (!sumOnly()) {
+        to {{ funding.total | regionNumber }}
+        {{ funding.total === 1 ? 'organization' : 'organizations' }},
+      }
+      {{ day(funding.from!) }} to {{ day(funding.through!) }}
+    </p>
+    <ul class="sums">
+      @for (sum of sums(); track sum.agency) {
+        <li>
+          <strong>{{ usd(sum) }}</strong> from {{ sum.agency }}&ngsp;<small
+            >{{ sum.awards | regionNumber }} {{ sum.awards === 1 ? 'award' : 'awards'
+            }}{{ sum.usd === null ? '' : ', ' + sum.means
+            }}{{ partial(sum) ? ' (' + partial(sum) + ')' : '' }}</small
+          >
+        </li>
+      }
+    </ul>
+    @if (!sumOnly()) {
+      <div class="segmented" role="group" aria-label="First in the table">
+        @for (choice of ranks; track choice.id) {
+          <a
+            [routerLink]="[]"
+            [queryParams]="{ rank: choice.param }"
+            queryParamsHandling="merge"
+            scroll="manual"
+            class="segment"
+            [class.segment-active]="rank().id === choice.id"
+            [attr.aria-current]="rank().id === choice.id ? 'true' : null"
+            >{{ choice.label }}</a
+          >
+        }
+      </div>
+      <div
+        class="rows"
+        role="region"
+        tabindex="0"
+        aria-label="Research awards by organization"
+        [attr.aria-busy]="status() === 'loading' || null"
+      >
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Organization</th>
+              <th scope="col">Awards</th>
+              <th scope="col">NIH <small>one year</small></th>
+              <th scope="col">NSF <small>whole award</small></th>
+              <th scope="col">Newest</th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (row of shown(); track row.id) {
+              <tr>
+                <th scope="row">
+                  <a [routerLink]="['/w', slug(), 's', row.id]">{{ row.label }}</a>&ngsp;
+                  @if (row.place) {
+                    <small>{{ row.place }}</small>
+                  }
+                </th>
+                <td>
+                  <a [routerLink]="['/w', slug(), 'explore']" [queryParams]="awards(row.id)"
+                    >{{ row.awards | regionNumber
+                    }}<span class="sr-only"> awards to {{ row.label }}</span></a
+                  >
+                </td>
+                @for (amount of [row.nih, row.nsf]; track $index) {
+                  <td [title]="partial(amount) ?? ''">
+                    @if (amount.awards) {
+                      {{ usd(amount) }}{{ partial(amount) ? '*' : '' }}
+                    } @else {
+                      <span class="sr-only">none</span>
+                    }
+                  </td>
+                }
+                <td>{{ day(row.latest) }}</td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+      <p class="note">
+        NIH gives what it awarded for one year and NSF what it estimates for the whole award, so the
+        two don’t add up. An award to several organizations counts for each. * Some of the awards
+        give no amount.
+        @if (funding.total > funding.rows.length && all()) {
+          These are the first {{ funding.rows.length }}. The CSV has more.
+        }
+      </p>
+      <div class="actions">
+        @if (funding.rows.length > shown().length) {
+          <button type="button" class="btn btn-secondary btn-sm" (click)="all.set(true)">
+            Show {{ funding.total > funding.rows.length ? 'the first' : 'all' }}
+            {{ funding.rows.length }}
+          </button>
+        }
+        <app-download-button [file]="csv" />
+      </div>
+    }
+  } @else {
+    <p class="note" role="status">No research awards found.</p>
+  }
+} @else {
+  <p class="note" role="status">Adding up the awards…</p>
+}

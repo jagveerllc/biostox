@@ -1,0 +1,107 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07428473",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=CRISPR&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "266b15bff034046ccb2086926f373970ce3041ab8d76ef119a6be67022dea365",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07428473",
+      "briefTitle": "A Study of STX-1150 in Participants With Elevated Low-Density Lipoprotein Cholesterol (LDL-C)"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-02-23",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-21",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Monash University",
+      "class": "OTHER"
+    },
+    "conditions": [
+      "Elevated LDL-C and High Cholesterol"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "STX-1150"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Monash Health/ Victorian Heart Hospital (VHH)",
+        "city": "Clayton",
+        "state": "Victoria",
+        "country": "Australia",
+        "geoPoint": {
+          "lat": -37.91667,
+          "lon": 145.11667
+        }
+      },
+      {
+        "facility": "Aotearoa Clinical Trials/Middlemore Hospital",
+        "city": "Papatoetoe",
+        "state": "Auckland",
+        "country": "New Zealand",
+        "geoPoint": {
+          "lat": -36.9682,
+          "lon": 174.84019
+        }
+      },
+      {
+        "facility": "New Zealand Clinical Research (NZCR)",
+        "city": "Christchurch",
+        "state": "Christchurch",
+        "country": "New Zealand",
+        "geoPoint": {
+          "lat": -43.53333,
+          "lon": 172.63333
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07428473, first posted 2026-02-23; sponsor: Monash University. Phase 1. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Clayton, Victoria, Australia",
+      "latitude": -37.91667,
+      "longitude": 145.11667,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 3 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Papatoetoe, Auckland, New Zealand",
+      "latitude": -36.9682,
+      "longitude": 174.84019,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 3 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Christchurch, Christchurch, New Zealand",
+      "latitude": -43.53333,
+      "longitude": 172.63333,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 3 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[2].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

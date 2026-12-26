@@ -1,0 +1,449 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07861542",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=RNA&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "941b38bb40ad22a2735524a3e5eec3a8335f35ce5085d891208276eb4312323d",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07861542",
+      "briefTitle": "Study of a Recombinant Spike COVID-19 Vaccine With Matrix-M in Older Adults and People at Increased Risk of Severe COVID-19"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-06",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-15",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Sanofi",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "COVID-19"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "BIOLOGICAL",
+        "name": "Omicron Subvariant-Based SARS-CoV-2 Recombinant Spike Vaccine Adjuvanted With Matrix-M"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Site #: 8400005",
+        "city": "Fair Oaks",
+        "state": "California",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 38.64463,
+          "lon": -121.27217
+        }
+      },
+      {
+        "facility": "Site #: 8400002",
+        "city": "Doral",
+        "state": "Florida",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 25.81954,
+          "lon": -80.35533
+        }
+      },
+      {
+        "facility": "Site #: 8400008",
+        "city": "Atlanta",
+        "state": "Georgia",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 33.749,
+          "lon": -84.38798
+        }
+      },
+      {
+        "facility": "Site #: 8400015",
+        "city": "Decatur",
+        "state": "Georgia",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 33.77483,
+          "lon": -84.29631
+        }
+      },
+      {
+        "facility": "Site #: 8400011",
+        "city": "Melrose Park",
+        "state": "Illinois",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 41.90059,
+          "lon": -87.85673
+        }
+      },
+      {
+        "facility": "Site #: 8400019",
+        "city": "Sioux City",
+        "state": "Iowa",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 42.49999,
+          "lon": -96.40031
+        }
+      },
+      {
+        "facility": "Site #: 8400009",
+        "city": "Lenexa",
+        "state": "Kansas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 38.95362,
+          "lon": -94.73357
+        }
+      },
+      {
+        "facility": "Site #: 8400001",
+        "city": "Lafayette",
+        "state": "Louisiana",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 30.22409,
+          "lon": -92.01984
+        }
+      },
+      {
+        "facility": "Site #: 8400003",
+        "city": "New Orleans",
+        "state": "Louisiana",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 29.95465,
+          "lon": -90.07507
+        }
+      },
+      {
+        "facility": "Site #: 8400024",
+        "city": "Rockville",
+        "state": "Maryland",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 39.084,
+          "lon": -77.15276
+        }
+      },
+      {
+        "facility": "Site #: 8400012",
+        "city": "Southfield",
+        "state": "Michigan",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 42.47337,
+          "lon": -83.22187
+        }
+      },
+      {
+        "facility": "Site #: 8400023",
+        "city": "Grand Island",
+        "state": "Nebraska",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 40.92501,
+          "lon": -98.34201
+        }
+      },
+      {
+        "facility": "Site #: 8400004",
+        "city": "Omaha",
+        "state": "Nebraska",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 41.25626,
+          "lon": -95.94043
+        }
+      },
+      {
+        "facility": "Site #: 8400021",
+        "city": "Omaha",
+        "state": "Nebraska",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 41.25626,
+          "lon": -95.94043
+        }
+      },
+      {
+        "facility": "Site #: 8400016",
+        "city": "Cincinnati",
+        "state": "Ohio",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 39.12711,
+          "lon": -84.51439
+        }
+      },
+      {
+        "facility": "Site #: 8400007",
+        "city": "Philadelphia",
+        "state": "Pennsylvania",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 39.95238,
+          "lon": -75.16362
+        }
+      },
+      {
+        "facility": "Site #: 8400018",
+        "city": "Austin",
+        "state": "Texas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 30.26715,
+          "lon": -97.74306
+        }
+      },
+      {
+        "facility": "Site #: 8400017",
+        "city": "Frisco",
+        "state": "Texas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 33.15067,
+          "lon": -96.82361
+        }
+      },
+      {
+        "facility": "Site #: 8400014",
+        "city": "Houston",
+        "state": "Texas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 29.76328,
+          "lon": -95.36327
+        }
+      },
+      {
+        "facility": "Site #: 8400013",
+        "city": "Richmond",
+        "state": "Virginia",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 37.55376,
+          "lon": -77.46026
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07861542, first posted 2026-10-06; sponsor: Sanofi. Phase 4. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Fair Oaks, California, United States",
+      "latitude": 38.64463,
+      "longitude": -121.27217,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 20 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Doral, Florida, United States",
+      "latitude": 25.81954,
+      "longitude": -80.35533,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 20 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Atlanta, Georgia, United States",
+      "latitude": 33.749,
+      "longitude": -84.38798,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 20 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[2].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Decatur, Georgia, United States",
+      "latitude": 33.77483,
+      "longitude": -84.29631,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 20 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[3].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Melrose Park, Illinois, United States",
+      "latitude": 41.90059,
+      "longitude": -87.85673,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 20 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[4].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Sioux City, Iowa, United States",
+      "latitude": 42.49999,
+      "longitude": -96.40031,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 20 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[5].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Lenexa, Kansas, United States",
+      "latitude": 38.95362,
+      "longitude": -94.73357,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 20 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[6].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Lafayette, Louisiana, United States",
+      "latitude": 30.22409,
+      "longitude": -92.01984,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 20 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[7].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "New Orleans, Louisiana, United States",
+      "latitude": 29.95465,
+      "longitude": -90.07507,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 20 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[8].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Rockville, Maryland, United States",
+      "latitude": 39.084,
+      "longitude": -77.15276,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 20 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[9].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Southfield, Michigan, United States",
+      "latitude": 42.47337,
+      "longitude": -83.22187,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 20 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[10].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Grand Island, Nebraska, United States",
+      "latitude": 40.92501,
+      "longitude": -98.34201,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 20 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[11].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Omaha, Nebraska, United States",
+      "latitude": 41.25626,
+      "longitude": -95.94043,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 20 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[12,13].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Cincinnati, Ohio, United States",
+      "latitude": 39.12711,
+      "longitude": -84.51439,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 20 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[14].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Philadelphia, Pennsylvania, United States",
+      "latitude": 39.95238,
+      "longitude": -75.16362,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 20 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[15].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Austin, Texas, United States",
+      "latitude": 30.26715,
+      "longitude": -97.74306,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 20 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[16].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Frisco, Texas, United States",
+      "latitude": 33.15067,
+      "longitude": -96.82361,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 20 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[17].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Houston, Texas, United States",
+      "latitude": 29.76328,
+      "longitude": -95.36327,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 20 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[18].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Richmond, Virginia, United States",
+      "latitude": 37.55376,
+      "longitude": -77.46026,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 20 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[19].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": [],
+  "publicCompanies": [
+    {
+      "symbol": "SNY",
+      "exchange": "Nasdaq",
+      "name": "Sanofi",
+      "role": "Lead sponsor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07861542",
+      "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Sanofi; retained snapshot facts.sponsor.name"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "SNY",
+      "exchange": "Nasdaq",
+      "name": "Sanofi",
+      "cik": "0001121404",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = SNY; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = SNY",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "Sanofi"
+      },
+      "aliasEvidence": [],
+      "itemEvidence": {
+        "itemId": "ctg-nct07861542",
+        "role": "Lead sponsor",
+        "sourceUrl": "https://clinicaltrials.gov/study/NCT07861542",
+        "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Sanofi; retained snapshot facts.sponsor.name",
+        "sourceOrganization": "Sanofi",
+        "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

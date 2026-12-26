@@ -1,0 +1,69 @@
+<section aria-label="Reported financials">
+  <h2>Financials</h2>
+  @if (groups().length) {
+    <p>
+      SEC Company Facts · CIK {{ data().cik }} · Synced {{ data().refreshedAt?.slice(0, 10) }} UTC.
+      Check the reporting period and currency before comparing. Debt measures can overlap.
+    </p>
+    <div class="facts">
+      @for (group of groups(); track group.label) {
+        <details>
+          <summary>
+            {{ group.label }}
+            <strong>{{ amount(group.latest) }}</strong>
+            <span>{{ period(group.latest) }}</span>
+          </summary>
+          <ol>
+            @for (fact of group.rows; track $index) {
+              <li>
+                {{ period(fact) }}
+                <strong>{{ fact.value | regionNumber }} {{ fact.currency }}</strong>
+                <a [href]="fact.sourceUrl" target="_blank" rel="noopener noreferrer"
+                  >{{ fact.form }} · Filed {{ fact.filed }} ↗</a
+                >
+                <span>{{ fact.concept }}</span>
+              </li>
+            }
+          </ol>
+        </details>
+      }
+    </div>
+  } @else {
+    <p>
+      {{
+        data().cik
+          ? 'No standardized financial figures are cached for this filer yet.'
+          : 'No SEC filing identity is available for this listing.'
+      }}
+    </p>
+  }
+</section>
+@if (data().regulatory; as calendar) {
+  <app-regulatory-calendar [calendar]="calendar" />
+}
+@if (data().events.length) {
+  <section aria-label="Company timeline">
+    <div class="heading">
+      <h2>Company timeline</h2>
+      <select
+        aria-label="Timeline record type"
+        [value]="eventKind()"
+        (change)="eventKind.set($any($event.target).value)"
+      >
+        <option value="">All record types</option>
+        @for (kind of kinds(); track kind) {
+          <option [value]="kind">{{ kindLabel(kind) }}</option>
+        }
+      </select>
+    </div>
+    <p>Up to 200 recent records naming {{ data().symbol }}, by source date.</p>
+    <ol class="events">
+      @for (event of events(); track event.id) {
+        <li>
+          <time [attr.datetime]="event.date">{{ event.date }} · {{ kindLabel(event.kind) }}</time>
+          <a [routerLink]="['/w', slug(), 'd', event.id]">{{ event.title }}</a>
+        </li>
+      }
+    </ol>
+  </section>
+}

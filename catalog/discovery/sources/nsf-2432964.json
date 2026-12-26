@@ -1,0 +1,66 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2432964",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=fermentation&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "3b281c9b9d9007f8515699d77e06f77bb7dfafc5b25d6dac7a9ea594987583da",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2432964",
+    "title": "SBIR Phase I:  Ethanol Production via Electrolytic Recycling of Byproduct CO2 from Fermentation",
+    "date": "09/09/2024",
+    "startDate": "09/15/2024",
+    "awardeeName": "ENCORE CO2 LLC",
+    "awardeeCity": "BATON ROUGE",
+    "awardeeStateCode": "LA",
+    "awardeeCountryCode": "US",
+    "perfCity": "BATON ROUGE",
+    "perfStateCode": "LA",
+    "perfCountryCode": "US",
+    "program": "Advanced Manufacturing, EXP PROG TO STIM COMP RES",
+    "fundProgramName": "SBIR Phase I"
+  },
+  "editorialSummary": "NSF award 2432964, recorded 2024-09-09, supports ENCORE CO2 LLC. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "cultivation",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Fermentation”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    },
+    {
+      "structureId": "industry-fuels",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence.",
+      "locator": "NSF Awards API: title",
+      "role": "Reviewed application topic"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Baton Rouge, LA, United States",
+      "latitude": 30.442174,
+      "longitude": -91.130894,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Baton Rouge city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 2205000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "LA",
+      "GEOID": "2205000",
+      "NAME": "Baton Rouge city",
+      "INTPTLAT": "30.442174",
+      "INTPTLONG": "-91.130894"
+    }
+  ],
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

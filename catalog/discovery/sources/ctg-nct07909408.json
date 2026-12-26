@@ -1,0 +1,96 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07909408",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=skin+disease&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "a0da43248f16cbcf8de98c970e527eb8f0dfd9c6a2d792dd3f0367f003ea4890",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07909408",
+      "briefTitle": "Psilocybin FCR Early-Stage Breast Cancer"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "NYU Langone Health",
+      "class": "OTHER"
+    },
+    "conditions": [
+      "Early-stage Breast Cancer",
+      "Fear of Cancer Recurrence",
+      "Anxiety",
+      "Depression"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Psilocybin 25 mg"
+      },
+      {
+        "type": "DRUG",
+        "name": "Psilocybin 5 mg"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "University of Colorado Anschutz Medical Campus (CUAMC)",
+        "city": "Aurora",
+        "state": "Colorado",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 39.72943,
+          "lon": -104.83192
+        }
+      },
+      {
+        "facility": "NYU Langone Heath",
+        "city": "New York",
+        "state": "New York",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 40.71427,
+          "lon": -74.00597
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07909408, first posted 2026-11-02; sponsor: NYU Langone Health. Phase 2. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Aurora, Colorado, United States",
+      "latitude": 39.72943,
+      "longitude": -104.83192,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 2 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "New York, New York, United States",
+      "latitude": 40.71427,
+      "longitude": -74.00597,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 2 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

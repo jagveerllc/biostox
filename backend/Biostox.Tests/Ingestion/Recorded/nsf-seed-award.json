@@ -1,0 +1,27 @@
+{
+ "response": {
+  "award": [
+   {
+    "id": "2702004",
+    "title": "Collaborative Research: ORCC: Carryover effects of multiple climate change stressors in oysters: mechanisms and consequences across stages of ontogeny",
+    "date": "10/27/2026",
+    "startDate": "10/01/2026",
+    "expDate": "11/30/2027",
+    "awardeeName": "University of Rhode Island",
+    "awardeeCity": "KINGSTON",
+    "awardeeStateCode": "RI",
+    "awardeeCountryCode": "US",
+    "fundProgramName": "Animal Developmental Mechanism, ORCC-Organism Resp Clim Change",
+    "estimatedTotalAmt": "304351",
+    "fundsObligatedAmt": "125768",
+    "agency": "NSF",
+    "transType": "Standard Grant"
+   }
+  ],
+  "metadata": {
+   "offset": 0,
+   "rpp": 25,
+   "totalCount": 1
+  }
+ }
+}

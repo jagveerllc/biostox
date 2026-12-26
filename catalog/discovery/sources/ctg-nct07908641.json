@@ -1,0 +1,101 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07908641",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=skin+disease&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "a0da43248f16cbcf8de98c970e527eb8f0dfd9c6a2d792dd3f0367f003ea4890",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07908641",
+      "briefTitle": "Comparing the Extent to Which Apremilast is Made Available in the Body After Administration as an Extended-release or Immediate-release Formulation"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Amgen",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Psoriasis",
+      "Arthritis, Psoriatic",
+      "Oral Ulcer"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Apremilast XR"
+      },
+      {
+        "type": "DRUG",
+        "name": "Apremilast IR"
+      }
+    ],
+    "locations": []
+  },
+  "editorialSummary": "Registry record NCT07908641, first posted 2026-11-02; sponsor: Amgen. Phase 1. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [],
+  "geographySources": [],
+  "publicCompanies": [
+    {
+      "symbol": "AMGN",
+      "exchange": "Nasdaq",
+      "name": "Amgen Inc.",
+      "role": "Lead sponsor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07908641",
+      "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Amgen; retained snapshot facts.sponsor.name"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "AMGN",
+      "exchange": "Nasdaq",
+      "name": "Amgen Inc.",
+      "cik": "0000318154",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = AMGN; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = AMGN",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "AMGEN INC"
+      },
+      "aliasEvidence": [],
+      "itemEvidence": {
+        "itemId": "ctg-nct07908641",
+        "role": "Lead sponsor",
+        "sourceUrl": "https://clinicaltrials.gov/study/NCT07908641",
+        "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Amgen; retained snapshot facts.sponsor.name",
+        "sourceOrganization": "Amgen",
+        "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

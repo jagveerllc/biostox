@@ -1,0 +1,96 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07850076",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=CRISPR&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "266b15bff034046ccb2086926f373970ce3041ab8d76ef119a6be67022dea365",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07850076",
+      "briefTitle": "A Trial Evaluating the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Efficacy of CTX460 in Adults With Emphysema Associated With Severe Alpha-1 Antitrypsin Deficiency (AATD)"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-09-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-30",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "CRISPR Therapeutics",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Alpha-1 Antitrypsin Deficiency (AATD)"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "CTX460"
+      }
+    ],
+    "locations": []
+  },
+  "editorialSummary": "Registry record NCT07850076, first posted 2026-09-30; sponsor: CRISPR Therapeutics. Phase 1, Phase 2. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [],
+  "geographySources": [],
+  "publicCompanies": [
+    {
+      "symbol": "CRSP",
+      "exchange": "Nasdaq",
+      "name": "CRISPR Therapeutics AG",
+      "role": "Lead sponsor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07850076",
+      "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = CRISPR Therapeutics; retained snapshot facts.sponsor.name"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "CRSP",
+      "exchange": "Nasdaq",
+      "name": "CRISPR Therapeutics AG",
+      "cik": "0001674416",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = CRSP; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = CRSP",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "CRISPR Therapeutics AG"
+      },
+      "aliasEvidence": [],
+      "itemEvidence": {
+        "itemId": "ctg-nct07850076",
+        "role": "Lead sponsor",
+        "sourceUrl": "https://clinicaltrials.gov/study/NCT07850076",
+        "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = CRISPR Therapeutics; retained snapshot facts.sponsor.name",
+        "sourceOrganization": "CRISPR Therapeutics",
+        "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

@@ -1,0 +1,90 @@
+:host {
+  display: block;
+  min-width: 0;
+}
+.price-chart {
+  color: var(--accent-fg);
+}
+.price-chart.falling {
+  color: var(--color-danger-fg);
+}
+.chart-caption {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  height: 27px;
+  font: 10px/1.5 var(--font-mono, monospace);
+}
+.chart-caption strong {
+  font-weight: 400;
+}
+.chart-caption > span,
+.chart-caption strong span {
+  color: var(--color-fg-3);
+  font-size: 11px;
+}
+.chart-caption strong span {
+  margin-left: 4px;
+}
+svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+.grid-line {
+  stroke: var(--color-line);
+  stroke-width: 1;
+  stroke-dasharray: 2 4;
+  fill: none;
+}
+.price-line {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+.axis-label {
+  fill: var(--color-fg-3);
+  text-anchor: end;
+  font: 11px var(--font-mono, monospace);
+}
+.crosshair {
+  fill: none;
+  stroke: var(--color-line-strong);
+  stroke-dasharray: 3 3;
+}
+.active-dot {
+  fill: currentColor;
+  stroke: var(--color-on-accent);
+  stroke-width: 2;
+}
+.chart-dates {
+  display: flex;
+  justify-content: space-between;
+  padding: 3px 15% 0 0;
+  color: var(--color-fg-3);
+  font: 11px/1.5 var(--font-mono, monospace);
+}
+.no-history {
+  display: flex;
+  min-height: 155px;
+  justify-content: center;
+  flex-direction: column;
+  gap: 11px;
+  color: var(--color-fg-3);
+  font-size: 11px;
+}
+.no-history small {
+  color: var(--color-fg-3);
+  font-size: 10px;
+}
+.event-marker {
+  cursor: help;
+}
+input {
+  width: 84%;
+  accent-color: var(--accent-fg);
+}

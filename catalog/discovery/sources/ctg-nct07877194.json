@@ -1,0 +1,149 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07877194",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=monoclonal+antibody&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "37f41f6fff6ea5834fb1f27c84790549f1b54efb1b928ebfd1d554fb8b690202",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07877194",
+      "briefTitle": "A Clinical Study of Ivonescimab in Combination With Cadonilimab or Ipilimumab for Advanced Renal Cancer"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-16",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Summit Therapeutics",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Renal Cell Carcinoma, Clear Cell"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Ivonescimab (dose level 1) combined with Cadonilimab"
+      },
+      {
+        "type": "DRUG",
+        "name": "Ivonescimab (dose level 2) combined with Cadonilimab"
+      },
+      {
+        "type": "DRUG",
+        "name": "Ivonescimab combined with Ipilimumab"
+      },
+      {
+        "type": "DRUG",
+        "name": "Ivonescimab"
+      },
+      {
+        "type": "DRUG",
+        "name": "Nivolumab combined with Ipilimumab"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Clinical Study Site",
+        "city": "Los Angeles",
+        "state": "California",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 34.05223,
+          "lon": -118.24368
+        }
+      },
+      {
+        "facility": "Clinical Study Site",
+        "city": "Beijing",
+        "state": "Beijing Municipality",
+        "country": "China",
+        "geoPoint": {
+          "lat": 39.9075,
+          "lon": 116.39723
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07877194, first posted 2026-10-16; sponsor: Summit Therapeutics. Phase 2. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Los Angeles, California, United States",
+      "latitude": 34.05223,
+      "longitude": -118.24368,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 2 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Beijing, Beijing Municipality, China",
+      "latitude": 39.9075,
+      "longitude": 116.39723,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 2 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": [],
+  "publicCompanies": [
+    {
+      "symbol": "SMMT",
+      "exchange": "Nasdaq",
+      "name": "Summit Therapeutics Inc.",
+      "role": "Lead sponsor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07877194",
+      "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Summit Therapeutics; retained snapshot facts.sponsor.name"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "SMMT",
+      "exchange": "Nasdaq",
+      "name": "Summit Therapeutics Inc.",
+      "cik": "0001599298",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = SMMT; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = SMMT",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "Summit Therapeutics Inc."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": {
+        "itemId": "ctg-nct07877194",
+        "role": "Lead sponsor",
+        "sourceUrl": "https://clinicaltrials.gov/study/NCT07877194",
+        "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Summit Therapeutics; retained snapshot facts.sponsor.name",
+        "sourceOrganization": "Summit Therapeutics",
+        "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

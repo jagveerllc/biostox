@@ -1,0 +1,14 @@
+# Findings in the files and the history that were checked and are no secrets. Never list a real one: revoke it.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Made-up values of tests and chart checks"
+regexes = [
+  '''^(organization-)?0123456789abcdef(0123456789abcdef(-signing)?)?$''',
+  '''^placeholder-signing-secret-0123456789$''',
+]
+
+[[allowlists]]
+description = "The name of a browser storage entry"
+regexes = ['''^xygnal\.campaign\.v\d''']

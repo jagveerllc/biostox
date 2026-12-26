@@ -1,0 +1,149 @@
+<div class="page" data-testid="nearby-page">
+  <header>
+    <p class="eyebrow">Clinical studies</p>
+    <h1>Trials recruiting near a place</h1>
+    <p class="note">
+      From the public registry ClinicalTrials.gov. This is a list, not medical advice: talk about it
+      with your doctor. Only a study’s own team can say whether you can join, and a location may
+      have stopped taking people since the last update.
+    </p>
+  </header>
+  <app-topic-form
+    [filters]="filters()"
+    [all]="all()"
+    allLabel="Show every trial"
+    [names]="found()?.subjects ?? []"
+    label="Condition or treatment"
+    placeholder="Lupus, breast cancer, semaglutide…"
+  />
+
+  <form class="city" role="search" aria-label="City" (submit)="find($event)">
+    <label for="city">City</label>
+    <div>
+      <input
+        id="city"
+        type="search"
+        class="input"
+        maxlength="100"
+        autocomplete="address-level2"
+        placeholder="Boston, Massachusetts"
+        [value]="city()"
+        (input)="city.set($any($event.target).value)"
+      />
+      <button type="submit" class="btn btn-secondary">Find</button>
+    </div>
+    <div role="status" class="note">
+      @switch (choices().status) {
+        @case ('loading') {
+          Looking for that city…
+        }
+        @case ('error') {
+          The cities could not be loaded. Try again.
+        }
+        @case ('ready') {
+          @if (choices().value?.length) {
+            Choose one:
+          } @else {
+            No trial here has a location with that name. Try a larger city nearby.
+          }
+        }
+      }
+    </div>
+    @if (choices().value?.length) {
+      <ul class="choices" data-testid="cities">
+        @for (choice of choices().value; track choice.label) {
+          <li>
+            <button type="button" class="btn btn-secondary btn-sm" (click)="choose(choice)">
+              {{ choice.label }}
+            </button>
+          </li>
+        }
+      </ul>
+    }
+  </form>
+
+  @if (place()) {
+    <div>
+      <div class="segmented" role="group" aria-label="Distance">
+        @for (choice of distances; track choice.km) {
+          <a
+            [routerLink]="[]"
+            [queryParams]="{ within: choice.param }"
+            queryParamsHandling="merge"
+            class="segment"
+            [class.segment-active]="within() === choice.km"
+            [attr.aria-current]="within() === choice.km ? 'true' : null"
+            >{{ choice.km }} km</a
+          >
+        }
+      </div>
+    </div>
+  }
+
+  @if (status() === 'error') {
+    <app-load-error message="The trials could not be loaded." (retry)="retry()" />
+  } @else if (found(); as found) {
+    <section [attr.aria-busy]="status() === 'loading' || null">
+      <p class="note" role="status">
+        @if (found.total) {
+          {{ found.total | regionNumber }}
+          {{ found.total === 1 ? 'trial recruits' : 'trials recruit' }} within
+          {{ distance(found.within) }} of {{ found.place.label }}, the nearest first.
+        } @else {
+          No trial recruits within {{ distance(found.within) }} of {{ found.place.label }}. Try a
+          longer distance or fewer words.
+        }
+      </p>
+      <ol>
+        @for (trial of shown(); track trial.id) {
+          <li>
+            <a [routerLink]="['/w', slug(), 'd', trial.id]">{{ trial.title }}</a>
+            <p>
+              <strong>{{ trial.nearest }}</strong>{{
+                trial.kilometers ? ', ' + distance(trial.kilometers) + ' away' : ''
+              }}
+              @if (trial.places > 1) {
+                and {{ trial.places - 1 | regionNumber }} more
+                {{ trial.places === 2 ? 'place' : 'places' }} within the distance
+              }
+            </p>
+            <p class="facts">
+              @if (whoCanJoin(trial); as who) {
+                <span>{{ who }}</span>
+              }
+              @if (trial.healthyVolunteers) {
+                <span>Healthy volunteers can join</span>
+              }
+              @if (trial.phases.length) {
+                <span>{{ phases(trial) }}</span>
+              }
+              @if (trial.sponsor) {
+                <span>{{ trial.sponsor }}</span>
+              }
+              @if (trial.updated) {
+                <span>Registry entry updated {{ day(trial.updated) }}</span>
+              }
+            </p>
+            <a class="registry" [href]="trial.url" target="_blank" rel="noopener noreferrer"
+              >Contacts and who can join<span class="sr-only"> {{ trial.title }}</span> ↗</a
+            >
+          </li>
+        }
+      </ol>
+      @if (shown().length < found.items.length) {
+        <button type="button" class="btn btn-secondary btn-sm" (click)="every.set(true)">
+          Show {{ found.items.length < found.total ? 'the first' : 'all' }} {{ found.items.length }}
+        </button>
+      } @else if (found.items.length < found.total) {
+        <p class="note">
+          These are the nearest {{ found.items.length }}. Choose a shorter distance or name the
+          condition to see fewer.
+        </p>
+      }
+    </section>
+  } @else if (place()) {
+    <p class="note" role="status">Looking for trials…</p>
+  } @else {
+    <p class="message">Name a condition or a treatment, and choose a city.</p>
+  }
+</div>

@@ -1,0 +1,100 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07580001",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=CRISPR&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "266b15bff034046ccb2086926f373970ce3041ab8d76ef119a6be67022dea365",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07580001",
+      "briefTitle": "Evaluating the Diagnostic Performance and Impact on Clinical Outcomes of the NuRapid-CRISPR Pathogen Profile Assay in ICU Patients With Sepsis"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-05-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-05-12",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Shanghai 10th People's Hospital",
+      "class": "OTHER"
+    },
+    "conditions": [
+      "Sepsis"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DIAGNOSTIC_TEST",
+        "name": "NuRapid-CRISPR Rapid Pathogen Detection Technology"
+      },
+      {
+        "type": "DIAGNOSTIC_TEST",
+        "name": "Traditional pathogen culture"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Center for Critical Care Medicine, Tongji Hospital, Shanghai",
+        "city": "Shanghai",
+        "country": "China",
+        "geoPoint": {
+          "lat": 31.22222,
+          "lon": 121.45806
+        }
+      },
+      {
+        "facility": "Shanghai Dongfang Hospital",
+        "city": "Shanghai",
+        "country": "China",
+        "geoPoint": {
+          "lat": 31.22222,
+          "lon": 121.45806
+        }
+      },
+      {
+        "facility": "Yangpu District Central Hospital, Shanghai",
+        "city": "Shanghai",
+        "country": "China",
+        "geoPoint": {
+          "lat": 31.22222,
+          "lon": 121.45806
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07580001, first posted 2026-05-12; sponsor: Shanghai 10th People's Hospital. NA. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [
+    {
+      "structureId": "cell-genome",
+      "role": "Study topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Clinical registry context; no efficacy finding is implied.",
+      "explanation": "The source title explicitly names “CRISPR”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "protocolSection.identificationModule.briefTitle"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Shanghai, China",
+      "latitude": 31.22222,
+      "longitude": 121.45806,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 3 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0,1,2].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

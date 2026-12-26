@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2553534",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=wastewater&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "4d7e8893dd5aac9c6de47ae4dc735912f84128d9dc36d2868e06162c0ae0a803",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2553534",
+    "title": "Collaborative Research: Oxygenase Enzymes and Microbial Metabolic Limitation by Hypoxia",
+    "date": "07/27/2026",
+    "startDate": "09/01/2026",
+    "awardeeName": "Oregon State University",
+    "awardeeCity": "CORVALLIS",
+    "awardeeStateCode": "OR",
+    "awardeeCountryCode": "US",
+    "perfCity": "CORVALLIS",
+    "perfStateCode": "OR",
+    "perfCountryCode": "US",
+    "program": "Artificial Intelligence (AI), Biotechnology",
+    "fundProgramName": "Org Interaction & Ecology"
+  },
+  "editorialSummary": "NSF award 2553534, recorded 2026-07-27, supports Oregon State University. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Corvallis, OR, United States",
+      "latitude": 44.569949,
+      "longitude": -123.278285,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Corvallis city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 4115800, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "OR",
+      "GEOID": "4115800",
+      "NAME": "Corvallis city",
+      "INTPTLAT": "44.569949",
+      "INTPTLONG": "-123.278285"
+    }
+  ]
+}

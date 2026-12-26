@@ -1,0 +1,220 @@
+<section class="market-explorer" aria-label="Public companies and related developments">
+  <header class="market-heading">
+    <div>
+      <p class="eyebrow">Markets</p>
+      <h2>Public companies</h2>
+      <p class="market-intro">Select a company to see its research and announcements.</p>
+    </div>
+
+    <label class="company-search"
+      ><svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"
+        aria-hidden="true"
+      >
+        <circle cx="10.5" cy="10.5" r="6.5" />
+        <path d="m16 16 5 5" /></svg
+      ><input
+        type="search"
+        aria-label="Search companies"
+        placeholder="Company or ticker"
+        [value]="search()"
+        (input)="updateSearch($event)"
+    /></label>
+  </header>
+  <div class="market-toolbar">
+    <div class="scope-controls" role="group" aria-label="Company filter">
+      <button
+        type="button"
+        [attr.aria-pressed]="!selectedSymbol() && !followingOnly()"
+        (click)="reset()"
+      >
+        All companies <span>{{ companies().length }}</span>
+      </button>
+      @if (followingSymbols().length) {
+        <button
+          type="button"
+          [attr.aria-pressed]="followingOnly()"
+          (click)="followingOnly.set(!followingOnly())"
+        >
+          Following <span>{{ followingCount() }}</span>
+        </button>
+      }
+    </div>
+    <div class="view-controls" role="group" aria-label="Company view">
+      @for (view of panes; track view) {
+        <button type="button" [attr.aria-pressed]="pane() === view" (click)="pane.set(view)">
+          {{ view }}
+        </button>
+      }
+    </div>
+    @if (pane() === 'Cards') {
+      <div class="sort-controls" role="group" aria-label="Sort companies by">
+        <button
+          type="button"
+          [attr.aria-pressed]="!sortByTicker()"
+          (click)="sortByTicker.set(false)"
+        >
+          Developments ↓
+        </button>
+        <button type="button" [attr.aria-pressed]="sortByTicker()" (click)="sortByTicker.set(true)">
+          Ticker A–Z
+        </button>
+      </div>
+    }
+  </div>
+  @if (selected(); as row) {
+    <div class="selected-company" aria-live="polite">
+      <div class="selected-name">
+        <p class="eyebrow">EXPLORING {{ row.company.symbol }}</p>
+        <h3>{{ row.company.name }}</h3>
+        <p>
+          {{ row.matches }} {{ row.matches === 1 ? 'development' : 'developments' }} in this
+          exploration
+          @if (slug(); as slug) {
+            ·
+            <a class="company-link" [routerLink]="['/w', slug, 'c', row.company.symbol]"
+              >Company page →</a
+            >
+          }
+        </p>
+      </div>
+      @if (row.quote; as quote) {
+        <div class="selected-price">
+          <strong
+            >{{ price(quote.price, quote.currency) }} <small>{{ quote.currency }}</small></strong
+          ><span>{{ percent(quote.changePercent) }} 1D</span
+          ><span>{{ quote.provider }} · {{ asOf(quote.asOf) }}</span>
+        </div>
+      } @else if (row.lastClose; as close) {
+        <div class="selected-price">
+          <strong
+            >{{ price(close.close, row.currency) }} <small>{{ row.currency }}</small></strong
+          ><span>Close · {{ tradingDay(close.date) }}</span
+          ><span>{{ row.history?.provider }}</span>
+        </div>
+      }
+      <button
+        type="button"
+        class="clear-selection"
+        (click)="companySelected.emit(null)"
+        aria-label="Clear selected company"
+      >
+        ×
+      </button>
+    </div>
+  }
+  @if (pane() !== 'Treemap') {
+    <div class="grid-heading">
+      <span role="status">
+        @if (search() || followingOnly()) {
+          {{ visibleRows().length }} {{ visibleRows().length === 1 ? 'company' : 'companies' }}
+        }
+        @if (marketData) {
+          <span class="history-label">Price history</span>
+          @if (failedHistories().length; as failed) {
+            <button type="button" class="retry" (click)="retryHistories()">
+              {{ failed }} couldn’t be loaded. Try again
+            </button>
+          }
+        } @else if (maxMatches() && pane() === 'Cards') {
+          <span class="scale">Developments per company · 0–{{ maxMatches() }}</span>
+        }
+      </span>
+      @if (marketData) {
+        <div class="period-controls" role="group" aria-label="Price chart period">
+          @for (months of periods; track months) {
+            <button
+              type="button"
+              [attr.aria-pressed]="period() === months"
+              (click)="period.set(months)"
+            >
+              {{ months }}M<span class="sr-only"> price history</span>
+            </button>
+          }
+        </div>
+      }
+    </div>
+  }
+  @if (pane() === 'Compare' && slug()) {
+    <app-market-peers
+      [rows]="rows()"
+      [options]="visibleRows()"
+      [slug]="slug()!"
+      [selected]="selectedSymbol()"
+      [period]="period()"
+      [priced]="marketData"
+      (compared)="compared.set($event)"
+    />
+  } @else if (pane() === 'Treemap' && visibleRows().length) {
+    <app-market-map
+      [rows]="visibleRows()"
+      [selected]="selectedSymbol()"
+      (chosen)="companySelected.emit($event)"
+    />
+  } @else {
+    <div class="market-grid">
+      @for (row of shownRows(); track row.company.symbol) {
+        <app-market-card
+          [row]="row"
+          [maxMatches]="maxMatches()"
+          [selected]="selectedSymbol() === row.company.symbol"
+          [period]="period()"
+          [listLoading]="listLoading()"
+          (chosen)="select(row.company)"
+        />
+      } @empty {
+        <div class="empty-state">
+          <h3>
+            {{
+              companies().length
+                ? 'No companies match this search'
+                : 'No company mappings available'
+            }}
+          </h3>
+          <p>
+            {{
+              companies().length
+                ? 'Try a company name or ticker, or reset the company view.'
+                : 'Companies appear here when a development has a supported public-company association.'
+            }}
+          </p>
+          @if (companies().length) {
+            <button type="button" (click)="reset()">Show all companies</button>
+          }
+        </div>
+      }
+    </div>
+    @if (shownRows().length < visibleRows().length) {
+      <div class="more">
+        <p role="status">
+          Showing {{ shownRows().length }} of {{ visibleRows().length | regionNumber }}
+        </p>
+        <button type="button" data-testid="more-companies" (click)="showMore()">Show more</button>
+      </div>
+    }
+  }
+  <footer class="market-note">
+    <span class="note-dot"></span>
+    @if (pane() !== 'Cards') {
+      <p>
+        Company counts reflect verified listings linked to the current results. Financial data is
+        for research only.
+      </p>
+    } @else if (marketData) {
+      <p>
+        Prices are cached from the provider named on each card and dated there; they aren't
+        investment advice. Charts show daily closes, and the period change compares the first and
+        last closes shown. Hover over a chart, or use the arrow keys on a focused card, to inspect a
+        close. Select a card to explore its developments.
+      </p>
+    } @else {
+      <p>
+        <strong>Market data isn't configured on this instance.</strong> Companies with a verified
+        public listing that the developments name. Select a card to explore its developments.
+      </p>
+    }
+  </footer>
+</section>

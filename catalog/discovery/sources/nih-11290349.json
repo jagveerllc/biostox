@@ -1,0 +1,80 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://reporter.nih.gov/project-details/11290349",
+  "publisher": "NIH RePORTER",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.reporter.nih.gov/v2/projects/search",
+  "apiRequestBody": {
+    "criteria": {
+      "fiscal_years": [
+        2025,
+        2026
+      ],
+      "advanced_text_search": {
+        "operator": "and",
+        "search_field": "projecttitle",
+        "search_text": "liver"
+      }
+    },
+    "limit": 35,
+    "include_fields": [
+      "ApplId",
+      "FiscalYear",
+      "ProjectNum",
+      "CoreProjectNum",
+      "ProjectTitle",
+      "Organization",
+      "AwardNoticeDate",
+      "ProjectStartDate",
+      "ProjectDetailUrl"
+    ]
+  },
+  "responseSha256": "3e727e847df7ab2a42abe2303d0db10116cb406c249fb65149ef060ea52fb21b",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "appl_id": 11290349,
+    "fiscal_year": 2026,
+    "project_num": "5R01DK079879-15",
+    "core_project_num": "R01DK079879",
+    "project_title": "Autophagy in liver injury",
+    "project_start_date": "2009-03-05T00:00:00",
+    "award_notice_date": "2026-01-27T00:00:00",
+    "project_detail_url": "https://reporter.nih.gov/project-details/11290349",
+    "organization": {
+      "org_name": "WASHINGTON UNIVERSITY",
+      "org_city": "SAINT LOUIS",
+      "org_state": "MO",
+      "org_country": "UNITED STATES"
+    }
+  },
+  "editorialSummary": "NIH RePORTER lists award 5R01DK079879-15 to WASHINGTON UNIVERSITY, with award notice dated 2026-01-27. This is funded research, not evidence that the project has achieved its aims.",
+  "associationBasis": [
+    {
+      "structureId": "liver",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “liver”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "RePORTER Project API: project_title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Saint Louis, MO, United States",
+      "latitude": 38.635699,
+      "longitude": -90.244582,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for St. Louis city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "organization.org_city/org_state; Census 2025 Places GEOID 2965000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "MO",
+      "GEOID": "2965000",
+      "NAME": "St. Louis city",
+      "INTPTLAT": "38.635699",
+      "INTPTLONG": "-90.244582"
+    }
+  ]
+}

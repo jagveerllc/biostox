@@ -1,0 +1,55 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537706",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=aquaculture&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "ef9daa91325d2066c2962055ded8bb4f14313b03663ef90e0af3138e756c9f38",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2537706",
+    "title": "SBIR Phase I: Introduction of a Novel Chemical Protein Filtration Method for Aquaculture Production",
+    "date": "06/17/2026",
+    "startDate": "09/01/2026",
+    "awardeeName": "CULTIMAR TECHNOLOGIES, INC",
+    "awardeeCity": "SAN JUAN",
+    "awardeeStateCode": "PR",
+    "awardeeCountryCode": "US",
+    "perfCity": "SAN JUAN",
+    "perfStateCode": "PR",
+    "perfCountryCode": "US",
+    "program": "AGRICULTURAL BIOTECHNOLOGY, EXP PROG TO STIM COMP RES",
+    "fundProgramName": "SBIR Phase I"
+  },
+  "editorialSummary": "NSF award 2537706, recorded 2026-06-17, supports CULTIMAR TECHNOLOGIES, INC. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "water",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Aquaculture”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "San Juan, PR, United States",
+      "latitude": 18.404559,
+      "longitude": -66.063746,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for San Juan zona urbana, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 7276770, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "PR",
+      "GEOID": "7276770",
+      "NAME": "San Juan zona urbana",
+      "INTPTLAT": "18.404559",
+      "INTPTLONG": "-66.063746"
+    }
+  ]
+}

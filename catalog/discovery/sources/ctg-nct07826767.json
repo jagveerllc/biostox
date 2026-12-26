@@ -1,0 +1,105 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07826767",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=gene+therapy&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "666358374a5cf1b30ff1ca1a8acb80c5627866599ecfa1e625f3914a63c636f3",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07826767",
+      "briefTitle": "Open-label Gene Therapy Study in p47-CGD"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-09-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-17",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Somagenetix AG",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Chronic Granulomatous Disease (CGD)"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "BIOLOGICAL",
+        "name": "SGX-001"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Universitaetsklinikum Ulm",
+        "city": "Ulm",
+        "country": "Germany",
+        "geoPoint": {
+          "lat": 48.39841,
+          "lon": 9.99155
+        }
+      },
+      {
+        "facility": "Hospital Universitari Vall D Hebron",
+        "city": "Barcelona",
+        "country": "Spain",
+        "geoPoint": {
+          "lat": 41.38879,
+          "lon": 2.15899
+        }
+      },
+      {
+        "facility": "University Children's Hospital Zurich",
+        "city": "Zurich",
+        "country": "Switzerland",
+        "geoPoint": {
+          "lat": 47.36667,
+          "lon": 8.55
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07826767, first posted 2026-09-17; sponsor: Somagenetix AG. Phase 1, Phase 2. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Ulm, Germany",
+      "latitude": 48.39841,
+      "longitude": 9.99155,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 3 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Barcelona, Spain",
+      "latitude": 41.38879,
+      "longitude": 2.15899,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 3 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Zurich, Switzerland",
+      "latitude": 47.36667,
+      "longitude": 8.55,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 3 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[2].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

@@ -1,0 +1,89 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07840287",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=gene+therapy&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "666358374a5cf1b30ff1ca1a8acb80c5627866599ecfa1e625f3914a63c636f3",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07840287",
+      "briefTitle": "A Long-Term Extension (LTE) Study Of Enpatoran In Cutaneous Manifestations Of Lupus With Or Without Systemic Disease [Elowen-LTE]"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-09-25",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-25",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "EMD Serono Research & Development Institute, Inc.",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Systemic Lupus Erythematosus (SLE)",
+      "Cutaneous Lupus Erythematosus (CLE)"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Enpatoran"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Research Site",
+        "city": "Billerica",
+        "state": "Massachusetts",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 42.55843,
+          "lon": -71.26895
+        }
+      },
+      {
+        "facility": "Research Site",
+        "city": "Darmstadt",
+        "country": "Germany",
+        "geoPoint": {
+          "lat": 49.87167,
+          "lon": 8.65027
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07840287, first posted 2026-09-25; sponsor: EMD Serono Research & Development Institute, Inc.. Phase 3. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Billerica, Massachusetts, United States",
+      "latitude": 42.55843,
+      "longitude": -71.26895,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 2 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Darmstadt, Germany",
+      "latitude": 49.87167,
+      "longitude": 8.65027,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 2 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

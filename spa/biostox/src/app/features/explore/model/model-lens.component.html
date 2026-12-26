@@ -1,0 +1,201 @@
+@let lost = status() === 'unavailable';
+@let waiting = status() !== 'ready';
+@let diagram = lost ? content().diagram : undefined;
+<section
+  class="model-lens bx-lens"
+  [class.diagram-only]="diagram"
+  [class.guide-only]="lost && !diagram"
+  [style.--scene-glow]="content().glow"
+  [attr.aria-label]="content().title"
+  data-testid="model-lens"
+>
+  <div class="scene-column dark-area">
+    <header class="scene-heading">
+      <div>
+        <p class="eyebrow">{{ content().eyebrow }}</p>
+        <h2>{{ content().title }}</h2>
+      </div>
+      <div class="heading-side">
+        @if (diagram ? '2D diagram' : lost ? 'Structure guide' : content().tag; as tag) {
+          <span class="bx-tag">{{ tag }}</span>
+        }
+        @if (content().variants; as variants) {
+          <div class="segmented" role="group" [attr.aria-label]="variants.label">
+            @for (model of variants.models; track model.id) {
+              <button
+                type="button"
+                class="segment"
+                [class.segment-active]="variant() === model.id"
+                [attr.aria-pressed]="variant() === model.id"
+                (click)="variant.set(model.id)"
+              >
+                {{ model.label }}
+              </button>
+            }
+          </div>
+        }
+      </div>
+    </header>
+    @if (lost) {
+      <span class="sr-only" role="status">3D view unavailable. Choose a structure instead.</span>
+    }
+    <div class="bx-stage" (keydown)="onKey($event)">
+      <div #sceneHost class="scene-host" [hidden]="lost"></div>
+      @if (status() === 'loading') {
+        <div class="scene-message" role="status">
+          <span class="bx-spinner"></span>Loading the 3D model…
+        </div>
+      } @else {
+        @if (selected(); as part) {
+          <div class="selection-indicator" role="status">
+            Selected <strong>{{ part.label }}</strong>
+            <span class="selection-value">{{ description(part) }}</span>
+          </div>
+        }
+        <div
+          class="scene-labels"
+          [class.diagram]="diagram"
+          [style.--diagram-ratio]="diagram && diagram.width / diagram.height"
+          role="group"
+          aria-label="Structures in the model"
+        >
+          @if (diagram) {
+            <img
+              [src]="diagram.src"
+              [alt]="diagram.alt"
+              [width]="diagram.width"
+              [height]="diagram.height"
+            />
+          }
+          @for (callout of callouts(); track callout.part.id) {
+            @let part = callout.part;
+            <app-model-callout
+              [anchor]="callout.point"
+              [slot]="part.slot"
+              [style.--part-color]="color(part)"
+              [selected]="selected()?.id === part.id"
+              [hovered]="hovered() === part.id"
+              (picked)="data.discover(part.id)"
+            >
+              @if (part.short) {
+                {{ part.short }}<span class="sr-only"> ({{ part.label }})</span>
+              } @else {
+                {{ part.label }}
+              }
+              @if (values()) {
+                <app-scene-value [id]="part.id" />
+              }
+            </app-model-callout>
+          }
+        </div>
+        @if (!lost) {
+          <p class="scene-hint">{{ hoveredLabel() ?? hint }}</p>
+          <div class="zoom-controls" role="group" aria-label="Zoom controls">
+            <button type="button" aria-label="Zoom in" (click)="zoomIn()">+</button>
+            <button type="button" aria-label="Zoom out" (click)="zoomOut()">−</button>
+          </div>
+        }
+      }
+    </div>
+    @if (!lost) {
+      <div class="view-controls" role="group" aria-label="Model controls">
+        <label
+          ><input
+            type="checkbox"
+            [checked]="labelled()"
+            [disabled]="waiting"
+            (change)="labelled.set(!labelled())"
+          />
+          Labels</label
+        >
+        <label
+          [title]="
+            reduced()
+              ? 'Reduced motion is active'
+              : selected()
+                ? 'Orbit pauses on selection'
+                : 'Rotate the model slowly'
+          "
+          ><input
+            type="checkbox"
+            [checked]="orbiting()"
+            [disabled]="waiting || reduced() || !!selected()"
+            (change)="orbit.set(!orbit())"
+          />
+          Orbit</label
+        >
+        @if (content().shell; as name) {
+          <label
+            ><input
+              type="checkbox"
+              [checked]="shell()"
+              [disabled]="waiting"
+              (change)="shell.set(!shell())"
+            />
+            {{ name }}</label
+          >
+        }
+        <label
+          ><input
+            type="checkbox"
+            [checked]="isolated()"
+            [disabled]="waiting || !selected()"
+            (change)="isolated.set(!isolated())"
+          />
+          Isolate selected</label
+        >
+        <button type="button" [disabled]="waiting || !selected()" (click)="focus()">
+          Focus selected
+        </button>
+        <button type="button" [disabled]="waiting" (click)="reset()">Reset view</button>
+      </div>
+    }
+  </div>
+  <aside aria-label="Choose a structure">
+    <p class="eyebrow">{{ content().guide.eyebrow }}</p>
+    <h3>{{ content().guide.title }}</h3>
+    <p class="intro">{{ content().guide.intro }}</p>
+    <div class="part-list">
+      @for (part of content().parts; track part.id) {
+        <button
+          type="button"
+          class="bx-option"
+          [style.--part-color]="color(part)"
+          [attr.aria-pressed]="selected()?.id === part.id"
+          [attr.data-reference-feature]="part.id"
+          (click)="data.discover(part.id)"
+        >
+          <span class="part-dot"></span>
+          <span class="part-name"
+            >{{ part.label }}<small>{{ part.note }}</small></span
+          >
+          @if (values()) {
+            <app-scene-value [id]="part.id" class="bx-count" />
+          } @else if (data.facets(); as facets) {
+            <span class="bx-count"
+              >{{ facets.structures[part.id] ?? 0
+              }}<span class="sr-only"> in current results</span></span
+            >
+          }
+        </button>
+      }
+    </div>
+    <p class="intro">
+      {{ values() ? metrics!.title() : 'Counts show matches in the current results.' }}
+    </p>
+    @if (selected()?.detail; as detail) {
+      <p class="part-detail">{{ detail }}</p>
+    }
+    <details class="bx-notes" data-testid="reference-model-limitations">
+      <summary>About this model</summary>
+      @for (note of content().about; track note.text) {
+        <p>
+          {{ note.text }}
+          @if (note.link; as link) {
+            <a [href]="link.href" target="_blank" rel="noopener noreferrer">{{ link.label }} ↗</a>
+          }
+        </p>
+      }
+    </details>
+  </aside>
+</section>

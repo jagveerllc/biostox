@@ -1,0 +1,37 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2436916",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22food+safety%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "74fbaf3f807ad773646f09cdf901471b267a6d709bed36136248dcd8eb1faa63",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2436916",
+    "title": "CRISPR-enabled Multimodal Electrochemical Devices for Ultrasensitive, Preamplification-free Nucleic Acid Testing",
+    "date": "07/09/2025",
+    "startDate": "10/01/2025",
+    "awardeeName": "Pennsylvania State Univ University Park",
+    "awardeeCity": "UNIVERSITY PARK",
+    "awardeeStateCode": "PA",
+    "awardeeCountryCode": "US",
+    "perfCity": "UNIVERSITY PARK",
+    "perfStateCode": "PA",
+    "perfCountryCode": "US",
+    "program": "Chem/Bio and Physical Diagnostics, Sensor Technology",
+    "fundProgramName": "CSCS: Circuits and Systems for"
+  },
+  "editorialSummary": "NSF award 2436916, recorded 2025-07-09, supports Pennsylvania State Univ University Park. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "cell-genome",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “CRISPR”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    }
+  ],
+  "geography": [],
+  "geographySources": []
+}

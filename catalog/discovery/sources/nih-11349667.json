@@ -1,0 +1,72 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://reporter.nih.gov/project-details/11349667",
+  "publisher": "NIH RePORTER",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.reporter.nih.gov/v2/projects/search",
+  "apiRequestBody": {
+    "criteria": {
+      "fiscal_years": [
+        2025,
+        2026
+      ],
+      "advanced_text_search": {
+        "operator": "and",
+        "search_field": "projecttitle",
+        "search_text": "membrane"
+      }
+    },
+    "limit": 35,
+    "include_fields": [
+      "ApplId",
+      "FiscalYear",
+      "ProjectNum",
+      "CoreProjectNum",
+      "ProjectTitle",
+      "Organization",
+      "AwardNoticeDate",
+      "ProjectStartDate",
+      "ProjectDetailUrl"
+    ]
+  },
+  "responseSha256": "b93db0d702ccc0744cc99c3c5e9672f2fcedd79e1d838b799e5701677696703e",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "appl_id": 11349667,
+    "fiscal_year": 2026,
+    "project_num": "5R35GM149202-04",
+    "core_project_num": "R35GM149202",
+    "project_title": "Membrane trafficking to lysosomes",
+    "project_start_date": "2023-05-04T00:00:00",
+    "award_notice_date": "2026-04-30T00:00:00",
+    "project_detail_url": "https://reporter.nih.gov/project-details/11349667",
+    "organization": {
+      "org_name": "UNIVERSITY OF COLORADO",
+      "org_city": "Boulder",
+      "org_state": "CO",
+      "org_country": "UNITED STATES"
+    }
+  },
+  "editorialSummary": "NIH RePORTER lists award 5R35GM149202-04 to UNIVERSITY OF COLORADO, with award notice dated 2026-04-30. This is funded research, not evidence that the project has achieved its aims.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Boulder, CO, United States",
+      "latitude": 40.024431,
+      "longitude": -105.251251,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Boulder city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "organization.org_city/org_state; Census 2025 Places GEOID 0807850, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "CO",
+      "GEOID": "0807850",
+      "NAME": "Boulder city",
+      "INTPTLAT": "40.024431",
+      "INTPTLONG": "-105.251251"
+    }
+  ]
+}

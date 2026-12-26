@@ -1,0 +1,55 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2432898",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=fermentation&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "3b281c9b9d9007f8515699d77e06f77bb7dfafc5b25d6dac7a9ea594987583da",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2432898",
+    "title": "SBIR Phase I:  Developing new bacterial hosts for productive secretion of difficult-to-express proteins by precision fermentation",
+    "date": "12/03/2024",
+    "startDate": "12/15/2024",
+    "awardeeName": "WILD MICROBES CO",
+    "awardeeCity": "CAMBRIDGE",
+    "awardeeStateCode": "MA",
+    "awardeeCountryCode": "US",
+    "perfCity": "CAMBRIDGE",
+    "perfStateCode": "MA",
+    "perfCountryCode": "US",
+    "program": "Synthetic biology, Biotechnology",
+    "fundProgramName": "SBIR Outreach & Tech. Assist, SBIR Phase I"
+  },
+  "editorialSummary": "NSF award 2432898, recorded 2024-12-03, supports WILD MICROBES CO. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "cultivation",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “fermentation”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Cambridge, MA, United States",
+      "latitude": 42.376043,
+      "longitude": -71.11868,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Cambridge city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 2511000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "MA",
+      "GEOID": "2511000",
+      "NAME": "Cambridge city",
+      "INTPTLAT": "42.376043",
+      "INTPTLONG": "-71.11868"
+    }
+  ]
+}

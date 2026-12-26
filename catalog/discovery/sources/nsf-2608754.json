@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2608754",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=biomanufacturing&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "915dbb8c6a647029951353a911ad39f798a682c072390333134342dfb5f1649d",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2608754",
+    "title": "Elements: Building Large-Language Model-Based Data Infrastructure for Enzyme Biotechnology",
+    "date": "07/11/2026",
+    "startDate": "09/01/2026",
+    "awardeeName": "Vanderbilt University",
+    "awardeeCity": "NASHVILLE",
+    "awardeeStateCode": "TN",
+    "awardeeCountryCode": "US",
+    "perfCity": "NASHVILLE",
+    "perfStateCode": "TN",
+    "perfCountryCode": "US",
+    "program": "Artificial Intelligence (AI), Software Institutes, Biotechnology",
+    "fundProgramName": "Capacity: Cyberinfrastructure, NAIRR-Nat AI Research Resource"
+  },
+  "editorialSummary": "NSF award 2608754, recorded 2026-07-11, supports Vanderbilt University. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Nashville, TN, United States",
+      "latitude": 36.1718,
+      "longitude": -86.785002,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Nashville-Davidson metropolitan government (balance), matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 4752006, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "TN",
+      "GEOID": "4752006",
+      "NAME": "Nashville-Davidson metropolitan government (balance)",
+      "INTPTLAT": "36.1718",
+      "INTPTLONG": "-86.785002"
+    }
+  ]
+}

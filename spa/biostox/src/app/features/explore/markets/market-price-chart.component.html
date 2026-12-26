@@ -1,0 +1,79 @@
+@if (chart(); as chart) {
+  <div class="price-chart" [class.falling]="chart.change < 0">
+    <div class="chart-caption" aria-hidden="true">
+      @if (activePoint(); as point) {
+        <strong>{{ price(point.close) }}</strong><span>{{ date(point.date) }}</span>
+      } @else {
+        <strong
+          >{{ change(chart.change) }} <span>/ {{ period() }}M</span></strong
+        ><span>Daily close</span>
+      }
+    </div>
+    <svg
+      viewBox="0 0 320 116"
+      role="img"
+      [attr.aria-label]="description()"
+      (pointermove)="inspect($event)"
+      (pointerleave)="clear()"
+    >
+      <title>{{ description() }}</title>
+      <defs>
+        <linearGradient [id]="gradientId()" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="currentColor" stop-opacity="0.32" />
+          <stop offset="100%" stop-color="currentColor" stop-opacity="0.01" />
+        </linearGradient>
+      </defs>
+      <path class="grid-line" d="M4 10H272 M4 56H272 M4 102H272" />
+      <path [attr.d]="chart.area" [attr.fill]="'url(#' + gradientId() + ')'" />
+      <path class="price-line" [attr.d]="chart.line" />
+      @for (mark of markers(); track mark.date) {
+        <g class="event-marker" [attr.transform]="'translate(' + mark.x + ',0)'">
+          <title>{{ mark.label }}</title>
+          <path
+            d="M0 9V107"
+            stroke="var(--color-warning-fg)"
+            stroke-width="0.6"
+            stroke-dasharray="2 3"
+            opacity="0.65"
+          />
+          <circle cy="107" r="2.5" fill="var(--color-warning-fg)" />
+        </g>
+      }
+      <text class="axis-label" x="318" y="15">{{ axis(chart.high) }}</text>
+      <text class="axis-label" x="318" y="105">{{ axis(chart.low) }}</text>
+      @if (activePoint(); as point) {
+        <path class="crosshair" [attr.d]="'M' + point.x + ' 4V112'" />
+        <circle class="active-dot" [attr.cx]="point.x" [attr.cy]="point.y" r="3.5" />
+      } @else {
+        <circle
+          [attr.cx]="chart.plotted[chart.plotted.length - 1].x"
+          [attr.cy]="chart.plotted[chart.plotted.length - 1].y"
+          r="2.5"
+          fill="currentColor"
+        />
+      }
+    </svg>
+    @if (inspectable()) {
+      @let current = activePoint() ?? chart.last;
+      <input
+        type="range"
+        min="0"
+        [max]="chart.plotted.length - 1"
+        [value]="activeIndex() ?? chart.plotted.length - 1"
+        aria-label="Inspect daily close"
+        [attr.aria-valuetext]="date(current.date) + ' ' + price(current.close)"
+        (input)="activeIndex.set($any($event.target).valueAsNumber)"
+      />
+    }
+    <div class="chart-dates" aria-hidden="true">
+      <span>{{ shortDate(chart.first.date) }}</span><span>{{ shortDate(chart.last.date) }}</span>
+    </div>
+  </div>
+} @else if (loading()) {
+  <div class="no-history" aria-busy="true"><span>Loading daily closes…</span></div>
+} @else {
+  <div class="no-history">
+    <span>Price history unavailable</span
+    ><small>The provider hasn't returned daily closes for this company yet.</small>
+  </div>
+}

@@ -1,0 +1,55 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2607564",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=biosensor&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "d8e675040ae8ad0ea42f5500026b056fde7bda47467dc16af1f939cd69d614a6",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2607564",
+    "title": "NSF PCL-Test Bed: Collaborative for the Realization of Autonomous Biomanufacturing (CRAB) Lab",
+    "date": "07/21/2026",
+    "startDate": "08/01/2026",
+    "awardeeName": "University of Maryland, College Park",
+    "awardeeCity": "COLLEGE PARK",
+    "awardeeStateCode": "MD",
+    "awardeeCountryCode": "US",
+    "perfCity": "COLLEGE PARK",
+    "perfStateCode": "MD",
+    "perfCountryCode": "US",
+    "program": "",
+    "fundProgramName": "PCL-Programmable Cloud Labs"
+  },
+  "editorialSummary": "NSF award 2607564, recorded 2026-07-21, supports University of Maryland, College Park. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "products",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Biomanufacturing”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "College Park, MD, United States",
+      "latitude": 38.996276,
+      "longitude": -76.935594,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for College Park city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 2418750, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "MD",
+      "GEOID": "2418750",
+      "NAME": "College Park city",
+      "INTPTLAT": "38.996276",
+      "INTPTLONG": "-76.935594"
+    }
+  ]
+}

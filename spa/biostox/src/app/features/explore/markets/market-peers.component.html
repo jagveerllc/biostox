@@ -1,0 +1,153 @@
+<h3>Compare companies</h3>
+<p>
+  Compare two to five listings. The company search narrows the choices. Study and financial figures
+  use all stored records.
+</p>
+@if (peers().length < 2) {
+  <p role="status">
+    At least two companies are needed. Broaden the Explore filters to compare more listings.
+  </p>
+} @else {
+  <div class="selectors">
+    @for (symbol of choices(); track $index; let index = $index) {
+      <div>
+        <select
+          #picker
+          [attr.aria-label]="'Company ' + (index + 1)"
+          (change)="change(index, picker.value)"
+        >
+          <option [value]="symbol" selected>{{ symbol }}</option>
+          @for (item of options(); track item.company.symbol) {
+            @if (!choices().includes(item.company.symbol)) {
+              <option [value]="item.company.symbol">
+                {{ item.company.symbol }} · {{ item.company.name }}
+              </option>
+            }
+          }
+        </select>
+        @if (choices().length > 2) {
+          <button type="button" [attr.aria-label]="'Remove ' + symbol" (click)="remove(symbol)">
+            ×
+          </button>
+        }
+      </div>
+    }
+    @if (choices().length < 5 && choices().length < rows().length) {
+      <select
+        #extra
+        aria-label="Add company"
+        (change)="change(choices().length, extra.value); extra.value = ''"
+      >
+        <option value="">+ Add company</option>
+        @for (item of options(); track item.company.symbol) {
+          @if (!choices().includes(item.company.symbol)) {
+            <option [value]="item.company.symbol">
+              {{ item.company.symbol }} · {{ item.company.name }}
+            </option>
+          }
+        }
+      </select>
+    }
+  </div>
+  @if (priced()) {
+    @if (comparison(); as chart) {
+      <figure>
+        <figcaption>
+          Change from {{ chart.first }} to {{ chart.last }} · shared trading days
+        </figcaption>
+        <div class="plot">
+          <svg
+            viewBox="0 0 500 160"
+            role="img"
+            aria-label="Change since the first shared closing price"
+          >
+            <path
+              [attr.d]="'M4 ' + chart.baseline + 'H496'"
+              stroke="var(--color-fg-3)"
+              stroke-dasharray="4 4"
+            />
+            @for (line of chart.lines; track line.symbol) {
+              <polyline
+                [attr.points]="line.points"
+                [attr.stroke]="line.color"
+                fill="none"
+                stroke-width="2"
+                vector-effect="non-scaling-stroke"
+              />
+            }
+          </svg>
+          <div class="scale">
+            <span>{{ percent(chart.max) }}</span><span>{{ percent(chart.min) }}</span>
+          </div>
+        </div>
+        <div class="legend">
+          @for (line of chart.lines; track line.symbol) {
+            <span [style.--peer]="line.color"
+              >{{ line.symbol }} {{ percent(line.change) }} · {{ line.provider }}</span
+            >
+          }
+        </div>
+      </figure>
+    } @else if (pricesLoading()) {
+      <p role="status">Loading prices…</p>
+    } @else {
+      <p>Two or more shared daily closes are needed to compare prices.</p>
+    }
+  }
+  @if (load().status === 'loading') {
+    <p role="status">Loading company records…</p>
+  }
+  <div class="columns">
+    @for (col of columns(); track col.symbol) {
+      <article [style.--peer]="col.color">
+        <a [routerLink]="['/w', slug(), 'c', col.symbol]">{{ col.symbol }} →</a>
+        <h4>{{ col.row.company.name }}</h4>
+        <p>{{ col.row.matches }} in the current results</p>
+        @if (col.data; as data) {
+          @if (data.pipeline; as pipe) {
+            <h5>Clinical studies · {{ pipe.studyCount }}</h5>
+            @if (col.studies.length < pipe.studyCount) {
+              <p>Newest {{ col.studies.length }} by furthest phase</p>
+            }
+            @for (stage of col.phases; track stage.label) {
+              <div class="phase">
+                <span>{{ stage.label }}</span><i
+                  ><b [style.width.%]="(stage.count / col.studies.length) * 100"></b></i
+                >{{ stage.count | regionNumber }}
+              </div>
+            }
+            <h5>Next study completion</h5>
+            @if (col.next && col.nextDate) {
+              <a [routerLink]="['/w', slug(), 'd', col.next.id]"
+                >{{ col.nextDate.date }} · {{ col.nextDate.label }} →</a
+              >
+            } @else {
+              <p>None listed within a year</p>
+            }
+          } @else {
+            <p>Study records unavailable.</p>
+          }
+          <h5>SEC Company Facts</h5>
+          @if (data.financials?.facts?.length) {
+            @for (item of col.facts; track item.label) {
+              @if (item.fact; as fact) {
+                <div class="fact">
+                  {{ item.label }}<strong>{{ amount(fact) }}</strong> {{ span(fact) }}<br />
+                  <a [href]="fact.sourceUrl" target="_blank" rel="noopener noreferrer"
+                    >{{ fact.form }} · Filed {{ fact.filed }} ↗</a
+                  >
+                </div>
+              }
+            }
+          } @else {
+            <p>No figures available.</p>
+          }
+        }
+      </article>
+    }
+  </div>
+  <p>
+    Phase bars show the share of listed studies at each study’s furthest phase. Completion dates can
+    change. Check reporting periods and currencies before comparing financials.
+  </p>
+}

@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534403",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=RNA&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "1c853ac536d77a288f054a0ddd0e1671431bc3770f546fd81524baa5c62cdf2b",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2534403",
+    "title": "Understanding the role of C. elegans histidine-rich protein condensates in metal homeostasis",
+    "date": "07/16/2026",
+    "startDate": "09/01/2026",
+    "awardeeName": "University of Florida",
+    "awardeeCity": "GAINESVILLE",
+    "awardeeStateCode": "FL",
+    "awardeeCountryCode": "US",
+    "perfCity": "GAINESVILLE",
+    "perfStateCode": "FL",
+    "perfCountryCode": "US",
+    "program": "Biotechnology",
+    "fundProgramName": "Cell, Dev, & Physio"
+  },
+  "editorialSummary": "NSF award 2534403, recorded 2026-07-16, supports University of Florida. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Gainesville, FL, United States",
+      "latitude": 29.679537,
+      "longitude": -82.346793,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Gainesville city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 1225175, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "FL",
+      "GEOID": "1225175",
+      "NAME": "Gainesville city",
+      "INTPTLAT": "29.679537",
+      "INTPTLONG": "-82.346793"
+    }
+  ]
+}

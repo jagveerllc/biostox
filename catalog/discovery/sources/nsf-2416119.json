@@ -1,0 +1,59 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2416119",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22soil+microbiome%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "759fe3c798f51450dda1b86d135af695e6a499dc024a34d6de1e7b415b70fe1a",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2416119",
+    "title": "SGR: Evaluating Microbial Inoculants Impact on Yield of Lakota Winter Squash Companion Planted with Hidatsa Red Beans",
+    "date": "12/05/2024",
+    "startDate": "04/01/2025",
+    "awardeeName": "Cankdeska Cikana Community College",
+    "awardeeCity": "FORT TOTTEN",
+    "awardeeStateCode": "ND",
+    "awardeeCountryCode": "US",
+    "perfCity": "FORT TOTTEN",
+    "perfStateCode": "ND",
+    "perfCountryCode": "US",
+    "program": "EXP PROG TO STIM COMP RES",
+    "fundProgramName": "Tribal College & Univers Prog"
+  },
+  "editorialSummary": "NSF award 2416119, recorded 2024-12-05, supports Cankdeska Cikana Community College. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "agriculture",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies microbial inoculants and yield in squash and bean companion planting.",
+      "locator": "NSF Awards API: title",
+      "role": "Reviewed application topic"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Fort Totten, ND, United States",
+      "latitude": 47.970499,
+      "longitude": -99.016593,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Fort Totten CDP, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 3827700, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "ND",
+      "GEOID": "3827700",
+      "NAME": "Fort Totten CDP",
+      "INTPTLAT": "47.970499",
+      "INTPTLONG": "-99.016593"
+    }
+  ],
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

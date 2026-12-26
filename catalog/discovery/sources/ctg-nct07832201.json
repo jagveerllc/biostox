@@ -1,0 +1,159 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07832201",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=RNA&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "941b38bb40ad22a2735524a3e5eec3a8335f35ce5085d891208276eb4312323d",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07832201",
+      "briefTitle": "A Phase IV Clinical Trial of Influenza Vaccine (Split Virion), Inactivatedin (Anflu®) Pregnant Women (AnFLU-PREG)"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-09-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-21",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Sinovac Biotech Co., Ltd",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Influenza"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "BIOLOGICAL",
+        "name": "Anflu®"
+      },
+      {
+        "type": "BIOLOGICAL",
+        "name": "Vaxigrip®"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Hunan Provincial Maternal and Child Health Care Hospital",
+        "city": "Changsha",
+        "country": "China",
+        "geoPoint": {
+          "lat": 28.19874,
+          "lon": 112.97087
+        }
+      },
+      {
+        "facility": "Chengdu Women's and Children's Central Hospital",
+        "city": "Chengdu",
+        "country": "China",
+        "geoPoint": {
+          "lat": 30.66667,
+          "lon": 104.06667
+        }
+      },
+      {
+        "facility": "The First Affiliated Hospital of Chongqing Medical University",
+        "city": "Chongqing",
+        "country": "China",
+        "geoPoint": {
+          "lat": 29.56026,
+          "lon": 106.55771
+        }
+      },
+      {
+        "facility": "Nanfang Hospital, Southern Medical University",
+        "city": "Guangzhou",
+        "country": "China",
+        "geoPoint": {
+          "lat": 23.11667,
+          "lon": 113.25
+        }
+      },
+      {
+        "facility": "Nanjing Drum Tower Hospita",
+        "city": "Nanjing",
+        "country": "China",
+        "geoPoint": {
+          "lat": 32.06167,
+          "lon": 118.77778
+        }
+      },
+      {
+        "facility": "Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology",
+        "city": "Wuhan",
+        "country": "China",
+        "geoPoint": {
+          "lat": 30.58333,
+          "lon": 114.26667
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07832201, first posted 2026-09-21; sponsor: Sinovac Biotech Co., Ltd. Phase 4. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Changsha, China",
+      "latitude": 28.19874,
+      "longitude": 112.97087,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 6 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Chengdu, China",
+      "latitude": 30.66667,
+      "longitude": 104.06667,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 6 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Chongqing, China",
+      "latitude": 29.56026,
+      "longitude": 106.55771,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 6 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[2].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Guangzhou, China",
+      "latitude": 23.11667,
+      "longitude": 113.25,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 6 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[3].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Nanjing, China",
+      "latitude": 32.06167,
+      "longitude": 118.77778,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 6 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[4].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Wuhan, China",
+      "latitude": 30.58333,
+      "longitude": 114.26667,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 6 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[5].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

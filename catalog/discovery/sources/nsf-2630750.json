@@ -1,0 +1,66 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2630750",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22synthetic+biology%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "ea36f3f2c58cf67927f271a5e79613f1e4ade5d0213ee48f703cd1f4b2057592",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2630750",
+    "title": "I-Corps:  Translation potential of DNA-free gene editing technology for crop improvement",
+    "date": "08/17/2026",
+    "startDate": "09/01/2026",
+    "awardeeName": "Texas Tech University",
+    "awardeeCity": "LUBBOCK",
+    "awardeeStateCode": "TX",
+    "awardeeCountryCode": "US",
+    "perfCity": "LUBBOCK",
+    "perfStateCode": "TX",
+    "perfCountryCode": "US",
+    "program": "Synthetic biology",
+    "fundProgramName": "I-Corps"
+  },
+  "editorialSummary": "NSF award 2630750, recorded 2026-08-17, supports Texas Tech University. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "cell-genome",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “DNA”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    },
+    {
+      "structureId": "agriculture",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies DNA-free gene editing for crop improvement.",
+      "locator": "NSF Awards API: title",
+      "role": "Reviewed application topic"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Lubbock, TX, United States",
+      "latitude": 33.561901,
+      "longitude": -101.888883,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Lubbock city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 4845000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "TX",
+      "GEOID": "4845000",
+      "NAME": "Lubbock city",
+      "INTPTLAT": "33.561901",
+      "INTPTLONG": "-101.888883"
+    }
+  ],
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

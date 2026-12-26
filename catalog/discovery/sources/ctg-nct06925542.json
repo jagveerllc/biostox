@@ -1,0 +1,401 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT06925542",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=CRISPR&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "266b15bff034046ccb2086926f373970ce3041ab8d76ef119a6be67022dea365",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT06925542",
+      "briefTitle": "A Safety and Efficacy Study Evaluating CTX112 in Adult Subjects With Refractory Autoimmune Disease"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2025-04-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-26",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "CRISPR Therapeutics",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "SLE (Systemic Lupus)",
+      "Lupus Erythematosus, Systemic",
+      "Lupus Nephritis",
+      "Systemic Sclerosis",
+      "Inflammatory Myopathy, Idiopathic",
+      "Myositis",
+      "Diffuse Cutaneous Systemic Sclerosis"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "BIOLOGICAL",
+        "name": "CTX112"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "UC San Diego Health",
+        "city": "La Jolla",
+        "state": "California",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 32.84727,
+          "lon": -117.2742
+        }
+      },
+      {
+        "facility": "Stanford University Medical Center",
+        "city": "Redwood City",
+        "state": "California",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 37.48522,
+          "lon": -122.23635
+        }
+      },
+      {
+        "facility": "Northwestern Medicine, Robert H. Lurie Comprehensive Cancer Center",
+        "city": "Chicago",
+        "state": "Illinois",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 41.85003,
+          "lon": -87.65005
+        }
+      },
+      {
+        "facility": "University of Iowa",
+        "city": "Iowa City",
+        "state": "Iowa",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 41.66113,
+          "lon": -91.53017
+        }
+      },
+      {
+        "facility": "Tulane University Medical Center",
+        "city": "New Orleans",
+        "state": "Louisiana",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 29.95465,
+          "lon": -90.07507
+        }
+      },
+      {
+        "facility": "Boston Medical Center",
+        "city": "Boston",
+        "state": "Massachusetts",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 42.35843,
+          "lon": -71.05977
+        }
+      },
+      {
+        "facility": "Washington University School of Medicine",
+        "city": "St Louis",
+        "state": "Missouri",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 38.62727,
+          "lon": -90.19789
+        }
+      },
+      {
+        "facility": "University of North Carolina TraCS Institute - CTRC",
+        "city": "Chapel Hill",
+        "state": "North Carolina",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 35.9132,
+          "lon": -79.05584
+        }
+      },
+      {
+        "facility": "Oregon Health Sciences University",
+        "city": "Portland",
+        "state": "Oregon",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 45.52345,
+          "lon": -122.67621
+        }
+      },
+      {
+        "facility": "University of Augsburg",
+        "city": "Augsburg",
+        "country": "Germany",
+        "geoPoint": {
+          "lat": 48.37154,
+          "lon": 10.89851
+        }
+      },
+      {
+        "facility": "Universitätsklinikum Köln",
+        "city": "Cologne",
+        "country": "Germany",
+        "geoPoint": {
+          "lat": 50.93333,
+          "lon": 6.95
+        }
+      },
+      {
+        "facility": "Medizinische Hochschule Hannover (MHH)",
+        "city": "Hanover",
+        "country": "Germany",
+        "geoPoint": {
+          "lat": 52.37052,
+          "lon": 9.73322
+        }
+      },
+      {
+        "facility": "UCT University Medical Center Mainz",
+        "city": "Mainz",
+        "country": "Germany",
+        "geoPoint": {
+          "lat": 49.98185,
+          "lon": 8.28008
+        }
+      },
+      {
+        "facility": "Hospital Universitario Reina Sofia",
+        "city": "Córdoba",
+        "country": "Spain",
+        "geoPoint": {
+          "lat": 37.89155,
+          "lon": -4.77275
+        }
+      },
+      {
+        "facility": "Clinica Universidad de Navarra - Pamplona",
+        "city": "Pamplona",
+        "country": "Spain",
+        "geoPoint": {
+          "lat": 42.81687,
+          "lon": -1.64323
+        }
+      },
+      {
+        "facility": "Hospital Universitario Virgen del Rocio",
+        "city": "Seville",
+        "country": "Spain",
+        "geoPoint": {
+          "lat": 37.38283,
+          "lon": -5.97317
+        }
+      },
+      {
+        "facility": "Hospital Clinico Universitario de Valencia",
+        "city": "Valencia",
+        "country": "Spain",
+        "geoPoint": {
+          "lat": 39.47391,
+          "lon": -0.37966
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT06925542, first posted 2025-04-13; sponsor: CRISPR Therapeutics. Phase 1. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "La Jolla, California, United States",
+      "latitude": 32.84727,
+      "longitude": -117.2742,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Redwood City, California, United States",
+      "latitude": 37.48522,
+      "longitude": -122.23635,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Chicago, Illinois, United States",
+      "latitude": 41.85003,
+      "longitude": -87.65005,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[2].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Iowa City, Iowa, United States",
+      "latitude": 41.66113,
+      "longitude": -91.53017,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[3].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "New Orleans, Louisiana, United States",
+      "latitude": 29.95465,
+      "longitude": -90.07507,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[4].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Boston, Massachusetts, United States",
+      "latitude": 42.35843,
+      "longitude": -71.05977,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[5].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "St Louis, Missouri, United States",
+      "latitude": 38.62727,
+      "longitude": -90.19789,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[6].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Chapel Hill, North Carolina, United States",
+      "latitude": 35.9132,
+      "longitude": -79.05584,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[7].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Portland, Oregon, United States",
+      "latitude": 45.52345,
+      "longitude": -122.67621,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[8].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Augsburg, Germany",
+      "latitude": 48.37154,
+      "longitude": 10.89851,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[9].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Cologne, Germany",
+      "latitude": 50.93333,
+      "longitude": 6.95,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[10].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Hanover, Germany",
+      "latitude": 52.37052,
+      "longitude": 9.73322,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[11].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Mainz, Germany",
+      "latitude": 49.98185,
+      "longitude": 8.28008,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[12].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Córdoba, Spain",
+      "latitude": 37.89155,
+      "longitude": -4.77275,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[13].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Pamplona, Spain",
+      "latitude": 42.81687,
+      "longitude": -1.64323,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[14].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Seville, Spain",
+      "latitude": 37.38283,
+      "longitude": -5.97317,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[15].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Valencia, Spain",
+      "latitude": 39.47391,
+      "longitude": -0.37966,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 17 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[16].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": [],
+  "publicCompanies": [
+    {
+      "symbol": "CRSP",
+      "exchange": "Nasdaq",
+      "name": "CRISPR Therapeutics AG",
+      "role": "Lead sponsor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06925542",
+      "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = CRISPR Therapeutics; retained snapshot facts.sponsor.name"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "CRSP",
+      "exchange": "Nasdaq",
+      "name": "CRISPR Therapeutics AG",
+      "cik": "0001674416",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = CRSP; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = CRSP",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "CRISPR Therapeutics AG"
+      },
+      "aliasEvidence": [],
+      "itemEvidence": {
+        "itemId": "ctg-nct06925542",
+        "role": "Lead sponsor",
+        "sourceUrl": "https://clinicaltrials.gov/study/NCT06925542",
+        "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = CRISPR Therapeutics; retained snapshot facts.sponsor.name",
+        "sourceOrganization": "CRISPR Therapeutics",
+        "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

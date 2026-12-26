@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2511193",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=biofuel&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "60c3d2b1d40118d430297f8ad748ff5477c2ac30156ad0921b3154d07063cdc5",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2511193",
+    "title": "Equipment: MRI: Track 1 Acquisition of a quadrupole time-of-flight mass spectrometer and accessories for the Kansas Lipidomics Research Center",
+    "date": "08/14/2025",
+    "startDate": "09/15/2025",
+    "awardeeName": "Kansas State University",
+    "awardeeCity": "MANHATTAN",
+    "awardeeStateCode": "KS",
+    "awardeeCountryCode": "US",
+    "perfCity": "MANHATTAN",
+    "perfStateCode": "KS",
+    "perfCountryCode": "US",
+    "program": "MAJOR RESEARCH INSTRUMENTATION, EXP PROG TO STIM COMP RES",
+    "fundProgramName": "Major Research Instrumentation"
+  },
+  "editorialSummary": "NSF award 2511193, recorded 2025-08-14, supports Kansas State University. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Manhattan, KS, United States",
+      "latitude": 39.188307,
+      "longitude": -96.605864,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Manhattan city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 2044250, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "KS",
+      "GEOID": "2044250",
+      "NAME": "Manhattan city",
+      "INTPTLAT": "39.188307",
+      "INTPTLONG": "-96.605864"
+    }
+  ]
+}

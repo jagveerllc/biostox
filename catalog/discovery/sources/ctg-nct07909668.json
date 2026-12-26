@@ -1,0 +1,79 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07909668",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=skin+disease&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "a0da43248f16cbcf8de98c970e527eb8f0dfd9c6a2d792dd3f0367f003ea4890",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07909668",
+      "briefTitle": "Topical Ruxolitinib Versus Tacrolimus With Excimer Laser for Localized Vitiligo"
+    },
+    "status": {
+      "overallStatus": "ENROLLING_BY_INVITATION",
+      "studyFirstPostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Kafrelsheikh University",
+      "class": "OTHER"
+    },
+    "conditions": [
+      "Vitiligo",
+      "Nonsegmental Vitiligo"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Tacrolimus 0.1% ointment"
+      },
+      {
+        "type": "DRUG",
+        "name": "Ruxolitinib 1.5% cream"
+      },
+      {
+        "type": "DEVICE",
+        "name": "308-nm excimer laser"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Kafrelsheikh University Hospital",
+        "city": "Kafr ash Shaykh",
+        "country": "Egypt",
+        "geoPoint": {
+          "lat": 31.11174,
+          "lon": 30.93991
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07909668, first posted 2026-11-02; sponsor: Kafrelsheikh University. NA. Status at capture: enrolling by invitation. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Kafr ash Shaykh, Egypt",
+      "latitude": 31.11174,
+      "longitude": 30.93991,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 1 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

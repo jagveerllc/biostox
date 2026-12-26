@@ -1,0 +1,60 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07399873",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=CRISPR&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "266b15bff034046ccb2086926f373970ce3041ab8d76ef119a6be67022dea365",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07399873",
+      "briefTitle": "Outcomes From Point-of-Care Sexually Transmitted Infection (STI) Testing in an Urban Sexual Health Clinic: A Randomized Trial"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-02-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-06",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Massachusetts General Hospital",
+      "class": "OTHER"
+    },
+    "conditions": [
+      "Neisseria Gonorrhoeae Infection",
+      "Chlamydia Trachomatis Infection"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DIAGNOSTIC_TEST",
+        "name": "Point-of-care assay for chlamydia and gonorrhea"
+      },
+      {
+        "type": "DIAGNOSTIC_TEST",
+        "name": "Laboratory-based chlamydia and gonorrhea NAAT"
+      },
+      {
+        "type": "DIAGNOSTIC_TEST",
+        "name": "CRISPR-based assay"
+      }
+    ],
+    "locations": []
+  },
+  "editorialSummary": "Registry record NCT07399873, first posted 2026-02-10; sponsor: Massachusetts General Hospital. NA. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [],
+  "geographySources": []
+}

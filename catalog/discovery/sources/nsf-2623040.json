@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2623040",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22protein+engineering%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "fb9bb1d0aa5c422bf999acffba03568fcb55ab5595601bc9a01c42621806ae3b",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2623040",
+    "title": "Biophysical protein ladders standards for benchmarking high-throughput studies",
+    "date": "06/17/2026",
+    "startDate": "07/01/2026",
+    "awardeeName": "University of Kansas Medical Center Research Institute Inc",
+    "awardeeCity": "KANSAS CITY",
+    "awardeeStateCode": "KS",
+    "awardeeCountryCode": "US",
+    "perfCity": "KANSAS CITY",
+    "perfStateCode": "KS",
+    "perfCountryCode": "US",
+    "program": "Artificial Intelligence (AI), Biotechnology, EXP PROG TO STIM COMP RES",
+    "fundProgramName": "Cross-BIO Activities"
+  },
+  "editorialSummary": "NSF award 2623040, recorded 2026-06-17, supports University of Kansas Medical Center Research Institute Inc. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Kansas City, KS, United States",
+      "latitude": 39.122539,
+      "longitude": -94.741781,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Kansas City city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 2036000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "KS",
+      "GEOID": "2036000",
+      "NAME": "Kansas City city",
+      "INTPTLAT": "39.122539",
+      "INTPTLONG": "-94.741781"
+    }
+  ]
+}

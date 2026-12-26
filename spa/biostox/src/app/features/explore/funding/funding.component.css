@@ -1,0 +1,93 @@
+:host {
+  display: block;
+}
+.note {
+  max-width: 78ch;
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--color-fg-3);
+}
+.note a {
+  color: var(--accent-fg);
+  text-decoration: underline;
+}
+small {
+  font-size: 11px;
+  color: var(--color-fg-3);
+}
+.sums {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 28px;
+  margin: 6px 0 14px;
+  font-size: 13px;
+}
+.sums strong {
+  font: 500 18px/1.4 var(--font-display);
+}
+.sums small {
+  display: block;
+}
+.rows {
+  position: relative;
+  overflow-x: auto;
+  margin: 10px 0;
+}
+.rows[aria-busy] {
+  opacity: 0.55;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+th,
+td {
+  padding: 8px 0 8px 16px;
+  border-bottom: 1px solid var(--color-line);
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+th:first-child {
+  min-width: 170px;
+  padding-left: 0;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+th[scope='col'] {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--color-fg-3);
+}
+th[scope='row'] {
+  font-weight: 400;
+}
+th small {
+  display: block;
+}
+table a {
+  color: var(--color-fg);
+}
+td a {
+  text-decoration: underline;
+}
+table a:hover {
+  color: var(--accent-fg);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-top: 10px;
+}
+@media (max-width: 600px) {
+  th,
+  td {
+    padding-left: 10px;
+  }
+  th:first-child {
+    min-width: 120px;
+  }
+}

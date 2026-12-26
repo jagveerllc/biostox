@@ -1,0 +1,275 @@
+[
+  {
+    "itemId": "fda-fabhalta-c3g-approval-2025",
+    "city": "East Hanover",
+    "state": "NJ",
+    "organization": "Novartis Pharmaceuticals Corporation",
+    "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218276Orig1d004ltr.pdf",
+    "locator": "PDF page 1, applicant address block",
+    "role": "Regulatory applicant location",
+    "reviewedOn": "2026-11-03",
+    "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+    "context": "FDA correspondence identifies Novartis Pharmaceuticals Corporation in East Hanover, NJ. This is the applicant mailing locality, not an inferred trial or manufacturing site.",
+    "coordinateSource": {
+      "USPS": "NJ",
+      "GEOID": "3402719210",
+      "NAME": "East Hanover township",
+      "INTPTLAT": "40.818553",
+      "INTPTLONG": "-74.363742",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_cousubs_national.zip",
+      "archiveSha256": "5e498edbf27e2426ec6661415851ea42c6a635f3cc3a2b79eccc2c3c19b2892e"
+    }
+  },
+  {
+    "itemId": "fda-voranigo-approval-2024",
+    "city": "Boston",
+    "state": "MA",
+    "organization": "Servier Pharmaceuticals, LLC",
+    "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/218784Orig1s000ltr.pdf",
+    "locator": "PDF page 1, applicant address block",
+    "role": "Regulatory applicant location",
+    "reviewedOn": "2026-11-03",
+    "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+    "context": "FDA correspondence identifies Servier Pharmaceuticals, LLC in Boston, MA. This is the applicant mailing locality, not an inferred trial or manufacturing site.",
+    "coordinateSource": {
+      "USPS": "MA",
+      "GEOID": "2507000",
+      "NAME": "Boston city",
+      "INTPTLAT": "42.338551",
+      "INTPTLONG": "-71.018253",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "archiveSha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29"
+    }
+  },
+  {
+    "itemId": "fda-kisunla-approval-2024",
+    "city": "Indianapolis",
+    "state": "IN",
+    "organization": "Eli Lilly and Company",
+    "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/761248Orig1s000ltr.pdf",
+    "locator": "PDF page 1, applicant address block",
+    "role": "Regulatory applicant location",
+    "reviewedOn": "2026-11-03",
+    "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+    "context": "FDA correspondence identifies Eli Lilly and Company in Indianapolis, IN. This is the applicant mailing locality, not an inferred trial or manufacturing site.",
+    "coordinateSource": {
+      "USPS": "IN",
+      "GEOID": "1836003",
+      "NAME": "Indianapolis city (balance)",
+      "INTPTLAT": "39.776664",
+      "INTPTLONG": "-86.145935",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "archiveSha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29"
+    }
+  },
+  {
+    "itemId": "fda-ohtuvayre-approval-2024",
+    "city": "Raleigh",
+    "state": "NC",
+    "organization": "Verona Pharma, Inc.",
+    "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/217389Orig1s000ltr.pdf",
+    "locator": "PDF page 1, applicant address block",
+    "role": "Regulatory applicant location",
+    "reviewedOn": "2026-11-03",
+    "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+    "context": "FDA correspondence identifies Verona Pharma, Inc. in Raleigh, NC. This is the applicant mailing locality, not an inferred trial or manufacturing site.",
+    "coordinateSource": {
+      "USPS": "NC",
+      "GEOID": "3755000",
+      "NAME": "Raleigh city",
+      "INTPTLAT": "35.831868",
+      "INTPTLONG": "-78.641042",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "archiveSha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29"
+    }
+  },
+  {
+    "itemId": "fda-rezdiffra-approval-2024",
+    "city": "West Conshohocken",
+    "state": "PA",
+    "organization": "Madrigal Pharmaceuticals, Inc.",
+    "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/217785Orig1s000ltr.pdf",
+    "locator": "PDF page 1, applicant address block",
+    "role": "Regulatory applicant location",
+    "reviewedOn": "2026-11-03",
+    "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+    "context": "FDA correspondence identifies Madrigal Pharmaceuticals, Inc. in West Conshohocken, PA. This is the applicant mailing locality, not an inferred trial or manufacturing site.",
+    "coordinateSource": {
+      "USPS": "PA",
+      "GEOID": "4282736",
+      "NAME": "West Conshohocken borough",
+      "INTPTLAT": "40.070314",
+      "INTPTLONG": "-75.318777",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "archiveSha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29"
+    }
+  },
+  {
+    "itemId": "fda-casgevy-approval-2023",
+    "city": "Boston",
+    "state": "MA",
+    "organization": "Vertex Pharmaceuticals Inc",
+    "sourceUrl": "https://www.fda.gov/media/174618/download?attachment=",
+    "locator": "PDF page 1, applicant address block",
+    "role": "Regulatory applicant location",
+    "reviewedOn": "2026-11-03",
+    "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+    "context": "FDA correspondence identifies Vertex Pharmaceuticals Inc in Boston, MA. This is the applicant mailing locality, not an inferred trial or manufacturing site.",
+    "coordinateSource": {
+      "USPS": "MA",
+      "GEOID": "2507000",
+      "NAME": "Boston city",
+      "INTPTLAT": "42.338551",
+      "INTPTLONG": "-71.018253",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "archiveSha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29"
+    }
+  },
+  {
+    "itemId": "fda-leqembi-traditional-approval-2023",
+    "city": "Nutley",
+    "state": "NJ",
+    "organization": "Eisai Inc.",
+    "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/761269Orig1s000ltr.pdf",
+    "locator": "PDF page 1, applicant address block",
+    "role": "Regulatory applicant location",
+    "reviewedOn": "2026-11-03",
+    "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+    "context": "FDA correspondence identifies Eisai Inc. in Nutley, NJ. This is the applicant mailing locality, not an inferred trial or manufacturing site. Address comes from the January 2023 original approval letter, not the later traditional-approval letter.",
+    "coordinateSource": {
+      "USPS": "NJ",
+      "GEOID": "3401353680",
+      "NAME": "Nutley township",
+      "INTPTLAT": "40.820616",
+      "INTPTLONG": "-74.15625",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_cousubs_national.zip",
+      "archiveSha256": "5e498edbf27e2426ec6661415851ea42c6a635f3cc3a2b79eccc2c3c19b2892e"
+    }
+  },
+  {
+    "itemId": "fda-lantidra-approval-2023",
+    "city": "Chicago",
+    "state": "IL",
+    "organization": "CellTrans Inc.",
+    "sourceUrl": "https://www.fda.gov/media/169921/download?attachment=",
+    "locator": "PDF page 1, applicant address block",
+    "role": "Regulatory applicant location",
+    "reviewedOn": "2026-11-03",
+    "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+    "context": "FDA correspondence identifies CellTrans Inc. in Chicago, IL. This is the applicant mailing locality, not an inferred trial or manufacturing site.",
+    "coordinateSource": {
+      "USPS": "IL",
+      "GEOID": "1714000",
+      "NAME": "Chicago city",
+      "INTPTLAT": "41.837045",
+      "INTPTLONG": "-87.684939",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "archiveSha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29"
+    }
+  },
+  {
+    "itemId": "fda-vyjuvek-approval-2023",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "organization": "Krystal Biotech, Inc.",
+    "sourceUrl": "https://www.fda.gov/media/168356/download",
+    "locator": "PDF page 1, applicant address block",
+    "role": "Regulatory applicant location",
+    "reviewedOn": "2026-11-03",
+    "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+    "context": "FDA correspondence identifies Krystal Biotech, Inc. in Pittsburgh, PA. This is the applicant mailing locality, not an inferred trial or manufacturing site.",
+    "coordinateSource": {
+      "USPS": "PA",
+      "GEOID": "4261000",
+      "NAME": "Pittsburgh city",
+      "INTPTLAT": "40.439936",
+      "INTPTLONG": "-79.975676",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "archiveSha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29"
+    }
+  },
+  {
+    "itemId": "fda-qalsody-approval-2023",
+    "city": "Cambridge",
+    "state": "MA",
+    "organization": "Biogen Inc.",
+    "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/215887Orig1s000Correctedltr.pdf",
+    "locator": "PDF page 1, applicant address block",
+    "role": "Regulatory applicant location",
+    "reviewedOn": "2026-11-03",
+    "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+    "context": "FDA correspondence identifies Biogen Inc. in Cambridge, MA. This is the applicant mailing locality, not an inferred trial or manufacturing site.",
+    "coordinateSource": {
+      "USPS": "MA",
+      "GEOID": "2511000",
+      "NAME": "Cambridge city",
+      "INTPTLAT": "42.376043",
+      "INTPTLONG": "-71.11868",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "archiveSha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29"
+    }
+  },
+  {
+    "itemId": "fda-upside-cell-culture-consultation-2022",
+    "city": "Berkeley",
+    "state": "CA",
+    "organization": "UPSIDE Foods, Inc.",
+    "sourceUrl": "https://www.fda.gov/media/163260/download?attachment=",
+    "locator": "PDF page 1, consultation applicant address block",
+    "role": "Consultation applicant location",
+    "reviewedOn": "2026-11-03",
+    "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+    "context": "FDA correspondence identifies UPSIDE Foods, Inc. in Berkeley, CA. This is the applicant mailing locality, not an inferred trial or manufacturing site.",
+    "coordinateSource": {
+      "USPS": "CA",
+      "GEOID": "0606000",
+      "NAME": "Berkeley city",
+      "INTPTLAT": "37.865673",
+      "INTPTLONG": "-122.298725",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "archiveSha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29"
+    }
+  },
+  {
+    "itemId": "fda-camzyos-approval-2022",
+    "city": "Brisbane",
+    "state": "CA",
+    "organization": "MyoKardia, Inc.",
+    "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/214998Orig1s000ltr.pdf",
+    "locator": "PDF page 1, applicant address block",
+    "role": "Regulatory applicant location",
+    "reviewedOn": "2026-11-03",
+    "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+    "context": "FDA correspondence identifies MyoKardia, Inc. in Brisbane, CA. This is the applicant mailing locality, not an inferred trial or manufacturing site.",
+    "coordinateSource": {
+      "USPS": "CA",
+      "GEOID": "0608310",
+      "NAME": "Brisbane city",
+      "INTPTLAT": "37.67575",
+      "INTPTLONG": "-122.383302",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "archiveSha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29"
+    }
+  },
+  {
+    "itemId": "fda-trikafta-original-approval-2019",
+    "city": "Boston",
+    "state": "MA",
+    "organization": "Vertex Pharmaceuticals",
+    "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2019/212273Orig1s000ltr.pdf",
+    "locator": "PDF page 1, applicant address block",
+    "role": "Regulatory applicant location",
+    "reviewedOn": "2026-11-03",
+    "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+    "context": "FDA correspondence identifies Vertex Pharmaceuticals in Boston, MA. This is the applicant mailing locality, not an inferred trial or manufacturing site.",
+    "coordinateSource": {
+      "USPS": "MA",
+      "GEOID": "2507000",
+      "NAME": "Boston city",
+      "INTPTLAT": "42.338551",
+      "INTPTLONG": "-71.018253",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "archiveSha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29"
+    }
+  }
+]

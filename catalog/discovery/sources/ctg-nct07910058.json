@@ -1,0 +1,58 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07910058",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=kidney+disease&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "0b8d8278bb7a25afa2a99f0dd9f4a2d9b2ef199207caf8a6ca824a8cd51c5def",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07910058",
+      "briefTitle": "An Investigator-initiated, Prospective, Open-label, Multicenter Randomized Controlled Trial, Comparing the Efficacy of Sacubitril/Valsartan and Standard Treatment on Atrial Fibrillation Recurrence After Catheter Ablation in Persistent Atrial Fibrillation Patients Without Hypertensive"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Ruijin Hospital",
+      "class": "OTHER"
+    },
+    "conditions": [
+      "Atrial Fibrillation (Persistent)",
+      "Catheter Ablation",
+      "Non-hypertension",
+      "Angiotensin Receptor/Neprilysin Inhibitor"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Sacubitril/Valsartan"
+      },
+      {
+        "type": "OTHER",
+        "name": "Standard Care"
+      }
+    ],
+    "locations": []
+  },
+  "editorialSummary": "Registry record NCT07910058, first posted 2026-11-02; sponsor: Ruijin Hospital. Phase 4. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [],
+  "geographySources": []
+}

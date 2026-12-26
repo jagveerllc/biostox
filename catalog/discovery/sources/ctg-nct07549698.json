@@ -1,0 +1,300 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07549698",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=CRISPR&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "266b15bff034046ccb2086926f373970ce3041ab8d76ef119a6be67022dea365",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07549698",
+      "briefTitle": "Safety and Preliminary Efficacy of CTX112 in Adult Participants With Relapsed/Refractory Hematologic Autoimmune Disease"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-04-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-20",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "CRISPR Therapeutics AG",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Warm Autoimmune Hemolytic Anemia (WAIHA)",
+      "ITP - Immune Thrombocytopenia",
+      "Warm Autoimmune Hemolytic Anemia",
+      "Immune Thrombocytopenic Purpura"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "BIOLOGICAL",
+        "name": "CTX112"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Boston Medical Center",
+        "city": "Boston",
+        "state": "Massachusetts",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 42.35843,
+          "lon": -71.05977
+        }
+      },
+      {
+        "facility": "Mayo Clinic in Rochester",
+        "city": "Rochester",
+        "state": "Minnesota",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 44.02163,
+          "lon": -92.4699
+        }
+      },
+      {
+        "facility": "University of Nebraska Medical Center",
+        "city": "Omaha",
+        "state": "Nebraska",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 41.25626,
+          "lon": -95.94043
+        }
+      },
+      {
+        "facility": "Universitaetsklinikum Koeln",
+        "city": "Cologne",
+        "country": "Germany",
+        "geoPoint": {
+          "lat": 50.93333,
+          "lon": 6.95
+        }
+      },
+      {
+        "facility": "Universitaetsklinikum Carl Gustav Carus Dresden",
+        "city": "Dresden",
+        "country": "Germany",
+        "geoPoint": {
+          "lat": 51.05089,
+          "lon": 13.73832
+        }
+      },
+      {
+        "facility": "Medizinische Hochschule Hannover (MHH)",
+        "city": "Hanover",
+        "country": "Germany",
+        "geoPoint": {
+          "lat": 52.37052,
+          "lon": 9.73322
+        }
+      },
+      {
+        "facility": "UCT University Medical Center Mainz",
+        "city": "Mainz",
+        "country": "Germany",
+        "geoPoint": {
+          "lat": 49.98185,
+          "lon": 8.28008
+        }
+      },
+      {
+        "facility": "Hospital Clinic Barcelona",
+        "city": "Barcelona",
+        "country": "Spain",
+        "geoPoint": {
+          "lat": 41.38879,
+          "lon": 2.15899
+        }
+      },
+      {
+        "facility": "Hospital Universitario Reina Sofia",
+        "city": "Córdoba",
+        "country": "Spain",
+        "geoPoint": {
+          "lat": 37.89155,
+          "lon": -4.77275
+        }
+      },
+      {
+        "facility": "Gregorio Marañón General University Hospital",
+        "city": "Madrid",
+        "country": "Spain",
+        "geoPoint": {
+          "lat": 40.4165,
+          "lon": -3.70256
+        }
+      },
+      {
+        "facility": "Hospital Universitario La Paz",
+        "city": "Madrid",
+        "country": "Spain",
+        "geoPoint": {
+          "lat": 40.4165,
+          "lon": -3.70256
+        }
+      },
+      {
+        "facility": "Hospital Universitario Virgen del Rocio",
+        "city": "Seville",
+        "country": "Spain",
+        "geoPoint": {
+          "lat": 37.38283,
+          "lon": -5.97317
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07549698, first posted 2026-04-24; sponsor: CRISPR Therapeutics AG. Phase 1, Phase 2. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Boston, Massachusetts, United States",
+      "latitude": 42.35843,
+      "longitude": -71.05977,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Rochester, Minnesota, United States",
+      "latitude": 44.02163,
+      "longitude": -92.4699,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Omaha, Nebraska, United States",
+      "latitude": 41.25626,
+      "longitude": -95.94043,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[2].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Cologne, Germany",
+      "latitude": 50.93333,
+      "longitude": 6.95,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[3].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Dresden, Germany",
+      "latitude": 51.05089,
+      "longitude": 13.73832,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[4].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Hanover, Germany",
+      "latitude": 52.37052,
+      "longitude": 9.73322,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[5].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Mainz, Germany",
+      "latitude": 49.98185,
+      "longitude": 8.28008,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[6].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Barcelona, Spain",
+      "latitude": 41.38879,
+      "longitude": 2.15899,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[7].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Córdoba, Spain",
+      "latitude": 37.89155,
+      "longitude": -4.77275,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[8].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Madrid, Spain",
+      "latitude": 40.4165,
+      "longitude": -3.70256,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[9,10].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Seville, Spain",
+      "latitude": 37.38283,
+      "longitude": -5.97317,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[11].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": [],
+  "publicCompanies": [
+    {
+      "symbol": "CRSP",
+      "exchange": "Nasdaq",
+      "name": "CRISPR Therapeutics AG",
+      "role": "Lead sponsor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07549698",
+      "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = CRISPR Therapeutics AG; retained snapshot facts.sponsor.name"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "CRSP",
+      "exchange": "Nasdaq",
+      "name": "CRISPR Therapeutics AG",
+      "cik": "0001674416",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = CRSP; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = CRSP",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "CRISPR Therapeutics AG"
+      },
+      "aliasEvidence": [],
+      "itemEvidence": {
+        "itemId": "ctg-nct07549698",
+        "role": "Lead sponsor",
+        "sourceUrl": "https://clinicaltrials.gov/study/NCT07549698",
+        "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = CRISPR Therapeutics AG; retained snapshot facts.sponsor.name",
+        "sourceOrganization": "CRISPR Therapeutics AG",
+        "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07905313",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=brain+cancer&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "eb060982fff12e45c39c4618af1666f87bfeed3374dc969ef8036c3a2ddc186d",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07905313",
+      "briefTitle": "Study of Trastuzumab Deruxtecan in Combination With Stereotactic Radiosurgery in Patients With HER2-Positive Metastatic Breast Cancer and First Diagnosis of Brain Metastases (HERBRAIN)"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-29",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Azienda Ospedaliero-Universitaria Careggi",
+      "class": "OTHER"
+    },
+    "conditions": [
+      "Breast Cancer (Advanced/Metastatic)"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "SRS/fSRT+T-Dxd"
+      }
+    ],
+    "locations": []
+  },
+  "editorialSummary": "Registry record NCT07905313, first posted 2026-10-29; sponsor: Azienda Ospedaliero-Universitaria Careggi. Phase 2. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [
+    {
+      "structureId": "brain",
+      "role": "Study topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Clinical registry context; no efficacy finding is implied.",
+      "explanation": "The source title explicitly names “Brain”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "protocolSection.identificationModule.briefTitle"
+    }
+  ],
+  "geography": [],
+  "geographySources": []
+}

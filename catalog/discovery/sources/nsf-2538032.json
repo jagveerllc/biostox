@@ -1,0 +1,66 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2538032",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=fermentation&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "3b281c9b9d9007f8515699d77e06f77bb7dfafc5b25d6dac7a9ea594987583da",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2538032",
+    "title": "STTR Phase I: Low-Cost Production of Agricultural Peptides Using Semi-Continuous Fermentation",
+    "date": "06/25/2026",
+    "startDate": "07/01/2026",
+    "awardeeName": "ROKE BIOTECHNOLOGIES LLC",
+    "awardeeCity": "DURHAM",
+    "awardeeStateCode": "NC",
+    "awardeeCountryCode": "US",
+    "perfCity": "DURHAM",
+    "perfStateCode": "NC",
+    "perfCountryCode": "US",
+    "program": "AGRICULTURAL BIOTECHNOLOGY",
+    "fundProgramName": "STTR Phase I"
+  },
+  "editorialSummary": "NSF award 2538032, recorded 2026-06-25, supports ROKE BIOTECHNOLOGIES LLC. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "cultivation",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Fermentation”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    },
+    {
+      "structureId": "agriculture",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies fermentation-based production of agricultural peptides.",
+      "locator": "NSF Awards API: title",
+      "role": "Reviewed application topic"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Durham, NC, United States",
+      "latitude": 35.977928,
+      "longitude": -78.898109,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Durham city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 3719000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "NC",
+      "GEOID": "3719000",
+      "NAME": "Durham city",
+      "INTPTLAT": "35.977928",
+      "INTPTLONG": "-78.898109"
+    }
+  ],
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

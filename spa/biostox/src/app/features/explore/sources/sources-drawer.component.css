@@ -1,0 +1,129 @@
+button,
+a {
+  font: inherit;
+  color: inherit;
+}
+.drawer {
+  width: min(440px, 100%);
+  overflow: auto;
+  padding: 24px;
+}
+header {
+  margin-bottom: 18px;
+}
+.sources {
+  display: grid;
+  gap: 12px;
+}
+.sources > li {
+  border: 1px solid var(--color-line);
+  border-radius: 6px;
+  padding: 14px;
+  background: var(--color-surface);
+  font-size: 12px;
+  line-height: 1.7;
+}
+.name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-fg);
+  flex: none;
+}
+[data-health='failing'] .dot {
+  background: var(--color-danger-fg);
+}
+[data-health='waiting'] .dot {
+  background: var(--color-warning-fg);
+}
+[data-health='off'] .dot,
+[data-health='bundled'] .dot {
+  background: var(--color-fg-4);
+}
+[data-health='failing'] {
+  border-color: var(--color-danger-fg);
+}
+h3 {
+  font-size: 14px;
+  font-weight: 600;
+  flex: 1;
+}
+.state {
+  font: 9px var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-fg-3);
+}
+.publisher,
+.counts {
+  color: var(--color-fg-3);
+}
+.status {
+  margin-top: 6px;
+  color: var(--color-fg-2);
+}
+.error {
+  margin-top: 6px;
+  color: var(--color-danger-fg);
+  overflow-wrap: anywhere;
+}
+.error code {
+  margin-left: 6px;
+  font: 10px var(--font-mono);
+  color: var(--color-danger-fg);
+}
+.coverage {
+  margin-top: 9px;
+  padding: 8px 12px;
+  border-left: 2px solid var(--accent-fg);
+  background: var(--color-surface);
+  color: var(--color-fg-2);
+}
+.coverage h4 {
+  color: var(--accent-fg);
+}
+.coverage p + p {
+  margin-top: 4px;
+}
+.terms-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  font-size: 11px;
+  color: var(--color-fg-3);
+}
+.terms-toggle::before {
+  content: '▸';
+}
+.terms-toggle[aria-expanded='true']::before {
+  content: '▾';
+}
+.terms {
+  color: var(--color-fg-3);
+}
+.terms p {
+  margin-top: 6px;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+.terms a {
+  display: inline-block;
+  margin-top: 6px;
+  color: var(--accent-fg);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: 11px;
+}
+.message {
+  font-size: 13px;
+  color: var(--color-fg-3);
+}
+.empty {
+  color: var(--color-fg-3);
+}

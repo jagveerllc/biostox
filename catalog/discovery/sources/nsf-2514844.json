@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2514844",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=biosensor&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "d8e675040ae8ad0ea42f5500026b056fde7bda47467dc16af1f939cd69d614a6",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2514844",
+    "title": "I-Corps: Translation Potential of an Assistive Communication Device Utilizing Artificial Intelligence (AI) and Biosensor Data",
+    "date": "05/09/2025",
+    "startDate": "05/15/2025",
+    "awardeeName": "New Mexico State University",
+    "awardeeCity": "LAS CRUCES",
+    "awardeeStateCode": "NM",
+    "awardeeCountryCode": "US",
+    "perfCity": "LAS CRUCES",
+    "perfStateCode": "NM",
+    "perfCountryCode": "US",
+    "program": "ARTIFICIAL INTELL & COGNIT SCI, EXP PROG TO STIM COMP RES",
+    "fundProgramName": "I-Corps"
+  },
+  "editorialSummary": "NSF award 2514844, recorded 2025-05-09, supports New Mexico State University. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Las Cruces, NM, United States",
+      "latitude": 32.326444,
+      "longitude": -106.789695,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Las Cruces city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 3539380, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "NM",
+      "GEOID": "3539380",
+      "NAME": "Las Cruces city",
+      "INTPTLAT": "32.326444",
+      "INTPTLONG": "-106.789695"
+    }
+  ]
+}

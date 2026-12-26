@@ -1,0 +1,55 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2429344",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=fermentation&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "3b281c9b9d9007f8515699d77e06f77bb7dfafc5b25d6dac7a9ea594987583da",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2429344",
+    "title": "SBIR Phase I:  A novel platform for accelerated strain development for precision fermentation",
+    "date": "01/13/2025",
+    "startDate": "01/15/2025",
+    "awardeeName": "TERRAFERMA FOODS, INC.",
+    "awardeeCity": "SAN FRANCISCO",
+    "awardeeStateCode": "CA",
+    "awardeeCountryCode": "US",
+    "perfCity": "SAN FRANCISCO",
+    "perfStateCode": "CA",
+    "perfCountryCode": "US",
+    "program": "Synthetic biology",
+    "fundProgramName": "SBIR Phase I"
+  },
+  "editorialSummary": "NSF award 2429344, recorded 2025-01-13, supports TERRAFERMA FOODS, INC.. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "cultivation",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “fermentation”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "San Francisco, CA, United States",
+      "latitude": 37.727239,
+      "longitude": -123.032229,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for San Francisco city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 0667000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "CA",
+      "GEOID": "0667000",
+      "NAME": "San Francisco city",
+      "INTPTLAT": "37.727239",
+      "INTPTLONG": "-123.032229"
+    }
+  ]
+}

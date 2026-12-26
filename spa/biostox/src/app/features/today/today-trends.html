@@ -1,0 +1,57 @@
+@if (frame(); as full) {
+  <div class="title">
+    <h3>Most active research areas</h3>
+    <span>{{ format(full.from) }} – {{ format(full.through) }}</span>
+  </div>
+  <div class="row headings" aria-hidden="true">
+    <span>Area</span><span>Activity over time</span><span>Records</span><span>Growth</span
+    ><span>Research awards</span>
+  </div>
+  @for (row of rows(); track row.key) {
+    <a
+      class="row"
+      [routerLink]="['/w', slug(), 'explore']"
+      [queryParams]="{ domains: row.key, since: since(), lens: 'network' }"
+    >
+      <strong>{{ row.label }}</strong>
+      <span class="bars" role="img" [attr.aria-label]="row.description" [title]="row.description">
+        @for (pct of row.bars; track $index) {
+          <i [style.height.%]="pct" [class.none]="!pct"></i>
+        }
+      </span>
+      <span class="count"
+        >{{ row.activity | regionNumber
+        }}<span class="mobile"> {{ row.activity === 1 ? 'record' : 'records' }}</span></span
+      >
+      <span
+        class="change"
+        [class.up]="(row.growth ?? 0) > 0"
+        [class.down]="(row.growth ?? 0) < 0"
+        [title]="(row.prior | regionNumber) + ' → ' + (row.recent | regionNumber) + ' records'"
+      >
+        <small>{{ row.prior | regionNumber }} → {{ row.recent | regionNumber }}</small>
+        <span class="mobile">Growth </span>{{ row.change }}
+      </span>
+      <span class="awards"
+        >{{ row.awards }}<span class="mobile"> {{ row.awards === 1 ? 'award' : 'awards' }}</span>
+        @if (row.amounts) {
+          <small> · {{ row.amounts }}</small>
+        }
+      </span>
+    </a>
+  }
+  <p>
+    Bars scale to each area’s peak. Source coverage varies over time.
+    @if (span()) {
+      Growth compares the first and last {{ span() | regionNumber }} days. A dash means no baseline.
+    } @else {
+      Growth needs at least two days of records.
+    }
+    {{ full.summary.nihReported + full.summary.nsfReported }} of {{ full.summary.awards }} awards
+    have amounts.
+  </p>
+} @else if (history().status === 'error') {
+  <p role="status">Research trends unavailable. Refresh Today to try again.</p>
+} @else if (history().status === 'loading') {
+  <p role="status">Loading research trends…</p>
+}

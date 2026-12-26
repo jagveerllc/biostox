@@ -1,0 +1,59 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2702004",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=aquaculture&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "ef9daa91325d2066c2962055ded8bb4f14313b03663ef90e0af3138e756c9f38",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2702004",
+    "title": "Collaborative Research: ORCC: Carryover effects of multiple climate change stressors in oysters: mechanisms and consequences across stages of ontogeny",
+    "date": "10/27/2026",
+    "startDate": "10/01/2026",
+    "awardeeName": "University of Rhode Island",
+    "awardeeCity": "KINGSTON",
+    "awardeeStateCode": "RI",
+    "awardeeCountryCode": "US",
+    "perfCity": "KINGSTON",
+    "perfStateCode": "RI",
+    "perfCountryCode": "US",
+    "program": "UNDERGRADUATE EDUCATION, GRADUATE INVOLVEMENT",
+    "fundProgramName": "ORCC-Organism Resp Clim Change, Animal Developmental Mechanism"
+  },
+  "editorialSummary": "NSF award 2702004, recorded 2026-10-27, supports University of Rhode Island. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "climate",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies the effects of climate-change stressors on oysters across life stages.",
+      "locator": "NSF Awards API: title",
+      "role": "Reviewed application topic"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Kingston, RI, United States",
+      "latitude": 41.473179,
+      "longitude": -71.524124,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Kingston CDP, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 4438980, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "RI",
+      "GEOID": "4438980",
+      "NAME": "Kingston CDP",
+      "INTPTLAT": "41.473179",
+      "INTPTLONG": "-71.524124"
+    }
+  ],
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

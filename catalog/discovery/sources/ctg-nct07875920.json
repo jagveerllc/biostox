@@ -1,0 +1,103 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07875920",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=gene+therapy&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "666358374a5cf1b30ff1ca1a8acb80c5627866599ecfa1e625f3914a63c636f3",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07875920",
+      "briefTitle": "Phase 1 Study of NW-301V TCR-T Cells in Advanced Solid Tumors With KRAS G12V Mutation"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-15",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Neowise Biotechnology",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Advanced Solid Cancer",
+      "Pancreatic Ductal Adenocarcinoma (PDAC)",
+      "Colorectal Adenocarcinoma",
+      "Lung Adenocarcinoma",
+      "KRAS G12V",
+      "Pancreatic Cancer",
+      "Colorectal Cancer"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Fludarabine"
+      },
+      {
+        "type": "DRUG",
+        "name": "Cyclophosphamide"
+      },
+      {
+        "type": "BIOLOGICAL",
+        "name": "NW-301V"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Beijing Cancer Hosptial",
+        "city": "Beijing",
+        "state": "Beijing Municipality",
+        "country": "China",
+        "geoPoint": {
+          "lat": 39.9075,
+          "lon": 116.39723
+        }
+      },
+      {
+        "facility": "The First Affiliated Hospital, Zhejiang University School of Medicine",
+        "city": "Hangzhou",
+        "state": "Zhejiang",
+        "country": "China",
+        "geoPoint": {
+          "lat": 30.29365,
+          "lon": 120.16142
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07875920, first posted 2026-10-15; sponsor: Neowise Biotechnology. Phase 1. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Beijing, Beijing Municipality, China",
+      "latitude": 39.9075,
+      "longitude": 116.39723,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 2 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Hangzhou, Zhejiang, China",
+      "latitude": 30.29365,
+      "longitude": 120.16142,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 2 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

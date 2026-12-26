@@ -1,0 +1,75 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07903831",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=liver+disease&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "d583be1ca3fd3f6fc9ba511c9bb0b8f7f574c794a64fc645d2faaa1f4b02cc03",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07903831",
+      "briefTitle": "Phase Ia/Ib Trial of SCTA02A Injection in Healthy Adults and Patients With Chronic Hepatitis B"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-29",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Sinocelltech Ltd.",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Hepatitis B"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "BIOLOGICAL",
+        "name": "SCTA02A"
+      },
+      {
+        "type": "BIOLOGICAL",
+        "name": "Placebo"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Beijing Friendship Hospital, Capital Medical University",
+        "city": "Beijing",
+        "state": "Beijing Municipality",
+        "country": "China",
+        "geoPoint": {
+          "lat": 39.9075,
+          "lon": 116.39723
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07903831, first posted 2026-10-29; sponsor: Sinocelltech Ltd.. Phase 1. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Beijing, Beijing Municipality, China",
+      "latitude": 39.9075,
+      "longitude": 116.39723,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 1 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

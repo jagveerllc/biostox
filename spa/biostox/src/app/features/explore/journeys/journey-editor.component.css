@@ -1,0 +1,62 @@
+section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  padding: 15px 2vw;
+  background: var(--color-surface-2);
+  border-block: 1px solid var(--color-line);
+}
+.side {
+  flex: 1 1 260px;
+  max-width: 420px;
+}
+.main {
+  flex: 2 1 420px;
+  max-width: 760px;
+}
+h2 {
+  margin-bottom: 8px;
+  font: 500 18px/1.25 var(--font-display);
+}
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 12px;
+}
+.input + label {
+  margin-top: 10px;
+}
+textarea {
+  resize: vertical;
+}
+ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0;
+}
+li,
+li button {
+  max-width: 100%;
+}
+li button {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+li [aria-current] {
+  border-color: var(--accent);
+  color: var(--accent-fg);
+  font-weight: 600;
+}
+p {
+  margin: 8px 0;
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--color-fg-2);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0 12px;
+}

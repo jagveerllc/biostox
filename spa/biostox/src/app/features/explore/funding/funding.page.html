@@ -1,0 +1,26 @@
+<div class="page" data-testid="funding-page">
+  <header>
+    <p class="eyebrow">Research awards</p>
+    <h1>Who gets the funding</h1>
+    <p class="note">
+      The new awards of NIH and NSF in the last three years, by the university, hospital or company
+      that got them. An award is funded research, not a result.
+    </p>
+  </header>
+  <app-topic-form [filters]="filters()" [all]="all()" allLabel="Show all awards">
+    <div class="segmented" role="group" aria-label="Awarded in">
+      @for (window of windows(); track window.id) {
+        <a
+          [routerLink]="[]"
+          [queryParams]="{ since: window.param }"
+          queryParamsHandling="merge"
+          class="segment"
+          [class.segment-active]="filters().since === window.id"
+          [attr.aria-current]="filters().since === window.id ? 'true' : null"
+          >{{ window.label }}</a
+        >
+      }
+    </div>
+  </app-topic-form>
+  <app-funding [slug]="slug()" [filters]="filters()" />
+</div>

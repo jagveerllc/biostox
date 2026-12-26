@@ -1,0 +1,52 @@
+{
+  "captureFormat": "biostox-factual-announcement-extraction-v1",
+  "sourceUrl": "https://spiber.inc/en/news/StellaMcCartney-Spiber-BrewedProtein",
+  "sourceTitle": "Three knitwear pieces featuring Brewed Protein™ fiber launch as part of the Stella McCartney Winter 2026 Collection",
+  "publisher": "Spiber",
+  "publishedAt": "2026-10-05",
+  "retrievedAt": "2026-11-04T03:25:00Z",
+  "captureNote": "Primary company announcements read through web research. Only factual fields and independently authored summaries retained; no article prose, media or contacts. MycoWorks is the named release issuer on PR Newswire.",
+  "facts": {
+    "product": "Three knitwear pieces in the Stella McCartney Winter 2026 collection",
+    "composition": "25% Brewed Protein fiber; 75% RWS-certified wool",
+    "process": "Microbial fermentation of plant-derived sugars",
+    "availabilityClaim": "Spiber reported retail availability on the announcement date."
+  },
+  "editorialSummary": "Spiber reported that three Stella McCartney knitwear designs used a blend containing its fermentation-derived protein fiber. This is a dated supplier announcement; retail availability and performance are not independently verified.",
+  "associationBasis": [
+    {
+      "structureId": "industry-textiles",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The announcement explicitly describes knitwear and its fiber blend.",
+      "locator": "Announcement date and opening three paragraphs"
+    },
+    {
+      "structureId": "industry-materials",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The supplier identifies a protein-based fiber produced by microbial fermentation.",
+      "locator": "Announcement date and opening three paragraphs"
+    },
+    {
+      "structureId": "cultivation",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The announcement identifies microbial fermentation of plant-derived sugars.",
+      "locator": "Announcement date and opening three paragraphs"
+    },
+    {
+      "structureId": "products",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The reported output is a textile fiber used in knitwear.",
+      "locator": "Announcement date and opening three paragraphs"
+    }
+  ],
+  "geography": [],
+  "geographyNote": "Place names in the announcement are retained as facts where supplied; no verified coordinate binding was added.",
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

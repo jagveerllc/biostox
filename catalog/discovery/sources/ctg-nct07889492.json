@@ -1,0 +1,129 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07889492",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=monoclonal+antibody&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "37f41f6fff6ea5834fb1f27c84790549f1b54efb1b928ebfd1d554fb8b690202",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07889492",
+      "briefTitle": "A Study of EB06 Versus Placebo in Adults With Moderate to Severe Non-segmental Vitiligo"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-22",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-27",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Edesa Biotech Inc.",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Non-Segmental Vitiligo (NSV)"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "OTHER",
+        "name": "Placebo IV"
+      },
+      {
+        "type": "BIOLOGICAL",
+        "name": "EB06"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Vida Clinical Research",
+        "city": "Edmonton",
+        "state": "Alberta",
+        "country": "Canada",
+        "geoPoint": {
+          "lat": 53.55014,
+          "lon": -113.46871
+        }
+      },
+      {
+        "facility": "Guelph Dermatology Research",
+        "city": "Guelph",
+        "state": "Ontario",
+        "country": "Canada",
+        "geoPoint": {
+          "lat": 43.54594,
+          "lon": -80.25599
+        }
+      },
+      {
+        "facility": "Clear Skin Dermatology",
+        "city": "Newmarket",
+        "state": "Ontario",
+        "country": "Canada",
+        "geoPoint": {
+          "lat": 44.05011,
+          "lon": -79.46631
+        }
+      },
+      {
+        "facility": "FACET Dermatology",
+        "city": "Toronto",
+        "state": "Ontario",
+        "country": "Canada",
+        "geoPoint": {
+          "lat": 43.70643,
+          "lon": -79.39864
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07889492, first posted 2026-10-22; sponsor: Edesa Biotech Inc.. Phase 2. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Edmonton, Alberta, Canada",
+      "latitude": 53.55014,
+      "longitude": -113.46871,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 4 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Guelph, Ontario, Canada",
+      "latitude": 43.54594,
+      "longitude": -80.25599,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 4 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Newmarket, Ontario, Canada",
+      "latitude": 44.05011,
+      "longitude": -79.46631,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 4 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[2].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Toronto, Ontario, Canada",
+      "latitude": 43.70643,
+      "longitude": -79.39864,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 4 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[3].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

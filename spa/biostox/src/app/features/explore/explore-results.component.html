@@ -1,0 +1,153 @@
+@if (layout.compact()) {
+  <button type="button" class="mobile-jump" (click)="layout.showLens()">
+    ← Back to {{ view.lensLabel() }}
+  </button>
+}
+@if (data.selectedItemId(); as itemId) {
+  <article class="evidence-detail" data-testid="discovery-evidence">
+    <div class="detail-actions">
+      <button type="button" class="back" (click)="data.closeItem()">
+        ← Back to
+        @if (data.status() === 'ready') {
+          {{ data.total() | regionNumber }}
+          {{ data.total() === 1 ? 'development' : 'developments' }}
+        } @else {
+          the results
+        }
+      </button>
+      <a class="open-page" [routerLink]="['/w', data.slug(), 'd', itemId]">Open page →</a>
+    </div>
+    @if (data.selectedItem(); as item) {
+      <app-development-detail
+        [item]="item"
+        [structures]="data.structures()"
+        [slug]="data.slug() ?? ''"
+        [lens]="data.lens()"
+        [subjectId]="data.currentFilters().subject"
+        [focusedStructureId]="data.focusedStructure()?.id ?? null"
+        (associationSelected)="view.follow($event)"
+        (companySelected)="view.followCompany($event)"
+        (subjectSelected)="view.followSubject($event)"
+        (placeSelected)="view.followPlace($event)"
+        (relatedSelected)="view.openRelated($event)"
+      />
+    } @else if (data.itemStatus() === 'error') {
+      <app-load-error message="This development could not be loaded." (retry)="data.retry()" />
+    } @else {
+      <div role="status">
+        @if (data.selectedCard(); as card) {
+          <p class="eyebrow">{{ kindLabel(card.kind) }} / {{ card.date }}</p>
+          <h2 class="loading-title">{{ card.title }}</h2>
+        }
+        <p class="absence">Loading the record…</p>
+      </div>
+    }
+  </article>
+} @else if (data.status() === 'loading') {
+  <div class="query-message" role="status">
+    <p class="eyebrow">SEARCHING THE COLLECTION</p>
+    <h2>Finding relevant developments…</h2>
+  </div>
+} @else if (data.status() === 'error') {
+  <app-load-error message="Developments could not be loaded." (retry)="data.retry()" />
+} @else if (data.status() === 'idle') {
+  <div class="query-message">
+    <h2>Choose an available workspace</h2>
+    <p>Explore requires workspace access.</p>
+  </div>
+} @else {
+  <header class="results-heading">
+    <p class="eyebrow">{{ view.heading() }}</p>
+    <h2>
+      {{ data.total() | regionNumber }}
+      {{ data.total() === 1 ? 'development' : 'developments' }}
+    </h2>
+    @if (view.placed() < data.matches()) {
+      <div class="segmented" role="group" aria-label="Results listed">
+        <button
+          type="button"
+          class="segment"
+          [class.segment-active]="!data.all()"
+          [attr.aria-pressed]="!data.all()"
+          (click)="data.listAll(false)"
+        >
+          {{ view.lensLabel() }} {{ view.placed() | regionNumber }}
+        </button>
+        <button
+          type="button"
+          class="segment"
+          [class.segment-active]="data.all()"
+          [attr.aria-pressed]="data.all()"
+          (click)="data.listAll(true)"
+        >
+          All results {{ data.matches() | regionNumber }}
+        </button>
+      </div>
+    }
+    @if (data.currentFilters().q && data.total()) {
+      <div class="segmented" role="group" aria-label="Order">
+        @for (order of orders; track order.id) {
+          <button
+            type="button"
+            class="segment"
+            [class.segment-active]="data.sort() === order.id"
+            [attr.aria-pressed]="data.sort() === order.id"
+            (click)="data.sortBy(order.id)"
+          >
+            {{ order.label }}
+          </button>
+        }
+      </div>
+    }
+    @if (data.searchedNames().length) {
+      <p class="results-note">
+        Also finds records that use another name of {{ namesText(data.searchedNames()) }}.
+      </p>
+    }
+    @if (data.total() && note(); as text) {
+      <p class="results-note">{{ text }}</p>
+    }
+    @if (data.total() && funding(); as params) {
+      <a class="results-note" [routerLink]="['/w', data.slug(), 'funding']" [queryParams]="params"
+        >Who gets the funding →</a
+      >
+    }
+    @if (data.total()) {
+      <a
+        class="results-note"
+        [routerLink]="['/w', data.slug(), 'quarter']"
+        [queryParams]="quarter()"
+        >What changed this quarter →</a
+      >
+    }
+    @if (data.total()) {
+      <app-download-button
+        [file]="csv"
+        [label]="
+          data.total() > maxRows
+            ? 'Download CSV (newest ' + (maxRows | regionNumber) + ')'
+            : 'Download CSV'
+        "
+      />
+    }
+  </header>
+  @if (!data.items().length && data.matches()) {
+    <div class="query-message">
+      <h3>No matches in {{ view.lensLabel() }}</h3>
+      <button type="button" (click)="data.listAll(true)">
+        List all {{ data.matches() | regionNumber }} results →
+      </button>
+    </div>
+  } @else if (!data.items().length) {
+    <div class="query-message" data-testid="no-results">
+      <h3>
+        {{ data.currentFilters().since === 'all' ? 'No matches' : 'No matches in this window' }}
+      </h3>
+      <p>This is limited source coverage, not evidence that no relevant developments exist.</p>
+      @if (view.widenLabel(); as label) {
+        <button type="button" (click)="view.clear(true)">{{ label }} →</button>
+      }
+    </div>
+  }
+  <app-explore-result-list (opened)="view.select($event)" />
+}

@@ -1,0 +1,335 @@
+<section class="new-page bx-surface" data-testid="new-page">
+  <header class="new-heading bx-heading">
+    <div>
+      <p class="eyebrow">BIOSTOX / NEW</p>
+      <h1>New for you<span>.</span></h1>
+      <p class="intro">
+        @if (window(); as line) {
+          {{ line }}
+        } @else {
+          Developments that match what you follow, as they arrive.
+        }
+      </p>
+    </div>
+    <nav class="heading-links" aria-label="New">
+      <a [routerLink]="['/w', slug(), 'views']">Saved views</a>
+      <a [routerLink]="['/w', slug(), 'calendar']" [queryParams]="{ following: 1 }"
+        >Calendar of what you follow</a
+      >
+      <a [routerLink]="['/w', slug(), 'explore']">Explore →</a>
+    </nav>
+  </header>
+
+  <div class="new-body">
+    <div class="new-main">
+      @switch (status()) {
+        @case ('ready') {
+          @if (result(); as r) {
+            @if (
+              r.snapshotAt && (items().length || changes().length || hasMore() || moreChanges())
+            ) {
+              <div class="review-all">
+                <span>Private to you. Includes updates on later pages.</span>
+                <button
+                  type="button"
+                  [disabled]="saving()"
+                  data-testid="review-all"
+                  (click)="review()"
+                >
+                  Mark all reviewed
+                </button>
+              </div>
+            }
+            @if (reviewError()) {
+              <p class="review-error" role="alert">Your review could not be saved. Try again.</p>
+            }
+            @if (changes().length || moreChanges()) {
+              <section class="changes" aria-labelledby="changes-heading" data-testid="new-changes">
+                <h2 id="changes-heading">
+                  {{ changes().length }}{{ moreChanges() ? '+' : '' }}
+                  {{
+                    changes().length === 1 && !moreChanges() ? 'record changed' : 'records changed'
+                  }}
+                </h2>
+                <p class="counts-note">
+                  Status, dates, results and other tracked facts of records you follow or watch.
+                </p>
+                <ul class="result-list">
+                  @for (change of shownChanges(); track change.id) {
+                    <li>
+                      <a
+                        class="result-card"
+                        data-testid="new-change"
+                        [routerLink]="['/w', slug(), 'd', change.id]"
+                      >
+                        <span class="result-date"
+                          >{{ change.date }}<span>{{ change.publisher }}</span></span
+                        ><strong>{{ change.title }}</strong
+                        ><span class="change-lines">
+                          @for (line of changeLines(change); track $index) {
+                            <span
+                              ><b>{{ line.label }}</b>
+                              @if (line.before !== null) {
+                                {{ line.before }} →
+                              }
+                              {{ line.after }}</span
+                            >
+                          }</span
+                        ><span class="matched">
+                          @for (label of matched(change); track $index) {
+                            <span class="tag">{{ label }}</span>
+                          }</span
+                        ><span class="result-footer"
+                          >{{ kindLabel(change.kind)
+                          }}<span>Changed {{ changedAt(change) }}</span></span
+                        >
+                      </a>
+                      <button
+                        type="button"
+                        class="review-one"
+                        data-testid="review-change"
+                        [disabled]="saving()"
+                        [attr.aria-label]="'Mark reviewed — changes to ' + change.title"
+                        (click)="review(change)"
+                      >
+                        Mark reviewed
+                      </button>
+                    </li>
+                  }
+                </ul>
+                @if (changes().length > changesShown && !changesExpanded()) {
+                  <div class="more">
+                    <button type="button" data-testid="all-changes" (click)="showAllChanges()">
+                      Show {{ changes().length }} changed records
+                    </button>
+                  </div>
+                } @else if (moreChanges()) {
+                  <div class="more">
+                    <button
+                      type="button"
+                      data-testid="more-changes"
+                      [disabled]="changesStatus() === 'loading'"
+                      (click)="loadChanges()"
+                    >
+                      {{
+                        changesStatus() === 'loading'
+                          ? 'Loading…'
+                          : changesStatus() === 'error'
+                            ? 'Retry loading changes'
+                            : 'Load older changes'
+                      }}
+                    </button>
+                  </div>
+                }
+              </section>
+            }
+            <header class="results-heading">
+              @if (total()) {
+                <h2>
+                  {{ total() | regionNumber }}{{ plus() }}
+                  {{ total() === 1 && !plus() ? 'new development' : 'new developments' }}
+                </h2>
+                @if (countsFrom(); as from) {
+                  <p class="counts-note" data-testid="counts-from">
+                    Counted for what arrived since {{ from }}. Older matches load as you page on.
+                  </p>
+                }
+              }
+              @if (groups().length) {
+                <div class="groups bx-chips" role="group" aria-label="Show news for one follow">
+                  <button
+                    type="button"
+                    [attr.aria-pressed]="selected() === null"
+                    (click)="select(null)"
+                  >
+                    All<span>{{ total() | regionNumber }}{{ plus() }}</span>
+                  </button>
+                  @for (group of groups(); track group.followId) {
+                    <button
+                      type="button"
+                      data-testid="new-group"
+                      [attr.aria-pressed]="selected() === group.followId"
+                      (click)="select(group.followId)"
+                    >
+                      {{ group.label }}<span>{{ group.count | regionNumber }}{{ plus() }}</span>
+                    </button>
+                  }
+                </div>
+              }
+            </header>
+            @if (!total() && (changes().length || moreChanges())) {
+              <p class="counts-note quiet">
+                No new developments match your follows in this window.
+              </p>
+            } @else if (!total()) {
+              <div class="message">
+                @if (countsFrom(); as from) {
+                  <h2>Nothing new since {{ from }}</h2>
+                  <p>Older developments that match your follows may have arrived before then.</p>
+                } @else if (follows.follows().length) {
+                  <h2>You’re up to date</h2>
+                  <p>Nothing that matches your follows has arrived in this window.</p>
+                } @else {
+                  <h2>Follow something to see what’s new</h2>
+                  <p>
+                    What happens to the companies, conditions, drugs and trials that you follow
+                    appears here as it arrives.
+                  </p>
+                  <a [routerLink]="['/w', slug(), 'today']">Choose what to follow →</a>
+                }
+              </div>
+            }
+            <ul class="result-list">
+              @for (item of shown(); track item.id) {
+                <li>
+                  <a
+                    class="result-card"
+                    data-testid="new-item"
+                    [routerLink]="['/w', slug(), 'd', item.id]"
+                  >
+                    <span class="result-date"
+                      >{{ item.date }}<span>{{ item.publisher }}</span></span
+                    ><strong>{{ item.title }}</strong
+                    ><span class="match-reason">{{ withoutCaveats(item.summary) }}</span
+                    ><span class="matched">
+                      @for (label of matched(item); track $index) {
+                        <span class="tag">{{ label }}</span>
+                      }</span
+                    ><span class="result-footer"
+                      >{{ kindLabel(item.kind) }}<span>First seen {{ firstSeen(item) }}</span></span
+                    >
+                  </a>
+                  <button
+                    type="button"
+                    class="review-one"
+                    data-testid="review-item"
+                    [disabled]="saving()"
+                    [attr.aria-label]="'Mark reviewed — ' + item.title"
+                    (click)="review(item)"
+                  >
+                    Mark reviewed
+                  </button>
+                </li>
+              }
+            </ul>
+            @if (items().length || hasMore()) {
+              <div class="more">
+                @if (items().length) {
+                  <p role="status">{{ showing() }}</p>
+                }
+                @if (hasMore()) {
+                  <button
+                    type="button"
+                    data-testid="load-more"
+                    [disabled]="moreStatus() === 'loading'"
+                    (click)="loadMore()"
+                  >
+                    {{
+                      moreStatus() === 'loading'
+                        ? 'Loading…'
+                        : moreStatus() === 'error'
+                          ? 'Couldn’t load more. Try again'
+                          : items().length
+                            ? 'Show more'
+                            : 'Look further back'
+                    }}
+                  </button>
+                }
+              </div>
+            }
+          }
+        }
+        @case ('error') {
+          <app-load-error message="New could not be loaded." (retry)="retry()" />
+        }
+        @case ('idle') {
+          <div class="message">
+            <h2>Choose an available workspace</h2>
+            <p>New requires workspace access.</p>
+          </div>
+        }
+        @default {
+          <p class="message" role="status">Loading what’s new…</p>
+        }
+      }
+    </div>
+
+    <div class="side">
+      @if (follows.status() === 'error') {
+        <app-load-error
+          compact
+          message="What you follow could not be loaded."
+          (retry)="follows.ensureLoaded()"
+        />
+      }
+      @for (list of lists(); track list.id) {
+        <aside
+          class="following"
+          [attr.aria-labelledby]="list.id + '-heading'"
+          [attr.data-testid]="list.id"
+        >
+          <h2 [id]="list.id + '-heading'">
+            {{ list.title }}<span>{{ list.follows.length }}</span>
+          </h2>
+          @if (list.follows.length) {
+            <ul>
+              @for (follow of list.follows; track follow.id) {
+                <li>
+                  <span class="kind">{{ kindLabels[follow.kind] }}</span>
+                  <a
+                    [routerLink]="link(follow).commands"
+                    [queryParams]="link(follow).queryParams"
+                    >{{ follow.label }}</a
+                  >
+                  @if (list.canChange) {
+                    <button
+                      type="button"
+                      class="unfollow"
+                      [attr.aria-label]="
+                        'Unfollow ' + follow.label + (list.team ? ' for the team' : '')
+                      "
+                      [disabled]="follows.isPending(follow.kind, follow.targetId, follow.team)"
+                      (click)="unfollow(follow)"
+                    >
+                      Unfollow
+                    </button>
+                  }
+                </li>
+              }
+            </ul>
+          }
+          @if (list.team) {
+            <p class="absence">
+              Everyone in the team gets what is new in this list.
+              @if (list.canChange) {
+                <a
+                  class="link"
+                  [routerLink]="['/w', slug(), 'today']"
+                  [queryParams]="{ choose: 'team' }"
+                  >Add to the team’s list</a
+                >
+              } @else if (!list.follows.length) {
+                Members add to it.
+              }
+            </p>
+          } @else if (!list.follows.length) {
+            <p class="absence">
+              Nothing yet.
+              <a
+                class="link"
+                [routerLink]="['/w', slug(), 'today']"
+                [queryParams]="{ choose: 'me' }"
+                >Choose what to follow</a
+              >
+              on Today, or use Follow and Watch on any page.
+            </p>
+          }
+        </aside>
+      }
+      @if (slug(); as s) {
+        <app-briefing-panel [slug]="s" />
+        <app-alerts-panel [slug]="s" />
+      }
+    </div>
+  </div>
+</section>

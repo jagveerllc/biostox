@@ -1,0 +1,59 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2441842",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22plant+microbiome%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "01daea0dceeb2dcd6d442f079a134eba744f0ba0252f48c800de180d6211b087",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2441842",
+    "title": "CAREER: Integrating Forward and Reverse Genetic Approaches to Identify the Genomic Basis of Plant-Microbiome Interactions in Legumes",
+    "date": "02/19/2025",
+    "startDate": "03/01/2025",
+    "awardeeName": "Loyola University of Chicago",
+    "awardeeCity": "CHICAGO",
+    "awardeeStateCode": "IL",
+    "awardeeCountryCode": "US",
+    "perfCity": "CHICAGO",
+    "perfStateCode": "IL",
+    "perfCountryCode": "US",
+    "program": "CAREER-Faculty Erly Career Dev, RESEARCH EXP FOR TEACHERS, PLANT GENOME RESEARCH RESOURCE, Biotechnology, AGRICULTURAL BIOTECHNOLOGY, UNDERGRADUATE EDUCATION, GRADUATE INVOLVEMENT",
+    "fundProgramName": "Plant Genome Research Project"
+  },
+  "editorialSummary": "NSF award 2441842, recorded 2025-02-19, supports Loyola University of Chicago. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "agriculture",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies the genetic basis of plant-microbiome interactions in legumes.",
+      "locator": "NSF Awards API: title",
+      "role": "Reviewed application topic"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Chicago, IL, United States",
+      "latitude": 41.837045,
+      "longitude": -87.684939,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Chicago city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 1714000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "IL",
+      "GEOID": "1714000",
+      "NAME": "Chicago city",
+      "INTPTLAT": "41.837045",
+      "INTPTLONG": "-87.684939"
+    }
+  ],
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

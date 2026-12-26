@@ -1,0 +1,142 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07901933",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=cell+therapy&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "d73379fe82aaf9c1891cebb1008fdb12a6f4c146c7eba22eb75fb1e86383651b",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07901933",
+      "briefTitle": "Study of CTX001 in Adults With Anemia Due to Non-Dialysis-Dependent Chronic Kidney Disease"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-28",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-28",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Cajal Therapeutics Inc.",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Chronic Kidney Disease",
+      "Anemia"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Placebo"
+      },
+      {
+        "type": "DRUG",
+        "name": "CTX001"
+      },
+      {
+        "type": "DRUG",
+        "name": "Ferrous Sulfate"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Renal Research Gosford",
+        "city": "Gosford",
+        "state": "New South Wales",
+        "country": "Australia",
+        "geoPoint": {
+          "lat": -33.4244,
+          "lon": 151.34399
+        }
+      },
+      {
+        "facility": "Royal North Shore Hospital",
+        "city": "St Leonards",
+        "state": "New South Wales",
+        "country": "Australia",
+        "geoPoint": {
+          "lat": -33.82344,
+          "lon": 151.19836
+        }
+      },
+      {
+        "facility": "AOVO Clinical Trials",
+        "city": "Southport",
+        "state": "Queensland",
+        "country": "Australia",
+        "geoPoint": {
+          "lat": -27.96724,
+          "lon": 153.39796
+        }
+      },
+      {
+        "facility": "Royal Perth Hospital",
+        "city": "Perth",
+        "state": "Western Australia",
+        "country": "Australia",
+        "geoPoint": {
+          "lat": -31.95224,
+          "lon": 115.8614
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07901933, first posted 2026-10-28; sponsor: Cajal Therapeutics Inc.. Phase 1. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [
+    {
+      "structureId": "kidneys",
+      "role": "Study topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Clinical registry context; no efficacy finding is implied.",
+      "explanation": "The source title explicitly names “Kidney”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "protocolSection.identificationModule.briefTitle"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Gosford, New South Wales, Australia",
+      "latitude": -33.4244,
+      "longitude": 151.34399,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 4 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "St Leonards, New South Wales, Australia",
+      "latitude": -33.82344,
+      "longitude": 151.19836,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 4 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Southport, Queensland, Australia",
+      "latitude": -27.96724,
+      "longitude": 153.39796,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 4 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[2].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Perth, Western Australia, Australia",
+      "latitude": -31.95224,
+      "longitude": 115.8614,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 4 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[3].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

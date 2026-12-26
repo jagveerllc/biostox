@@ -1,0 +1,105 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07908459",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=liver+disease&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "d583be1ca3fd3f6fc9ba511c9bb0b8f7f574c794a64fc645d2faaa1f4b02cc03",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07908459",
+      "briefTitle": "B-Ensure: Long-term Follow-up Study to Evaluate Durability of Treatment Response in Previous Bepirovirsen Study Participants"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "GlaxoSmithKline",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Hepatitis B"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Bepirovirsen"
+      }
+    ],
+    "locations": []
+  },
+  "editorialSummary": "Registry record NCT07908459, first posted 2026-11-02; sponsor: GlaxoSmithKline. Phase 4. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [],
+  "geographySources": [],
+  "publicCompanies": [
+    {
+      "symbol": "GSK",
+      "exchange": "NYSE",
+      "name": "GSK plc",
+      "role": "Lead sponsor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07908459",
+      "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = GlaxoSmithKline; retained snapshot facts.sponsor.name"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "GSK",
+      "exchange": "NYSE",
+      "name": "GSK plc",
+      "cik": "0001131399",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.gsk.com/media/h34dowc2/2023-annual-report-on-form-20-f.pdf",
+      "identityLocator": "About GSK; legal company name changed from GlaxoSmithKline plc to GSK plc in May 2022",
+      "identityNote": "The registry retains the GlaxoSmithKline sponsor label. The company renamed GSK plc; the GSK ticker identifies the current listed issuer.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = GSK",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "GSK plc"
+      },
+      "aliasEvidence": [
+        {
+          "aliases": [
+            "GlaxoSmithKline"
+          ],
+          "relationship": "Renamed issuer",
+          "sourceUrl": "https://www.gsk.com/media/h34dowc2/2023-annual-report-on-form-20-f.pdf",
+          "locator": "About GSK; legal company name changed from GlaxoSmithKline plc to GSK plc in May 2022",
+          "note": "The registry retains the GlaxoSmithKline sponsor label. The company renamed GSK plc; the GSK ticker identifies the current listed issuer."
+        }
+      ],
+      "itemEvidence": {
+        "itemId": "ctg-nct07908459",
+        "role": "Lead sponsor",
+        "sourceUrl": "https://clinicaltrials.gov/study/NCT07908459",
+        "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = GlaxoSmithKline; retained snapshot facts.sponsor.name",
+        "sourceOrganization": "GlaxoSmithKline",
+        "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

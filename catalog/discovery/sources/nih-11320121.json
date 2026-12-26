@@ -1,0 +1,80 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://reporter.nih.gov/project-details/11320121",
+  "publisher": "NIH RePORTER",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.reporter.nih.gov/v2/projects/search",
+  "apiRequestBody": {
+    "criteria": {
+      "fiscal_years": [
+        2025,
+        2026
+      ],
+      "advanced_text_search": {
+        "operator": "and",
+        "search_field": "projecttitle",
+        "search_text": "heart"
+      }
+    },
+    "limit": 35,
+    "include_fields": [
+      "ApplId",
+      "FiscalYear",
+      "ProjectNum",
+      "CoreProjectNum",
+      "ProjectTitle",
+      "Organization",
+      "AwardNoticeDate",
+      "ProjectStartDate",
+      "ProjectDetailUrl"
+    ]
+  },
+  "responseSha256": "bba06f031750d2396ac85da51862cdab581156e951f80114a10d8f689c19f717",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "appl_id": 11320121,
+    "fiscal_year": 2026,
+    "project_num": "2R01HL035464-34",
+    "core_project_num": "R01HL035464",
+    "project_title": "Dietary Etiology of Heart Disease",
+    "project_start_date": "1985-12-01T00:00:00",
+    "award_notice_date": "2026-04-29T00:00:00",
+    "project_detail_url": "https://reporter.nih.gov/project-details/11320121",
+    "organization": {
+      "org_name": "HARVARD UNIVERSITY D/B/A HARVARD SCHOOL OF PUBLIC HEALTH",
+      "org_city": "BOSTON",
+      "org_state": "MA",
+      "org_country": "UNITED STATES"
+    }
+  },
+  "editorialSummary": "NIH RePORTER lists award 2R01HL035464-34 to HARVARD UNIVERSITY D/B/A HARVARD SCHOOL OF PUBLIC HEALTH, with award notice dated 2026-04-29. This is funded research, not evidence that the project has achieved its aims.",
+  "associationBasis": [
+    {
+      "structureId": "heart",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Heart”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "RePORTER Project API: project_title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Boston, MA, United States",
+      "latitude": 42.338551,
+      "longitude": -71.018253,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Boston city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "organization.org_city/org_state; Census 2025 Places GEOID 2507000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "MA",
+      "GEOID": "2507000",
+      "NAME": "Boston city",
+      "INTPTLAT": "42.338551",
+      "INTPTLONG": "-71.018253"
+    }
+  ]
+}

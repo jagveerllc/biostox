@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2016351",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22plant+microbiome%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "01daea0dceeb2dcd6d442f079a134eba744f0ba0252f48c800de180d6211b087",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2016351",
+    "title": "BBSRC-NSF/BIO: A holistic approach to understand drought adaptation in plants, their symbionts, and free-living microbiomes",
+    "date": "04/27/2020",
+    "startDate": "06/01/2020",
+    "awardeeName": "University of Kansas Center for Research Inc",
+    "awardeeCity": "LAWRENCE",
+    "awardeeStateCode": "KS",
+    "awardeeCountryCode": "US",
+    "perfCity": "Lawrence",
+    "perfStateCode": "KS",
+    "perfCountryCode": "US",
+    "program": "MINORITY INVOLVEMENT -- BIO, EXP PROG TO STIM COMP RES, UNDERGRADUATE EDUCATION, GRADUATE INVOLVEMENT",
+    "fundProgramName": "Integrtv Ecological Physiology, Plant Genome Research Project"
+  },
+  "editorialSummary": "NSF award 2016351, recorded 2020-04-27, supports University of Kansas Center for Research Inc. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Lawrence, KS, United States",
+      "latitude": 38.959551,
+      "longitude": -95.265468,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Lawrence city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 2038900, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "KS",
+      "GEOID": "2038900",
+      "NAME": "Lawrence city",
+      "INTPTLAT": "38.959551",
+      "INTPTLONG": "-95.265468"
+    }
+  ]
+}

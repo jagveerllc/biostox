@@ -1,0 +1,2 @@
+cd spa/biostox
+npm test -- --watch=false

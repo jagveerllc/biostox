@@ -1,0 +1,62 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2602741",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=RNA&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "1c853ac536d77a288f054a0ddd0e1671431bc3770f546fd81524baa5c62cdf2b",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2602741",
+    "title": "Excellence in Research: Polycomb-RNA Granule Crosstalk during 6PPD-Quinone Stress in Human Lung Epithelial Cells",
+    "date": "08/04/2026",
+    "startDate": "09/01/2026",
+    "awardeeName": "Southern University",
+    "awardeeCity": "BATON ROUGE",
+    "awardeeStateCode": "LA",
+    "awardeeCountryCode": "US",
+    "perfCity": "BATON ROUGE",
+    "perfStateCode": "LA",
+    "perfCountryCode": "US",
+    "program": "HBCU-Strengthening Research Capacities, Biotechnology, EXP PROG TO STIM COMP RES",
+    "fundProgramName": "HBCU-EiR - HBCU-Excellence in"
+  },
+  "editorialSummary": "NSF award 2602741, recorded 2026-08-04, supports Southern University. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "lungs",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Lung”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    },
+    {
+      "structureId": "cell-rna",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “RNA”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Baton Rouge, LA, United States",
+      "latitude": 30.442174,
+      "longitude": -91.130894,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Baton Rouge city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 2205000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "LA",
+      "GEOID": "2205000",
+      "NAME": "Baton Rouge city",
+      "INTPTLAT": "30.442174",
+      "INTPTLONG": "-91.130894"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2525520",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22genome+editing%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "73d93e5e579f5f5ba4c49015ee267ce011dde2fea6be92704470acdcdccfa4b6",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2525520",
+    "title": "Collaborative Research: EDGE FGT: Revolutionizing the poeciliid model system for the genome editing age",
+    "date": "08/01/2025",
+    "startDate": "09/15/2025",
+    "awardeeName": "Texas State University - San Marcos",
+    "awardeeCity": "SAN MARCOS",
+    "awardeeStateCode": "TX",
+    "awardeeCountryCode": "US",
+    "perfCity": "SAN MARCOS",
+    "perfStateCode": "TX",
+    "perfCountryCode": "US",
+    "program": "EDGE Enabling Discovery through Genomic, UNDERGRADUATE EDUCATION, GRADUATE INVOLVEMENT",
+    "fundProgramName": "EDGE Tools"
+  },
+  "editorialSummary": "NSF award 2525520, recorded 2025-08-01, supports Texas State University - San Marcos. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "cell-genome",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “genome”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "San Marcos, TX, United States",
+      "latitude": 29.87361,
+      "longitude": -97.936725,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for San Marcos city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 4865600, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "TX",
+      "GEOID": "4865600",
+      "NAME": "San Marcos city",
+      "INTPTLAT": "29.87361",
+      "INTPTLONG": "-97.936725"
+    }
+  ]
+}

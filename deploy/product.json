@@ -1,0 +1,13 @@
+{
+  "id": "biostox",
+  "features": [
+    "agents",
+    "ai"
+  ],
+  "limits": [
+    "members"
+  ],
+  "meters": [
+    "biostox.ai_tokens"
+  ]
+}

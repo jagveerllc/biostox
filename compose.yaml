@@ -1,0 +1,143 @@
+# Biostox with docker compose: PostgreSQL, the API, the background worker (which keeps Explore fresh from
+# ClinicalTrials.gov, NIH RePORTER, NSF and public feeds; no keys needed) and the web frontend, built from source.
+#
+#   docker compose up --build          # http://localhost:8080
+#
+# People, Teams, plans and usage live in Accounts, so the backend needs a running one: copy .env.example to .env and
+# fill in its address. For local development, start only the database:  docker compose up -d --wait postgres
+
+name: biostox
+
+x-backend-image: &backend-image
+  image: biostox-backend:local
+  build:
+    context: .
+    dockerfile: docker/backend.Dockerfile
+    args:
+      VERSION: ${BIOSTOX_BUILD_VERSION:-0.0.0-dev}
+  pull_policy: build
+  # Any other setting (Ai__Provider, Finnhub__ApiKey, ...) goes into .env under its name.
+  env_file:
+    - path: .env
+      required: false
+  # Lets Ai__BaseUrl point at a model server on the host (for example Ollama) on Linux too; Docker Desktop provides
+  # this name already.
+  extra_hosts:
+    - "host.docker.internal:host-gateway"
+
+# Settings shared by the API and the worker (docs/shared-settings.md, docs/configuration.md).
+x-backend-environment: &backend-environment
+  App__PublicUrl: ${APP_PUBLIC_URL:-http://localhost:${HTTP_PORT:-8080}}
+  App__SigningSecret: ${APP_SIGNING_SECRET:-}
+  Database__Host: postgres
+  Database__Name: biostox
+  Database__Username: biostox
+  Database__Password: ${POSTGRES_PASSWORD:-biostox}
+  Database__SslMode: Disable
+  Accounts__Url: ${ACCOUNTS_URL:-}
+  Accounts__ApiUrl: ${ACCOUNTS_API_URL:-}
+  Accounts__Issuer: ${ACCOUNTS_ISSUER:-}
+  Accounts__MetadataAddress: ${ACCOUNTS_METADATA_ADDRESS:-}
+  Accounts__ClientSecret: ${ACCOUNTS_CLIENT_SECRET:-}
+  # The backend publishes no ports, so only the frontend's nginx reaches it: trust its X-Forwarded-* headers.
+  ForwardedHeaders__KnownNetworks__0: 172.16.0.0/12
+  ForwardedHeaders__KnownNetworks__1: 192.168.0.0/16
+  ForwardedHeaders__KnownNetworks__2: 10.0.0.0/8
+
+services:
+  postgres:
+    image: postgres:17-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: biostox
+      POSTGRES_USER: biostox
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-biostox}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    ports:
+      # Published for `dotnet run` during development. Localhost only.
+      - "${BIND_ADDRESS:-127.0.0.1}:${POSTGRES_PORT:-5432}:5432"
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "biostox", "-d", "biostox"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+
+  # HTTP API. Applies database migrations on startup.
+  backend:
+    <<: *backend-image
+    restart: unless-stopped
+    environment:
+      <<: *backend-environment
+      App__Role: api
+      Database__Migrate: startup
+    volumes:
+      - type: bind
+        source: ${BIOSTOX_CONFIG_DIRECTORY:-./config}
+        target: /app/config
+        read_only: true
+        bind:
+          create_host_path: true
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "dotnet", "Biostox.Api.dll", "--healthcheck", "ready"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 120s
+      start_interval: 2s
+
+  # Background services: ingestion from the live sources (one scheduler; keep a
+  # single worker). Same image as the API; it starts once the API has migrated
+  # the database.
+  worker:
+    <<: *backend-image
+    restart: unless-stopped
+    environment:
+      <<: *backend-environment
+      App__Role: worker
+      Database__Migrate: skip
+    volumes:
+      - type: bind
+        source: ${BIOSTOX_CONFIG_DIRECTORY:-./config}
+        target: /app/config
+        read_only: true
+        bind:
+          create_host_path: true
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  # Web app. Proxies /api/ and /health/ to the backend.
+  frontend:
+    image: biostox-frontend:local
+    build:
+      context: .
+      dockerfile: docker/frontend.Dockerfile
+      secrets: [npmrc]
+      args:
+        VERSION: ${BIOSTOX_BUILD_VERSION:-0.0.0-dev}
+    pull_policy: build
+    restart: unless-stopped
+    environment:
+      API_UPSTREAM: http://backend:8080
+      # What the browser may call besides the app: sign-in and the account center.
+      CSP_IMG_SRC: ${CSP_IMG_SRC:-}
+      CSP_CONNECT_SRC: ${ACCOUNTS_ISSUER:-}/
+    ports:
+      - "${BIND_ADDRESS:-127.0.0.1}:${HTTP_PORT:-8080}:8080"
+    depends_on:
+      backend:
+        condition: service_started
+
+volumes:
+  postgres-data:
+
+# The frontend build's login for the private registry of the shared packages: run
+# python3 -I cloudbuild/packages.py, then build with NPMRC=$HOME/.npmrc.
+secrets:
+  npmrc:
+    file: ${NPMRC:-/dev/null}

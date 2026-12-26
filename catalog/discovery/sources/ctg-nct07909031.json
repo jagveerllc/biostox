@@ -1,0 +1,115 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07909031",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=lung+cancer&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "b5a7383534f3f179e4777c66350a5db08e605000ee20f6e89fb9a798192941c6",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07909031",
+      "briefTitle": "CR-002 in Adult Participants With Locally Advanced or Metastatic Solid Tumors"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Crescent Biopharma, Inc.",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Head and Neck Squamous Cell Carcinoma (HNSCC) - Recurrent/Metastatic (R/M)",
+      "Gastric/GEJ",
+      "Biliary Tract Cancer (BTC)",
+      "Esophageal Squamous Cell Carcinoma (ESCC)",
+      "Ovarian Cancer",
+      "Endometrial Cancer",
+      "Cervical Cancer Metastatic",
+      "Non-small Cell Lung Cancer (NSCLC)"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "CR-002"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Clinical Study Site",
+        "city": "Austin",
+        "state": "Texas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 30.26715,
+          "lon": -97.74306
+        }
+      },
+      {
+        "facility": "Clinical Study Site",
+        "city": "Dallas",
+        "state": "Texas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 32.78306,
+          "lon": -96.80667
+        }
+      },
+      {
+        "facility": "Clinical Study Site",
+        "city": "Fairfax",
+        "state": "Virginia",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 38.84622,
+          "lon": -77.30637
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07909031, first posted 2026-11-02; sponsor: Crescent Biopharma, Inc.. Phase 1, Phase 2. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Austin, Texas, United States",
+      "latitude": 30.26715,
+      "longitude": -97.74306,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 3 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Dallas, Texas, United States",
+      "latitude": 32.78306,
+      "longitude": -96.80667,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 3 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Fairfax, Virginia, United States",
+      "latitude": 38.84622,
+      "longitude": -77.30637,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 3 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[2].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

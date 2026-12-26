@@ -1,0 +1,102 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07899346",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=RNA&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "f03be8109a311811ce048d9873e9d3ac896e537854bade9607ec7dabe522dd36",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07899346",
+      "briefTitle": "Study of VYD2311 for the Treatment of Adults With Long-COVID or Post-Vaccination Syndrome"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-27",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-27",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Invivyd, Inc.",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Long COVID",
+      "COVID-19 (SARS-CoV-2 Infection)",
+      "COVID 19 Vaccine",
+      "COVID Long"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "VYD2311"
+      },
+      {
+        "type": "DRUG",
+        "name": "Placebo"
+      }
+    ],
+    "locations": []
+  },
+  "editorialSummary": "Registry record NCT07899346, first posted 2026-10-27; sponsor: Invivyd, Inc.. Phase 2. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [],
+  "geographySources": [],
+  "publicCompanies": [
+    {
+      "symbol": "IVVD",
+      "exchange": "Nasdaq",
+      "name": "Invivyd, Inc.",
+      "role": "Lead sponsor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07899346",
+      "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Invivyd, Inc.; retained snapshot facts.sponsor.name"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "IVVD",
+      "exchange": "Nasdaq",
+      "name": "Invivyd, Inc.",
+      "cik": "0001832038",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = IVVD; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = IVVD",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "Invivyd, Inc."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": {
+        "itemId": "ctg-nct07899346",
+        "role": "Lead sponsor",
+        "sourceUrl": "https://clinicaltrials.gov/study/NCT07899346",
+        "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Invivyd, Inc.; retained snapshot facts.sponsor.name",
+        "sourceOrganization": "Invivyd, Inc.",
+        "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

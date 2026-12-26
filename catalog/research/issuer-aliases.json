@@ -1,0 +1,765 @@
+{
+ "schemaVersion": 1,
+ "reviewedAt": "2026-12-10",
+ "scope": "Reviewed exact aliases for issuers in the directory: spellings registries use for a listed company's own name (ClinicalTrials.gov lead sponsors and openFDA sponsor names), and subsidiaries the company itself lists in its annual report (10-K exhibit 21, 20-F exhibit 8). Each alias matches only an organization with exactly that name after normalization.",
+ "issuers": [
+  {
+   "symbol": "NVO",
+   "cik": "0000353278",
+   "aliases": [
+    "Novo Nordisk A/S",
+    "Novo Nordisk",
+    "NOVO"
+   ],
+   "relationship": "spelling",
+   "note": "ClinicalTrials.gov's and openFDA's spellings of Novo Nordisk A/S",
+   "sourceUrl": "https://clinicaltrials.gov/search?lead=Novo%20Nordisk%20A/S",
+   "locator": "ClinicalTrials.gov lead sponsor"
+  },
+  {
+   "symbol": "LLY",
+   "cik": "0000059478",
+   "aliases": [
+    "Eli Lilly and Company",
+    "LILLY"
+   ],
+   "relationship": "spelling",
+   "note": "openFDA's spellings of Eli Lilly and Company",
+   "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=sponsor_name%3A%22LILLY%22&limit=1",
+   "locator": "openFDA drugsfda sponsor_name"
+  },
+  {
+   "symbol": "BMY",
+   "cik": "0000014272",
+   "aliases": [
+    "Bristol-Myers Squibb",
+    "Bristol-Myers Squibb Company",
+    "BRISTOL-MYERS"
+   ],
+   "relationship": "spelling",
+   "note": "ClinicalTrials.gov's and openFDA's spellings of Bristol-Myers Squibb Company",
+   "sourceUrl": "https://clinicaltrials.gov/search?lead=Bristol-Myers%20Squibb",
+   "locator": "ClinicalTrials.gov lead sponsor"
+  },
+  {
+   "symbol": "MRK",
+   "cik": "0000310158",
+   "aliases": [
+    "MERCK SHARP DOHME",
+    "MSD",
+    "MSD SUB MERCK"
+   ],
+   "relationship": "spelling",
+   "note": "openFDA's spellings of Merck Sharp & Dohme LLC, Merck & Co.'s operating subsidiary (MSD outside the U.S. and Canada)",
+   "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=sponsor_name%3A%22MSD%20SUB%20MERCK%22&limit=1",
+   "locator": "openFDA drugsfda sponsor_name"
+  },
+  {
+   "symbol": "NVS",
+   "cik": "0001114448",
+   "aliases": [
+    "NOVARTIS PHARMS CORP",
+    "NOVARTIS PHARMS"
+   ],
+   "relationship": "spelling",
+   "note": "openFDA's abbreviation of Novartis Pharmaceuticals Corporation, Novartis AG's U.S. subsidiary",
+   "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=sponsor_name%3A%22NOVARTIS%20PHARMS%22&limit=1",
+   "locator": "openFDA drugsfda sponsor_name"
+  },
+  {
+   "symbol": "VRTX",
+   "cik": "0000875320",
+   "aliases": [
+    "VERTEX PHARMS INC",
+    "VERTEX PHARMS"
+   ],
+   "relationship": "spelling",
+   "note": "openFDA's abbreviation of Vertex Pharmaceuticals Incorporated",
+   "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=sponsor_name%3A%22VERTEX%20PHARMS%22&limit=1",
+   "locator": "openFDA drugsfda sponsor_name"
+  },
+  {
+   "symbol": "TAK",
+   "cik": "0001395064",
+   "aliases": [
+    "Takeda",
+    "TAKEDA PHARMS USA"
+   ],
+   "relationship": "spelling",
+   "note": "ClinicalTrials.gov's and openFDA's spellings of Takeda Pharmaceutical Company Limited and its U.S. subsidiary",
+   "sourceUrl": "https://clinicaltrials.gov/search?lead=Takeda",
+   "locator": "ClinicalTrials.gov lead sponsor"
+  },
+  {
+   "symbol": "GSK",
+   "cik": "0001131399",
+   "aliases": [
+    "GSK",
+    "GLAXOSMITHKLINE"
+   ],
+   "relationship": "spelling",
+   "note": "GSK plc's own short name and its former name",
+   "sourceUrl": "https://clinicaltrials.gov/search?lead=GSK",
+   "locator": "ClinicalTrials.gov lead sponsor"
+  },
+  {
+   "symbol": "ABT",
+   "cik": "0000001800",
+   "aliases": [
+    "Abbott",
+    "Abbott Medical Devices"
+   ],
+   "relationship": "spelling",
+   "note": "ClinicalTrials.gov's spellings of Abbott Laboratories and its medical devices business",
+   "sourceUrl": "https://clinicaltrials.gov/search?lead=Abbott",
+   "locator": "ClinicalTrials.gov lead sponsor"
+  },
+  {
+   "symbol": "GEHC",
+   "cik": "0001932393",
+   "aliases": [
+    "GE Healthcare",
+    "GE HealthCare"
+   ],
+   "relationship": "spelling",
+   "note": "GE HealthCare Technologies Inc.'s trading name, as ClinicalTrials.gov and openFDA write it",
+   "sourceUrl": "https://clinicaltrials.gov/search?lead=GE%20Healthcare",
+   "locator": "ClinicalTrials.gov lead sponsor"
+  },
+  {
+   "symbol": "BSX",
+   "cik": "0000885725",
+   "aliases": [
+    "Boston Scientific Corporation",
+    "Boston Scientific"
+   ],
+   "relationship": "spelling",
+   "note": "ClinicalTrials.gov's spelling of Boston Scientific Corporation",
+   "sourceUrl": "https://clinicaltrials.gov/search?lead=Boston%20Scientific%20Corporation",
+   "locator": "ClinicalTrials.gov lead sponsor"
+  },
+  {
+   "symbol": "BDX",
+   "cik": "0000010795",
+   "aliases": [
+    "Becton, Dickinson and Company",
+    "Becton Dickinson"
+   ],
+   "relationship": "spelling",
+   "note": "ClinicalTrials.gov's spelling of Becton, Dickinson and Company",
+   "sourceUrl": "https://clinicaltrials.gov/search?lead=Becton%2C%20Dickinson%20and%20Company",
+   "locator": "ClinicalTrials.gov lead sponsor"
+  },
+  {
+   "symbol": "HCM",
+   "cik": "0001648257",
+   "aliases": [
+    "Hutchmed",
+    "HUTCHMED"
+   ],
+   "relationship": "spelling",
+   "note": "ClinicalTrials.gov's spelling of HUTCHMED (China) Limited",
+   "sourceUrl": "https://clinicaltrials.gov/search?lead=Hutchmed",
+   "locator": "ClinicalTrials.gov lead sponsor"
+  },
+  {
+   "symbol": "TEVA",
+   "cik": "0000818686",
+   "aliases": [
+    "Teva",
+    "TEVA BRANDED PHARM"
+   ],
+   "relationship": "spelling",
+   "note": "openFDA's spellings of Teva Pharmaceutical Industries Ltd. and its branded products unit",
+   "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=sponsor_name%3A%22TEVA%20BRANDED%20PHARM%22&limit=1",
+   "locator": "openFDA drugsfda sponsor_name"
+  },
+  {
+   "symbol": "AMRX",
+   "cik": "0001723128",
+   "aliases": [
+    "AMNEAL",
+    "Amneal"
+   ],
+   "relationship": "spelling",
+   "note": "openFDA's spelling of Amneal Pharmaceuticals",
+   "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=sponsor_name%3A%22Amneal%22&limit=1",
+   "locator": "openFDA drugsfda sponsor_name"
+  },
+  {
+   "symbol": "ANIP",
+   "cik": "0001023024",
+   "aliases": [
+    "ANI PHARMS"
+   ],
+   "relationship": "spelling",
+   "note": "openFDA's abbreviation of ANI Pharmaceuticals, Inc.",
+   "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=sponsor_name%3A%22ANI%20PHARMS%22&limit=1",
+   "locator": "openFDA drugsfda sponsor_name"
+  },
+  {
+   "symbol": "BMRN",
+   "cik": "0001048477",
+   "aliases": [
+    "BIOMARIN PHARM"
+   ],
+   "relationship": "spelling",
+   "note": "openFDA's abbreviation of BioMarin Pharmaceutical Inc.",
+   "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=sponsor_name%3A%22BIOMARIN%20PHARM%22&limit=1",
+   "locator": "openFDA drugsfda sponsor_name"
+  },
+  {
+   "symbol": "UTHR",
+   "cik": "0001082554",
+   "aliases": [
+    "UNITED THERAP"
+   ],
+   "relationship": "spelling",
+   "note": "openFDA's abbreviation of United Therapeutics Corporation",
+   "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=sponsor_name%3A%22UNITED%20THERAP%22&limit=1",
+   "locator": "openFDA drugsfda sponsor_name"
+  },
+  {
+   "symbol": "SUPN",
+   "cik": "0001625297",
+   "aliases": [
+    "SUPERNUS PHARMS"
+   ],
+   "relationship": "spelling",
+   "note": "openFDA's abbreviation of Supernus Pharmaceuticals, Inc.",
+   "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=sponsor_name%3A%22SUPERNUS%20PHARMS%22&limit=1",
+   "locator": "openFDA drugsfda sponsor_name"
+  },
+  {
+   "symbol": "VNDA",
+   "cik": "0001347178",
+   "aliases": [
+    "VANDA PHARMS INC"
+   ],
+   "relationship": "spelling",
+   "note": "openFDA's abbreviation of Vanda Pharmaceuticals Inc.",
+   "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=sponsor_name%3A%22VANDA%20PHARMS%20INC%22&limit=1",
+   "locator": "openFDA drugsfda sponsor_name"
+  },
+  {
+   "symbol": "ACAD",
+   "cik": "0001070494",
+   "aliases": [
+    "ACADIA PHARMS INC"
+   ],
+   "relationship": "spelling",
+   "note": "openFDA's abbreviation of ACADIA Pharmaceuticals Inc.",
+   "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=sponsor_name%3A%22ACADIA%20PHARMS%20INC%22&limit=1",
+   "locator": "openFDA drugsfda sponsor_name"
+  },
+  {
+   "symbol": "MIRM",
+   "cik": "0001759425",
+   "aliases": [
+    "MIRUM"
+   ],
+   "relationship": "spelling",
+   "note": "openFDA's spelling of Mirum Pharmaceuticals, Inc.",
+   "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=sponsor_name%3A%22MIRUM%22&limit=1",
+   "locator": "openFDA drugsfda sponsor_name"
+  },
+  {
+   "symbol": "INCY",
+   "cik": "0000879169",
+   "aliases": [
+    "INCYTE CORP"
+   ],
+   "relationship": "spelling",
+   "note": "openFDA's spelling of Incyte Corporation",
+   "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=sponsor_name%3A%22INCYTE%20CORP%22&limit=1",
+   "locator": "openFDA drugsfda sponsor_name"
+  },
+  {
+   "symbol": "NVO",
+   "cik": "0000353278",
+   "aliases": [
+    "Novo Nordisk Inc.",
+    "NOVO NORDISK INC"
+   ],
+   "relationship": "subsidiary",
+   "note": "Novo Nordisk Inc., the U.S. subsidiary",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/nvo-20251231.htm",
+   "locator": "20-F filed 2026-02-04, the annual report: \"Novo Nordisk Inc\""
+  },
+  {
+   "symbol": "AZN",
+   "cik": "0000901832",
+   "aliases": [
+    "AstraZeneca AB",
+    "ASTRAZENECA AB"
+   ],
+   "relationship": "subsidiary",
+   "note": "AstraZeneca AB, the Swedish subsidiary",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/901832/000110465926019130/azn-20251231xex8d1.htm",
+   "locator": "20-F filed 2026-02-24, EX-8.1 (subsidiaries): \"AstraZeneca AB\""
+  },
+  {
+   "symbol": "AZN",
+   "cik": "0000901832",
+   "aliases": [
+    "Alexion Pharmaceuticals, Inc.",
+    "ALEXION PHARM"
+   ],
+   "relationship": "subsidiary",
+   "note": "Alexion Pharmaceuticals, Inc., acquired in 2021",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/901832/000110465926019130/azn-20251231xex8d1.htm",
+   "locator": "20-F filed 2026-02-24, EX-8.1 (subsidiaries): \"Alexion Pharmaceuticals\""
+  },
+  {
+   "symbol": "PFE",
+   "cik": "0000078003",
+   "aliases": [
+    "Hospira, Inc.",
+    "Hospira"
+   ],
+   "relationship": "subsidiary",
+   "note": "Hospira, Inc., acquired in 2015",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-exh21x12312025x10k.htm",
+   "locator": "10-K filed 2026-02-26, EX-21 (subsidiaries): \"Hospira\""
+  },
+  {
+   "symbol": "PFE",
+   "cik": "0000078003",
+   "aliases": [
+    "Wyeth Pharmaceuticals LLC",
+    "WYETH PHARMS"
+   ],
+   "relationship": "subsidiary",
+   "note": "Wyeth Pharmaceuticals LLC",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-exh21x12312025x10k.htm",
+   "locator": "10-K filed 2026-02-26, EX-21 (subsidiaries): \"Wyeth Pharmaceuticals\""
+  },
+  {
+   "symbol": "PFE",
+   "cik": "0000078003",
+   "aliases": [
+    "PF PRISM C.V.",
+    "PF PRISM CV"
+   ],
+   "relationship": "subsidiary",
+   "note": "PF PRISM C.V.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-exh21x12312025x10k.htm",
+   "locator": "10-K filed 2026-02-26, EX-21 (subsidiaries): \"PF PRISM\""
+  },
+  {
+   "symbol": "PFE",
+   "cik": "0000078003",
+   "aliases": [
+    "Seagen Inc."
+   ],
+   "relationship": "subsidiary",
+   "note": "Seagen Inc., acquired in 2023",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-exh21x12312025x10k.htm",
+   "locator": "10-K filed 2026-02-26, EX-21 (subsidiaries): \"Seagen\""
+  },
+  {
+   "symbol": "ABBV",
+   "cik": "0001551152",
+   "aliases": [
+    "Allergan, Inc.",
+    "Allergan",
+    "ALLERGAN"
+   ],
+   "relationship": "subsidiary",
+   "note": "Allergan, acquired in 2020",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231xex21.htm",
+   "locator": "10-K filed 2026-02-20, EX-21 (subsidiaries): \"Allergan\""
+  },
+  {
+   "symbol": "ABBV",
+   "cik": "0001551152",
+   "aliases": [
+    "Pharmacyclics LLC"
+   ],
+   "relationship": "subsidiary",
+   "note": "Pharmacyclics LLC",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231xex21.htm",
+   "locator": "10-K filed 2026-02-20, EX-21 (subsidiaries): \"Pharmacyclics\""
+  },
+  {
+   "symbol": "SNY",
+   "cik": "0001121404",
+   "aliases": [
+    "sanofi-aventis U.S. LLC",
+    "SANOFI AVENTIS US"
+   ],
+   "relationship": "subsidiary",
+   "note": "sanofi-aventis U.S. LLC, the U.S. subsidiary",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1121404/000162828026008403/sny-20251231.htm",
+   "locator": "20-F filed 2026-02-17, the annual report: \"sanofi-aventis U.S.\""
+  },
+  {
+   "symbol": "SNY",
+   "cik": "0001121404",
+   "aliases": [
+    "Genzyme Corporation",
+    "Genzyme",
+    "GENZYME SANOFI",
+    "Genzyme, a Sanofi Company"
+   ],
+   "relationship": "subsidiary",
+   "note": "Genzyme Corporation",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1121404/000162828026008403/sny-20251231.htm",
+   "locator": "20-F filed 2026-02-17, the annual report: \"Genzyme\""
+  },
+  {
+   "symbol": "SNY",
+   "cik": "0001121404",
+   "aliases": [
+    "Sanofi Pasteur Inc."
+   ],
+   "relationship": "subsidiary",
+   "note": "Sanofi Pasteur Inc.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1121404/000162828026008403/sny-20251231.htm",
+   "locator": "20-F filed 2026-02-17, the annual report: \"Sanofi Pasteur\""
+  },
+  {
+   "symbol": "JNJ",
+   "cik": "0000200406",
+   "aliases": [
+    "Janssen Pharmaceuticals, Inc.",
+    "JANSSEN PHARMS"
+   ],
+   "relationship": "subsidiary",
+   "note": "Janssen Pharmaceuticals, Inc.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/ex21-subsidiariesxform10xk.htm",
+   "locator": "10-K filed 2026-02-11, EX-21 (subsidiaries): \"Janssen Pharmaceuticals\""
+  },
+  {
+   "symbol": "JNJ",
+   "cik": "0000200406",
+   "aliases": [
+    "Janssen Biotech, Inc.",
+    "JANSSEN BIOTECH"
+   ],
+   "relationship": "subsidiary",
+   "note": "Janssen Biotech, Inc.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/ex21-subsidiariesxform10xk.htm",
+   "locator": "10-K filed 2026-02-11, EX-21 (subsidiaries): \"Janssen Biotech\""
+  },
+  {
+   "symbol": "JNJ",
+   "cik": "0000200406",
+   "aliases": [
+    "Janssen Products, LP",
+    "JANSSEN PRODS"
+   ],
+   "relationship": "subsidiary",
+   "note": "Janssen Products, LP",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/ex21-subsidiariesxform10xk.htm",
+   "locator": "10-K filed 2026-02-11, EX-21 (subsidiaries): \"Janssen Products\""
+  },
+  {
+   "symbol": "JNJ",
+   "cik": "0000200406",
+   "aliases": [
+    "Actelion Pharmaceuticals Ltd",
+    "Actelion",
+    "ACTELION"
+   ],
+   "relationship": "subsidiary",
+   "note": "Actelion Pharmaceuticals Ltd, acquired in 2017",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/ex21-subsidiariesxform10xk.htm",
+   "locator": "10-K filed 2026-02-11, EX-21 (subsidiaries): \"Actelion\""
+  },
+  {
+   "symbol": "JNJ",
+   "cik": "0000200406",
+   "aliases": [
+    "Biosense Webster, Inc."
+   ],
+   "relationship": "subsidiary",
+   "note": "Biosense Webster, Inc.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/ex21-subsidiariesxform10xk.htm",
+   "locator": "10-K filed 2026-02-11, EX-21 (subsidiaries): \"Biosense Webster\""
+  },
+  {
+   "symbol": "GILD",
+   "cik": "0000882095",
+   "aliases": [
+    "Kite Pharma, Inc."
+   ],
+   "relationship": "subsidiary",
+   "note": "Kite Pharma, Inc., acquired in 2017",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild2025formex211listingof.htm",
+   "locator": "10-K filed 2026-02-24, EX-21.1 (subsidiaries): \"Kite Pharma\""
+  },
+  {
+   "symbol": "MRK",
+   "cik": "0000310158",
+   "aliases": [
+    "Cubist Pharmaceuticals LLC",
+    "CUBIST PHARMS LLC"
+   ],
+   "relationship": "subsidiary",
+   "note": "Cubist Pharmaceuticals LLC",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/exh21-subsidiarylistasof12.htm",
+   "locator": "10-K filed 2026-02-24, EX-21 (subsidiaries): \"Cubist Pharmaceuticals\""
+  },
+  {
+   "symbol": "BMY",
+   "cik": "0000014272",
+   "aliases": [
+    "Celgene Corporation",
+    "Celgene"
+   ],
+   "relationship": "subsidiary",
+   "note": "Celgene Corporation, acquired in 2019",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231exhibit21.htm",
+   "locator": "10-K filed 2026-02-11, EX-21 (subsidiaries): \"Celgene\""
+  },
+  {
+   "symbol": "GSK",
+   "cik": "0001131399",
+   "aliases": [
+    "ViiV Healthcare",
+    "VIIV HLTHCARE",
+    "ViiV Healthcare Company"
+   ],
+   "relationship": "subsidiary",
+   "note": "ViiV Healthcare, majority-owned",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1131399/000113139926000004/gsk-20251231.htm",
+   "locator": "20-F filed 2026-03-06, the annual report: \"ViiV Healthcare\""
+  },
+  {
+   "symbol": "GSK",
+   "cik": "0001131399",
+   "aliases": [
+    "GlaxoSmithKline LLC"
+   ],
+   "relationship": "subsidiary",
+   "note": "GlaxoSmithKline LLC, the U.S. subsidiary",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1131399/000113139926000004/gsk-20251231.htm",
+   "locator": "20-F filed 2026-03-06, the annual report: \"GlaxoSmithKline LLC\""
+  },
+  {
+   "symbol": "TAK",
+   "cik": "0001395064",
+   "aliases": [
+    "Takeda Pharmaceuticals U.S.A., Inc.",
+    "Takeda Development Center Americas, Inc."
+   ],
+   "relationship": "subsidiary",
+   "note": "Takeda Pharmaceuticals U.S.A., Inc. and Takeda Development Center Americas, Inc.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000177/tak-20260331.htm",
+   "locator": "20-F filed 2026-06-17, the annual report: \"Takeda Pharmaceuticals U.S.A\""
+  },
+  {
+   "symbol": "HLN",
+   "cik": "0001900304",
+   "aliases": [
+    "Haleon US Holdings LLC",
+    "HALEON US HOLDINGS"
+   ],
+   "relationship": "subsidiary",
+   "note": "Haleon US Holdings LLC",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1900304/000110465926027443/hln-20251231x20f.htm",
+   "locator": "20-F filed 2026-03-13, the annual report: \"Haleon US Holdings\""
+  },
+  {
+   "symbol": "ABT",
+   "cik": "0000001800",
+   "aliases": [
+    "Abbott Molecular, Inc."
+   ],
+   "relationship": "subsidiary",
+   "note": "Abbott Molecular Inc.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800/000162828026010185/subsidiariesofabbottlabora.htm",
+   "locator": "10-K filed 2026-02-20, EX-21 (subsidiaries): \"Abbott Molecular\""
+  },
+  {
+   "symbol": "MDT",
+   "cik": "0001613103",
+   "aliases": [
+    "Medtronic, Inc."
+   ],
+   "relationship": "subsidiary",
+   "note": "Medtronic, Inc., the U.S. operating company",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1613103/000162828026044354/mdt-202610kxex21.htm",
+   "locator": "10-K filed 2026-06-18, EX-21 (subsidiaries): \"Medtronic, Inc\""
+  },
+  {
+   "symbol": "BHC",
+   "cik": "0000885590",
+   "aliases": [
+    "Salix Pharmaceuticals, Inc.",
+    "SALIX"
+   ],
+   "relationship": "subsidiary",
+   "note": "Salix Pharmaceuticals",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/885590/000088559026000023/exhibit2112025ye.htm",
+   "locator": "10-K filed 2026-02-19, EX-21.1 (subsidiaries): \"Salix Pharmaceuticals\""
+  },
+  {
+   "symbol": "BLCO",
+   "cik": "0001860742",
+   "aliases": [
+    "Bausch & Lomb Incorporated",
+    "BAUSCH AND LOMB",
+    "BAUSCH AND LOMB INC"
+   ],
+   "relationship": "subsidiary",
+   "note": "Bausch & Lomb Incorporated",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1860742/000186074226000007/exhibit211ye2025.htm",
+   "locator": "10-K filed 2026-02-18, EX-21.1 (subsidiaries): \"Bausch & Lomb Incorporated\""
+  },
+  {
+   "symbol": "ALC",
+   "cik": "0001167379",
+   "aliases": [
+    "Alcon Laboratories, Inc.",
+    "ALCON LABS INC",
+    "Alcon Research, LLC",
+    "Alcon Research"
+   ],
+   "relationship": "subsidiary",
+   "note": "Alcon Laboratories, Inc. and Alcon Research, LLC",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1167379/000116737926000014/alc-20251231.htm",
+   "locator": "20-F filed 2026-02-24, the annual report: \"Alcon Research\""
+  },
+  {
+   "symbol": "BAX",
+   "cik": "0000010456",
+   "aliases": [
+    "Baxter Healthcare Corporation",
+    "BAXTER HLTHCARE",
+    "BAXTER HLTHCARE CORP"
+   ],
+   "relationship": "subsidiary",
+   "note": "Baxter Healthcare Corporation",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/10456/000162828026007733/bax-20251231xexx21.htm",
+   "locator": "10-K filed 2026-02-12, EX-21 (subsidiaries): \"Baxter Healthcare Corporation\""
+  },
+  {
+   "symbol": "ALKS",
+   "cik": "0001520262",
+   "aliases": [
+    "Alkermes, Inc."
+   ],
+   "relationship": "subsidiary",
+   "note": "Alkermes, Inc.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526068925/alks-ex21_1.htm",
+   "locator": "10-K filed 2026-02-25, EX-21.1 (subsidiaries): \"Alkermes, Inc\""
+  },
+  {
+   "symbol": "HROW",
+   "cik": "0001360214",
+   "aliases": [
+    "Harrow Eye, LLC",
+    "HARROW EYE"
+   ],
+   "relationship": "subsidiary",
+   "note": "Harrow Eye, LLC",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226008562/ex21-1.htm",
+   "locator": "10-K filed 2026-03-02, EX-21.1 (subsidiaries): \"Harrow Eye\""
+  },
+  {
+   "symbol": "OGN",
+   "cik": "0001821825",
+   "aliases": [
+    "Organon LLC"
+   ],
+   "relationship": "subsidiary",
+   "note": "Organon LLC",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1821825/000162828026011125/ogn12312025-exhibit211.htm",
+   "locator": "10-K filed 2026-02-24, EX-21.1 (subsidiaries): \"Organon LLC\""
+  },
+  {
+   "symbol": "GMAB",
+   "cik": "0001434265",
+   "aliases": [
+    "Genmab",
+    "Genmab A/S"
+   ],
+   "relationship": "spelling",
+   "note": "ClinicalTrials.gov's spelling of Genmab A/S",
+   "sourceUrl": "https://clinicaltrials.gov/search?lead=Genmab",
+   "locator": "ClinicalTrials.gov lead sponsor"
+  },
+  {
+   "symbol": "DGX",
+   "cik": "0001022079",
+   "aliases": [
+    "Quest Diagnostics Nichols Institute"
+   ],
+   "relationship": "subsidiary",
+   "note": "Quest Diagnostics Nichols Institute",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1022079/000102207926000015/dgx12312025ex211.htm",
+   "locator": "10-K filed 2026-02-26, EX-21.1 (subsidiaries): \"Quest Diagnostics Nichols Institute\""
+  },
+  {
+   "symbol": "MYGN",
+   "cik": "0000899923",
+   "aliases": [
+    "Myriad Genetic Laboratories, Inc."
+   ],
+   "relationship": "subsidiary",
+   "note": "Myriad Genetic Laboratories, Inc.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/899923/000089992326000018/mygn-q42025ex211.htm",
+   "locator": "10-K filed 2026-02-24, EX-21.1 (subsidiaries): \"Myriad Genetic Laboratories\""
+  },
+  {
+   "symbol": "QGEN",
+   "cik": "0001015820",
+   "aliases": [
+    "QIAGEN GmbH",
+    "QIAGEN Inc."
+   ],
+   "relationship": "subsidiary",
+   "note": "QIAGEN GmbH and QIAGEN Inc.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1015820/000101582026000018/exhibit812025listofsubsidi.htm",
+   "locator": "20-F filed 2026-03-20, EX-8.1 (subsidiaries): \"QIAGEN GmbH\""
+  }
+ ],
+ "excluded": [
+  {
+   "organization": "Merck",
+   "reason": "Names both Merck & Co., Inc. (NYSE: MRK) and Merck KGaA, Darmstadt, Germany, which is not listed in the U.S."
+  },
+  {
+   "organization": "Merck KGaA, Darmstadt, Germany",
+   "reason": "Merck KGaA is not listed on a U.S. exchange; it is not Merck & Co., Inc."
+  },
+  {
+   "organization": "EMD Serono",
+   "reason": "A Merck KGaA business, not Merck & Co., Inc."
+  },
+  {
+   "organization": "EMD Serono Research & Development Institute, Inc.",
+   "reason": "A Merck KGaA business, not Merck & Co., Inc."
+  },
+  {
+   "organization": "Genentech, Inc.",
+   "reason": "Roche Holding AG's subsidiary; Roche's shares are not listed on a U.S. exchange"
+  },
+  {
+   "organization": "GENENTECH INC",
+   "reason": "Roche Holding AG's subsidiary; Roche's shares are not listed on a U.S. exchange"
+  },
+  {
+   "organization": "Hoffmann-La Roche",
+   "reason": "Roche's shares are not listed on a U.S. exchange"
+  },
+  {
+   "organization": "UPJOHN",
+   "reason": "Upjohn products moved to Viatris in 2020, some applications stayed with Pfizer: the spelling names neither reliably"
+  },
+  {
+   "organization": "CHATTEM SANOFI",
+   "reason": "Sanofi's consumer health business (Opella) was separated in 2025"
+  },
+  {
+   "organization": "SANDOZ",
+   "reason": "Sandoz Group AG was separated from Novartis in 2023 and is not listed on a U.S. exchange"
+  },
+  {
+   "organization": "BAUSCH",
+   "reason": "Names both Bausch Health Companies Inc. and Bausch + Lomb Corporation"
+  }
+ ]
+}

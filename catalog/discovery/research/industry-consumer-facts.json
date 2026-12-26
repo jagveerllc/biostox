@@ -1,0 +1,801 @@
+{
+  "revision": "2026-11-04.3",
+  "retrievedAt": "2026-11-04T03:35:31Z",
+  "captureMethod": "Primary company announcements read through web research. Only factual fields and independently authored summaries retained; no article prose, media or contacts. MycoWorks is the named release issuer on PR Newswire.",
+  "structures": [
+    {
+      "id": "industry-fuels",
+      "lens": "industry",
+      "label": "Fuels & energy",
+      "parentId": null,
+      "referenceFeatureId": "industry-fuels",
+      "context": "Biofuels and biological conversion for energy applications; project stage and intended use remain source-qualified.",
+      "presetIds": [
+        "industrial-campus"
+      ]
+    },
+    {
+      "id": "industry-materials",
+      "lens": "industry",
+      "label": "Biomaterials",
+      "parentId": null,
+      "referenceFeatureId": "industry-materials",
+      "context": "Biobased polymers, mycelium materials and biological construction materials; research and marketed products remain distinct.",
+      "presetIds": [
+        "industrial-campus"
+      ]
+    },
+    {
+      "id": "industry-textiles",
+      "lens": "industry",
+      "label": "Textiles & fibers",
+      "parentId": null,
+      "referenceFeatureId": "industry-textiles",
+      "context": "Fibers and fabrics made using biotechnology; the model is an application reference, not a specific mill.",
+      "presetIds": [
+        "industrial-campus"
+      ]
+    },
+    {
+      "id": "industry-chemicals",
+      "lens": "industry",
+      "label": "Biobased chemicals",
+      "parentId": null,
+      "referenceFeatureId": "industry-chemicals",
+      "context": "Biological production of chemical ingredients; source reports determine process and application context.",
+      "presetIds": [
+        "industrial-campus"
+      ]
+    },
+    {
+      "id": "consumer-food",
+      "lens": "consumer",
+      "label": "Food & nutrition",
+      "parentId": null,
+      "referenceFeatureId": "consumer-food",
+      "context": "Food production, food quality and nutritional products; clinical supplements and food applications retain their own context.",
+      "presetIds": [
+        "home-cutaway"
+      ]
+    },
+    {
+      "id": "consumer-care",
+      "lens": "consumer",
+      "label": "Personal care",
+      "parentId": null,
+      "referenceFeatureId": "consumer-care",
+      "context": "Cosmetic and hygiene ingredients; source-reported applications do not establish clinical benefit.",
+      "presetIds": [
+        "home-cutaway"
+      ]
+    },
+    {
+      "id": "consumer-cleaning",
+      "lens": "consumer",
+      "label": "Home cleaning",
+      "parentId": null,
+      "referenceFeatureId": "consumer-cleaning",
+      "context": "Laundry and household cleaning enzymes or biosurfactants; the model is not an endorsement of a product.",
+      "presetIds": [
+        "home-cutaway"
+      ]
+    },
+    {
+      "id": "consumer-living",
+      "lens": "consumer",
+      "label": "Home materials",
+      "parentId": null,
+      "referenceFeatureId": "consumer-living",
+      "context": "Biobased furnishing and interior materials with explicit home-use evidence; no mapping is inferred from a material alone.",
+      "presetIds": [
+        "home-cutaway"
+      ]
+    },
+    {
+      "id": "lab-benches",
+      "lens": "laboratory",
+      "label": "Benches & reagents",
+      "parentId": null,
+      "referenceFeatureId": "lab-benches",
+      "context": "Laboratory reagents, sample preparation and experimental bench tools; broad laboratory research alone does not establish a mapping.",
+      "presetIds": [
+        "research-laboratory"
+      ]
+    },
+    {
+      "id": "lab-sequencing",
+      "lens": "laboratory",
+      "label": "Sequencing",
+      "parentId": null,
+      "referenceFeatureId": "lab-sequencing",
+      "context": "DNA/RNA sequencing, protein sequencing and explicitly identified sequencing preparation tools retain their distinct method context.",
+      "presetIds": [
+        "research-laboratory"
+      ]
+    },
+    {
+      "id": "lab-automation",
+      "lens": "laboratory",
+      "label": "Lab automation",
+      "parentId": null,
+      "referenceFeatureId": "lab-automation",
+      "context": "Physical laboratory automation and automated experimental workflows; generic computational models or AI research are not sufficient.",
+      "presetIds": [
+        "research-laboratory"
+      ]
+    },
+    {
+      "id": "lab-microscopy",
+      "lens": "laboratory",
+      "label": "Microscopy",
+      "parentId": null,
+      "referenceFeatureId": "lab-microscopy",
+      "context": "Microscopy and spatial imaging technologies with specific method context; clinical imaging is not automatically optical microscopy.",
+      "presetIds": [
+        "research-laboratory"
+      ]
+    },
+    {
+      "id": "agriculture",
+      "lens": "ecosystem",
+      "label": "Agriculture",
+      "parentId": null,
+      "referenceFeatureId": "agriculture",
+      "context": "Crop improvement, crop protection, agricultural microbes and farming systems research.",
+      "presetIds": [
+        "terrestrial"
+      ]
+    },
+    {
+      "id": "climate",
+      "lens": "ecosystem",
+      "label": "Climate",
+      "parentId": null,
+      "referenceFeatureId": "climate",
+      "context": "Climate impacts on living systems, responses to warming and carbon sequestration across soils and aquatic environments.",
+      "presetIds": [
+        "terrestrial"
+      ]
+    }
+  ],
+  "existingAssociations": [
+    {
+      "itemId": "nsf-2531248",
+      "sourceTitle": "Collaborative Research: Designing Drop-In Solid Biofuel Blends via Harmonization Across Combustion and Fuel Science",
+      "structureId": "industry-fuels",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence."
+    },
+    {
+      "itemId": "nsf-2432964",
+      "sourceTitle": "SBIR Phase I:  Ethanol Production via Electrolytic Recycling of Byproduct CO2 from Fermentation",
+      "structureId": "industry-fuels",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence."
+    },
+    {
+      "itemId": "doe-utah-syngas-fermentation-award-2023",
+      "sourceTitle": "U.S. Department of Energy Awards $118 Million to Accelerate Domestic Biofuel Production",
+      "structureId": "industry-fuels",
+      "locator": "Selected projects table, University of Utah row",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence."
+    },
+    {
+      "itemId": "nsf-2535871",
+      "sourceTitle": "FMSG:ECO: CAS:From Carbon Dioxide to Future Bioplastic Manufacturing for Environmental Sustainability",
+      "structureId": "industry-materials",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence."
+    },
+    {
+      "itemId": "nsf-2533124",
+      "sourceTitle": "BioMADE: Driving Cost Reduction in Biomanufacturing Biomaterials from Methane: Engineering Novel Strains to Increase Downstream Processing Efficiency",
+      "structureId": "industry-materials",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence."
+    },
+    {
+      "itemId": "nsf-2422862",
+      "sourceTitle": "CMMI-EPSRC: Sustainable Bioplastics Prepared by Ultrasonic Treatment with Low CO2 Footprint",
+      "structureId": "industry-materials",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence."
+    },
+    {
+      "itemId": "nsf-2428390",
+      "sourceTitle": "FMSG: Bio: Just Add Water and Cyanobacteria: Biomanufacturing Routes to Cement and Stabilized Soil",
+      "structureId": "industry-materials",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence."
+    },
+    {
+      "itemId": "nsf-2542531",
+      "sourceTitle": "CAREER: Leveraging Protein Engineering for Geotechnical Applications: Protein-Enhanced Biocementation for Soil Stabilization",
+      "structureId": "industry-materials",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence."
+    },
+    {
+      "itemId": "nsf-2528400",
+      "sourceTitle": "SBIR Phase I: High-Temperature Fermentation for Volatile Organic Chemical Production",
+      "structureId": "industry-chemicals",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence."
+    },
+    {
+      "itemId": "ctg-nct07906626",
+      "sourceTitle": "Snakehead Fish Extract and Curcumin Co-Supplementation in Advanced Lung Cancer on Inflammation, Nutritional Status, and Quality of Life",
+      "structureId": "consumer-food",
+      "locator": "protocolSection.identificationModule.briefTitle",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained title names a nutritional co-supplementation study. This is clinical research in advanced lung cancer, not dietary advice or an established consumer benefit."
+    },
+    {
+      "itemId": "nsf-2507155",
+      "sourceTitle": "SBIR Phase II: Bioengineering Probiotic Yeast to Improve Productivity",
+      "structureId": "consumer-food",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence."
+    },
+    {
+      "itemId": "nsf-2516839",
+      "sourceTitle": "Investigating PFAS Bioaccumulation Behavior, Uptake Mechanisms, and Food Quality Implications in Edible Crops",
+      "structureId": "consumer-food",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence."
+    },
+    {
+      "itemId": "fda-upside-cell-culture-consultation-2022",
+      "sourceTitle": "FDA Completes First Pre-Market Consultation for Human Food Made Using Animal Cell Culture Technology",
+      "structureId": "consumer-food",
+      "locator": "Opening paragraph",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence."
+    },
+    {
+      "itemId": "nsf-2112169",
+      "sourceTitle": "SBIR Phase I:  Fiber-Assisted Perfusion for Cultured Meat Production",
+      "structureId": "consumer-food",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence."
+    },
+    {
+      "itemId": "nsf-2629043",
+      "sourceTitle": "I-Corps: Translation Potential of an organ-on-chip (OoC) microfluidic platform for pharmaceutical and biotechnology preclinical testing",
+      "structureId": "lab-benches",
+      "locator": "NSF Awards API: title",
+      "context": "Named technology in the source title; funded research scope, not a commercial launch or demonstrated performance. Reference equipment is not a depiction of the funded project.",
+      "explanation": "The title identifies an organ-on-chip microfluidic platform for preclinical testing. It is an experimental research tool, not a generic laboratory-location inference."
+    },
+    {
+      "itemId": "nsf-2621756",
+      "sourceTitle": "A new microfluidic model and metabolomic perspective to unlock the mystery of lingering diabetic CVDs",
+      "structureId": "lab-benches",
+      "locator": "NSF Awards API: title",
+      "context": "Named technology in the source title; funded research scope, not a commercial launch or demonstrated performance. Reference equipment is not a depiction of the funded project.",
+      "explanation": "The title identifies a microfluidic research model and metabolomic methods. This is a bench-model topic, not evidence of a particular lab instrument or clinical outcome."
+    },
+    {
+      "itemId": "nsf-2542752",
+      "sourceTitle": "CAREER: Development and Application of Novel Methods for Rapid, Facile Chemical Protein Synthesis",
+      "structureId": "lab-benches",
+      "locator": "NSF Awards API: title",
+      "context": "Named technology in the source title; funded research scope, not a commercial launch or demonstrated performance. Reference equipment is not a depiction of the funded project.",
+      "explanation": "The award title identifies new chemical protein-synthesis methods. This indexes bench preparation methods without asserting a commercial reagent launch."
+    },
+    {
+      "itemId": "nsf-2451102",
+      "sourceTitle": "STTR Phase I: Development of an Ultra-Low Concentration Amino Acid Sensor for Use in Protein Sequencing",
+      "structureId": "lab-sequencing",
+      "locator": "NSF Awards API: title",
+      "context": "Named technology in the source title; funded research scope, not a commercial launch or demonstrated performance. Reference equipment is not a depiction of the funded project.",
+      "explanation": "The title identifies development of an amino-acid sensor for protein sequencing. Protein sequencing is distinct from the DNA sequencer illustrated in the model."
+    },
+    {
+      "itemId": "nsf-2607522",
+      "sourceTitle": "NSF PCL-Test Bed: AI-Driven, Rapid, Experimental Automation Machine (DREAM) Cloud Lab for Protein Engineering",
+      "structureId": "lab-automation",
+      "locator": "NSF Awards API: title",
+      "context": "Named technology in the source title; funded research scope, not a commercial launch or demonstrated performance. Reference equipment is not a depiction of the funded project.",
+      "explanation": "The source title explicitly describes an experimental automation machine and cloud laboratory for protein engineering. This is funded development, not evidence of completed autonomous operation."
+    },
+    {
+      "itemId": "nsf-2544197",
+      "sourceTitle": "CAREER:  Discovering the Spatial Modes of Tissue Perturbation with Volumetric DNA Microscopy",
+      "structureId": "lab-microscopy",
+      "locator": "NSF Awards API: title",
+      "context": "Named technology in the source title; funded research scope, not a commercial launch or demonstrated performance. Reference equipment is not a depiction of the funded project.",
+      "explanation": "The title explicitly identifies volumetric DNA microscopy. This molecular spatial-imaging method is not asserted to use the optical microscope shown in the reference scene."
+    },
+    {
+      "itemId": "nsf-2537879",
+      "sourceTitle": "STTR Phase I: The Development of a Benchtop Focused Ultrasound Transducer Array for Rapid DNA Extraction",
+      "structureId": "lab-benches",
+      "locator": "NSF Awards API: title",
+      "context": "Named sample-preparation technology in funded research; not a completed outcome or commercial instrument availability finding.",
+      "explanation": "The source title explicitly identifies development of a benchtop focused-ultrasound transducer array for DNA extraction. This is a sample-preparation instrument topic, not a generic genomics inference."
+    },
+    {
+      "itemId": "nsf-2500179",
+      "sourceTitle": "Research Initiation Award: Molecular Dissection and Manipulation of Gene Networks and Soil Microbiome to Improve Low Nitrogen Tolerance in Quinoa",
+      "structureId": "agriculture",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies gene networks and soil microbiomes for low-nitrogen tolerance in quinoa."
+    },
+    {
+      "itemId": "nsf-2630750",
+      "sourceTitle": "I-Corps:  Translation potential of DNA-free gene editing technology for crop improvement",
+      "structureId": "agriculture",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies DNA-free gene editing for crop improvement."
+    },
+    {
+      "itemId": "nsf-2624569",
+      "sourceTitle": "EPSCoR Research Fellows: NSF: Genome-Resolved and AI-Informed Modeling of Soil Microbiome Functions Across Regional Agroecosystem Gradients",
+      "structureId": "agriculture",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies soil microbiome functions across agroecosystem gradients."
+    },
+    {
+      "itemId": "nsf-2619473",
+      "sourceTitle": "EDGE-FGT: Genotype-independent Transformation and Genome Editing in Diploid Wheat via Shoot Apical Meristem (SAM)-based Delivery",
+      "structureId": "agriculture",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies transformation and genome editing in diploid wheat."
+    },
+    {
+      "itemId": "nsf-2538032",
+      "sourceTitle": "STTR Phase I: Low-Cost Production of Agricultural Peptides Using Semi-Continuous Fermentation",
+      "structureId": "agriculture",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies fermentation-based production of agricultural peptides."
+    },
+    {
+      "itemId": "nsf-2627941",
+      "sourceTitle": "NSF-DBT: Research-PGR: Maize Silk Growth - Strands of Opportunities",
+      "structureId": "agriculture",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies maize silk growth."
+    },
+    {
+      "itemId": "nsf-2617954",
+      "sourceTitle": "Collaborative Research: RESEARCH-PGR:  Development of Epigenetic Editing for Crop Improvement",
+      "structureId": "agriculture",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies epigenetic editing for crop improvement."
+    },
+    {
+      "itemId": "nsf-2528810",
+      "sourceTitle": "SBIR Phase II: Engineering the Plant Microbiome to Reduce Disease in Crops",
+      "structureId": "agriculture",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies plant microbiome engineering to reduce crop disease."
+    },
+    {
+      "itemId": "nsf-2523979",
+      "sourceTitle": "Collaborative Research: Elucidating and Manipulating Carbon Metabolic Niches in Soil Microbiomes using Synthetic Communities for Sustainable Agriculture",
+      "structureId": "agriculture",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies soil microbiome communities for sustainable agriculture."
+    },
+    {
+      "itemId": "nsf-2516839",
+      "sourceTitle": "Investigating PFAS Bioaccumulation Behavior, Uptake Mechanisms, and Food Quality Implications in Edible Crops",
+      "structureId": "agriculture",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies PFAS uptake and food-quality implications in edible crops."
+    },
+    {
+      "itemId": "nsf-2441842",
+      "sourceTitle": "CAREER: Integrating Forward and Reverse Genetic Approaches to Identify the Genomic Basis of Plant-Microbiome Interactions in Legumes",
+      "structureId": "agriculture",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies the genetic basis of plant-microbiome interactions in legumes."
+    },
+    {
+      "itemId": "nsf-2416119",
+      "sourceTitle": "SGR: Evaluating Microbial Inoculants Impact on Yield of Lakota Winter Squash Companion Planted with Hidatsa Red Beans",
+      "structureId": "agriculture",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies microbial inoculants and yield in squash and bean companion planting."
+    },
+    {
+      "itemId": "nsf-2240487",
+      "sourceTitle": "SBIR Phase II:  A scalable platform to produce nematode pheromones for crop protection",
+      "structureId": "agriculture",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies nematode pheromones for crop protection."
+    },
+    {
+      "itemId": "nsf-2232769",
+      "sourceTitle": "SBIR Phase I:  Engineering the Plant Microbiome to Reduce Disease in Crops",
+      "structureId": "agriculture",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies plant microbiome engineering to reduce crop disease."
+    },
+    {
+      "itemId": "nsf-2208133",
+      "sourceTitle": "RUI: CAS-Climate: Carbon sequestration through enhanced weathering in agricultural soils with co-benefits to soil quality and crop yield",
+      "structureId": "agriculture",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies enhanced weathering in agricultural soils with crop-yield co-benefits."
+    },
+    {
+      "itemId": "nsf-2120153",
+      "sourceTitle": "BII: New Roots for Restoration: integrating plant traits, communities, and the soil ecosphere to advance restoration of natural and agricultural systems",
+      "structureId": "agriculture",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies plant traits and soil systems for restoration of agricultural and natural systems."
+    },
+    {
+      "itemId": "nsf-2702004",
+      "sourceTitle": "Collaborative Research: ORCC: Carryover effects of multiple climate change stressors in oysters: mechanisms and consequences across stages of ontogeny",
+      "structureId": "climate",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies the effects of climate-change stressors on oysters across life stages."
+    },
+    {
+      "itemId": "nsf-2520742",
+      "sourceTitle": "Acclimation and Adaptation in Soil Microbes After 23 years of Warming",
+      "structureId": "climate",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies soil microbial acclimation and adaptation after 23 years of warming."
+    },
+    {
+      "itemId": "nsf-2325922",
+      "sourceTitle": "Collaborative Research: BoCP-Design: Climate change alteration of soils functional biodiversity of the Paramos, Colombia",
+      "structureId": "climate",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies climate-change effects on soil functional biodiversity in the Colombian Paramos."
+    },
+    {
+      "itemId": "nsf-2208133",
+      "sourceTitle": "RUI: CAS-Climate: Carbon sequestration through enhanced weathering in agricultural soils with co-benefits to soil quality and crop yield",
+      "structureId": "climate",
+      "locator": "NSF Awards API: title",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies carbon sequestration through enhanced weathering in agricultural soils."
+    }
+  ],
+  "announcements": [
+    {
+      "id": "spiber-stella-knitwear-2026",
+      "publisher": "Spiber",
+      "date": "2026-10-05",
+      "url": "https://spiber.inc/en/news/StellaMcCartney-Spiber-BrewedProtein",
+      "sourceTitle": "Three knitwear pieces featuring Brewed Protein™ fiber launch as part of the Stella McCartney Winter 2026 Collection",
+      "title": "Spiber reports fermented-protein fiber in Stella McCartney knitwear",
+      "domains": [
+        "industrial",
+        "synbio"
+      ],
+      "organizations": [
+        "Spiber",
+        "Stella McCartney"
+      ],
+      "products": [
+        "Brewed Protein fiber"
+      ],
+      "facts": {
+        "product": "Three knitwear pieces in the Stella McCartney Winter 2026 collection",
+        "composition": "25% Brewed Protein fiber; 75% RWS-certified wool",
+        "process": "Microbial fermentation of plant-derived sugars",
+        "availabilityClaim": "Spiber reported retail availability on the announcement date."
+      },
+      "summary": "Spiber reported that three Stella McCartney knitwear designs used a blend containing its fermentation-derived protein fiber. This is a dated supplier announcement; retail availability and performance are not independently verified.",
+      "locator": "Announcement date and opening three paragraphs",
+      "targets": {
+        "industry-textiles": "The announcement explicitly describes knitwear and its fiber blend.",
+        "industry-materials": "The supplier identifies a protein-based fiber produced by microbial fermentation.",
+        "cultivation": "The announcement identifies microbial fermentation of plant-derived sugars.",
+        "products": "The reported output is a textile fiber used in knitwear."
+      },
+      "retrievedAt": "2026-11-04T03:25:00Z"
+    },
+    {
+      "id": "evonik-rhamnolipid-production-2024",
+      "publisher": "Evonik",
+      "date": "2024-01-18",
+      "url": "https://www.evonik.com/en/news/press-releases/2024/01/evonik-manufactures-first-product-from-world-s-first-industrial-.html",
+      "sourceTitle": "Evonik manufactures first product from world’s first industrial-scale rhamnolipid biosurfactant plant",
+      "title": "Evonik reports initial rhamnolipid production for cleaning and personal care",
+      "domains": [
+        "industrial",
+        "synbio"
+      ],
+      "organizations": [
+        "Evonik"
+      ],
+      "products": [
+        "Rhamnolipid biosurfactants"
+      ],
+      "facts": {
+        "reportedMilestone": "First product manufactured at the new Slovakian rhamnolipid facility",
+        "process": "Fermentation using European corn sugar",
+        "namedApplications": [
+          "Household cleaners",
+          "Shampoos",
+          "Micellar waters",
+          "Industrial coatings"
+        ],
+        "reportedPlace": "Slovenská Ľupča, Slovakia"
+      },
+      "summary": "Evonik announced initial output from a Slovakian facility making rhamnolipid biosurfactants through fermentation. It named household cleaners and personal care among the intended uses. This records the supplier’s announcement, not independently verified operating capacity or product performance.",
+      "locator": "January 18, 2024 release; production, fermentation and named application paragraphs",
+      "targets": {
+        "industry-chemicals": "The source identifies fermentation-made rhamnolipid surfactants as chemical ingredients.",
+        "consumer-care": "The source explicitly names shampoos and micellar waters as personal care applications.",
+        "consumer-cleaning": "The source explicitly names household cleaners as an application.",
+        "cultivation": "The source describes fermentation using corn sugar.",
+        "products": "The reported products are rhamnolipid biosurfactants."
+      },
+      "retrievedAt": "2026-11-04T03:25:00Z"
+    },
+    {
+      "id": "givaudan-silk-icare-2024",
+      "publisher": "Givaudan",
+      "date": "2024-04-10",
+      "url": "https://www.givaudan.com/media/trade-media/2024/givaudan-active-beauty-unveils-silk-icare",
+      "sourceTitle": "Givaudan Active Beauty unveils Silk-iCare™, the ultimate vegan biomimetic silk for skin perfection",
+      "title": "Givaudan introduces a fermentation-made silk ingredient for cosmetics",
+      "domains": [
+        "industrial",
+        "synbio"
+      ],
+      "organizations": [
+        "Givaudan"
+      ],
+      "products": [
+        "Silk-iCare"
+      ],
+      "facts": {
+        "ingredient": "Silk-iCare biomimetic silk protein",
+        "productionMethod": "Fermentation",
+        "application": "Cosmetic skin-care ingredient"
+      },
+      "summary": "Givaudan announced Silk-iCare, a cosmetic ingredient based on silk proteins produced through fermentation. The record identifies the ingredient and its stated application; it does not adopt the supplier’s skin-benefit or environmental claims.",
+      "locator": "April 10, 2024 release; opening and production-method paragraphs",
+      "targets": {
+        "consumer-care": "The release presents the ingredient for cosmetic skin-care use.",
+        "industry-chemicals": "The source identifies a fermentation-made protein ingredient supplied for cosmetics.",
+        "cultivation": "The source explicitly identifies fermentation as the production method.",
+        "products": "The announced output is a cosmetic ingredient."
+      },
+      "retrievedAt": "2026-11-04T03:25:00Z"
+    },
+    {
+      "id": "novonesis-progress-proteases-2025",
+      "publisher": "Novonesis",
+      "date": "2025-03-31",
+      "url": "https://www.novonesis.com/en/news/novonesis-launches-unmatched-protease-portfolio-swift-and-efficient-stain-removal",
+      "sourceTitle": "Novonesis launches an unmatched protease portfolio for swift and efficient stain removal",
+      "title": "Novonesis launches two protease ingredients for laundry detergents",
+      "domains": [
+        "industrial",
+        "synbio"
+      ],
+      "organizations": [
+        "Novonesis"
+      ],
+      "products": [
+        "Progress Beyond",
+        "Progress Go"
+      ],
+      "facts": {
+        "products": [
+          "Progress Beyond",
+          "Progress Go"
+        ],
+        "ingredientClass": "Protease enzymes",
+        "application": "Liquid laundry detergents",
+        "announcementDateline": "Copenhagen, Denmark"
+      },
+      "summary": "Novonesis announced two protease products, Progress Beyond and Progress Go, for liquid laundry detergents. This is a supplier-reported product launch; comparative cleaning, stability and environmental benefits are not independently established by this record.",
+      "locator": "March 31, 2025 release; opening product announcement",
+      "targets": {
+        "consumer-cleaning": "The announcement explicitly places these enzyme ingredients in liquid laundry detergents.",
+        "industry-chemicals": "The source identifies protease enzymes supplied as detergent ingredients.",
+        "products": "The reported outputs are two protease ingredient products."
+      },
+      "retrievedAt": "2026-11-04T03:25:00Z"
+    },
+    {
+      "id": "mycoworks-kobold-sofa-2025",
+      "publisher": "MycoWorks via PR Newswire",
+      "date": "2025-04-04",
+      "url": "https://www.prnewswire.com/news-releases/reishi-enters-a-new-era-of-interior-design-with-its-first-industrial-collaboration-with-ligne-roset-302420711.html",
+      "sourceTitle": "Reishi™ Enters a New Era of Interior Design with Its First Industrial Collaboration with Ligne Roset",
+      "title": "MycoWorks reports mycelium material in Ligne Roset’s Kobold sofa",
+      "domains": [
+        "industrial"
+      ],
+      "organizations": [
+        "MycoWorks",
+        "Ligne Roset"
+      ],
+      "products": [
+        "Reishi",
+        "Kobold sofa"
+      ],
+      "facts": {
+        "reportedProduct": "Kobold sofa by Ligne Roset",
+        "material": "Reishi, made from mycelium using the Fine Mycelium platform",
+        "designEventDate": "2025-04-03",
+        "publicationDate": "2025-04-04",
+        "reportedEventPlace": "Palais de Tokyo, Paris",
+        "availabilityClaim": "MycoWorks stated inclusion in the Ligne Roset 2025 catalog."
+      },
+      "summary": "In an April 4 announcement, MycoWorks reported use of its mycelium-derived Reishi material in Ligne Roset’s Kobold sofa, unveiled the previous day. The record captures a furnishing application without treating supplier claims about durability, scale or sustainability as independently verified.",
+      "locator": "MycoWorks-issued release; opening paragraph, product catalog paragraph and About Reishi",
+      "targets": {
+        "consumer-living": "The announcement explicitly identifies a sofa and home furnishing application.",
+        "industry-materials": "The source identifies mycelium-derived Reishi as the furnishing material.",
+        "products": "The reported output is a mycelium-based material used in a sofa."
+      },
+      "retrievedAt": "2026-11-04T03:25:00Z"
+    },
+    {
+      "id": "illumina-miseq-i100-2024",
+      "publisher": "Illumina",
+      "date": "2024-10-09",
+      "url": "https://assets.illumina.com/company/news-center/press-releases/2024/808df13c-52d9-4012-b1b9-17deac6dcd0a.html",
+      "sourceTitle": "Illumina introduces the MiSeq i100 Series: its simplest, fastest benchtop sequencers",
+      "title": "Illumina introduces MiSeq i100 benchtop sequencing systems",
+      "domains": [
+        "tools"
+      ],
+      "organizations": [
+        "Illumina"
+      ],
+      "products": [
+        "MiSeq i100",
+        "MiSeq i100 Plus"
+      ],
+      "facts": {
+        "instrumentFamily": "MiSeq i100 Series",
+        "instrumentType": "Benchtop next-generation DNA sequencing systems",
+        "announcementDate": "2024-10-09",
+        "announcedShippingWindow": "2025"
+      },
+      "summary": "Illumina announced the MiSeq i100 family of benchtop next-generation DNA sequencing systems, with global shipment planned for 2025. This record captures the dated instrument announcement, not independent verification of speed, accuracy or present availability.",
+      "locator": "October 9, 2024 release; opening announcement and shipping paragraph",
+      "targets": {
+        "lab-sequencing": "The release explicitly introduces benchtop instruments for next-generation DNA sequencing."
+      },
+      "retrievedAt": "2026-11-04T03:35:31Z"
+    },
+    {
+      "id": "beckman-biomek-i3-2025",
+      "publisher": "Beckman Coulter Life Sciences",
+      "date": "2025-12-02",
+      "url": "https://www.beckman.com/news/biomek-i3-benchtop-liquid-handler",
+      "sourceTitle": "Beckman Coulter Life Sciences Introduces the Biomek i3 Benchtop Liquid Handler, a Small but Mighty Addition to Its Portfolio of Automated Workstations",
+      "title": "Beckman Coulter introduces the Biomek i3 automated liquid handler",
+      "domains": [
+        "tools"
+      ],
+      "organizations": [
+        "Beckman Coulter Life Sciences"
+      ],
+      "products": [
+        "Biomek i3 Benchtop Liquid Handler"
+      ],
+      "facts": {
+        "instrument": "Biomek i3 Benchtop Liquid Handler",
+        "operation": "Automated liquid handling",
+        "intendedWorkflows": "Low- to medium-throughput research workflows",
+        "statedApplications": [
+          "Genomic workflows",
+          "Cell-based assays",
+          "Biochemical assays"
+        ],
+        "diagnosticQualification": "Not intended or validated for diagnosing disease or other conditions."
+      },
+      "summary": "Beckman Coulter Life Sciences announced a benchtop automated liquid handler for low- to medium-throughput research workflows. The source identifies genomic and assay applications and states that the instrument is not intended or validated for diagnosis.",
+      "locator": "December 2, 2025 release; opening, workflow and research-use paragraphs",
+      "targets": {
+        "lab-automation": "The announced instrument automates liquid handling and laboratory protocols. This is physical workflow automation, not generic AI research.",
+        "lab-benches": "The release identifies liquid-handling equipment for research assays and sample workflows at bench scale."
+      },
+      "retrievedAt": "2026-11-04T03:35:31Z"
+    },
+    {
+      "id": "zeiss-axioscan-spatial-2025",
+      "publisher": "ZEISS Research Microscopy Solutions",
+      "date": "2025-04-25",
+      "url": "https://www.zeiss.com/microscopy/en/about-us/newsroom/press-releases/2025/axioscan-spatial-biology.html",
+      "sourceTitle": "ZEISS supports the transition of spatial biology to clinical research",
+      "title": "ZEISS launches Axioscan 7 spatial biology slide-scanning workflow",
+      "domains": [
+        "tools"
+      ],
+      "organizations": [
+        "ZEISS Research Microscopy Solutions",
+        "Ultivue"
+      ],
+      "products": [
+        "Axioscan 7 spatial biology",
+        "OmniVUE reagents"
+      ],
+      "facts": {
+        "instrument": "Axioscan 7 spatial biology",
+        "instrumentType": "Slide scanner for fluorescence and brightfield imaging",
+        "application": "Spatial biology in clinical research",
+        "workflowFeatures": [
+          "Multiplex immunofluorescence imaging",
+          "Automated scanning",
+          "Staining reagents"
+        ],
+        "reagentPartner": "Ultivue"
+      },
+      "summary": "ZEISS announced Axioscan 7 spatial biology, a slide-scanning workflow for research using fluorescence and brightfield imaging. The release also describes automated scanning and partner staining reagents. Research use is not a clinical diagnostic approval.",
+      "locator": "April 25, 2025 release; launch, automated scanning and mIF staining reagent sections",
+      "targets": {
+        "lab-microscopy": "The source describes fluorescence and brightfield slide imaging for spatial biology research.",
+        "lab-automation": "The release explicitly describes automated slide scanning and workflow operation.",
+        "lab-benches": "The release identifies Ultivue OmniVUE staining reagents as part of sample preparation for the imaging workflow."
+      },
+      "retrievedAt": "2026-11-04T03:35:31Z"
+    },
+    {
+      "id": "norgen-bacterial-ev-kit-2025",
+      "publisher": "Norgen Biotek",
+      "date": "2025-10-29",
+      "url": "https://norgenbiotek.com/node/2943",
+      "sourceTitle": "Norgen Biotek Launches Another Novel First-of-Its-Kind Kit for Bacterial Extracellular Vesicles Isolation",
+      "title": "Norgen launches a bacterial extracellular-vesicle isolation kit",
+      "domains": [
+        "tools"
+      ],
+      "organizations": [
+        "Norgen Biotek"
+      ],
+      "products": [
+        "Bacterial EV Isolation Kit"
+      ],
+      "facts": {
+        "product": "Bacterial EV Isolation Kit",
+        "application": "Isolating extracellular vesicles from bacterial samples",
+        "sourceDate": "2025-10-29"
+      },
+      "summary": "Norgen Biotek announced a kit for isolating extracellular vesicles from bacterial samples. This is a sample-preparation product announcement; the record does not independently establish comparative performance or the supplier’s priority claim.",
+      "locator": "October 29, 2025 announcement; opening product and sample-type paragraph",
+      "targets": {
+        "lab-benches": "The announced kit is a bench sample-preparation tool for bacterial extracellular vesicles."
+      },
+      "retrievedAt": "2026-11-04T03:35:31Z"
+    }
+  ],
+  "ecosystemReviewedAt": "2026-11-04T03:46:23Z"
+}

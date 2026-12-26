@@ -1,0 +1,115 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07862569",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=RNA&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "941b38bb40ad22a2735524a3e5eec3a8335f35ce5085d891208276eb4312323d",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07862569",
+      "briefTitle": "DOR/ISL in Pediatric Participants With HIV-1, <18 Years of Age and ≥ 35 kg"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-07",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-07",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Merck Sharp & Dohme LLC",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "HIV-1",
+      "HIV Infection"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "DOR/ISL"
+      }
+    ],
+    "locations": []
+  },
+  "editorialSummary": "Registry record NCT07862569, first posted 2026-10-07; sponsor: Merck Sharp & Dohme LLC. Phase 2. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [],
+  "geographySources": [],
+  "publicCompanies": [
+    {
+      "symbol": "MRK",
+      "exchange": "NYSE",
+      "name": "Merck & Co., Inc.",
+      "role": "Parent of lead sponsor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07862569",
+      "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Merck Sharp & Dohme LLC; retained snapshot facts.sponsor.name"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "MRK",
+      "exchange": "NYSE",
+      "name": "Merck & Co., Inc.",
+      "cik": "0000310158",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.merck.com/news/merck-completes-acquisition-of-verona-pharma/",
+      "identityLocator": "October 7, 2025 completion announcement, opening paragraph and Ohtuvayre context",
+      "identityNote": "Merck completed its acquisition of Verona Pharma on October 7, 2025. Verona became wholly owned and its VRNA ADSs ceased listing; MRK is a current-parent connection, not the original 2024 applicant identity.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = MRK",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "Merck & Co., Inc."
+      },
+      "aliasEvidence": [
+        {
+          "aliases": [
+            "Merck Sharp & Dohme LLC"
+          ],
+          "relationship": "Parent of sponsor",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+          "locator": "2025 Form 10-K, Liquidity and Capital Resources: subsidiary Merck Sharp & Dohme Corp., now Merck Sharp & Dohme LLC",
+          "note": "Merck Sharp & Dohme LLC belongs to Merck & Co., Inc. This is the US-listed MRK group, not Merck KGaA or its EMD Serono subsidiaries."
+        },
+        {
+          "aliases": [
+            "Verona Pharma plc"
+          ],
+          "relationship": "Current parent after acquisition",
+          "sourceUrl": "https://www.merck.com/news/merck-completes-acquisition-of-verona-pharma/",
+          "locator": "October 7, 2025 completion announcement, opening paragraph and Ohtuvayre context",
+          "note": "Merck completed its acquisition of Verona Pharma on October 7, 2025. Verona became wholly owned and its VRNA ADSs ceased listing; MRK is a current-parent connection, not the original 2024 applicant identity."
+        }
+      ],
+      "itemEvidence": {
+        "itemId": "ctg-nct07862569",
+        "role": "Parent of lead sponsor",
+        "sourceUrl": "https://clinicaltrials.gov/study/NCT07862569",
+        "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Merck Sharp & Dohme LLC; retained snapshot facts.sponsor.name",
+        "sourceOrganization": "Merck Sharp & Dohme LLC",
+        "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

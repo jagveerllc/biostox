@@ -1,0 +1,80 @@
+{
+  "captureFormat": "biostox-bounded-source-extraction-v1",
+  "captureKind": "BoundedExtraction",
+  "sourceUrl": "https://www.epa.gov/newsreleases/excavation-efforts-mark-new-milestone-hidden-lane-landfill-superfund-remediation",
+  "sourceTitle": "Excavation efforts mark new milestone in Hidden Lane Landfill Superfund remediation",
+  "publisher": "U.S. Environmental Protection Agency",
+  "publishedAt": "2024-02-15",
+  "retrievedAt": "2026-11-02",
+  "license": "Only bibliographic/geographic facts and original editorial summaries are retained. EPA website documents can have differing copyright conditions; no blanket public-domain claim is made for the source.",
+  "captureNote": "This file retains selected passages and a curator-authored extraction. It is not a complete page capture. Its SHA-256 identifies these exact retained bytes only.",
+  "editorialSummary": "EPA announced planned excavation of a TCE source area at Hidden Lane Landfill in Sterling, Virginia. The release describes subsequent in-situ bioremediation and chemical reduction for groundwater; it does not report that this later phase was complete.",
+  "selectedPassages": [],
+  "associationBasis": [
+    {
+      "structureId": "soil",
+      "role": "Remediation context",
+      "context": "Terrestrial landfill source area; planned excavation",
+      "explanation": "EPA’s site profile identifies contaminated soil and debris as the source-area excavation material. This is excavation context, not a claim of completed soil bioremediation.",
+      "locator": "EPA Hidden Lane site profile, Source Area section: https://cumulis.epa.gov/supercpad/SiteProfiles/index.cfm?fuseaction=second.cleanup&id=0302762"
+    },
+    {
+      "structureId": "water",
+      "role": "Planned intervention",
+      "context": "Contaminated groundwater; in-situ remediation",
+      "explanation": "EPA explicitly names groundwater for the planned later bioremediation and chemical-reduction phase. No completed-treatment outcome is asserted.",
+      "locator": "Paragraph beginning Once the excavation phase is complete"
+    }
+  ],
+  "supplementalSources": [
+    {
+      "url": "https://cumulis.epa.gov/supercpad/SiteProfiles/index.cfm?fuseaction=second.cleanup&id=0302762",
+      "title": "Hidden Lane Landfill — EPA Superfund site profile",
+      "locator": "Source Area section",
+      "editorialSummary": "The site profile identifies the source-area excavation material as contaminated soil and debris. The historical item records the February 2024 planned-remediation announcement; later progress in the profile is not treated as known at that announcement date."
+    }
+  ],
+  "geography": [
+    {
+      "label": "Sterling, Virginia · place reference point",
+      "latitude": 39.004733,
+      "longitude": -77.405368,
+      "role": "Remediation area locality",
+      "context": "EPA locates the Hidden Lane site in Sterling. Coordinates are the Census 2024 representative point for Sterling CDP, not the landfill boundary or treatment wells.",
+      "locator": "EPA opening paragraph; U.S. Census 2024 National Places Gazetteer, GEOID 5175376, INTPTLAT/INTPTLONG; see sources/geography-reference.json."
+    }
+  ],
+  "notes": [],
+  "geographicReference": {
+    "captureFormat": "biostox-bounded-source-extraction-v1",
+    "captureKind": "SelectedPublicGeographicFacts",
+    "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "publisher": "U.S. Census Bureau",
+    "title": "2024 National Places Gazetteer",
+    "retrievedAt": "2026-11-02",
+    "version": "2024",
+    "archiveFilename": "2024_Gaz_place_national.zip",
+    "archiveSha256": "cf262fc92b2326f7a8c62a89d156a60eb17d64d6d35f7a62310c43bb08972c06",
+    "memberFilename": "2024_Gaz_place_national.txt",
+    "sourceDocumentation": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2024.html",
+    "recordLayout": "https://www.census.gov/programs-surveys/geography/technical-documentation/records-layout/gaz-record-layouts/gaz24-record-layouts.html",
+    "coordinateMeaning": "INTPTLAT and INTPTLONG are Census representative internal points for named statistical places; neither precise facility locations nor calculated geometric centroids.",
+    "license": "Selected U.S. Census geographic facts and numeric coordinates; no imagery or third-party material retained.",
+    "records": [
+      {
+        "USPS": "VA",
+        "GEOID": "5175376",
+        "ANSICODE": "02584925",
+        "NAME": "Sterling CDP",
+        "LSAD": "57",
+        "FUNCSTAT": "S",
+        "ALAND": "14124529",
+        "AWATER": "70026",
+        "ALAND_SQMI": "5.454",
+        "AWATER_SQMI": "0.027",
+        "INTPTLAT": "39.004733",
+        "INTPTLONG": "-77.405368"
+      }
+    ]
+  }
+}

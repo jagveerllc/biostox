@@ -1,0 +1,62 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07888075",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=monoclonal+antibody&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "37f41f6fff6ea5834fb1f27c84790549f1b54efb1b928ebfd1d554fb8b690202",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07888075",
+      "briefTitle": "Master Protocol for the Study of Rilogrotug for the Treatment of Weight Loss and Anorexia in Patients With Cancer Cachexia and mCRC or mNSCLC"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-22",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-28",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "AVEO Pharmaceuticals, Inc.",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Cachexia; Cancer",
+      "Cachexia",
+      "Cachexia-Anorexia Syndrome",
+      "Metastatic Colorectal Cancer (CRC)",
+      "Metastatic Non-small Cell Lung Cancer (NSCLC)",
+      "Weight Loss",
+      "Anorexia"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "BIOLOGICAL",
+        "name": "Rilogrotug"
+      },
+      {
+        "type": "BIOLOGICAL",
+        "name": "Placebo"
+      }
+    ],
+    "locations": []
+  },
+  "editorialSummary": "Registry record NCT07888075, first posted 2026-10-22; sponsor: AVEO Pharmaceuticals, Inc.. Phase 2, Phase 3. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [],
+  "geographySources": []
+}

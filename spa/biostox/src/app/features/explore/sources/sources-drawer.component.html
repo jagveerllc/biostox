@@ -1,0 +1,147 @@
+<div class="backdrop" (click)="closed.emit()" aria-hidden="true"></div>
+<div
+  class="drawer"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="sources-title"
+  appDialogFocus
+  (escaped)="closed.emit()"
+  data-testid="sources-drawer"
+>
+  <header>
+    <div>
+      <p class="eyebrow">WHERE THE RECORDS COME FROM</p>
+      <h2 id="sources-title">Sources</h2>
+    </div>
+    <button type="button" class="close" (click)="closed.emit()" aria-label="Close sources">
+      ×
+    </button>
+  </header>
+  @switch (load().status) {
+    @case ('ready') {
+      <ul class="sources">
+        @for (source of sources(); track source.key) {
+          <li [attr.data-health]="source.health" data-testid="source">
+            <div class="name">
+              <span class="dot" aria-hidden="true"></span>
+              <h3>{{ source.label }}</h3>
+              <span class="state">{{ healthLabels[source.health] }}</span>
+            </div>
+            <p class="publisher">{{ source.publisher }}</p>
+            <p class="status">{{ source.status }}</p>
+            @if (source.error; as error) {
+              <p class="error">
+                {{ error.message }}
+                @if (error.code) {
+                  <code>{{ error.code }}</code>
+                }
+              </p>
+            }
+            <p class="counts">
+              {{ source.itemCount | regionNumber }}
+              {{ source.itemCount === 1 ? source.unit[0] : source.unit[1] }} ·
+              {{ source.newLast24h | regionNumber }} new in the last 24 h
+              @if (source.next) {
+                · next check {{ source.next }}
+              }
+            </p>
+            @if (source.trialCoverage; as trials) {
+              <div class="coverage">
+                <h4>Trial coverage</h4>
+                @if (trials.liveFrom) {
+                  <p>
+                    {{ trials.liveCaughtUp ? 'Tracking' : 'Loading' }} eligible registrations since
+                    {{ trials.liveFrom }}.
+                  </p>
+                }
+                @if (trials.target && trials.liveFrom && trials.target >= trials.liveFrom) {
+                  <p>The live window covers the requested history.</p>
+                } @else if (trials.loading === 'Company' || trials.loading === 'Ended') {
+                  <p>
+                    @if (trials.loading === 'Company') {
+                      Loading companies' active Phase 2 and 3 studies of any age.
+                    } @else {
+                      Loading companies' Phase 2 and 3 studies that ended recently.
+                    }
+                    @if (trials.loadedFrom) {
+                      Registrations back to {{ trials.loadedFrom }} are in.
+                    }
+                    All other active studies come next.
+                  </p>
+                } @else {
+                  <p>
+                    Companies' active Phase 2 and 3 studies of any age are in.
+                    @if (trials.activeFrom) {
+                      Older active studies searched back to {{ trials.activeFrom }}.
+                    } @else {
+                      Older active studies awaiting the first completed date range.
+                    }
+                    @if (
+                      trials.target && (!trials.activeFrom || trials.target < trials.activeFrom)
+                    ) {
+                      Working back to {{ trials.target }}.
+                    }
+                    @if (trials.loading === 'Results') {
+                      Loading companies' Phase 2 and 3 studies with posted results of any age{{
+                        trials.loadedFrom ? '; back to ' + trials.loadedFrom + ' are in' : ''
+                      }}.
+                    }
+                    @if (trials.activeChecked) {
+                      Updates checked from {{ trials.activeChecked }}.
+                    }
+                  </p>
+                }
+                <p>
+                  @if (source.refreshed) {
+                    Last full check of known trial IDs {{ source.refreshed }}.
+                  } @else {
+                    First check of known trial IDs pending.
+                  }
+                  @if (trials.refreshChecked) {
+                    {{ trials.refreshChecked | regionNumber }} checked this pass.
+                  }
+                  @if (trials.missing) {
+                    {{ trials.missing }} missing from the last pass. Earlier records are retained.
+                  }
+                </p>
+                @if (trials.historyError) {
+                  <p class="error">Older study search failed. {{ trials.historyError }}</p>
+                }
+                @if (trials.refreshError) {
+                  <p class="error">Trial ID check failed. {{ trials.refreshError }}</p>
+                }
+              </div>
+            }
+            <button
+              type="button"
+              class="terms-toggle"
+              [attr.aria-expanded]="openTerms().has(source.key)"
+              [attr.aria-controls]="'source-terms-' + $index"
+              (click)="toggleTerms(source.key)"
+            >
+              Terms
+            </button>
+            <div
+              class="terms"
+              [id]="'source-terms-' + $index"
+              [hidden]="!openTerms().has(source.key)"
+            >
+              <p>{{ source.terms }}</p>
+              @if (source.termsUrl; as url) {
+                <a [href]="url" target="_blank" rel="noopener noreferrer">Read the terms ↗</a>
+              }
+            </div>
+          </li>
+        } @empty {
+          <li class="empty">No sources are configured.</li>
+        }
+      </ul>
+    }
+    @case ('error') {
+      <app-load-error compact message="The sources could not be loaded." (retry)="retry()" />
+    }
+    @default {
+      <p class="message" role="status">Loading sources…</p>
+    }
+  }
+</div>

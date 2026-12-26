@@ -1,0 +1,59 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2621756",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=biomanufacturing&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "915dbb8c6a647029951353a911ad39f798a682c072390333134342dfb5f1649d",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2621756",
+    "title": "A new microfluidic model and metabolomic perspective to unlock the mystery of lingering diabetic CVDs",
+    "date": "07/31/2026",
+    "startDate": "09/15/2026",
+    "awardeeName": "University of Maryland Baltimore County",
+    "awardeeCity": "BALTIMORE",
+    "awardeeStateCode": "MD",
+    "awardeeCountryCode": "US",
+    "perfCity": "BALTIMORE",
+    "perfStateCode": "MD",
+    "perfCountryCode": "US",
+    "program": "BIOMEDICAL ENGINEERING",
+    "fundProgramName": "Special Initiatives, Engineering of Biomed Systems"
+  },
+  "editorialSummary": "NSF award 2621756, recorded 2026-07-31, supports University of Maryland Baltimore County. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "lab-benches",
+      "context": "Named technology in the source title; funded research scope, not a commercial launch or demonstrated performance. Reference equipment is not a depiction of the funded project.",
+      "explanation": "The title identifies a microfluidic research model and metabolomic methods. This is a bench-model topic, not evidence of a particular lab instrument or clinical outcome.",
+      "locator": "NSF Awards API: title",
+      "role": "Reviewed application topic"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Baltimore, MD, United States",
+      "latitude": 39.300032,
+      "longitude": -76.610476,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Baltimore city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 2404000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "MD",
+      "GEOID": "2404000",
+      "NAME": "Baltimore city",
+      "INTPTLAT": "39.300032",
+      "INTPTLONG": "-76.610476"
+    }
+  ],
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

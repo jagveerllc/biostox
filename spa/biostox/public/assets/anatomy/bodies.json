@@ -1,0 +1,668 @@
+{
+ "version": 2,
+ "license": "CC-BY-4.0",
+ "bodies": {
+  "female": {
+   "source": "https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.10/assets/3d-vh-f-united.glb",
+   "sourceSha256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+   "sha256": "c4be141dca8fd747291d045f3e0122da247a20c14d7cdfa4f832ca25eb18635c",
+   "parts": [
+    {
+     "id": "skin",
+     "anchor": [
+      0.123,
+      0.905,
+      0.067
+     ],
+     "minimum": [
+      -0.480847,
+      0,
+      -0.16353
+     ],
+     "step": 0.00010118892,
+     "positions": {
+      "offset": 0,
+      "bytes": 114669,
+      "count": 90006
+     },
+     "indices": {
+      "offset": 114669,
+      "bytes": 268560,
+      "count": 180000
+     }
+    },
+    {
+     "id": "brain",
+     "anchor": [
+      -0.004,
+      1.58,
+      0.073
+     ],
+     "minimum": [
+      -0.068517,
+      1.50403,
+      -0.092476
+     ],
+     "step": 0.000020366551,
+     "positions": {
+      "offset": 383229,
+      "bytes": 191244,
+      "count": 105576
+     },
+     "indices": {
+      "offset": 574473,
+      "bytes": 292303,
+      "count": 209586
+     }
+    },
+    {
+     "id": "eyes",
+     "anchor": [
+      0.038,
+      1.558,
+      0.087
+     ],
+     "minimum": [
+      -0.047521,
+      1.545325,
+      0.062294
+     ],
+     "step": 0.000011884947,
+     "positions": {
+      "offset": 866776,
+      "bytes": 19750,
+      "count": 13350
+     },
+     "indices": {
+      "offset": 886526,
+      "bytes": 36122,
+      "count": 26928
+     }
+    },
+    {
+     "id": "breast",
+     "anchor": [
+      -0.101,
+      1.19,
+      0.142
+     ],
+     "minimum": [
+      -0.135204,
+      1.150955,
+      0.076372
+     ],
+     "step": 0.000033009509,
+     "positions": {
+      "offset": 922648,
+      "bytes": 45399,
+      "count": 35931
+     },
+     "indices": {
+      "offset": 968047,
+      "bytes": 95849,
+      "count": 71586
+     }
+    },
+    {
+     "id": "lungs",
+     "anchor": [
+      -0.052,
+      1.274,
+      0.045
+     ],
+     "minimum": [
+      -0.124391,
+      1.159686,
+      -0.100906
+     ],
+     "step": 0.00003065467,
+     "positions": {
+      "offset": 1063896,
+      "bytes": 47209,
+      "count": 30243
+     },
+     "indices": {
+      "offset": 1111105,
+      "bytes": 87731,
+      "count": 71490
+     }
+    },
+    {
+     "id": "heart",
+     "anchor": [
+      0.038,
+      1.226,
+      0.05
+     ],
+     "minimum": [
+      -0.028857,
+      1.181675,
+      -0.05109
+     ],
+     "step": 0.000017402298,
+     "positions": {
+      "offset": 1198836,
+      "bytes": 71587,
+      "count": 45498
+     },
+     "indices": {
+      "offset": 1270423,
+      "bytes": 116442,
+      "count": 90000
+     }
+    },
+    {
+     "id": "liver",
+     "anchor": [
+      -0.021,
+      1.119,
+      0.056
+     ],
+     "minimum": [
+      -0.128792,
+      1.0552,
+      -0.084583
+     ],
+     "step": 0.000030168171,
+     "positions": {
+      "offset": 1386865,
+      "bytes": 42266,
+      "count": 30327
+     },
+     "indices": {
+      "offset": 1429131,
+      "bytes": 78530,
+      "count": 60000
+     }
+    },
+    {
+     "id": "kidneys",
+     "anchor": [
+      0.078,
+      1.016,
+      -0.008
+     ],
+     "minimum": [
+      -0.102626,
+      0.801752,
+      -0.083871
+     ],
+     "step": 0.000035586971,
+     "positions": {
+      "offset": 1507661,
+      "bytes": 28678,
+      "count": 20964
+     },
+     "indices": {
+      "offset": 1536339,
+      "bytes": 53339,
+      "count": 41997
+     }
+    },
+    {
+     "id": "pancreas",
+     "anchor": [
+      0.023,
+      1.062,
+      0.026
+     ],
+     "minimum": [
+      -0.047859,
+      1.030152,
+      -0.056573
+     ],
+     "step": 0.00002100253,
+     "positions": {
+      "offset": 1589678,
+      "bytes": 24767,
+      "count": 18006
+     },
+     "indices": {
+      "offset": 1614445,
+      "bytes": 46223,
+      "count": 36000
+     }
+    },
+    {
+     "id": "bowel",
+     "anchor": [
+      0.012,
+      0.96,
+      0.074
+     ],
+     "minimum": [
+      -0.120359,
+      0.779331,
+      -0.09099
+     ],
+     "step": 0.000037772965,
+     "positions": {
+      "offset": 1660668,
+      "bytes": 80363,
+      "count": 54138
+     },
+     "indices": {
+      "offset": 1741031,
+      "bytes": 136731,
+      "count": 107997
+     }
+    },
+    {
+     "id": "bladder",
+     "anchor": [
+      -0.007,
+      0.803,
+      0.053
+     ],
+     "minimum": [
+      -0.034426,
+      0.774619,
+      -0.003754
+     ],
+     "step": 0.0000075308501,
+     "positions": {
+      "offset": 1877762,
+      "bytes": 20425,
+      "count": 12219
+     },
+     "indices": {
+      "offset": 1898187,
+      "bytes": 30689,
+      "count": 23991
+     }
+    },
+    {
+     "id": "uterus",
+     "anchor": [
+      -0.006,
+      0.838,
+      0.027
+     ],
+     "minimum": [
+      -0.070622,
+      0.798832,
+      -0.030677
+     ],
+     "step": 0.00001555431,
+     "positions": {
+      "offset": 1928876,
+      "bytes": 31584,
+      "count": 23685
+     },
+     "indices": {
+      "offset": 1960460,
+      "bytes": 59281,
+      "count": 47898
+     }
+    },
+    {
+     "id": "blood",
+     "anchor": [
+      0.051,
+      1.187,
+      -0.005
+     ],
+     "minimum": [
+      -0.083423,
+      0.776867,
+      -0.095811
+     ],
+     "step": 0.000038011813,
+     "positions": {
+      "offset": 2019741,
+      "bytes": 114267,
+      "count": 92784
+     },
+     "indices": {
+      "offset": 2134008,
+      "bytes": 217758,
+      "count": 179997
+     }
+    },
+    {
+     "id": "bones",
+     "anchor": [
+      -0.134,
+      0.511,
+      0.017
+     ],
+     "minimum": [
+      -0.184228,
+      0.059556,
+      -0.126939
+     ],
+     "step": 0.000088562384,
+     "positions": {
+      "offset": 2351766,
+      "bytes": 137354,
+      "count": 114843
+     },
+     "indices": {
+      "offset": 2489120,
+      "bytes": 297440,
+      "count": 239988
+     }
+    }
+   ]
+  },
+  "male": {
+   "source": "https://cdn.humanatlas.io/digital-objects/ref-organ/united-male/v1.10/assets/3d-vh-m-united.glb",
+   "sourceSha256": "fae3ac193835e9e24cd13a0d0f11e6788183b290b0691b9b83ec81d907d94581",
+   "sha256": "c865096ef73edacae04d0ab88f585da8c136701761f0e7760ec8870be3dc0db2",
+   "parts": [
+    {
+     "id": "skin",
+     "anchor": [
+      0.135,
+      1.091,
+      0.105
+     ],
+     "minimum": [
+      -0.521522,
+      0,
+      -0.162816
+     ],
+     "step": 0.00011134919,
+     "positions": {
+      "offset": 0,
+      "bytes": 113818,
+      "count": 90006
+     },
+     "indices": {
+      "offset": 113818,
+      "bytes": 226792,
+      "count": 180000
+     }
+    },
+    {
+     "id": "brain",
+     "anchor": [
+      -0.004,
+      1.746,
+      0.085
+     ],
+     "minimum": [
+      -0.068905,
+      1.670016,
+      -0.080179
+     ],
+     "step": 0.000020352755,
+     "positions": {
+      "offset": 340610,
+      "bytes": 191035,
+      "count": 105585
+     },
+     "indices": {
+      "offset": 531645,
+      "bytes": 292177,
+      "count": 209541
+     }
+    },
+    {
+     "id": "eyes",
+     "anchor": [
+      0.036,
+      1.723,
+      0.101
+     ],
+     "minimum": [
+      -0.047579,
+      1.711161,
+      0.075655
+     ],
+     "step": 0.000011665904,
+     "positions": {
+      "offset": 823822,
+      "bytes": 19867,
+      "count": 13356
+     },
+     "indices": {
+      "offset": 843689,
+      "bytes": 36224,
+      "count": 26955
+     }
+    },
+    {
+     "id": "lungs",
+     "anchor": [
+      -0.064,
+      1.393,
+      0.087
+     ],
+     "minimum": [
+      -0.12567,
+      1.298714,
+      -0.087844
+     ],
+     "step": 0.000031671177,
+     "positions": {
+      "offset": 879913,
+      "bytes": 41090,
+      "count": 25023
+     },
+     "indices": {
+      "offset": 921003,
+      "bytes": 70002,
+      "count": 58347
+     }
+    },
+    {
+     "id": "heart",
+     "anchor": [
+      0.015,
+      1.377,
+      0.091
+     ],
+     "minimum": [
+      -0.044076,
+      1.336514,
+      -0.010615
+     ],
+     "step": 0.000015173256,
+     "positions": {
+      "offset": 991005,
+      "bytes": 70395,
+      "count": 44676
+     },
+     "indices": {
+      "offset": 1061400,
+      "bytes": 124142,
+      "count": 89961
+     }
+    },
+    {
+     "id": "liver",
+     "anchor": [
+      -0.048,
+      1.277,
+      0.104
+     ],
+     "minimum": [
+      -0.133964,
+      1.193076,
+      -0.081202
+     ],
+     "step": 0.000023671229,
+     "positions": {
+      "offset": 1185542,
+      "bytes": 49223,
+      "count": 30000
+     },
+     "indices": {
+      "offset": 1234765,
+      "bytes": 77825,
+      "count": 60000
+     }
+    },
+    {
+     "id": "kidneys",
+     "anchor": [
+      0.068,
+      1.182,
+      0.017
+     ],
+     "minimum": [
+      -0.097626,
+      0.950421,
+      -0.064254
+     ],
+     "step": 0.000038952163,
+     "positions": {
+      "offset": 1312590,
+      "bytes": 28276,
+      "count": 21159
+     },
+     "indices": {
+      "offset": 1340866,
+      "bytes": 52894,
+      "count": 41997
+     }
+    },
+    {
+     "id": "pancreas",
+     "anchor": [
+      0.011,
+      1.26,
+      0.05
+     ],
+     "minimum": [
+      -0.034788,
+      1.216689,
+      -0.028108
+     ],
+     "step": 0.000013603567,
+     "positions": {
+      "offset": 1393760,
+      "bytes": 26388,
+      "count": 18177
+     },
+     "indices": {
+      "offset": 1420148,
+      "bytes": 47288,
+      "count": 35997
+     }
+    },
+    {
+     "id": "bowel",
+     "anchor": [
+      0.01,
+      1.137,
+      0.129
+     ],
+     "minimum": [
+      -0.116772,
+      0.874206,
+      -0.081469
+     ],
+     "step": 0.000054975079,
+     "positions": {
+      "offset": 1467436,
+      "bytes": 72621,
+      "count": 49650
+     },
+     "indices": {
+      "offset": 1540057,
+      "bytes": 133783,
+      "count": 107985
+     }
+    },
+    {
+     "id": "bladder",
+     "anchor": [
+      -0.003,
+      0.93,
+      0.036
+     ],
+     "minimum": [
+      -0.037577,
+      0.804036,
+      -0.013054
+     ],
+     "step": 0.00001945678,
+     "positions": {
+      "offset": 1673840,
+      "bytes": 18976,
+      "count": 12660
+     },
+     "indices": {
+      "offset": 1692816,
+      "bytes": 31469,
+      "count": 23994
+     }
+    },
+    {
+     "id": "prostate",
+     "anchor": [
+      -0.001,
+      0.922,
+      0.004
+     ],
+     "minimum": [
+      -0.015077,
+      0.904822,
+      -0.025949
+     ],
+     "step": 0.0000043739083,
+     "positions": {
+      "offset": 1724285,
+      "bytes": 24730,
+      "count": 13923
+     },
+     "indices": {
+      "offset": 1749015,
+      "bytes": 32646,
+      "count": 26997
+     }
+    },
+    {
+     "id": "blood",
+     "anchor": [
+      0.018,
+      1.348,
+      0.044
+     ],
+     "minimum": [
+      -0.112583,
+      0.870052,
+      -0.08612
+     ],
+     "step": 0.000044317911,
+     "positions": {
+      "offset": 1781661,
+      "bytes": 109515,
+      "count": 92136
+     },
+     "indices": {
+      "offset": 1891176,
+      "bytes": 225386,
+      "count": 179943
+     }
+    },
+    {
+     "id": "bones",
+     "anchor": [
+      -0.132,
+      0.583,
+      0.019
+     ],
+     "minimum": [
+      -0.238682,
+      0.079636,
+      -0.11427
+     ],
+     "step": 0.000097377014,
+     "positions": {
+      "offset": 2116562,
+      "bytes": 134313,
+      "count": 113133
+     },
+     "indices": {
+      "offset": 2250875,
+      "bytes": 297755,
+      "count": 239715
+     }
+    }
+   ]
+  }
+ }
+}

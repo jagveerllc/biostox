@@ -1,0 +1,1294 @@
+[
+  {
+    "id": "company-10x-genomics",
+    "name": "10x Genomics",
+    "description": "Develops instruments and assays for single-cell and spatial analysis of biological samples.",
+    "website": "https://www.10xgenomics.com/",
+    "organization": "10x Genomics",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "lab-tools",
+          "single-cell",
+          "spatial-biology"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Xenium platform — 10x Genomics",
+        "url": "https://www.10xgenomics.com/platforms/xenium",
+        "accessedOn": "2026-11-04"
+      },
+      {
+        "title": "Chromium X — 10x Genomics",
+        "url": "https://www.10xgenomics.com/instruments/chromium-x",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-agilent-technologies",
+    "name": "Agilent Technologies",
+    "description": "Provides analytical instruments, including Seahorse systems for studying live-cell energy metabolism.",
+    "website": "https://www.agilent.com/",
+    "organization": "Agilent Technologies",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "lab-tools",
+          "analytical-instruments",
+          "cell-analysis"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Seahorse XF Pro — Agilent instrument specification",
+        "url": "https://www.agilent.com/cs/library/specifications/public/specification-sheet-seahorse-xf-pro-5994-4264en-agilent.pdf",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "ambr-250-high-throughput",
+    "name": "Ambr 250 High Throughput",
+    "description": "Automated multi-parallel bioreactor platform for bioprocess development using single-use culture vessels.",
+    "website": "https://www.sartorius.com/en/products/fermentation-bioreactors/ambr-multi-parallel-bioreactors/ambr-250-high-throughput",
+    "organization": "Sartorius",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "bioprocessing",
+          "fermentation",
+          "lab-automation"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ambr 250 High Throughput — Sartorius",
+        "url": "https://www.sartorius.com/en/products/fermentation-bioreactors/ambr-multi-parallel-bioreactors/ambr-250-high-throughput",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "ambr-250-modular",
+    "name": "Ambr 250 Modular",
+    "description": "Parallel benchtop bioreactor system using small single-use vessels for process characterization and optimization.",
+    "website": "https://www.sartorius.com/en/products/fermentation-bioreactors/ambr-multi-parallel-bioreactors/ambr-250-modular",
+    "organization": "Sartorius",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "bioprocessing",
+          "fermentation",
+          "cell-culture"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ambr 250 Modular — Sartorius",
+        "url": "https://www.sartorius.com/en/products/fermentation-bioreactors/ambr-multi-parallel-bioreactors/ambr-250-modular",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-beckman-coulter-life-sciences",
+    "name": "Beckman Coulter Life Sciences",
+    "description": "Provides laboratory instruments including automated liquid handlers and flow cytometers.",
+    "website": "https://www.beckman.com/",
+    "organization": "Beckman Coulter Life Sciences",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "lab-tools",
+          "lab-automation",
+          "cell-analysis"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Biomek i7 — Beckman Coulter Life Sciences",
+        "url": "https://www.beckman.com/liquid-handlers/biomek-i-series-automated-workstations/biomek-i7",
+        "accessedOn": "2026-11-04"
+      },
+      {
+        "title": "CytoFLEX — Beckman Coulter Life Sciences",
+        "url": "https://www.beckman.com/flow-cytometry/research-flow-cytometers/cytoflex",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-bio-rad-laboratories",
+    "name": "Bio-Rad Laboratories",
+    "description": "Supplies life-science instruments and assays, including droplet digital PCR systems for nucleic-acid measurements.",
+    "website": "https://www.bio-rad.com/",
+    "organization": "Bio-Rad Laboratories",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "lab-tools",
+          "digital-pcr",
+          "genomics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bio-Rad — droplet digital PCR portfolio",
+        "url": "https://www.bio-rad.com/en-us/life-science/droplet-digital-pcr?ID=M9HE2R15",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "bioflo-320",
+    "name": "BioFlo 320",
+    "description": "Bioprocess control station supporting autoclavable and single-use culture vessels for fermentation and cell culture.",
+    "website": "https://www.eppendorf.com/media/MAIN/01-Lab-Academy/Bioprocessing/BioFlo320/Brochure_BioFlo-320_refresher_Final.pdf",
+    "organization": "Eppendorf",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "bioprocessing",
+          "fermentation",
+          "cell-culture"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "BioFlo 320 — Eppendorf product brochure",
+        "url": "https://www.eppendorf.com/media/MAIN/01-Lab-Academy/Bioprocessing/BioFlo320/Brochure_BioFlo-320_refresher_Final.pdf",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "biomek-i7",
+    "name": "Biomek i7",
+    "description": "Automated liquid-handling workstation with configurable pipetting heads, labware positions and workflow integration.",
+    "website": "https://www.beckman.com/liquid-handlers/biomek-i-series-automated-workstations/biomek-i7",
+    "organization": "Beckman Coulter Life Sciences",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "liquid-handling",
+          "lab-automation",
+          "sample-preparation"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Biomek i7 Automated Workstation — Beckman Coulter",
+        "url": "https://www.beckman.com/liquid-handlers/biomek-i-series-automated-workstations/biomek-i7",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-biontech",
+    "name": "BioNTech",
+    "description": "Develops immunotherapies and vaccines, with research programs in cancer and infectious diseases that include mRNA approaches.",
+    "website": "https://www.biontech.com/int/en/home.html",
+    "organization": "BioNTech",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "biopharma",
+          "immunotherapy",
+          "mrna",
+          "vaccines"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "BioNTech — research and pipeline overview",
+        "url": "https://www.biontech.com/int/en/home.html",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "biostat-b",
+    "name": "Biostat B",
+    "description": "Benchtop bioreactor control system for cell cultivation and microbial fermentation.",
+    "website": "https://www.sartorius.com/en/products/fermentation-bioreactors/benchtop-bioreactors",
+    "organization": "Sartorius",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "bioprocessing",
+          "fermentation",
+          "cell-culture"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Benchtop bioreactor portfolio — Sartorius",
+        "url": "https://www.sartorius.com/en/products/fermentation-bioreactors/benchtop-bioreactors",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "chromium-x",
+    "name": "Chromium X",
+    "description": "Instrument that automates cell partitioning for Chromium single-cell workflows.",
+    "website": "https://www.10xgenomics.com/instruments/chromium-x",
+    "organization": "10x Genomics",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "single-cell",
+          "sample-preparation",
+          "genomics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chromium X — 10x Genomics",
+        "url": "https://www.10xgenomics.com/instruments/chromium-x",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "cytoflex",
+    "name": "CytoFLEX",
+    "description": "Benchtop flow cytometer for multicolor cell analysis with configurable detection channels.",
+    "website": "https://www.beckman.com/flow-cytometry/research-flow-cytometers/cytoflex",
+    "organization": "Beckman Coulter Life Sciences",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "flow-cytometry",
+          "cell-analysis"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "CytoFLEX Flow Cytometer — Beckman Coulter",
+        "url": "https://www.beckman.com/flow-cytometry/research-flow-cytometers/cytoflex",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-ginkgo-bioworks",
+    "name": "Ginkgo Bioworks",
+    "description": "Develops autonomous laboratory systems and offers remotely accessed experimental work through its cloud lab and research services.",
+    "website": "https://www.ginkgo.bio/",
+    "organization": "Ginkgo Bioworks",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "lab-automation",
+          "synthetic-biology",
+          "research-services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ginkgo Bioworks — autonomous labs",
+        "url": "https://www.ginkgo.bio/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "gridion",
+    "name": "GridION",
+    "description": "Benchtop nanopore sequencing system that operates independent MinION flow cells.",
+    "website": "https://nanoporetech.com/products/sequence",
+    "organization": "Oxford Nanopore Technologies",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "sequencing",
+          "nanopore",
+          "genomics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Oxford Nanopore sequencing devices",
+        "url": "https://nanoporetech.com/products/sequence",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-illumina",
+    "name": "Illumina",
+    "description": "Develops sequencing instruments and associated genomic analysis products for research and clinical laboratory workflows.",
+    "website": "https://www.illumina.com/",
+    "organization": "Illumina",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "lab-tools",
+          "sequencing",
+          "genomics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Illumina sequencing platform comparison",
+        "url": "https://www.illumina.com/systems/sequencing-platforms.html",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-indigo-ag",
+    "name": "Indigo Ag",
+    "description": "Offers agricultural biological products and regenerative agriculture programs, including soil-carbon services.",
+    "website": "https://www.indigoag.com/",
+    "organization": "Indigo Ag",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "agricultural-biotech",
+          "microbial-products",
+          "soil-carbon"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Indigo Ag — official website",
+        "url": "https://www.indigoag.com/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-insitro",
+    "name": "insitro",
+    "description": "Combines automated cellular experiments, human genetics and machine learning to study disease and develop therapeutics.",
+    "website": "https://www.insitro.com/",
+    "organization": "insitro",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "drug-discovery",
+          "artificial-intelligence",
+          "human-genetics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "insitro — official website",
+        "url": "https://www.insitro.com/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-lanzatech",
+    "name": "LanzaTech",
+    "description": "Uses gas fermentation to convert carbon-containing industrial emissions and waste-derived gases into ethanol and chemical building blocks.",
+    "website": "https://lanzatech.com/",
+    "organization": "LanzaTech",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "industrial-biotech",
+          "carbon-recycling",
+          "fermentation"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "LanzaTech — official website",
+        "url": "https://lanzatech.com/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "leica-stellaris",
+    "name": "Leica STELLARIS",
+    "description": "Confocal microscopy platform for fluorescence imaging, including live-cell and multiplex spatial imaging workflows.",
+    "website": "https://www.leica-microsystems.com/products/confocal-microscopes/p/stellaris",
+    "organization": "Leica Microsystems",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "microscopy",
+          "confocal-imaging",
+          "live-cell-imaging"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "STELLARIS confocal platform — Leica Microsystems",
+        "url": "https://www.leica-microsystems.com/products/confocal-microscopes/p/stellaris",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "minion",
+    "name": "MinION",
+    "description": "Portable nanopore sequencing device for reading DNA and RNA with real-time data access.",
+    "website": "https://nanoporetech.com/products/sequence",
+    "organization": "Oxford Nanopore Technologies",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "sequencing",
+          "nanopore",
+          "portable-instruments"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Oxford Nanopore sequencing devices",
+        "url": "https://nanoporetech.com/products/sequence",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "miseq-i100",
+    "name": "MiSeq i100 Series",
+    "description": "Benchtop sequencing instruments for applications including microbial genomes, targeted sequencing and gene-expression studies.",
+    "website": "https://www.illumina.com/systems/sequencing-platforms.html",
+    "organization": "Illumina",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "sequencing",
+          "genomics",
+          "microbial-genomics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Illumina sequencing platform comparison",
+        "url": "https://www.illumina.com/systems/sequencing-platforms.html",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-moderna",
+    "name": "Moderna",
+    "description": "Develops medicines based on messenger RNA, with research spanning disease prevention and treatment.",
+    "website": "https://www.modernatx.com/en-US",
+    "organization": "Moderna",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "biopharma",
+          "mrna",
+          "drug-development"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Moderna — official website",
+        "url": "https://www.modernatx.com/en-US",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-mycoworks",
+    "name": "MycoWorks",
+    "description": "Develops mycelium-based materials, including Reishi, through its Fine Mycelium platform. Its website identifies DFX Corporation as its current owner and operator.",
+    "website": "https://www.mycoworks.com/",
+    "organization": "MycoWorks",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "industrial-biotech",
+          "biomaterials",
+          "mycelium"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "MycoWorks — Fine Mycelium materials",
+        "url": "https://www.mycoworks.com/materials",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "nextseq-2000",
+    "name": "NextSeq 2000",
+    "description": "Benchtop sequencing instrument supporting exome, transcriptome and single-cell profiling workflows.",
+    "website": "https://www.illumina.com/systems/sequencing-platforms.html",
+    "organization": "Illumina",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "sequencing",
+          "genomics",
+          "single-cell"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Illumina sequencing platform comparison",
+        "url": "https://www.illumina.com/systems/sequencing-platforms.html",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "novaseq-x",
+    "name": "NovaSeq X Series",
+    "description": "Production-scale sequencing instruments for large genomic and transcriptomic projects.",
+    "website": "https://www.illumina.com/systems/sequencing-platforms/novaseq-x-plus.html",
+    "organization": "Illumina",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "sequencing",
+          "genomics",
+          "transcriptomics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "NovaSeq X Series — Illumina",
+        "url": "https://www.illumina.com/systems/sequencing-platforms/novaseq-x-plus.html",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-novonesis",
+    "name": "Novonesis",
+    "description": "Develops enzyme, microbial and probiotic products for industrial processes, food, agriculture and health applications.",
+    "website": "https://www.novonesis.com/en",
+    "organization": "Novonesis",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "industrial-biotech",
+          "food-biotech",
+          "agricultural-biotech",
+          "enzymes"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Novonesis — official website",
+        "url": "https://www.novonesis.com/en",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-opentrons",
+    "name": "Opentrons",
+    "description": "Develops laboratory liquid-handling robots, modular accessories and software for automating experimental workflows.",
+    "website": "https://opentrons.com/",
+    "organization": "Opentrons",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "lab-tools",
+          "lab-automation",
+          "liquid-handling"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Opentrons Flex — official introduction",
+        "url": "https://docs.opentrons.com/flex/introduction/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "opentrons-flex",
+    "name": "Opentrons Flex",
+    "description": "Modular liquid-handling robot with configurable pipettes, gripper and on-deck modules for laboratory workflows.",
+    "website": "https://docs.opentrons.com/flex/introduction/",
+    "organization": "Opentrons",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "liquid-handling",
+          "lab-automation",
+          "sample-preparation"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Opentrons Flex — official introduction",
+        "url": "https://docs.opentrons.com/flex/introduction/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "opentrons-ot-2",
+    "name": "Opentrons OT-2",
+    "description": "Liquid-handling robot with swappable pipettes and modules, controlled through an app, Python API or protocol designer.",
+    "website": "https://docs.opentrons.com/ot-2/introduction/",
+    "organization": "Opentrons",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "liquid-handling",
+          "lab-automation",
+          "sample-preparation"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "OT-2 — official introduction",
+        "url": "https://docs.opentrons.com/ot-2/introduction/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "orbitrap-astral",
+    "name": "Orbitrap Astral",
+    "description": "Mass spectrometer combining quadrupole, Orbitrap and Astral analyzers for proteomics and other molecular measurements.",
+    "website": "https://www.thermofisher.com/us/en/home/industrial/mass-spectrometry/liquid-chromatography-mass-spectrometry-lc-ms/lc-ms-systems/orbitrap-lc-ms/orbitrap-astral-mass-spectrometer.html?icid=Default_WB46711",
+    "organization": "Thermo Fisher Scientific",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "mass-spectrometry",
+          "proteomics",
+          "analytical-instruments"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Orbitrap Astral Mass Spectrometer — Thermo Fisher Scientific",
+        "url": "https://www.thermofisher.com/us/en/home/industrial/mass-spectrometry/liquid-chromatography-mass-spectrometry-lc-ms/lc-ms-systems/orbitrap-lc-ms/orbitrap-astral-mass-spectrometer.html?icid=Default_WB46711",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-oxford-nanopore",
+    "name": "Oxford Nanopore Technologies",
+    "description": "Develops nanopore sequencing devices and flow cells for DNA and RNA analysis, from portable instruments to larger systems.",
+    "website": "https://nanoporetech.com/",
+    "organization": "Oxford Nanopore Technologies",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "lab-tools",
+          "sequencing",
+          "genomics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Oxford Nanopore sequencing devices",
+        "url": "https://nanoporetech.com/products/sequence",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-pacbio",
+    "name": "PacBio",
+    "description": "Develops HiFi long-read sequencing systems for genomic, transcriptomic and epigenetic studies.",
+    "website": "https://www.pacb.com/",
+    "organization": "PacBio",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "lab-tools",
+          "sequencing",
+          "genomics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "PacBio sequencing systems",
+        "url": "https://www.pacb.com/sequencing-systems/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-pairwise",
+    "name": "Pairwise",
+    "description": "Develops and licenses gene-editing technology for plant breeding and crop improvement.",
+    "website": "https://www.pairwise.com/",
+    "organization": "Pairwise",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "agricultural-biotech",
+          "gene-editing",
+          "crop-improvement"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Pairwise — official website",
+        "url": "https://www.pairwise.com/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-perfect-day",
+    "name": "Perfect Day",
+    "description": "Produces animal-free milk protein through precision fermentation for use in food ingredients.",
+    "website": "https://perfectday.com/",
+    "organization": "Perfect Day",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "food-biotech",
+          "precision-fermentation",
+          "alternative-proteins"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Perfect Day ProFerm — animal-free milk protein",
+        "url": "https://perfectday.com/proferm/",
+        "accessedOn": "2026-11-04"
+      },
+      {
+        "title": "Perfect Day — precision fermentation overview",
+        "url": "https://perfectday.com/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-pivot-bio",
+    "name": "Pivot Bio",
+    "description": "Develops agricultural microbial products that supply plant-available nitrogen through microbes associated with crop roots.",
+    "website": "https://www.pivotbio.com/",
+    "organization": "Pivot Bio",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "agricultural-biotech",
+          "microbial-products",
+          "crop-nutrition"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Pivot Bio — science and technology",
+        "url": "https://www.pivotbio.com/our-technology",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "promethion",
+    "name": "PromethION",
+    "description": "Nanopore sequencing platform for larger genomic, transcriptomic and multiomic projects.",
+    "website": "https://nanoporetech.com/products/sequence/promethion",
+    "organization": "Oxford Nanopore Technologies",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "sequencing",
+          "nanopore",
+          "multiomics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "PromethION — Oxford Nanopore",
+        "url": "https://nanoporetech.com/products/sequence/promethion",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "qx600-ddpcr",
+    "name": "QX600 Droplet Digital PCR System",
+    "description": "Droplet digital PCR system for multiplex nucleic-acid quantification, with applications including mutation and wastewater target detection.",
+    "website": "https://www.bio-rad.com/en-us/life-science/droplet-digital-pcr?ID=M9HE2R15",
+    "organization": "Bio-Rad Laboratories",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "digital-pcr",
+          "genomics",
+          "environmental-monitoring"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "QX600 — Bio-Rad digital PCR applications bulletin",
+        "url": "https://www.bio-rad.com/sites/default/files/2024-06/Bulletin_3600.pdf",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-recursion",
+    "name": "Recursion",
+    "description": "Uses automated biological experiments and computational methods to discover and develop investigational medicines.",
+    "website": "https://www.recursion.com/",
+    "organization": "Recursion",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "drug-discovery",
+          "artificial-intelligence",
+          "lab-automation"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Recursion — official website",
+        "url": "https://www.recursion.com/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "revio",
+    "name": "Revio",
+    "description": "Production-scale instrument that generates PacBio HiFi long reads for genome, transcriptome and methylation analysis.",
+    "website": "https://www.pacb.com/revio/",
+    "organization": "PacBio",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "sequencing",
+          "long-read-sequencing",
+          "epigenetics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Revio long-read sequencing system — PacBio",
+        "url": "https://www.pacb.com/revio/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-sartorius",
+    "name": "Sartorius",
+    "description": "Supplies bioreactors and associated systems for cell cultivation, microbial fermentation and bioprocess development.",
+    "website": "https://www.sartorius.com/",
+    "organization": "Sartorius",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "lab-tools",
+          "bioprocessing",
+          "fermentation"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Benchtop bioreactor portfolio — Sartorius",
+        "url": "https://www.sartorius.com/en/products/fermentation-bioreactors/benchtop-bioreactors",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "seahorse-xf-pro",
+    "name": "Seahorse XF Pro",
+    "description": "Live-cell metabolic analysis instrument for examining cellular energy metabolism in microplate assays.",
+    "website": "https://www.agilent.com/cs/library/specifications/public/specification-sheet-seahorse-xf-pro-5994-4264en-agilent.pdf",
+    "organization": "Agilent Technologies",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "cell-analysis",
+          "metabolism",
+          "analytical-instruments"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Seahorse XF Pro — Agilent instrument specification",
+        "url": "https://www.agilent.com/cs/library/specifications/public/specification-sheet-seahorse-xf-pro-5994-4264en-agilent.pdf",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-solugen",
+    "name": "Solugen",
+    "description": "Uses engineered enzymes and chemical catalysis in manufacturing processes that convert feedstocks into industrial molecules.",
+    "website": "https://solugen.com/",
+    "organization": "Solugen",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "industrial-biotech",
+          "enzymes",
+          "biomanufacturing"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Solugen — official website",
+        "url": "https://solugen.com/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-spiber",
+    "name": "Spiber",
+    "description": "Develops fermentation-derived structural protein materials and offers strain development and fermentation manufacturing services.",
+    "website": "https://spiber.inc/en",
+    "organization": "Spiber",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "industrial-biotech",
+          "biomaterials",
+          "textiles",
+          "precision-fermentation"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Spiber launches SPIBER BIOFOUNDRY",
+        "url": "https://spiber.inc/en/news/SPIBER-BIOFOUNDRY-Spiber-BioJapan2026-BrewedProtein",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-thermo-fisher-scientific",
+    "name": "Thermo Fisher Scientific",
+    "description": "Supplies scientific instruments including mass spectrometry systems for proteomics and molecular analysis.",
+    "website": "https://www.thermofisher.com/",
+    "organization": "Thermo Fisher Scientific",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "lab-tools",
+          "mass-spectrometry",
+          "proteomics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Orbitrap Astral — Thermo Fisher Scientific",
+        "url": "https://www.thermofisher.com/us/en/home/industrial/mass-spectrometry/liquid-chromatography-mass-spectrometry-lc-ms/lc-ms-systems/orbitrap-lc-ms/orbitrap-astral-mass-spectrometer.html?icid=Default_WB46711",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-twist-bioscience",
+    "name": "Twist Bioscience",
+    "description": "Provides synthetic DNA products including genes, gene fragments and pooled DNA for biological research and engineering.",
+    "website": "https://www.twistbioscience.com/",
+    "organization": "Twist Bioscience",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "lab-tools",
+          "dna-synthesis",
+          "synthetic-biology"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Twist Bioscience — official product catalog",
+        "url": "https://www.twistbioscience.com/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "company-upside-foods",
+    "name": "UPSIDE Foods",
+    "description": "Develops cultivated chicken using animal cells grown in controlled culture vessels.",
+    "website": "https://upsidefoods.com/",
+    "organization": "UPSIDE Foods",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "companies",
+        "tags": [
+          "food-biotech",
+          "cultivated-meat",
+          "cell-culture"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "UPSIDE Foods — official website",
+        "url": "https://upsidefoods.com/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "vega",
+    "name": "Vega",
+    "description": "Benchtop HiFi long-read sequencing system for genomic, transcriptomic and epigenetic research.",
+    "website": "https://www.pacb.com/vega/",
+    "organization": "PacBio",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "sequencing",
+          "long-read-sequencing",
+          "genomics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vega benchtop sequencing system — PacBio",
+        "url": "https://www.pacb.com/vega/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "visium-cytassist",
+    "name": "Visium CytAssist",
+    "description": "Sample-processing instrument that transfers transcriptomic probes from tissue slides into the Visium spatial profiling workflow.",
+    "website": "https://www.10xgenomics.com/instruments/visium-cytassist",
+    "organization": "10x Genomics",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "spatial-biology",
+          "transcriptomics",
+          "sample-preparation"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Visium CytAssist — 10x Genomics",
+        "url": "https://www.10xgenomics.com/instruments/visium-cytassist",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "xenium-analyzer",
+    "name": "Xenium Analyzer",
+    "description": "Instrument for in situ spatial analysis of RNA in cells and tissue sections.",
+    "website": "https://www.10xgenomics.com/platforms/xenium",
+    "organization": "10x Genomics",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "spatial-biology",
+          "transcriptomics",
+          "imaging"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Xenium In Situ platform — 10x Genomics",
+        "url": "https://www.10xgenomics.com/platforms/xenium",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "zeiss-axioscan-7",
+    "name": "ZEISS Axioscan 7",
+    "description": "Automated slide-scanning microscope for brightfield, fluorescence and related imaging workflows.",
+    "website": "https://www.zeiss.com/microscopy/en/products/imaging-systems/axioscan-7.html",
+    "organization": "ZEISS",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "microscopy",
+          "slide-scanning",
+          "spatial-biology"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "ZEISS Axioscan 7 — product information",
+        "url": "https://www.zeiss.com/microscopy/en/products/imaging-systems/axioscan-7.html",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "zeiss-lsm-910",
+    "name": "ZEISS LSM 910",
+    "description": "Configurable confocal microscope for multicolor and live-sample imaging, with optional super-resolution and volumetric imaging modules.",
+    "website": "https://www.zeiss.com/microscopy/us/products/light-microscopes/confocal-microscopes/lsm-910.html",
+    "organization": "ZEISS",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "instruments",
+        "tags": [
+          "microscopy",
+          "confocal-imaging",
+          "live-cell-imaging"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "ZEISS LSM 910 — product information",
+        "url": "https://www.zeiss.com/microscopy/us/products/light-microscopes/confocal-microscopes/lsm-910.html",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  }
+]

@@ -1,0 +1,153 @@
+{
+ "meta": {
+  "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+  "terms": "https://open.fda.gov/terms/",
+  "license": "https://open.fda.gov/license/",
+  "last_updated": "2026-12-08",
+  "results": {
+   "skip": 0,
+   "limit": 100,
+   "total": 116
+  }
+ },
+ "results": [
+  {
+   "application_number": "BLA761377",
+   "sponsor_name": "CELLTRION INC",
+   "submissions": [
+    {
+     "submission_type": "ORIG",
+     "submission_number": "2",
+     "submission_status": "AP",
+     "submission_status_date": "20261203",
+     "submission_class_code": "TYPE 3",
+     "submission_class_code_description": "Type 3 - New Dosage Form",
+     "review_priority": "STANDARD"
+    },
+    {
+     "submission_type": "ORIG",
+     "submission_number": "1",
+     "submission_status": "AP",
+     "submission_status_date": "20251002",
+     "submission_class_code": "TYPE 3",
+     "submission_class_code_description": "Type 3 - New Dosage Form",
+     "review_priority": "STANDARD"
+    },
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "2",
+     "submission_status": "AP",
+     "submission_status_date": "20260929",
+     "submission_class_code": "LABELING",
+     "submission_class_code_description": "Labeling",
+     "review_priority": "STANDARD"
+    }
+   ],
+   "products": [
+    {
+     "product_number": "001",
+     "brand_name": "EYDENZELT",
+     "active_ingredients": [
+      {
+       "name": "AFLIBERCEPT-BOAV",
+       "strength": "2MG(0.05ML"
+      }
+     ],
+     "dosage_form": "INJECTABLE",
+     "route": "INJECTION",
+     "marketing_status": "Prescription"
+    }
+   ],
+   "openfda": {}
+  },
+  {
+   "application_number": "BLA761435",
+   "sponsor_name": "ALVOTECH USA INC",
+   "submissions": [
+    {
+     "submission_type": "ORIG",
+     "submission_number": "1",
+     "submission_status": "AP",
+     "submission_status_date": "20261203",
+     "submission_class_code": "UNKNOWN",
+     "review_priority": "STANDARD"
+    }
+   ],
+   "products": [
+    {
+     "product_number": "001",
+     "brand_name": "JYELEI",
+     "active_ingredients": [
+      {
+       "name": "AFLIBERCEPT-CYYN",
+       "strength": "2MG(0.05ML/ of 40MG/ML)"
+      }
+     ],
+     "dosage_form": "INJECTABLE",
+     "route": "INTRAVITREAL",
+     "marketing_status": "Prescription"
+    }
+   ],
+   "openfda": {}
+  },
+  {
+   "application_number": "BLA125418",
+   "sponsor_name": "SANOFI AVENTIS US",
+   "submissions": [
+    {
+     "submission_type": "ORIG",
+     "submission_number": "1",
+     "submission_status": "AP",
+     "submission_status_date": "20120803",
+     "submission_class_code": "TYPE 1",
+     "submission_class_code_description": "Type 1 - New Molecular Entity",
+     "review_priority": "PRIORITY"
+    },
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "61",
+     "submission_status": "AP",
+     "submission_status_date": "20261130",
+     "submission_class_code": "LABELING",
+     "submission_class_code_description": "Labeling",
+     "review_priority": "STANDARD"
+    },
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "54",
+     "submission_status": "AP",
+     "submission_status_date": "20231213",
+     "submission_class_code": "LABELING",
+     "submission_class_code_description": "Labeling",
+     "review_priority": "STANDARD"
+    }
+   ],
+   "products": [
+    {
+     "product_number": "001",
+     "brand_name": "ZALTRAP",
+     "active_ingredients": [
+      {
+       "name": "ZIV-AFLIBERCEPT",
+       "strength": "4MG"
+      }
+     ],
+     "dosage_form": "INJECTABLE",
+     "route": "INJECTION",
+     "marketing_status": "Prescription"
+    }
+   ],
+   "openfda": {
+    "brand_name": [
+     "ZALTRAP"
+    ],
+    "generic_name": [
+     "ZIV-AFLIBERCEPT"
+    ],
+    "pharm_class_epc": [
+     "Vascular Endothelial Growth Factor Inhibitor [EPC]"
+    ]
+   }
+  }
+ ]
+}

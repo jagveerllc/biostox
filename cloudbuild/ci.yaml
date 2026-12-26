@@ -1,0 +1,189 @@
+# CI on Cloud Build: every push to main (trigger ci-<repo>), in parallel lines on one machine:
+#
+#   scripts    shellcheck, yamllint, and no secrets in the repository's history
+#   data       the generated files of catalog/ match their builders, and the hashes of the bundled records
+#   backend    restore, build, missing-migration check and every test, against PostgreSQL 17
+#   frontend   lint, format, typecheck and unit tests of the SPA (the images line runs its production build), and
+#              the tests of the end-to-end stack's stub sources and stub model
+#   chart      helm lint, Kubernetes' schemas and template assertions for every ci/*-values.yaml
+#   images     the images of images.txt, then the compose stack from them with a stand-in for Accounts:
+#              scripts/compose-smoke.sh, the browser tests with axe on every page, and the visual suite (test/e2e)
+#
+# A failed check doesn't stop the others; the last step fails the build and names them. Test results and screenshots go to
+# $_CI_REPORTS/$BUILD_ID/ when the trigger sets _CI_REPORTS. Nothing is pushed: publish.yaml publishes. The cb_ functions
+# are lib.sh's.
+
+substitutions:
+  _REGISTRY: ""
+  _NPM_REGISTRY: ""
+  _NUGET_REPOSITORY: ""
+  _PACKAGE_READER: ""
+  _CI_REPORTS: ""
+  _CONNECTION: ""
+  _TEST_COMMIT: ""
+
+options:
+  logging: CLOUD_LOGGING_ONLY
+  substitutionOption: ALLOW_LOOSE
+  machineType: E2_HIGHCPU_8
+  env:
+    - BUILD_ID=$BUILD_ID
+    - PROJECT_ID=$PROJECT_ID
+    - LOCATION=$LOCATION
+    - COMMIT_SHA=$COMMIT_SHA
+    - REGISTRY=$_REGISTRY
+    - NPM_REGISTRY=$_NPM_REGISTRY
+    - NUGET_REPOSITORY=$_NUGET_REPOSITORY
+    - PACKAGE_READER=$_PACKAGE_READER
+    - CI_REPORTS=$_CI_REPORTS
+    - CONNECTION=$_CONNECTION
+    - REPO_NAME=$REPO_NAME
+    - TEST_COMMIT=$_TEST_COMMIT
+    - DOTNET_NOLOGO=true
+    - DOTNET_CLI_TELEMETRY_OPTOUT=true
+
+timeout: 2700s
+
+steps:
+  # The checks of the source files come before anything writes to the checkout. Then the locked shared packages.
+  - id: scripts
+    name: gcr.io/cloud-builders/docker:20.10.24@sha256:437b6f5371dbf48293e0c5188fb2fe2a3ac2413359b643dcff6d24c099dc7dc6
+    entrypoint: bash
+    args:
+      - -c
+      - |
+        . cloudbuild/lib.sh
+        cb_begin_ci
+        cb_check lint cb_lint
+        cb_check secrets cb_secrets
+        python3 -I cloudbuild/packages.py
+        cb_postgres
+
+  - id: backend
+    waitFor: [scripts]
+    name: mcr.microsoft.com/dotnet/sdk:10.0@sha256:75e4e163eab3277548a21815b44d3ac4aef3ecfd86150ab7543ba9074555dc2e
+    entrypoint: bash
+    env:
+      - BIOSTOX_TEST_POSTGRES=Host=ci-postgres;Port=5432;Username=postgres;Password=postgres
+    args:
+      - -c
+      - |
+        . cloudbuild/lib.sh
+        backend() {
+          cd backend
+          dotnet restore --locked-mode -p:NuGetAudit=true -p:NuGetAuditMode=all -warnaserror:NU1903,NU1904
+          dotnet build --no-restore --configuration Release
+          ./scripts/check-migrations.sh --configuration Release --no-build
+          dotnet test --no-build --configuration Release --logger "console;verbosity=normal" \
+            --logger "trx;LogFilePrefix=backend" --results-directory /workspace/ci-reports/backend
+          cb_no_skips /workspace/ci-reports/backend
+        }
+        cb_check backend backend
+
+  - id: frontend
+    waitFor: [scripts]
+    name: mirror.gcr.io/library/node:22-bookworm@sha256:9e8b1147e80ab337b0f2f41bfac690fea276ca07260da6131096cee403152d63
+    entrypoint: bash
+    args:
+      - -c
+      - |
+        . cloudbuild/lib.sh
+        frontend() {
+          node scripts/anatomy/build-body.mjs --check
+          cd spa/biostox
+          npm ci --no-audit --no-fund
+          npm audit --omit=dev --audit-level=high
+          npm run lint
+          npm run format:check
+          npm run typecheck
+          npm test -- --watch=false
+        }
+        # No dependencies: node --test only.
+        stubs() { (cd test/stub-sources && npm test) && (cd test/stub-model && npm test); }
+        cb_check frontend frontend
+        cb_check stubs stubs
+
+  # A hand edit or a stale hash fails here in catalog/browse, catalog/discovery and catalog/research/issuer-directory.json.
+  # Nothing checks the rest: the builders of names.tsv, regulatory.json and us-places.csv need downloads, and programs.json
+  # and organization-identities.json are reviewed by hand.
+  - id: data
+    waitFor: [scripts]
+    name: mirror.gcr.io/library/python:3.13@sha256:c755b9da2bbf247d2ee0b9ea65436657f28b6e16fe086a8f5a3db99eea1d46de
+    entrypoint: bash
+    args:
+      - -c
+      - |
+        . cloudbuild/lib.sh
+        data() {
+          python3 -I scripts/catalogs/build-directory.py --check
+          python3 -I scripts/catalogs/import-biodev.py --check
+          python3 -I scripts/discovery/build-issuer-directory.py --check
+          python3 -I scripts/discovery/validate-corpus.py
+          python3 -I scripts/discovery/test-market-companies.py
+        }
+        cb_check data data
+
+  - id: chart
+    waitFor: [scripts]
+    name: gcr.io/cloud-builders/docker:20.10.24@sha256:437b6f5371dbf48293e0c5188fb2fe2a3ac2413359b643dcff6d24c099dc7dc6
+    entrypoint: bash
+    args: ["-c", ". cloudbuild/lib.sh && cb_check chart cb_charts"]
+
+  # Loaded into the build's Docker as the compose file's biostox-<component>:local.
+  - id: images
+    waitFor: [scripts]
+    name: gcr.io/cloud-builders/docker:20.10.24@sha256:437b6f5371dbf48293e0c5188fb2fe2a3ac2413359b643dcff6d24c099dc7dc6
+    entrypoint: bash
+    args: ["-c", ". cloudbuild/lib.sh && cb_check images cb_build_images load"]
+
+  # The stack from those images on the build VM's 127.0.0.1, with the ports of test/e2e/README.md. Its stand-in for
+  # Accounts is in the web app's packages, which the frontend step installed.
+  - id: stack
+    waitFor: [images, frontend]
+    name: gcr.io/cloud-builders/docker:20.10.24@sha256:437b6f5371dbf48293e0c5188fb2fe2a3ac2413359b643dcff6d24c099dc7dc6
+    entrypoint: bash
+    env:
+      - COMPOSE_PROJECT_NAME=biostox-e2e
+      - E2E_IMAGE_PREFIX=biostox
+      - HTTP_PORT=18140
+      - POSTGRES_PORT=18141
+    args:
+      - -c
+      - |
+        . cloudbuild/lib.sh
+        if cb_failed images; then cb_log "an image failed to build: no stack"; exit 0; fi
+        cb_share_docker_cli
+        export COMPOSE_FILE=compose.yaml:test/e2e/compose.e2e.yaml:.cb/compose.engine.yaml
+        stack() {
+          cb_compose_override -f compose.yaml -f test/e2e/compose.e2e.yaml > .cb/compose.engine.yaml
+          docker compose up --no-build --wait --wait-timeout 600
+          cb_install jq
+          cb_host_run "$${CB_DOCKER_IMAGE}" scripts/compose-smoke.sh
+        }
+        # No traces: they hold the test users' tokens.
+        e2e() { cb_host_run "$${CB_PLAYWRIGHT_IMAGE}" "cd test/e2e && $$1"; }
+        cb_check stack stack
+        if ! cb_failed stack; then
+          cb_check e2e-lint e2e 'npm ci --no-audit --no-fund && npm run lint && npm run typecheck'
+          cb_check e2e-app e2e 'npm test -- --trace off'
+          cb_check e2e-visual e2e 'npm run test:visual -- --trace off'
+        fi
+        if cb_failed stack || cb_failed e2e-app; then docker compose ps -a; docker compose logs --no-color --tail 300; fi
+        docker compose down --volumes >/dev/null 2>&1 || true
+
+  # Test results and screenshots, whatever the checks found.
+  - id: reports
+    waitFor: [backend, frontend, data, chart, stack]
+    name: gcr.io/cloud-builders/docker:20.10.24@sha256:437b6f5371dbf48293e0c5188fb2fe2a3ac2413359b643dcff6d24c099dc7dc6
+    entrypoint: bash
+    args:
+      - -c
+      - |
+        . cloudbuild/lib.sh
+        cb_upload_reports ci-reports
+        cb_upload_reports test/e2e/test-results
+
+  - id: ci-verified
+    name: gcr.io/cloud-builders/docker:20.10.24@sha256:437b6f5371dbf48293e0c5188fb2fe2a3ac2413359b643dcff6d24c099dc7dc6
+    entrypoint: bash
+    args: ["-c", ". cloudbuild/lib.sh && cb_verify_ci lint secrets backend frontend stubs data chart images stack e2e-lint e2e-app e2e-visual"]

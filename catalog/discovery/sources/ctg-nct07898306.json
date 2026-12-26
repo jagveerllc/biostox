@@ -1,0 +1,75 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07898306",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=cell+therapy&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "d73379fe82aaf9c1891cebb1008fdb12a6f4c146c7eba22eb75fb1e86383651b",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07898306",
+      "briefTitle": "Nasal Residency of HEX17"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-27",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-27",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Pneumagen Ltd, a subsidiary of NorthLinks Bio",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Healthy Volunteers"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "HEX17"
+      },
+      {
+        "type": "DRUG",
+        "name": "Placebo"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Medicines Evaluation Unit, an IQVIA Business",
+        "city": "Manchester",
+        "state": "Wythenshawe",
+        "country": "United Kingdom",
+        "geoPoint": {
+          "lat": 53.48095,
+          "lon": -2.23743
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07898306, first posted 2026-10-27; sponsor: Pneumagen Ltd, a subsidiary of NorthLinks Bio. Phase 1. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Manchester, Wythenshawe, United Kingdom",
+      "latitude": 53.48095,
+      "longitude": -2.23743,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 1 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

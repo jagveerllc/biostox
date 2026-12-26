@@ -1,0 +1,269 @@
+:host {
+  display: block;
+  color: var(--color-fg);
+}
+button {
+  text-align: left;
+}
+.eyebrow {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.publisher {
+  letter-spacing: 0.04em;
+  text-transform: none;
+  text-align: right;
+}
+h1 {
+  font: 500 32px/1.25 var(--font-display);
+  letter-spacing: -0.03em;
+  margin: 12px 0 14px;
+}
+h2 {
+  font: 500 24px/1.3 var(--font-display);
+  margin: 12px 0 14px;
+}
+.record-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: -4px 0 14px;
+  font-size: 11px;
+  color: var(--color-fg-3);
+}
+.domains {
+  font-size: 11px;
+  color: var(--accent-fg);
+  margin-bottom: 14px;
+}
+.summary,
+.relation,
+.source-evidence > p {
+  color: var(--color-fg-2);
+  font-size: 13px;
+  line-height: 1.8;
+}
+.source-link {
+  display: inline-block;
+  margin-top: 4px;
+  color: var(--accent-fg);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-size: 13px;
+}
+section {
+  margin-top: 24px;
+  padding-top: 22px;
+  border-top: 1px solid var(--color-line);
+}
+.section-heading {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.absence,
+.note {
+  font-size: 12px;
+  color: var(--color-fg-3);
+  line-height: 1.7;
+  margin-top: 14px;
+}
+.absence {
+  margin-bottom: 14px;
+}
+dl,
+.history ol,
+.publications ul {
+  display: grid;
+  gap: 8px;
+}
+dl > div,
+.history li {
+  display: grid;
+  grid-template-columns: minmax(96px, 34%) 1fr;
+  gap: 12px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+dt,
+.history time {
+  color: var(--color-fg-3);
+}
+.history time {
+  font: 11px var(--font-mono);
+}
+.history strong {
+  color: var(--color-fg);
+}
+.publications li {
+  overflow-wrap: anywhere;
+}
+.history li,
+dd {
+  color: var(--color-fg-2);
+  overflow-wrap: anywhere;
+}
+.relation {
+  margin-bottom: 12px;
+}
+.lens-group + .lens-group {
+  margin-top: 16px;
+}
+.lens-name {
+  font: 9px var(--font-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-fg);
+  margin-bottom: 8px;
+}
+.lens-group.current .lens-name::after {
+  content: ' · this view';
+  color: var(--color-fg-3);
+}
+.association {
+  border: 1px solid var(--color-line);
+  border-radius: 5px;
+  padding: 12px;
+  margin: 8px 0;
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--color-fg-2);
+}
+.association.focused {
+  border-color: var(--color-accent-line);
+  background: var(--color-surface-2);
+}
+.association .structure {
+  font-size: 13px;
+  color: var(--accent-fg);
+}
+.basis {
+  float: right;
+  font: 9px var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-fg-3);
+  border: 1px solid var(--color-line);
+  border-radius: 10px;
+  padding: 2px 7px;
+}
+.matched {
+  margin-top: 6px;
+}
+mark {
+  background: var(--color-accent-soft);
+  color: var(--color-fg);
+  border-radius: 3px;
+  padding: 0 4px;
+}
+small {
+  display: block;
+  font-size: 10px;
+  color: var(--color-fg-3);
+  margin-top: 4px;
+  line-height: 1.5;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chips :is(button, a) {
+  display: block;
+  border: 1px solid var(--color-line);
+  border-radius: 5px;
+  padding: 8px 10px;
+  font-size: 12px;
+  color: var(--accent-fg);
+}
+.chips button[aria-pressed='true'] {
+  background: var(--color-accent-soft);
+}
+.places,
+.companies,
+.related {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+.places button,
+.places a,
+.companies button,
+.companies > li > a:first-child {
+  font-size: 13px;
+  color: var(--accent-fg);
+}
+.minor {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 11px;
+  color: var(--accent-fg);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.related :is(button, a) {
+  display: grid;
+  gap: 6px;
+  width: 100%;
+  padding: 12px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: 6px;
+}
+.related :is(button, a):hover {
+  border-color: var(--color-accent-line);
+}
+.related span {
+  font: 10px var(--font-mono);
+  color: var(--color-fg-3);
+}
+.related strong {
+  font: 500 14px/1.45 var(--font-display);
+}
+.source-evidence .evidence-kind {
+  font-size: 10px;
+  color: var(--color-fg-3);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 8px;
+}
+.provenance {
+  margin-top: 24px;
+  border-top: 1px solid var(--color-line);
+  padding-top: 16px;
+  font-size: 11px;
+  color: var(--color-fg-3);
+}
+.provenance summary {
+  cursor: pointer;
+}
+.provenance dl {
+  margin-top: 12px;
+  line-height: 1.7;
+}
+.provenance dl > div {
+  grid-template-columns: minmax(7rem, 9rem) 1fr;
+}
+.provenance code {
+  font: 10px/1.7 var(--font-mono);
+}
+.locators li + li {
+  margin-top: 2px;
+}
+@media (max-width: 480px) {
+  .provenance dl > div {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+.association app-follow-button,
+.companies app-follow-button {
+  margin-left: 8px;
+}
+.chips li {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}

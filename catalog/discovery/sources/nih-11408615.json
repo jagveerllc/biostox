@@ -1,0 +1,80 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://reporter.nih.gov/project-details/11408615",
+  "publisher": "NIH RePORTER",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.reporter.nih.gov/v2/projects/search",
+  "apiRequestBody": {
+    "criteria": {
+      "fiscal_years": [
+        2025,
+        2026
+      ],
+      "advanced_text_search": {
+        "operator": "and",
+        "search_field": "projecttitle",
+        "search_text": "genome editing"
+      }
+    },
+    "limit": 35,
+    "include_fields": [
+      "ApplId",
+      "FiscalYear",
+      "ProjectNum",
+      "CoreProjectNum",
+      "ProjectTitle",
+      "Organization",
+      "AwardNoticeDate",
+      "ProjectStartDate",
+      "ProjectDetailUrl"
+    ]
+  },
+  "responseSha256": "ebd0d6440878ea0d567e726e3d8a8d22ee5c750bb3cbcc0ea59c5a5a816d8003",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "appl_id": 11408615,
+    "fiscal_year": 2026,
+    "project_num": "5P30CA014520-52",
+    "core_project_num": "P30CA014520",
+    "project_title": "Genome Editing and Animal Models",
+    "project_start_date": "1997-04-25T00:00:00",
+    "award_notice_date": "2026-09-17T00:00:00",
+    "project_detail_url": "https://reporter.nih.gov/project-details/11408615",
+    "organization": {
+      "org_name": "UNIVERSITY OF WISCONSIN-MADISON",
+      "org_city": "MADISON",
+      "org_state": "WI",
+      "org_country": "UNITED STATES"
+    }
+  },
+  "editorialSummary": "NIH RePORTER lists award 5P30CA014520-52 to UNIVERSITY OF WISCONSIN-MADISON, with award notice dated 2026-09-17. This is funded research, not evidence that the project has achieved its aims.",
+  "associationBasis": [
+    {
+      "structureId": "cell-genome",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Genome”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "RePORTER Project API: project_title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Madison, WI, United States",
+      "latitude": 43.087815,
+      "longitude": -89.429856,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Madison city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "organization.org_city/org_state; Census 2025 Places GEOID 5548000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "WI",
+      "GEOID": "5548000",
+      "NAME": "Madison city",
+      "INTPTLAT": "43.087815",
+      "INTPTLONG": "-89.429856"
+    }
+  ]
+}

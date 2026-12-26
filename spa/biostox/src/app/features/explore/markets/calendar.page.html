@@ -1,0 +1,235 @@
+<div class="calendar-page" data-testid="calendar-page">
+  <header class="heading">
+    <div>
+      <p class="eyebrow">Clinical studies and the FDA</p>
+      <h1>Calendar<span>.</span></h1>
+      <p class="intro">
+        When clinical studies reach their primary completion, which are late, waiting for results or
+        stopped, and when the FDA is to decide.
+      </p>
+    </div>
+    <nav class="heading-links" aria-label="Related pages">
+      <a [routerLink]="['/w', slug(), 'new']">New for you</a>
+      <a [routerLink]="['/w', slug(), 'explore']">Explore →</a>
+    </nav>
+  </header>
+
+  <div class="body">
+    <nav class="tabs" aria-label="Lists">
+      @for (l of lists; track l.id) {
+        <a
+          [routerLink]="[]"
+          [queryParams]="{ list: l.param }"
+          queryParamsHandling="merge"
+          class="tab"
+          [class.tab-active]="state().list === l.id"
+          [attr.aria-current]="state().list === l.id ? 'page' : null"
+          >{{ l.label }}</a
+        >
+      }
+    </nav>
+    <div class="controls">
+      <div
+        class="segmented"
+        role="group"
+        [attr.aria-label]="ahead() ? 'In the next' : 'In the last'"
+      >
+        @for (w of windows; track w.days) {
+          <a
+            [routerLink]="[]"
+            [queryParams]="params({ days: w.days })"
+            queryParamsHandling="merge"
+            class="segment"
+            [class.segment-active]="state().days === w.days"
+            [attr.aria-current]="state().days === w.days ? 'true' : null"
+            >{{ w.label }}</a
+          >
+        }
+      </div>
+      <div class="segmented" role="group" aria-label="Whose dates">
+        <a
+          [routerLink]="[]"
+          [queryParams]="params({ following: false })"
+          queryParamsHandling="merge"
+          class="segment"
+          [class.segment-active]="!state().following"
+          [attr.aria-current]="state().following ? null : 'true'"
+          >Everything</a
+        >
+        <a
+          [routerLink]="[]"
+          [queryParams]="params({ following: true })"
+          queryParamsHandling="merge"
+          class="segment"
+          [class.segment-active]="state().following"
+          [attr.aria-current]="state().following ? 'true' : null"
+          >What I follow</a
+        >
+      </div>
+      @if (filterLine(); as line) {
+        <p class="filters" data-testid="calendar-filters">
+          <span>Filtered: {{ line }}</span>
+          <a [routerLink]="[]" [queryParams]="unfiltered()">Clear filters</a>
+        </p>
+      }
+      @if (ofStudies()) {
+        <app-study-scope [study]="study()" [usual]="usual()" [without]="without()" />
+      }
+    </div>
+
+    @switch (load().status) {
+      @case ('ready') {
+        @if (result(); as r) {
+          @if (r.total) {
+            <p class="summary">
+              {{ r.total | regionNumber }}
+              {{ (list().noun ?? ['study', 'studies'])[r.total === 1 ? 0 : 1] }}
+              {{ list().summary }} {{ day(r.from) }} to {{ day(r.until)
+              }}{{ studyLine() ? ' · ' + studyLine() : '' }}
+            </p>
+          }
+          @if (followsNothing()) {
+            <div class="empty" data-testid="calendar-follow-nothing">
+              <h2>You follow nothing in this workspace yet</h2>
+              <p>
+                Follow a company, structure or domain in Explore, or watch a study, and its dates
+                show here.
+              </p>
+              <a [routerLink]="['/w', slug(), 'explore']">Open Explore →</a>
+            </div>
+          } @else if (!r.items.length) {
+            <div class="empty">
+              <h2>{{ list().empty }}</h2>
+              <p>
+                From {{ day(r.from) }} to {{ day(r.until)
+                }}{{ state().following ? ', among what you follow' : ''
+                }}{{
+                  filterLine() || (ofStudies() && study().length) ? ', with these filters' : ''
+                }}.
+              </p>
+              @if (ofStudies() && study().length) {
+                <a [routerLink]="[]" [queryParams]="everyStudy()" queryParamsHandling="merge"
+                  >Show every study →</a
+                >
+              }
+              @if (state().days < 365) {
+                <a
+                  [routerLink]="[]"
+                  [queryParams]="params({ days: 365 })"
+                  queryParamsHandling="merge"
+                  >{{ ahead() ? 'Look a year ahead' : 'Look a year back' }} →</a
+                >
+              }
+            </div>
+          } @else {
+            @for (m of months(); track m.month) {
+              <section class="month" [attr.aria-labelledby]="'month-' + m.month">
+                <h2 [id]="'month-' + m.month">
+                  {{ m.label }}
+                  <!-- The last month listed may go on after "Show more". -->
+                  @if (!$last || !hasMore()) {
+                    <small>{{ m.items.length | regionNumber }}</small>
+                  }
+                </h2>
+                <ol class="studies">
+                  @for (item of m.items; track recordOf(item).id) {
+                    <li data-testid="readout">
+                      @if (item.stoppedAt; as at) {
+                        <span class="due" [title]="full(at)">
+                          {{ day(at) }}
+                          <small>Seen to stop</small>
+                          @if (relative(at); as when) {
+                            <small>{{ when }}</small>
+                          }
+                        </span>
+                      } @else if (milestone(recordOf(item)); as due) {
+                        <span class="due" [title]="full(due.date)">
+                          {{ day(due.date) }}
+                          <small>{{ due.label }}</small>
+                          @if (relative(due.date); as when) {
+                            <small>{{ when }}</small>
+                          }
+                        </span>
+                      }
+                      @if (item.study; as study) {
+                        <app-study-row [study]="study" [slug]="slug()">
+                          <ng-container
+                            [ngTemplateOutlet]="tags"
+                            [ngTemplateOutletContext]="{ item }"
+                          />
+                        </app-study-row>
+                      } @else if (item.fdaDate; as date) {
+                        <app-fda-date-row [date]="date" [slug]="slug()">
+                          <ng-container
+                            [ngTemplateOutlet]="tags"
+                            [ngTemplateOutletContext]="{ item }"
+                          />
+                        </app-fda-date-row>
+                      }
+                    </li>
+                  }
+                </ol>
+              </section>
+            }
+            @if (hasMore()) {
+              <div class="more">
+                <p role="status">
+                  Showing {{ items().length | regionNumber }} of {{ r.total | regionNumber }}
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-secondary"
+                  [disabled]="moreStatus() === 'loading'"
+                  (click)="loadMore()"
+                >
+                  {{
+                    moreStatus() === 'loading'
+                      ? 'Loading…'
+                      : moreStatus() === 'error'
+                        ? 'Couldn’t load more. Try again'
+                        : 'Show more'
+                  }}
+                </button>
+              </div>
+            }
+          }
+          <p class="note source">
+            {{ list().note }}
+            @if (ofStudies() && list().id !== 'Stopped') {
+              Dates are ClinicalTrials.gov’s primary completion dates (else completion dates) as the
+              registry last gave them. Primary completion is when the last participant is examined
+              for the primary outcome, not when results are announced.
+            }
+          </p>
+        }
+      }
+      @case ('error') {
+        @if (filterRejected()) {
+          <div class="message" role="alert">
+            <h2>A filter in this link isn’t known</h2>
+            <a [routerLink]="[]" [queryParams]="unfiltered()">Clear filters</a>
+          </div>
+        } @else {
+          <app-load-error message="The calendar could not be loaded." (retry)="retry()" />
+        }
+      }
+      @default {
+        <p class="message" role="status">Loading the calendar…</p>
+      }
+    }
+    <app-alerts-panel class="subscribe" kind="calendar" [slug]="slug()" />
+  </div>
+</div>
+
+<ng-template #tags let-item="item">
+  @if (item.companies.length || item.following.length) {
+    <p class="tags">
+      @for (symbol of item.companies; track symbol) {
+        <a class="company" [routerLink]="['/w', slug(), 'c', symbol]">{{ symbol }}</a>
+      }
+      @for (label of item.following; track $index) {
+        <span class="tag">{{ label }}</span>
+      }
+    </p>
+  }
+</ng-template>

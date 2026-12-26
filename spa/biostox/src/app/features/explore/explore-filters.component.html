@@ -1,0 +1,224 @@
+<div class="query-bar" [class.active-filters]="!!view.widenLabel()">
+  <div aria-live="polite" class="breadcrumbs">
+    @if (!layout.compact()) {
+      <button type="button" (click)="view.clear()">All developments</button>
+    } @else if (data.currentFilters().since !== 'all') {
+      <button
+        type="button"
+        class="crumb"
+        (click)="data.setSince('all')"
+        aria-label="Clear time window"
+      >
+        {{ sinceLabel() }} ×
+      </button>
+    }
+    @if (data.queryStructure(); as s) {
+      <span aria-hidden="true">/</span><strong>{{ s.label }}</strong>
+      <button
+        class="remove"
+        type="button"
+        (click)="view.clearFilter('structure')"
+        aria-label="Clear structure filter"
+      >
+        ×
+      </button>
+      <app-follow-button kind="structure" [targetId]="s.id" [label]="s.label" />
+      <span class="context">{{ s.context }}</span>
+    }
+    @if (data.currentFilters().q) {
+      <button
+        class="crumb"
+        type="button"
+        [attr.aria-label]="'Clear search for ' + data.currentFilters().q"
+        (click)="view.clearFilter('q')"
+      >
+        “{{ data.currentFilters().q }}” ×
+      </button>
+    }
+    @if (data.currentFilters().company; as symbol) {
+      <span aria-hidden="true">/</span
+      ><strong
+        >{{ symbol
+        }}{{ data.selectedCompany() ? ' · ' + data.selectedCompany()!.name : '' }}</strong
+      >
+      <app-follow-button
+        kind="company"
+        [targetId]="symbol"
+        [label]="symbol + (data.selectedCompany() ? ' · ' + data.selectedCompany()!.name : '')"
+      />
+      <button
+        type="button"
+        class="remove"
+        (click)="view.clearFilter('company')"
+        aria-label="Clear company filter"
+      >
+        ×
+      </button>
+    }
+    @if (view.placeLabel(); as place) {
+      <span aria-hidden="true">/</span><strong>{{ place }}</strong>
+      <button
+        type="button"
+        class="remove"
+        (click)="view.clearFilter('place')"
+        aria-label="Show all locations"
+      >
+        ×
+      </button>
+    }
+    @if (data.currentFilters().subject; as subject) {
+      <span aria-hidden="true">/</span><strong>{{ view.subjectLabel() }}</strong>
+      <app-follow-button
+        kind="subject"
+        [targetId]="subject"
+        [label]="view.subjectLabel() ?? 'this subject'"
+      />
+      <button
+        type="button"
+        class="remove"
+        (click)="view.clearFilter('subject')"
+        aria-label="Clear network subject"
+      >
+        ×
+      </button>
+    }
+    @if (data.currentFilters().with) {
+      <span>and</span><strong>{{ view.withLabel() }}</strong>
+      <button
+        type="button"
+        class="remove"
+        (click)="view.clearFilter('with')"
+        aria-label="Clear the second subject"
+      >
+        ×
+      </button>
+    }
+    @for (domain of activeDomains(); track domain.id) {
+      <button
+        class="crumb"
+        type="button"
+        (click)="data.toggleDomain(domain.id)"
+        [attr.aria-label]="'Clear ' + domain.label"
+      >
+        {{ domain.label }} ×
+      </button>
+    }
+    @for (kind of activeKinds(); track kind.id) {
+      <button
+        class="crumb"
+        type="button"
+        (click)="data.toggleKind(kind.id)"
+        [attr.aria-label]="'Clear ' + kind.label"
+      >
+        {{ kind.label }} ×
+      </button>
+    }
+    @for (id of data.currentFilters().study; track id) {
+      <button
+        class="crumb"
+        type="button"
+        (click)="data.toggleStudy(id)"
+        [attr.aria-label]="'Clear ' + studyLabel(id)"
+      >
+        {{ studyLabel(id) }} ×
+      </button>
+    }
+  </div>
+  <button type="button" class="filter-toggle" [attr.aria-expanded]="open()" (click)="toggle()">
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 24 24"
+      width="15"
+      height="15"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.8"
+    >
+      <path d="M2 7h4m4 0h12M2 17h12m4 0h4" />
+      <circle cx="8" cy="7" r="2" />
+      <circle cx="16" cy="17" r="2" />
+    </svg>
+    More filters
+    @if (chosen(); as chosen) {
+      <span>{{ chosen }}</span>
+    }
+  </button>
+  <div class="time-window" role="group" aria-label="Time window" data-testid="time-window">
+    @for (window of windows(); track window.id) {
+      <button
+        type="button"
+        [attr.aria-pressed]="data.currentFilters().since === window.id"
+        (click)="data.setSince(window.id)"
+      >
+        {{ window.label }}
+      </button>
+    }
+  </div>
+  @if (data.slug(); as slug) {
+    <app-explore-view-actions
+      [slug]="slug"
+      [query]="savedQuery()"
+      [structures]="data.structures()"
+    />
+  }
+</div>
+@if (open()) {
+  @if (layout.compact()) {
+    <h2 class="filter-heading">Biotech fields</h2>
+  }
+  <div class="domain-filters bx-chips" role="group" aria-label="Filter by biotech domain">
+    @for (domain of domains; track domain.id) {
+      <button
+        type="button"
+        [attr.aria-pressed]="data.currentFilters().domains.includes(domain.id)"
+        (click)="data.toggleDomain(domain.id)"
+      >
+        {{ domain.label }}
+        @let count = data.facets()?.domains?.[domain.id];
+        @if (count !== undefined) {
+          <span>{{ count }}</span>
+        }
+      </button>
+      @if (data.currentFilters().domains.includes(domain.id)) {
+        <app-follow-button kind="domain" [targetId]="domain.id" [label]="domain.label" compact />
+      }
+    }
+  </div>
+  @if (layout.compact()) {
+    <h2 class="filter-heading">Record types</h2>
+  }
+  <div class="domain-filters kind-filters bx-chips" role="group" aria-label="Filter by record kind">
+    @for (kind of kinds; track kind.id) {
+      <button
+        type="button"
+        [attr.aria-pressed]="data.currentFilters().kinds.includes(kind.id)"
+        (click)="data.toggleKind(kind.id)"
+      >
+        {{ kind.label }}
+        @let count = data.facets()?.kinds?.[kind.id];
+        @if (count !== undefined) {
+          <span>{{ count }}</span>
+        }
+      </button>
+    }
+  </div>
+  @if (layout.compact()) {
+    <h2 class="filter-heading">Clinical studies</h2>
+  }
+  <app-study-filters
+    class="domain-filters"
+    role="group"
+    aria-label="Filter clinical studies"
+    [selected]="data.currentFilters().study"
+    [counts]="data.facets()?.study"
+    (toggled)="data.toggleStudy($event)"
+  />
+  @if (layout.compact()) {
+    <div class="filter-actions bx-bar">
+      <button type="button" [disabled]="!view.widenLabel()" (click)="view.clear(true)">
+        Clear all
+      </button>
+      <button type="button" class="primary" (click)="layout.togglePanel('filters')">Done</button>
+    </div>
+  }
+}

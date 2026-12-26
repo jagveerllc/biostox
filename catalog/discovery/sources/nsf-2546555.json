@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2546555",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=aquaculture&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "ef9daa91325d2066c2962055ded8bb4f14313b03663ef90e0af3138e756c9f38",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2546555",
+    "title": "Collaborative Research: Quantifying secondary production in complex tropical seascapes using ecosystem level manipulations",
+    "date": "07/31/2026",
+    "startDate": "01/01/2027",
+    "awardeeName": "University of Rhode Island",
+    "awardeeCity": "KINGSTON",
+    "awardeeStateCode": "RI",
+    "awardeeCountryCode": "US",
+    "perfCity": "KINGSTON",
+    "perfStateCode": "RI",
+    "perfCountryCode": "US",
+    "program": "CARBON CYCLE RESEARCH, Biotechnology, Coral Reefs, MARINE BIOTECHNOLOGY, EXP PROG TO STIM COMP RES",
+    "fundProgramName": "BIOLOGICAL OCEANOGRAPHY"
+  },
+  "editorialSummary": "NSF award 2546555, recorded 2026-07-31, supports University of Rhode Island. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Kingston, RI, United States",
+      "latitude": 41.473179,
+      "longitude": -71.524124,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Kingston CDP, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 4438980, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "RI",
+      "GEOID": "4438980",
+      "NAME": "Kingston CDP",
+      "INTPTLAT": "41.473179",
+      "INTPTLONG": "-71.524124"
+    }
+  ]
+}

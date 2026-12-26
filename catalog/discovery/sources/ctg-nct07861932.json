@@ -1,0 +1,62 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07861932",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=gene+therapy&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "666358374a5cf1b30ff1ca1a8acb80c5627866599ecfa1e625f3914a63c636f3",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07861932",
+      "briefTitle": "A Phase 1/2a Study of K-1728 in Advanced Solid Tumors"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-06",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-06",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "KymaThera, Inc.",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Breast Neoplasms",
+      "Solid Tumors",
+      "PIK3CA Gene Mutation"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "K-1728"
+      },
+      {
+        "type": "DRUG",
+        "name": "Fulvestrant"
+      },
+      {
+        "type": "DRUG",
+        "name": "Palbociclib"
+      }
+    ],
+    "locations": []
+  },
+  "editorialSummary": "Registry record NCT07861932, first posted 2026-10-06; sponsor: KymaThera, Inc.. Phase 1, Phase 2. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [],
+  "geographySources": []
+}

@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2601317",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22protein+engineering%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "fb9bb1d0aa5c422bf999acffba03568fcb55ab5595601bc9a01c42621806ae3b",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2601317",
+    "title": "BIO-AI: TransforMD: A Multiscale Machine Learning Platform for Explainable Protein Engineering with Molecular Dynamics Simulations",
+    "date": "07/14/2026",
+    "startDate": "08/15/2026",
+    "awardeeName": "Dartmouth College",
+    "awardeeCity": "HANOVER",
+    "awardeeStateCode": "NH",
+    "awardeeCountryCode": "US",
+    "perfCity": "HANOVER",
+    "perfStateCode": "NH",
+    "perfCountryCode": "US",
+    "program": "Artificial Intelligence (AI), Biotechnology, EXP PROG TO STIM COMP RES",
+    "fundProgramName": "Innovation: Bioinformatics"
+  },
+  "editorialSummary": "NSF award 2601317, recorded 2026-07-14, supports Dartmouth College. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Hanover, NH, United States",
+      "latitude": 43.71159,
+      "longitude": -72.273144,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Hanover CDP, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 3333780, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "NH",
+      "GEOID": "3333780",
+      "NAME": "Hanover CDP",
+      "INTPTLAT": "43.71159",
+      "INTPTLONG": "-72.273144"
+    }
+  ]
+}

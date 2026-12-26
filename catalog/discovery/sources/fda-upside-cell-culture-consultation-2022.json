@@ -1,0 +1,88 @@
+{
+  "captureFormat": "biostox-bounded-source-extraction-v1",
+  "captureKind": "BoundedExtraction",
+  "sourceUrl": "https://www.fda.gov/food/hfp-constituent-updates/fda-completes-first-pre-market-consultation-human-food-made-using-animal-cell-culture-technology",
+  "sourceTitle": "FDA Completes First Pre-Market Consultation for Human Food Made Using Animal Cell Culture Technology",
+  "publisher": "U.S. Food and Drug Administration",
+  "publishedAt": "2022-11-16",
+  "retrievedAt": "2026-11-02",
+  "license": "FDA government-authored web text is public domain unless otherwise marked. Only bounded excerpts, bibliographic facts and editorial summaries retained; no third-party media.",
+  "captureNote": "This file retains selected passages and a curator-authored extraction. It is not a complete page capture. Its SHA-256 identifies these exact retained bytes only.",
+  "editorialSummary": "FDA completed a voluntary consultation on UPSIDE Foods’ chicken-cell material and reported no further questions about the firm’s safety conclusion. FDA explicitly said this consultation was not an approval process and other requirements remained.",
+  "selectedPassages": [
+    {
+      "locator": "Opening two paragraphs; voluntary consultation caveat",
+      "text": "The voluntary pre-market consultation is not an approval process."
+    }
+  ],
+  "associationBasis": [
+    {
+      "structureId": "cultivation",
+      "role": "Production process",
+      "context": "Chicken cells; controlled animal-cell culture for food",
+      "explanation": "FDA describes taking living chicken cells and growing them in a controlled environment.",
+      "locator": "Opening paragraph"
+    },
+    {
+      "structureId": "products",
+      "role": "Product output",
+      "context": "Cultured chicken-cell material for human food",
+      "explanation": "The subject of the consultation was the cultured animal-cell material produced for food.",
+      "locator": "Opening two paragraphs"
+    },
+    {
+      "structureId": "quality",
+      "role": "Manufacturing controls",
+      "context": "Chicken-cell food process; voluntary FDA consultation",
+      "explanation": "FDA evaluated cell lines, cell banks, manufacturing controls, components and inputs. This was a consultation, not market approval.",
+      "locator": "Second paragraph"
+    },
+    {
+      "structureId": "consumer-food",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence.",
+      "locator": "Opening paragraph",
+      "role": "Reviewed application topic"
+    }
+  ],
+  "supplementalSources": [
+    {
+      "kind": "ReviewedApplicantGeography",
+      "itemId": "fda-upside-cell-culture-consultation-2022",
+      "city": "Berkeley",
+      "state": "CA",
+      "organization": "UPSIDE Foods, Inc.",
+      "sourceUrl": "https://www.fda.gov/media/163260/download?attachment=",
+      "locator": "PDF page 1, consultation applicant address block",
+      "role": "Consultation applicant location",
+      "reviewedOn": "2026-11-03",
+      "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+      "context": "FDA correspondence identifies UPSIDE Foods, Inc. in Berkeley, CA. This is the applicant mailing locality, not an inferred trial or manufacturing site.",
+      "coordinateSource": {
+        "USPS": "CA",
+        "GEOID": "0606000",
+        "NAME": "Berkeley city",
+        "INTPTLAT": "37.865673",
+        "INTPTLONG": "-122.298725",
+        "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+        "archiveSha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29"
+      }
+    }
+  ],
+  "geography": [
+    {
+      "label": "Berkeley, CA, United States",
+      "latitude": 37.865673,
+      "longitude": -122.298725,
+      "role": "Consultation applicant location",
+      "context": "FDA correspondence identifies UPSIDE Foods, Inc. in Berkeley, CA. This is the applicant mailing locality, not an inferred trial or manufacturing site. Coordinate is the Census 2025 representative point for Berkeley city, not a facility position.",
+      "locator": "https://www.fda.gov/media/163260/download?attachment=; PDF page 1, consultation applicant address block; Census GEOID 0606000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "notes": [],
+  "geographyReviewNote": "FDA applicant locality verified from the cited original correspondence. Place/township coordinates are representative points from the cited Census gazetteer. No street address, personal addressee or copied PDF prose is retained.",
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2432499",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=biofuel&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "60c3d2b1d40118d430297f8ad748ff5477c2ac30156ad0921b3154d07063cdc5",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2432499",
+    "title": "Proteomic approaches and live-cell imaging reveal unique aspects of delivery of cellulose synthase complexes to the plasma membrane",
+    "date": "06/26/2025",
+    "startDate": "07/01/2025",
+    "awardeeName": "Pennsylvania State Univ University Park",
+    "awardeeCity": "UNIVERSITY PARK",
+    "awardeeStateCode": "PA",
+    "awardeeCountryCode": "US",
+    "perfCity": "UNIVERSITY PARK",
+    "perfStateCode": "PA",
+    "perfCountryCode": "US",
+    "program": "NANOSCALE BIO CORE",
+    "fundProgramName": "Cellular Dynamics and Function"
+  },
+  "editorialSummary": "NSF award 2432499, recorded 2025-06-26, supports Pennsylvania State Univ University Park. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "cell-boundary",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “plasma membrane”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    }
+  ],
+  "geography": [],
+  "geographySources": []
+}

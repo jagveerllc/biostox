@@ -1,0 +1,64 @@
+{
+  "captureFormat": "biostox-factual-announcement-extraction-v1",
+  "sourceUrl": "https://www.evonik.com/en/news/press-releases/2024/01/evonik-manufactures-first-product-from-world-s-first-industrial-.html",
+  "sourceTitle": "Evonik manufactures first product from world’s first industrial-scale rhamnolipid biosurfactant plant",
+  "publisher": "Evonik",
+  "publishedAt": "2024-01-18",
+  "retrievedAt": "2026-11-04T03:25:00Z",
+  "captureNote": "Primary company announcements read through web research. Only factual fields and independently authored summaries retained; no article prose, media or contacts. MycoWorks is the named release issuer on PR Newswire.",
+  "facts": {
+    "reportedMilestone": "First product manufactured at the new Slovakian rhamnolipid facility",
+    "process": "Fermentation using European corn sugar",
+    "namedApplications": [
+      "Household cleaners",
+      "Shampoos",
+      "Micellar waters",
+      "Industrial coatings"
+    ],
+    "reportedPlace": "Slovenská Ľupča, Slovakia"
+  },
+  "editorialSummary": "Evonik announced initial output from a Slovakian facility making rhamnolipid biosurfactants through fermentation. It named household cleaners and personal care among the intended uses. This records the supplier’s announcement, not independently verified operating capacity or product performance.",
+  "associationBasis": [
+    {
+      "structureId": "industry-chemicals",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The source identifies fermentation-made rhamnolipid surfactants as chemical ingredients.",
+      "locator": "January 18, 2024 release; production, fermentation and named application paragraphs"
+    },
+    {
+      "structureId": "consumer-care",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The source explicitly names shampoos and micellar waters as personal care applications.",
+      "locator": "January 18, 2024 release; production, fermentation and named application paragraphs"
+    },
+    {
+      "structureId": "consumer-cleaning",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The source explicitly names household cleaners as an application.",
+      "locator": "January 18, 2024 release; production, fermentation and named application paragraphs"
+    },
+    {
+      "structureId": "cultivation",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The source describes fermentation using corn sugar.",
+      "locator": "January 18, 2024 release; production, fermentation and named application paragraphs"
+    },
+    {
+      "structureId": "products",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The reported products are rhamnolipid biosurfactants.",
+      "locator": "January 18, 2024 release; production, fermentation and named application paragraphs"
+    }
+  ],
+  "geography": [],
+  "geographyNote": "Place names in the announcement are retained as facts where supplied; no verified coordinate binding was added.",
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

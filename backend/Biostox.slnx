@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Biostox.Api/Biostox.Api.csproj" />
+  <Project Path="Biostox.Application/Biostox.Application.csproj" />
+  <Project Path="Biostox.Domain/Biostox.Domain.csproj" />
+  <Project Path="Biostox.Infrastructure/Biostox.Infrastructure.csproj" />
+  <Project Path="Biostox.Tests/Biostox.Tests.csproj" />
+</Solution>

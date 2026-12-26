@@ -1,0 +1,64 @@
+<p>
+  Area shows developments per company for the {{ tiles().length }} most active matches.
+  @if (metrics?.active()) {
+    Color shows {{ metrics?.title() }}.
+  } @else if (quotes()) {
+    Daily price change · <span class="up">Up</span> · <span class="down">Down</span> · Flat or no
+    quote.
+  } @else {
+    Color shows exchange. <span class="key nasdaq">Nasdaq</span> ·
+    <span class="key nyse">NYSE</span> ·
+    <span class="key other">Other</span>
+  }
+</p>
+<div class="tiles">
+  @for (tile of tiles(); track tile.row.company.symbol) {
+    @let r = tile.row;
+    <button
+      type="button"
+      [style.left.%]="tile.x"
+      [style.top.%]="tile.y"
+      [style.width.%]="tile.width"
+      [style.height.%]="tile.height"
+      [style.background]="tint(r)"
+      [attr.aria-pressed]="selected() === r.company.symbol"
+      (focus)="highlighted.set(r.company.symbol)"
+      (blur)="highlighted.set(null)"
+      (pointerenter)="highlighted.set(r.company.symbol)"
+      (pointerleave)="highlighted.set(null)"
+      (click)="chosen.emit(r.company.symbol)"
+    >
+      <strong>{{ r.company.symbol }}</strong>
+      <span>
+        @if (metrics?.active()) {
+          {{ metrics?.point(r.company.symbol)?.label ?? '—' }}
+        } @else if (quotes()) {
+          {{ r.quote ? percent(r.quote.changePercent) : '—' }}
+        } @else {
+          {{ r.matches }}
+        }
+      </span>
+      <span class="sr-only">
+        {{ r.company.name }}, {{ r.company.exchange }}.
+        @if (metrics?.active()) {
+          {{ metrics?.title() }}.
+        } @else if (r.quote) {
+          Daily price change from {{ r.quote.provider }} as of {{ asOf(r.quote.asOf) }}.
+        }
+        {{ r.matches }} {{ r.matches === 1 ? 'development' : 'developments' }}
+      </span>
+    </button>
+  }
+</div>
+@if (focus(); as item) {
+  <p>
+    {{ item.company.symbol }} · {{ item.company.name }} · {{ item.company.exchange }} ·
+    {{ item.matches }} {{ item.matches === 1 ? 'development' : 'developments' }}
+    @if (item.quote; as quote) {
+      · {{ percent(quote.changePercent) }} 1D · {{ quote.provider }} · {{ asOf(quote.asOf) }}
+    }
+    @if (metrics?.active()) {
+      · {{ metrics?.title() }} {{ metrics?.point(item.company.symbol)?.label ?? '—' }}
+    }
+  </p>
+}

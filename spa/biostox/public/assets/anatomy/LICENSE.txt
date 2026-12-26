@@ -1,0 +1,18 @@
+bodies.json, female.bin.gz, male.bin.gz, female.webp and male.webp are adapted from:
+
+3D Reference Organ Set for United, Female, version 1.10
+3D Reference Organ Set for United, Male, version 1.10
+Kristen Browne, Heidi Schlehlein and colleagues
+HuBMAP Human Reference Atlas, https://humanatlas.io/3d-reference-library
+https://purl.humanatlas.io/ref-organ/united-female/v1.10
+https://purl.humanatlas.io/ref-organ/united-male/v1.10
+Licensed under CC Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+
+The brain in both is the atlas's version of:
+Allen Human Reference Atlas - 3D, 2020, version 1.0.0, RRID:SCR_017764
+Allen Institute for Brain Science
+Licensed under CC Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+
+Changes: parts of the source are grouped into regions, inner parts are left out, meshes are welded, simplified, moved
+to stand on the ground and rounded to a grid, and colours and opacity are Biostox's own. The .webp files are pictures
+of the result. scripts/anatomy/build-body.mjs has every step.

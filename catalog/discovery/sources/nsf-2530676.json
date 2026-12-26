@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2530676",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22protein+engineering%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "fb9bb1d0aa5c422bf999acffba03568fcb55ab5595601bc9a01c42621806ae3b",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2530676",
+    "title": "Unraveling the mechanistic roles of protein conformational transitions and water dynamics in ligand binding",
+    "date": "08/25/2025",
+    "startDate": "09/01/2025",
+    "awardeeName": "University of Illinois at Chicago",
+    "awardeeCity": "CHICAGO",
+    "awardeeStateCode": "IL",
+    "awardeeCountryCode": "US",
+    "perfCity": "CHICAGO",
+    "perfStateCode": "IL",
+    "perfCountryCode": "US",
+    "program": "",
+    "fundProgramName": "Chemistry of Life Processes"
+  },
+  "editorialSummary": "NSF award 2530676, recorded 2025-08-25, supports University of Illinois at Chicago. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Chicago, IL, United States",
+      "latitude": 41.837045,
+      "longitude": -87.684939,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Chicago city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 1714000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "IL",
+      "GEOID": "1714000",
+      "NAME": "Chicago city",
+      "INTPTLAT": "41.837045",
+      "INTPTLONG": "-87.684939"
+    }
+  ]
+}

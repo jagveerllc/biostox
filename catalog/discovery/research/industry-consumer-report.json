@@ -1,0 +1,26 @@
+{
+  "revision": "2026-11-04.3",
+  "newAnnouncements": 9,
+  "recordCount": 437,
+  "structureCount": 39,
+  "packetSha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d",
+  "counts": {
+    "agriculture": 16,
+    "climate": 4,
+    "consumer-care": 2,
+    "consumer-cleaning": 2,
+    "consumer-food": 5,
+    "consumer-living": 1,
+    "industry-chemicals": 4,
+    "industry-fuels": 3,
+    "industry-materials": 7,
+    "industry-textiles": 1,
+    "lab-automation": 3,
+    "lab-benches": 7,
+    "lab-microscopy": 2,
+    "lab-sequencing": 2
+  },
+  "industryItemCount": 14,
+  "consumerItemCount": 9,
+  "laboratoryItemCount": 11
+}

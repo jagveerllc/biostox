@@ -1,0 +1,66 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2542531",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22protein+engineering%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "fb9bb1d0aa5c422bf999acffba03568fcb55ab5595601bc9a01c42621806ae3b",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2542531",
+    "title": "CAREER: Leveraging Protein Engineering for Geotechnical Applications: Protein-Enhanced Biocementation for Soil Stabilization",
+    "date": "08/19/2026",
+    "startDate": "01/01/2027",
+    "awardeeName": "Arizona State University",
+    "awardeeCity": "SCOTTSDALE",
+    "awardeeStateCode": "AZ",
+    "awardeeCountryCode": "US",
+    "perfCity": "TEMPE",
+    "perfStateCode": "AZ",
+    "perfCountryCode": "US",
+    "program": "INFRASTRUCTURE MATERIALS, CIVIL INFRASTRUCTURE, GEOTECHNICAL ENGINEERING, CAREER-Faculty Erly Career Dev, Sustainable Infrastructure Materials, CIVIL INFRASTRUCTURE",
+    "fundProgramName": "ECI-Engineering for Civil Infr"
+  },
+  "editorialSummary": "NSF award 2542531, recorded 2026-08-19, supports Arizona State University. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "soil",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Soil”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    },
+    {
+      "structureId": "industry-materials",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence.",
+      "locator": "NSF Awards API: title",
+      "role": "Reviewed application topic"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Scottsdale, AZ, United States",
+      "latitude": 33.684272,
+      "longitude": -111.861448,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Scottsdale city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 0465000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "AZ",
+      "GEOID": "0465000",
+      "NAME": "Scottsdale city",
+      "INTPTLAT": "33.684272",
+      "INTPTLONG": "-111.861448"
+    }
+  ],
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

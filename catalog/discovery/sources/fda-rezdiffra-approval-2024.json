@@ -1,0 +1,106 @@
+{
+  "captureFormat": "biostox-bounded-source-extraction-v1",
+  "captureKind": "BoundedExtraction",
+  "sourceUrl": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-patients-liver-scarring-due-fatty-liver-disease",
+  "sourceTitle": "FDA Approves First Treatment for Patients with Liver Scarring Due to Fatty Liver Disease",
+  "publisher": "U.S. Food and Drug Administration",
+  "publishedAt": "2024-03-14",
+  "retrievedAt": "2026-11-02",
+  "license": "FDA government-authored web text is public domain unless otherwise marked. Only bounded excerpts, bibliographic facts and editorial summaries retained; no third-party media.",
+  "captureNote": "This file retains selected passages and a curator-authored extraction. It is not a complete page capture. Its SHA-256 identifies these exact retained bytes only.",
+  "editorialSummary": "FDA granted accelerated approval to resmetirom for adults with noncirrhotic NASH and moderate to advanced liver scarring, alongside diet and exercise. The historical announcement uses the disease term NASH.",
+  "selectedPassages": [
+    {
+      "locator": "Opening approval paragraph; accelerated approval paragraph",
+      "text": "adults with noncirrhotic non-alcoholic steatohepatitis (NASH) with moderate to advanced liver scarring (fibrosis)"
+    }
+  ],
+  "associationBasis": [
+    {
+      "structureId": "liver",
+      "role": "Indication",
+      "context": "Human adults; noncirrhotic NASH with moderate to advanced fibrosis",
+      "explanation": "The approved population is defined by liver disease and liver scarring. The association is the indication, not a generalized organ-efficacy claim.",
+      "locator": "Opening approval paragraph"
+    }
+  ],
+  "supplementalSources": [
+    {
+      "kind": "ReviewedApplicantGeography",
+      "itemId": "fda-rezdiffra-approval-2024",
+      "city": "West Conshohocken",
+      "state": "PA",
+      "organization": "Madrigal Pharmaceuticals, Inc.",
+      "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/217785Orig1s000ltr.pdf",
+      "locator": "PDF page 1, applicant address block",
+      "role": "Regulatory applicant location",
+      "reviewedOn": "2026-11-03",
+      "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+      "context": "FDA correspondence identifies Madrigal Pharmaceuticals, Inc. in West Conshohocken, PA. This is the applicant mailing locality, not an inferred trial or manufacturing site.",
+      "coordinateSource": {
+        "USPS": "PA",
+        "GEOID": "4282736",
+        "NAME": "West Conshohocken borough",
+        "INTPTLAT": "40.070314",
+        "INTPTLONG": "-75.318777",
+        "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+        "archiveSha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29"
+      }
+    }
+  ],
+  "geography": [
+    {
+      "label": "West Conshohocken, PA, United States",
+      "latitude": 40.070314,
+      "longitude": -75.318777,
+      "role": "Regulatory applicant location",
+      "context": "FDA correspondence identifies Madrigal Pharmaceuticals, Inc. in West Conshohocken, PA. This is the applicant mailing locality, not an inferred trial or manufacturing site. Coordinate is the Census 2025 representative point for West Conshohocken borough, not a facility position.",
+      "locator": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/217785Orig1s000ltr.pdf; PDF page 1, applicant address block; Census GEOID 4282736, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "notes": [],
+  "geographyReviewNote": "FDA applicant locality verified from the cited original correspondence. Place/township coordinates are representative points from the cited Census gazetteer. No street address, personal addressee or copied PDF prose is retained.",
+  "publicCompanies": [
+    {
+      "symbol": "MDGL",
+      "exchange": "Nasdaq",
+      "name": "Madrigal Pharmaceuticals, Inc.",
+      "role": "Approval recipient",
+      "sourceUrl": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-patients-liver-scarring-due-fatty-liver-disease",
+      "locator": "Final approval-recipient sentence before Related Information"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "MDGL",
+      "exchange": "Nasdaq",
+      "name": "Madrigal Pharmaceuticals, Inc.",
+      "cik": "0001157601",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = MDGL; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = MDGL",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "MADRIGAL PHARMACEUTICALS, INC."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": {
+        "itemId": "fda-rezdiffra-approval-2024",
+        "role": "Approval recipient",
+        "sourceUrl": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-patients-liver-scarring-due-fatty-liver-disease",
+        "locator": "Final approval-recipient sentence before Related Information",
+        "note": "FDA identifies Madrigal Pharmaceuticals as the recipient of the Rezdiffra approval."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://reporter.nih.gov/project-details/11304075",
+  "publisher": "NIH RePORTER",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.reporter.nih.gov/v2/projects/search",
+  "apiRequestBody": {
+    "criteria": {
+      "fiscal_years": [
+        2025,
+        2026
+      ],
+      "advanced_text_search": {
+        "operator": "and",
+        "search_field": "projecttitle",
+        "search_text": "RNA"
+      }
+    },
+    "limit": 35,
+    "include_fields": [
+      "ApplId",
+      "FiscalYear",
+      "ProjectNum",
+      "CoreProjectNum",
+      "ProjectTitle",
+      "Organization",
+      "AwardNoticeDate",
+      "ProjectStartDate",
+      "ProjectDetailUrl"
+    ]
+  },
+  "responseSha256": "8a11c70903806c2202bdc9b11c14a2728f295f0972bf40bf4e7d256cfa4182b5",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "appl_id": 11304075,
+    "fiscal_year": 2026,
+    "project_num": "5R01AI168232-05",
+    "core_project_num": "R01AI168232",
+    "project_title": "RNA Recombination in Coronaviruses",
+    "project_start_date": "2023-04-01T00:00:00",
+    "award_notice_date": "2026-05-19T00:00:00",
+    "project_detail_url": "https://reporter.nih.gov/project-details/11304075",
+    "organization": {
+      "org_name": "SCRIPPS RESEARCH INSTITUTE, THE",
+      "org_city": "LA JOLLA",
+      "org_state": "CA",
+      "org_country": "UNITED STATES"
+    }
+  },
+  "editorialSummary": "NIH RePORTER lists award 5R01AI168232-05 to SCRIPPS RESEARCH INSTITUTE, THE, with award notice dated 2026-05-19. This is funded research, not evidence that the project has achieved its aims.",
+  "associationBasis": [
+    {
+      "structureId": "cell-rna",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “RNA”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "RePORTER Project API: project_title"
+    }
+  ],
+  "geography": [],
+  "geographySources": []
+}

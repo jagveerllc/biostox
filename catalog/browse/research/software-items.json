@@ -1,0 +1,1520 @@
+[
+  {
+    "id": "alphafold-2",
+    "name": "AlphaFold 2",
+    "description": "Predicts protein structures from amino-acid sequences. The official implementation also includes AlphaFold-Multimer models for protein complexes.",
+    "website": "https://github.com/google-deepmind/alphafold",
+    "organization": "Google DeepMind",
+    "license": "Apache-2.0 code; model parameters are CC-BY-4.0.",
+    "memberships": [
+      {
+        "catalogId": "ml-models",
+        "tags": [
+          "structure-prediction",
+          "protein-folding",
+          "molecular-interactions"
+        ]
+      },
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "structural-biology",
+          "protein-analysis"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "AlphaFold 2 — official project",
+        "url": "https://github.com/google-deepmind/alphafold",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "alphafold-3",
+    "name": "AlphaFold 3",
+    "description": "Models structures of biomolecular complexes involving proteins and other molecular components. Its inference code and model parameters are distributed under separate terms.",
+    "website": "https://github.com/google-deepmind/alphafold3",
+    "organization": "Google DeepMind",
+    "license": "Apache-2.0 source code; model parameters require access under the separate AlphaFold 3 terms.",
+    "memberships": [
+      {
+        "catalogId": "ml-models",
+        "tags": [
+          "structure-prediction",
+          "molecular-interactions"
+        ]
+      },
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "structural-biology",
+          "protein-analysis"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "AlphaFold 3 — official project",
+        "url": "https://github.com/google-deepmind/alphafold3",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "boltz-2",
+    "name": "Boltz-2",
+    "description": "Predicts biomolecular complex structures and protein–ligand binding affinity. The project provides inference code and pretrained model weights.",
+    "website": "https://github.com/jwohlwend/boltz",
+    "organization": "Boltz team",
+    "license": "MIT code and model weights.",
+    "memberships": [
+      {
+        "catalogId": "ml-models",
+        "tags": [
+          "structure-prediction",
+          "binding-affinity",
+          "drug-discovery"
+        ]
+      },
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "structural-biology",
+          "protein-analysis"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Boltz-2 — official project",
+        "url": "https://github.com/jwohlwend/boltz",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "chai-1",
+    "name": "Chai-1",
+    "description": "Predicts molecular structures involving proteins, small molecules, DNA, RNA, and glycosylations in a unified model.",
+    "website": "https://github.com/chaidiscovery/chai-lab",
+    "organization": "Chai Discovery",
+    "license": "Apache-2.0 code and model weights.",
+    "memberships": [
+      {
+        "catalogId": "ml-models",
+        "tags": [
+          "structure-prediction",
+          "molecular-interactions"
+        ]
+      },
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "structural-biology",
+          "protein-analysis"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chai-1 — official project",
+        "url": "https://github.com/chaidiscovery/chai-lab",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "rfdiffusion",
+    "name": "RFdiffusion",
+    "description": "Uses diffusion modeling to generate protein structures, with options to condition generation on structural motifs or other design constraints.",
+    "website": "https://github.com/RosettaCommons/RFdiffusion",
+    "organization": "University of Washington Institute for Protein Design",
+    "license": "BSD-3-Clause code and the model weights referenced by the project.",
+    "memberships": [
+      {
+        "catalogId": "ml-models",
+        "tags": [
+          "protein-design",
+          "generative-models",
+          "structure-generation"
+        ]
+      },
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "structural-biology",
+          "protein-design"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "RFdiffusion — official repository",
+        "url": "https://github.com/RosettaCommons/RFdiffusion",
+        "accessedOn": "2026-11-04"
+      },
+      {
+        "title": "RFdiffusion — source and model license",
+        "url": "https://raw.githubusercontent.com/RosettaCommons/RFdiffusion/main/LICENSE",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "proteinmpnn",
+    "name": "ProteinMPNN",
+    "description": "Designs protein amino-acid sequences conditioned on a protein backbone. The implementation includes models for full-backbone and alpha-carbon inputs.",
+    "website": "https://github.com/dauparas/ProteinMPNN",
+    "organization": "ProteinMPNN developers",
+    "license": "MIT.",
+    "memberships": [
+      {
+        "catalogId": "ml-models",
+        "tags": [
+          "protein-design",
+          "sequence-modeling"
+        ]
+      },
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "structural-biology",
+          "protein-design"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "ProteinMPNN — official project",
+        "url": "https://github.com/dauparas/ProteinMPNN",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "esm-2",
+    "name": "ESM-2",
+    "description": "A family of protein language models that produces learned representations of protein sequences. It is distributed through the archived Meta ESM repository.",
+    "website": "https://github.com/facebookresearch/esm",
+    "organization": "Meta FAIR",
+    "license": "MIT source repository; consult the linked checkpoints for model distribution details.",
+    "memberships": [
+      {
+        "catalogId": "ml-models",
+        "tags": [
+          "protein-language-models",
+          "sequence-modeling"
+        ]
+      },
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "sequence-analysis",
+          "protein-analysis"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "ESM-2 — official project",
+        "url": "https://github.com/facebookresearch/esm",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "esmfold",
+    "name": "ESMFold",
+    "description": "Predicts protein structures directly from sequence using representations from ESM-2. The original implementation is available in the archived Meta ESM repository.",
+    "website": "https://github.com/facebookresearch/esm",
+    "organization": "Meta FAIR",
+    "license": "MIT source repository; consult the linked checkpoints for model distribution details.",
+    "memberships": [
+      {
+        "catalogId": "ml-models",
+        "tags": [
+          "structure-prediction",
+          "protein-language-models"
+        ]
+      },
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "structural-biology",
+          "protein-analysis"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "ESMFold — official project",
+        "url": "https://github.com/facebookresearch/esm",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "evo-2",
+    "name": "Evo 2",
+    "description": "A DNA language model for genomic sequence modeling and representation learning. Its official repository links pretrained checkpoints and the OpenGenome2 training collection.",
+    "website": "https://github.com/ArcInstitute/evo2",
+    "organization": "Arc Institute",
+    "license": "Apache-2.0 source code; check the linked model cards for checkpoint-specific terms.",
+    "memberships": [
+      {
+        "catalogId": "ml-models",
+        "tags": [
+          "sequence-modeling",
+          "genomics",
+          "foundation-models"
+        ]
+      },
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "sequence-analysis",
+          "genomics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Evo 2 — official project",
+        "url": "https://github.com/ArcInstitute/evo2",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "scgpt",
+    "name": "scGPT",
+    "description": "A foundation model for single-cell data with pretrained checkpoints and workflows for tasks such as cell annotation and reference mapping.",
+    "website": "https://github.com/bowang-lab/scGPT",
+    "organization": "Wang Lab",
+    "license": "MIT source code; pretrained checkpoints are linked separately by the project.",
+    "memberships": [
+      {
+        "catalogId": "ml-models",
+        "tags": [
+          "single-cell",
+          "multiomics",
+          "foundation-models"
+        ]
+      },
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "single-cell",
+          "bioinformatics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "scGPT — official project",
+        "url": "https://github.com/bowang-lab/scGPT",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "cellpose",
+    "name": "Cellpose",
+    "description": "Segments cells and nuclei in microscopy images, including two-dimensional and three-dimensional data. Its workflows also support adapting models to new image collections.",
+    "website": "https://github.com/MouseLand/cellpose",
+    "organization": "Cellpose developers",
+    "license": "BSD-3-Clause code; the project identifies its model training data and annotated dataset as CC-BY-NC.",
+    "memberships": [
+      {
+        "catalogId": "ml-models",
+        "tags": [
+          "image-segmentation",
+          "microscopy"
+        ]
+      },
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "microscopy",
+          "image-analysis"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cellpose — official project",
+        "url": "https://github.com/MouseLand/cellpose",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "stardist",
+    "name": "StarDist",
+    "description": "Detects and segments objects in images using star-convex shape representations. The project includes approaches for two-dimensional and three-dimensional nuclei images.",
+    "website": "https://github.com/stardist/stardist",
+    "organization": "StarDist developers",
+    "license": "BSD-3-Clause source code.",
+    "memberships": [
+      {
+        "catalogId": "ml-models",
+        "tags": [
+          "image-segmentation",
+          "microscopy"
+        ]
+      },
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "microscopy",
+          "image-analysis"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "StarDist — official project",
+        "url": "https://github.com/stardist/stardist",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "scvi-tools",
+    "name": "scvi-tools",
+    "description": "Provides probabilistic models for single-cell, spatial, and multiomics data. Its tools support integration, annotation, and representation learning.",
+    "website": "https://github.com/scverse/scvi-tools",
+    "organization": "scverse",
+    "license": "BSD-3-Clause.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "single-cell",
+          "multiomics",
+          "spatial-biology"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "scvi-tools — official project",
+        "url": "https://github.com/scverse/scvi-tools",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "scanpy",
+    "name": "Scanpy",
+    "description": "Analyzes single-cell gene-expression data with tools for preprocessing, visualization, clustering, trajectories, and differential expression.",
+    "website": "https://github.com/scverse/scanpy",
+    "organization": "scverse",
+    "license": "BSD-3-Clause.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "single-cell",
+          "transcriptomics",
+          "bioinformatics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Scanpy — official project",
+        "url": "https://github.com/scverse/scanpy",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "seurat",
+    "name": "Seurat",
+    "description": "An R toolkit for single-cell genomics analysis. It also supports multimodal and spatial data workflows.",
+    "website": "https://github.com/satijalab/seurat",
+    "organization": "Satija Lab",
+    "license": "MIT.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "single-cell",
+          "multiomics",
+          "spatial-biology"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Seurat — official project",
+        "url": "https://github.com/satijalab/seurat",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "cellprofiler",
+    "name": "CellProfiler",
+    "description": "Builds image-analysis pipelines to quantify biological phenotypes. Measurements can be extracted from cells and other objects across image collections.",
+    "website": "https://github.com/CellProfiler/CellProfiler",
+    "organization": "CellProfiler project",
+    "license": "BSD-3-Clause.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "microscopy",
+          "image-analysis",
+          "phenotyping"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "CellProfiler — official repository",
+        "url": "https://github.com/CellProfiler/CellProfiler",
+        "accessedOn": "2026-11-04"
+      },
+      {
+        "title": "CellProfiler — license",
+        "url": "https://raw.githubusercontent.com/CellProfiler/CellProfiler/main/LICENSE",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "napari",
+    "name": "napari",
+    "description": "An interactive viewer for multidimensional scientific images. It supports image exploration and annotation within Python-based analysis workflows.",
+    "website": "https://github.com/napari/napari",
+    "organization": "napari community",
+    "license": "BSD-3-Clause.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "microscopy",
+          "image-analysis",
+          "data-visualization"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "napari — official project",
+        "url": "https://github.com/napari/napari",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "ilastik",
+    "name": "ilastik",
+    "description": "Provides interactive machine-learning workflows for image analysis and segmentation. Researchers can train image classifiers through graphical annotation.",
+    "website": "https://github.com/ilastik/ilastik",
+    "organization": "ilastik developers",
+    "license": "GPL-2.0-or-later with the project plugin exception; dependencies have separate terms.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "microscopy",
+          "image-analysis",
+          "image-segmentation"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "ilastik — official repository",
+        "url": "https://github.com/ilastik/ilastik",
+        "accessedOn": "2026-11-04"
+      },
+      {
+        "title": "ilastik — license and plugin exception",
+        "url": "https://raw.githubusercontent.com/ilastik/ilastik/main/LICENSE",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "qupath",
+    "name": "QuPath",
+    "description": "Analyzes biological images, with tools for cell detection, tissue measurements, and whole-slide digital pathology research.",
+    "website": "https://github.com/qupath/qupath",
+    "organization": "QuPath developers",
+    "license": "GPL-3.0.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "microscopy",
+          "image-analysis",
+          "digital-pathology"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "QuPath — official project",
+        "url": "https://github.com/qupath/qupath",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "biopython",
+    "name": "Biopython",
+    "description": "A Python library collection for computational molecular biology. It supports working with biological sequences and common bioinformatics data formats.",
+    "website": "https://github.com/biopython/biopython",
+    "organization": "Biopython contributors",
+    "license": "Permissive Biopython License Agreement; some files also offer BSD-3-Clause.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "bioinformatics",
+          "sequence-analysis"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Biopython — official repository",
+        "url": "https://github.com/biopython/biopython",
+        "accessedOn": "2026-11-04"
+      },
+      {
+        "title": "Biopython — license",
+        "url": "https://raw.githubusercontent.com/biopython/biopython/master/LICENSE.rst",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "rdkit",
+    "name": "RDKit",
+    "description": "A cheminformatics toolkit with Python and C++ interfaces for representing and analyzing chemical structures.",
+    "website": "https://github.com/rdkit/rdkit",
+    "organization": "RDKit contributors",
+    "license": "BSD-3-Clause.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "cheminformatics",
+          "drug-discovery",
+          "molecular-analysis"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "RDKit — official project",
+        "url": "https://github.com/rdkit/rdkit",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "openmm",
+    "name": "OpenMM",
+    "description": "Provides molecular simulation tools usable as an application or a programming library. Its execution backends support GPU-accelerated simulations.",
+    "website": "https://github.com/openmm/openmm",
+    "organization": "OpenMM developers",
+    "license": "MIT and LGPL components; consult the project license inventory.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "molecular-simulation",
+          "structural-biology"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "OpenMM — official project",
+        "url": "https://github.com/openmm/openmm",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "cobrapy",
+    "name": "COBRApy",
+    "description": "Models metabolic networks using constraint-based methods. It supports flux-balance analysis and related investigations of metabolic behavior.",
+    "website": "https://github.com/opencobra/cobrapy",
+    "organization": "OpenCOBRA",
+    "license": "GPL-2.0.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "metabolic-modeling",
+          "systems-biology",
+          "industrial-biotech"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "COBRApy — official project",
+        "url": "https://github.com/opencobra/cobrapy",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "nextflow",
+    "name": "Nextflow",
+    "description": "Defines and runs reproducible computational workflows across local systems, compute clusters, and cloud environments.",
+    "website": "https://github.com/nextflow-io/nextflow",
+    "organization": "Seqera",
+    "license": "Apache-2.0.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "workflow-management",
+          "bioinformatics",
+          "reproducibility"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nextflow — official project",
+        "url": "https://github.com/nextflow-io/nextflow",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "snakemake",
+    "name": "Snakemake",
+    "description": "A workflow system for reproducible data analysis. Its Python-based workflow language connects analysis steps with their inputs and outputs.",
+    "website": "https://github.com/snakemake/snakemake",
+    "organization": "Snakemake community",
+    "license": "MIT.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "workflow-management",
+          "bioinformatics",
+          "reproducibility"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Snakemake — official project",
+        "url": "https://github.com/snakemake/snakemake",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "galaxy",
+    "name": "Galaxy",
+    "description": "A web-based platform for running scientific analyses and composing workflows. It records analysis histories that can be shared and reproduced.",
+    "website": "https://galaxyproject.org/",
+    "organization": "Galaxy community",
+    "license": "MIT source code; documentation and bundled assets have separate terms.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "workflow-management",
+          "bioinformatics",
+          "reproducibility"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Galaxy — official community hub",
+        "url": "https://galaxyproject.org/",
+        "accessedOn": "2026-11-04"
+      },
+      {
+        "title": "Galaxy — source license",
+        "url": "https://raw.githubusercontent.com/galaxyproject/galaxy/dev/LICENSE.txt",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "mmseqs2",
+    "name": "MMseqs2",
+    "description": "Searches and clusters protein and nucleotide sequences. It provides command-line workflows for comparing large sequence collections.",
+    "website": "https://github.com/soedinglab/MMseqs2",
+    "organization": "MMseqs2 developers",
+    "license": "MIT.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "sequence-analysis",
+          "bioinformatics",
+          "sequence-search"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "MMseqs2 — official repository",
+        "url": "https://github.com/soedinglab/MMseqs2",
+        "accessedOn": "2026-11-04"
+      },
+      {
+        "title": "MMseqs2 — license",
+        "url": "https://raw.githubusercontent.com/soedinglab/MMseqs2/master/LICENSE.md",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "antismash",
+    "name": "antiSMASH",
+    "description": "Detects secondary-metabolite biosynthetic gene clusters in microbial genomes and provides sequence analysis of the identified regions.",
+    "website": "https://github.com/antismash/antismash",
+    "organization": "antiSMASH developers",
+    "license": "AGPL-3.0-or-later.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "genome-mining",
+          "natural-products",
+          "industrial-biotech"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "antiSMASH — official repository",
+        "url": "https://github.com/antismash/antismash",
+        "accessedOn": "2026-11-04"
+      },
+      {
+        "title": "antiSMASH — introduction",
+        "url": "https://docs.antismash.secondarymetabolites.org/intro/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "plantcv",
+    "name": "PlantCV",
+    "description": "A modular image-analysis toolkit for plant phenotyping. Its workflows extract measurements from plant images for biological and agricultural research.",
+    "website": "https://github.com/danforthcenter/plantcv",
+    "organization": "Donald Danforth Plant Science Center",
+    "license": "MPL-2.0.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "plant-science",
+          "phenotyping",
+          "agricultural-biotech",
+          "image-analysis"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "PlantCV — official project",
+        "url": "https://github.com/danforthcenter/plantcv",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "fiji",
+    "name": "Fiji",
+    "description": "An ImageJ distribution assembled for scientific image analysis. It bundles plugins used in life-science imaging workflows.",
+    "website": "https://github.com/fiji/fiji",
+    "organization": "Fiji community",
+    "license": "GPL-3.0 top-level project; bundled components retain their individual licenses.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "microscopy",
+          "image-analysis",
+          "data-visualization"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fiji — official project",
+        "url": "https://github.com/fiji/fiji",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "gromacs",
+    "name": "GROMACS",
+    "description": "A toolkit for molecular simulation, including molecular-dynamics studies of proteins and other molecular systems.",
+    "website": "https://github.com/gromacs/gromacs",
+    "organization": "GROMACS developers",
+    "license": "LGPL-2.1-or-later.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "molecular-simulation",
+          "structural-biology"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "GROMACS — official project",
+        "url": "https://github.com/gromacs/gromacs",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "deseq2",
+    "name": "DESeq2",
+    "description": "Analyzes differential expression in sequencing count data using negative-binomial models. It is distributed as an R package through Bioconductor.",
+    "website": "https://bioconductor.org/packages/release/bioc/html/DESeq2.html",
+    "organization": "DESeq2 developers",
+    "license": "LGPL-3.0-or-later.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "transcriptomics",
+          "differential-expression",
+          "bioinformatics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "DESeq2 — official project",
+        "url": "https://bioconductor.org/packages/release/bioc/html/DESeq2.html",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "fastp",
+    "name": "fastp",
+    "description": "Preprocesses short-read FASTQ data with quality control, adapter trimming, filtering, and read-processing utilities.",
+    "website": "https://github.com/OpenGene/fastp",
+    "organization": "OpenGene",
+    "license": "MIT.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "sequence-analysis",
+          "quality-control",
+          "genomics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "fastp — official project",
+        "url": "https://github.com/OpenGene/fastp",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "kraken-2",
+    "name": "Kraken 2",
+    "description": "Assigns taxonomic classifications to sequencing reads. It is used to analyze the organism composition of sequence datasets.",
+    "website": "https://github.com/DerrickWood/kraken2",
+    "organization": "Kraken 2 developers",
+    "license": "MIT.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "metagenomics",
+          "taxonomic-classification",
+          "sequence-analysis"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kraken 2 — official project",
+        "url": "https://github.com/DerrickWood/kraken2",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "seqkit",
+    "name": "SeqKit",
+    "description": "A command-line toolkit for FASTA and FASTQ files. It supports sequence filtering, format conversion, statistics, and subsequence extraction.",
+    "website": "https://github.com/shenwei356/seqkit",
+    "organization": "Wei Shen and contributors",
+    "license": "MIT.",
+    "memberships": [
+      {
+        "catalogId": "open-source-software",
+        "tags": [
+          "sequence-analysis",
+          "bioinformatics",
+          "quality-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "SeqKit — official project",
+        "url": "https://github.com/shenwei356/seqkit",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "benchling-platform",
+    "name": "Benchling Platform",
+    "description": "Connects biological research data and laboratory workflows, including electronic lab notebooks, sample tracking, and instrument integrations.",
+    "website": "https://www.benchling.com/platform",
+    "organization": "Benchling",
+    "license": "Commercial product; vendor licensing terms apply.",
+    "memberships": [
+      {
+        "catalogId": "commercial-software",
+        "tags": [
+          "electronic-lab-notebooks",
+          "lab-management",
+          "scientific-data-management"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Benchling Platform — official project",
+        "url": "https://www.benchling.com/platform",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "snapgene",
+    "name": "SnapGene",
+    "description": "Visualizes DNA sequences and supports planning and documenting molecular cloning work. It includes tools for sequence editing and primer design.",
+    "website": "https://www.snapgene.com/",
+    "organization": "SnapGene",
+    "license": "Commercial product; vendor licensing terms apply.",
+    "memberships": [
+      {
+        "catalogId": "commercial-software",
+        "tags": [
+          "molecular-cloning",
+          "sequence-analysis",
+          "primer-design"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "SnapGene — official project",
+        "url": "https://www.snapgene.com/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "geneious-prime",
+    "name": "Geneious Prime",
+    "description": "Combines sequence assembly, alignment, variant analysis, and molecular biology design tools in a desktop research environment.",
+    "website": "https://www.geneious.com/features/prime",
+    "organization": "Geneious",
+    "license": "Commercial product; vendor licensing terms apply.",
+    "memberships": [
+      {
+        "catalogId": "commercial-software",
+        "tags": [
+          "sequence-analysis",
+          "molecular-cloning",
+          "genomics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Geneious Prime — official project",
+        "url": "https://www.geneious.com/features/prime",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "graphpad-prism",
+    "name": "GraphPad Prism",
+    "description": "Combines statistical analysis with scientific graphing. Its analysis tools include nonlinear regression and dose-response curve fitting.",
+    "website": "https://www.graphpad.com/features",
+    "organization": "GraphPad",
+    "license": "Commercial product; vendor licensing terms apply.",
+    "memberships": [
+      {
+        "catalogId": "commercial-software",
+        "tags": [
+          "statistics",
+          "data-visualization",
+          "dose-response-analysis"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "GraphPad Prism — official project",
+        "url": "https://www.graphpad.com/features",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "flowjo",
+    "name": "FlowJo",
+    "description": "Analyzes flow-cytometry data with gating, visualization, and population-analysis workflows. It also provides clustering and dimensionality-reduction tools.",
+    "website": "https://www.flowjo.com/flowjo/overview",
+    "organization": "FlowJo",
+    "license": "Commercial product; vendor licensing terms apply.",
+    "memberships": [
+      {
+        "catalogId": "commercial-software",
+        "tags": [
+          "flow-cytometry",
+          "cell-analysis",
+          "data-visualization"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "FlowJo — official project",
+        "url": "https://www.flowjo.com/flowjo/overview",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "clc-genomics-workbench",
+    "name": "QIAGEN CLC Genomics Workbench",
+    "description": "Provides analysis and visualization tools for next-generation sequencing data, covering genomics, transcriptomics, and epigenomics workflows.",
+    "website": "https://www.qiagen.com/us/products/discovery-and-translational-research/next-generation-sequencing/informatics-and-data/analysis-and-visualization/clc-genomics-workbench",
+    "organization": "QIAGEN",
+    "license": "Commercial product; vendor licensing terms apply.",
+    "memberships": [
+      {
+        "catalogId": "commercial-software",
+        "tags": [
+          "sequence-analysis",
+          "genomics",
+          "transcriptomics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "QIAGEN — CLC Genomics Workbench",
+        "url": "https://www.qiagen.com/us/products/discovery-and-translational-research/next-generation-sequencing/informatics-and-data/analysis-and-visualization/clc-genomics-workbench",
+        "accessedOn": "2026-11-04"
+      },
+      {
+        "title": "CLC Genomics Workbench — introduction",
+        "url": "https://resources.qiagenbioinformatics.com/manuals/clcgenomicsworkbench/current/index.php?manual=Introduction_CLC_Genomics_Workbench.html",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "maestro",
+    "name": "Maestro",
+    "description": "A graphical environment for molecular modeling and simulation workflows. Researchers can inspect molecular interactions and exchange structures with other Schrödinger tools.",
+    "website": "https://www.schrodinger.com/platform/products/maestro/",
+    "organization": "Schrödinger",
+    "license": "Commercial product; vendor licensing terms apply.",
+    "memberships": [
+      {
+        "catalogId": "commercial-software",
+        "tags": [
+          "molecular-modeling",
+          "drug-discovery",
+          "structural-biology"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Maestro — official project",
+        "url": "https://www.schrodinger.com/platform/products/maestro/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "labware-lims",
+    "name": "LabWare LIMS",
+    "description": "Manages laboratory samples, test results, inventory, and reporting. The platform includes instrument interfaces and workflows for quality-control and environmental-monitoring laboratories.",
+    "website": "https://www.labware.com/lims",
+    "organization": "LabWare",
+    "license": "Commercial product; vendor licensing terms apply.",
+    "memberships": [
+      {
+        "catalogId": "commercial-software",
+        "tags": [
+          "lab-management",
+          "sample-management",
+          "quality-control",
+          "environmental-monitoring"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "LabWare LIMS — official project",
+        "url": "https://www.labware.com/lims",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "genedata-screener",
+    "name": "Genedata Screener",
+    "description": "Organizes and analyzes assay data from discovery-screening workflows. It supports data quality review and analysis across multiple assay and instrument types.",
+    "website": "https://www.genedata.com/platform/screener",
+    "organization": "Genedata",
+    "license": "Commercial product; vendor licensing terms apply.",
+    "memberships": [
+      {
+        "catalogId": "commercial-software",
+        "tags": [
+          "assay-analysis",
+          "drug-discovery",
+          "scientific-data-management"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Genedata Screener — official project",
+        "url": "https://www.genedata.com/platform/screener",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "benchling-bioprocess",
+    "name": "Benchling Bioprocess",
+    "description": "Connects process-development experiments, recipes, batch execution, and analysis. It helps teams organize data across bioprocess development workflows.",
+    "website": "https://www.benchling.com/bioprocess",
+    "organization": "Benchling",
+    "license": "Commercial product; vendor licensing terms apply.",
+    "memberships": [
+      {
+        "catalogId": "commercial-software",
+        "tags": [
+          "bioprocessing",
+          "process-development",
+          "industrial-biotech"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Benchling Bioprocess — official project",
+        "url": "https://www.benchling.com/bioprocess",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "alphafold-protein-structure-database",
+    "name": "AlphaFold Protein Structure Database",
+    "description": "Provides predicted protein structures from AlphaFold with downloadable models and confidence information. It is maintained through a collaboration between Google DeepMind and EMBL-EBI.",
+    "website": "https://alphafold.ebi.ac.uk/",
+    "organization": "Google DeepMind and EMBL-EBI",
+    "license": "CC-BY-4.0.",
+    "memberships": [
+      {
+        "catalogId": "datasets",
+        "tags": [
+          "protein-structures",
+          "structure-prediction",
+          "proteins"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "AlphaFold Protein Structure Database — official project",
+        "url": "https://alphafold.ebi.ac.uk/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "uniprot",
+    "name": "UniProt",
+    "description": "A protein resource combining sequences with functional information and annotations. It supports searching and comparing proteins across organisms.",
+    "website": "https://www.uniprot.org/",
+    "organization": "UniProt Consortium",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "datasets",
+        "tags": [
+          "protein-sequences",
+          "functional-annotation",
+          "proteins"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "EMBL-EBI — What is UniProt?",
+        "url": "https://www.ebi.ac.uk/training/online/courses/uniprot-exploring-protein-sequence-and-functional-info/what-is-uniprot/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "protein-data-bank",
+    "name": "Protein Data Bank",
+    "description": "An archive of experimentally determined three-dimensional structures of biological macromolecules. RCSB PDB provides a portal for exploring those structures.",
+    "website": "https://www.rcsb.org/",
+    "organization": "Worldwide Protein Data Bank and RCSB PDB",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "datasets",
+        "tags": [
+          "protein-structures",
+          "structural-biology",
+          "experimental-data"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "RCSB PDB — About RCSB PDB",
+        "url": "https://www.rcsb.org/pages/about-us/index",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "chembl",
+    "name": "ChEMBL",
+    "description": "A curated collection of bioactive molecules and experimental activity measurements. Its records connect chemical structures with biological targets and assays.",
+    "website": "https://www.ebi.ac.uk/chembl/",
+    "organization": "EMBL-EBI",
+    "license": "CC-BY-SA-3.0.",
+    "memberships": [
+      {
+        "catalogId": "datasets",
+        "tags": [
+          "bioactivity",
+          "drug-discovery",
+          "chemical-structures"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "ChEMBL — official project",
+        "url": "https://www.ebi.ac.uk/chembl/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "pubchem",
+    "name": "PubChem",
+    "description": "A public chemistry resource containing chemical structures, identifiers, properties, and biological information contributed by many data providers.",
+    "website": "https://pubchem.ncbi.nlm.nih.gov/",
+    "organization": "NCBI",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "datasets",
+        "tags": [
+          "chemical-structures",
+          "cheminformatics",
+          "bioactivity"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "PubChem — About",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/docs/about/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "gene-expression-omnibus",
+    "name": "Gene Expression Omnibus",
+    "description": "A public repository of functional-genomics experiments, including array-based and sequencing studies. Researchers can search experiments and download associated data.",
+    "website": "https://www.ncbi.nlm.nih.gov/geo/",
+    "organization": "NCBI",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "datasets",
+        "tags": [
+          "transcriptomics",
+          "functional-genomics",
+          "gene-expression"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "NCBI — Gene Expression Omnibus",
+        "url": "https://www.ncbi.nlm.nih.gov/geo/index.cgi",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "european-nucleotide-archive",
+    "name": "European Nucleotide Archive",
+    "description": "Archives nucleotide sequencing data from raw reads through genome assemblies and functional annotations. It provides a public reference for sequence-based research.",
+    "website": "https://www.ebi.ac.uk/ena/browser/about",
+    "organization": "EMBL-EBI",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "datasets",
+        "tags": [
+          "genomics",
+          "nucleotide-sequences",
+          "sequencing-reads"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "EMBL-EBI — What is ENA?",
+        "url": "https://www.ebi.ac.uk/training/online/courses/ena-quick-tour/what-is-ena/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "mgnify",
+    "name": "MGnify",
+    "description": "Provides analyzed microbiome sequence datasets with taxonomic and functional annotations. Its resources cover metagenomic, metatranscriptomic, amplicon, and assembled data.",
+    "website": "https://www.ebi.ac.uk/metagenomics/",
+    "organization": "EMBL-EBI",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "datasets",
+        "tags": [
+          "metagenomics",
+          "microbiomes",
+          "environmental-biology",
+          "functional-annotation"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "EMBL-EBI — What is MGnify?",
+        "url": "https://www.ebi.ac.uk/training/online/courses/mgnify-quick-tour/what-is-mgnify/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "ensembl-plants",
+    "name": "Ensembl Plants",
+    "description": "Provides plant genome assemblies, gene annotations, and comparative-genomics resources. The cited overview is the June 2026 archive.",
+    "website": "https://plants.ensembl.org/",
+    "organization": "EMBL-EBI",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "datasets",
+        "tags": [
+          "plant-science",
+          "agricultural-biotech",
+          "comparative-genomics",
+          "genome-assemblies"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ensembl Plants — June 2026 archived overview",
+        "url": "https://jun2026-plants.ensembl.org/info/about/index.html",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "cellxgene-discover",
+    "name": "CZ CELLxGENE Discover",
+    "description": "A portal for exploring and downloading standardized single-cell datasets. Users can inspect gene expression and browse collections from different tissues and organisms.",
+    "website": "https://cellxgene.cziscience.com/",
+    "organization": "Chan Zuckerberg Initiative",
+    "license": null,
+    "memberships": [
+      {
+        "catalogId": "datasets",
+        "tags": [
+          "single-cell",
+          "gene-expression",
+          "cell-atlases"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "CZ CELLxGENE Discover — official project",
+        "url": "https://cellxgene.cziscience.com/",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "opengenome2",
+    "name": "OpenGenome2",
+    "description": "A curated collection of genomic sequences drawn from public resources across domains of life. The collection was assembled for training the Evo 2 genomic language models.",
+    "website": "https://huggingface.co/datasets/arcinstitute/opengenome2",
+    "organization": "Arc Institute",
+    "license": "Apache-2.0 as declared by the dataset card; constituent source attribution remains relevant.",
+    "memberships": [
+      {
+        "catalogId": "datasets",
+        "tags": [
+          "genomics",
+          "foundation-model-training",
+          "metagenomics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "OpenGenome2 — official project",
+        "url": "https://huggingface.co/datasets/arcinstitute/opengenome2",
+        "accessedOn": "2026-11-04"
+      }
+    ]
+  }
+]

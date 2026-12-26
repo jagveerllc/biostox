@@ -1,0 +1,66 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2520742",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22soil+microbiome%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "759fe3c798f51450dda1b86d135af695e6a499dc024a34d6de1e7b415b70fe1a",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2520742",
+    "title": "Acclimation and Adaptation in Soil Microbes After 23 years of Warming",
+    "date": "07/23/2025",
+    "startDate": "09/01/2025",
+    "awardeeName": "Northern Arizona University",
+    "awardeeCity": "FLAGSTAFF",
+    "awardeeStateCode": "AZ",
+    "awardeeCountryCode": "US",
+    "perfCity": "FLAGSTAFF",
+    "perfStateCode": "AZ",
+    "perfCountryCode": "US",
+    "program": "",
+    "fundProgramName": "ORCC-Organism Resp Clim Change"
+  },
+  "editorialSummary": "NSF award 2520742, recorded 2025-07-23, supports Northern Arizona University. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "soil",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Soil”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    },
+    {
+      "structureId": "climate",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies soil microbial acclimation and adaptation after 23 years of warming.",
+      "locator": "NSF Awards API: title",
+      "role": "Reviewed application topic"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Flagstaff, AZ, United States",
+      "latitude": 35.185212,
+      "longitude": -111.620698,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Flagstaff city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 0423620, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "AZ",
+      "GEOID": "0423620",
+      "NAME": "Flagstaff city",
+      "INTPTLAT": "35.185212",
+      "INTPTLONG": "-111.620698"
+    }
+  ],
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "captureFormat": "biostox-factual-announcement-extraction-v1",
+  "sourceUrl": "https://www.novonesis.com/en/news/novonesis-launches-unmatched-protease-portfolio-swift-and-efficient-stain-removal",
+  "sourceTitle": "Novonesis launches an unmatched protease portfolio for swift and efficient stain removal",
+  "publisher": "Novonesis",
+  "publishedAt": "2025-03-31",
+  "retrievedAt": "2026-11-04T03:25:00Z",
+  "captureNote": "Primary company announcements read through web research. Only factual fields and independently authored summaries retained; no article prose, media or contacts. MycoWorks is the named release issuer on PR Newswire.",
+  "facts": {
+    "products": [
+      "Progress Beyond",
+      "Progress Go"
+    ],
+    "ingredientClass": "Protease enzymes",
+    "application": "Liquid laundry detergents",
+    "announcementDateline": "Copenhagen, Denmark"
+  },
+  "editorialSummary": "Novonesis announced two protease products, Progress Beyond and Progress Go, for liquid laundry detergents. This is a supplier-reported product launch; comparative cleaning, stability and environmental benefits are not independently established by this record.",
+  "associationBasis": [
+    {
+      "structureId": "consumer-cleaning",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The announcement explicitly places these enzyme ingredients in liquid laundry detergents.",
+      "locator": "March 31, 2025 release; opening product announcement"
+    },
+    {
+      "structureId": "industry-chemicals",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The source identifies protease enzymes supplied as detergent ingredients.",
+      "locator": "March 31, 2025 release; opening product announcement"
+    },
+    {
+      "structureId": "products",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The reported outputs are two protease ingredient products.",
+      "locator": "March 31, 2025 release; opening product announcement"
+    }
+  ],
+  "geography": [],
+  "geographyNote": "Place names in the announcement are retained as facts where supplied; no verified coordinate binding was added.",
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

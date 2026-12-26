@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2620761",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=RNA&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "1c853ac536d77a288f054a0ddd0e1671431bc3770f546fd81524baa5c62cdf2b",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2620761",
+    "title": "AIM4GREENS: Artificial Intelligence and Modeling for Gene REgulatory Engineering of Networks from Single-Cell Plant Atlases",
+    "date": "07/30/2026",
+    "startDate": "09/01/2026",
+    "awardeeName": "Clemson University",
+    "awardeeCity": "CLEMSON",
+    "awardeeStateCode": "SC",
+    "awardeeCountryCode": "US",
+    "perfCity": "CLEMSON",
+    "perfStateCode": "SC",
+    "perfCountryCode": "US",
+    "program": "Artificial Intelligence (AI), Biotechnology, EXP PROG TO STIM COMP RES",
+    "fundProgramName": "Tools, Inform & Func Geno"
+  },
+  "editorialSummary": "NSF award 2620761, recorded 2026-07-30, supports Clemson University. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Clemson, SC, United States",
+      "latitude": 34.683564,
+      "longitude": -82.810575,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Clemson city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 4514950, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "SC",
+      "GEOID": "4514950",
+      "NAME": "Clemson city",
+      "INTPTLAT": "34.683564",
+      "INTPTLONG": "-82.810575"
+    }
+  ]
+}

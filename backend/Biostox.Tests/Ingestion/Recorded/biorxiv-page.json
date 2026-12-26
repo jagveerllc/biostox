@@ -1,0 +1,63 @@
+{
+ "messages": [
+  {
+   "status": "ok",
+   "category": "all",
+   "interval": "2026-12-06:2026-12-06",
+   "cursor": 0,
+   "count": 30,
+   "count_new_papers": "8",
+   "total": "61"
+  }
+ ],
+ "collection": [
+  {
+   "title": "Sterically Accommodated Asynchronous Co-Translocation Enables Massively Parallel Nanopore Sensing of Single-Molecule Interactions",
+   "doi": "10.64898/2026.12.05.771024",
+   "date": "2026-12-06",
+   "version": "1",
+   "type": "new results",
+   "license": "cc_by",
+   "category": "molecular biology",
+   "author_corresponding_institution": "BGI Research",
+   "published": "NA",
+   "server": "bioRxiv"
+  },
+  {
+   "title": "Hyaluronan accelerates hIAPP aggregation but limits its cytotoxicity in cell-based systems",
+   "doi": "10.64898/2026.12.01.770501",
+   "date": "2026-12-06",
+   "version": "1",
+   "type": "new results",
+   "license": "cc_by_nd",
+   "category": "cell biology",
+   "author_corresponding_institution": "University of Alberta, Department of Cell Biology, Alberta Diabetes Institute",
+   "published": "NA",
+   "server": "bioRxiv"
+  },
+  {
+   "title": "Fetal-like Cell-Surface Signatures in Glioblastoma-Associated Myeloid Lineages Reveal Novel Candidate Targets for Precision Therapeutics",
+   "doi": "10.64898/2026.12.01.770458",
+   "date": "2026-12-06",
+   "version": "1",
+   "type": "new results",
+   "license": "cc_no",
+   "category": "cancer biology",
+   "author_corresponding_institution": "BRIC- Rajiv Gandhi Centre for Biotechnology",
+   "published": "NA",
+   "server": "bioRxiv"
+  },
+  {
+   "title": "Chimera resolves closely related species in metagenomes as reference genomes accumulate",
+   "doi": "10.1101/2025.03.26.645388",
+   "date": "2026-12-06",
+   "version": "2",
+   "type": "new results",
+   "license": "cc_by_nd",
+   "category": "bioinformatics",
+   "author_corresponding_institution": "University of Electronic Science and Technology of China",
+   "published": "NA",
+   "server": "bioRxiv"
+  }
+ ]
+}

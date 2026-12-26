@@ -1,0 +1,59 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2542752",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22protein+engineering%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "fb9bb1d0aa5c422bf999acffba03568fcb55ab5595601bc9a01c42621806ae3b",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2542752",
+    "title": "CAREER: Development and Application of Novel Methods for Rapid, Facile Chemical Protein Synthesis",
+    "date": "07/24/2026",
+    "startDate": "08/01/2026",
+    "awardeeName": "Hampden-Sydney College",
+    "awardeeCity": "FARMVILLE",
+    "awardeeStateCode": "VA",
+    "awardeeCountryCode": "US",
+    "perfCity": "FARMVILLE",
+    "perfStateCode": "VA",
+    "perfCountryCode": "US",
+    "program": "CAREER-Faculty Erly Career Dev, Quantitative sys bio and biotech",
+    "fundProgramName": "Cellular & Biochem Engineering"
+  },
+  "editorialSummary": "NSF award 2542752, recorded 2026-07-24, supports Hampden-Sydney College. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "lab-benches",
+      "context": "Named technology in the source title; funded research scope, not a commercial launch or demonstrated performance. Reference equipment is not a depiction of the funded project.",
+      "explanation": "The award title identifies new chemical protein-synthesis methods. This indexes bench preparation methods without asserting a commercial reagent launch.",
+      "locator": "NSF Awards API: title",
+      "role": "Reviewed application topic"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Farmville, VA, United States",
+      "latitude": 37.296115,
+      "longitude": -78.400447,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Farmville town, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 5127440, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "VA",
+      "GEOID": "5127440",
+      "NAME": "Farmville town",
+      "INTPTLAT": "37.296115",
+      "INTPTLONG": "-78.400447"
+    }
+  ],
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

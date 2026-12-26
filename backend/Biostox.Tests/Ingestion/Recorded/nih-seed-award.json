@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "total": 1,
+  "offset": 0,
+  "limit": 3,
+  "sort_field": "appl_id",
+  "sort_order": "asc"
+ },
+ "results": [
+  {
+   "appl_id": 11444918,
+   "fiscal_year": 2026,
+   "project_num": "1R01NS141924-01A1",
+   "organization": {
+    "org_name": "HARVARD UNIVERSITY",
+    "org_city": "CAMBRIDGE",
+    "org_state": "MA",
+    "org_country": "UNITED STATES"
+   },
+   "award_type": "1",
+   "activity_code": "R01",
+   "award_amount": 595961,
+   "agency_ic_admin": {
+    "code": "NS",
+    "abbreviation": "NINDS",
+    "name": "National Institute of Neurological Disorders and Stroke"
+   },
+   "project_start_date": "2026-09-01T00:00:00",
+   "project_end_date": "2031-06-30T00:00:00",
+   "award_notice_date": "2026-08-28T00:00:00",
+   "core_project_num": "R01NS141924",
+   "project_title": "Neural Mitochondria and Gene Editing",
+   "project_detail_url": "https://reporter.nih.gov/project-details/11444918"
+  }
+ ]
+}

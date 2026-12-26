@@ -1,0 +1,297 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07884136",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=RNA&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "941b38bb40ad22a2735524a3e5eec3a8335f35ce5085d891208276eb4312323d",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07884136",
+      "briefTitle": "RBD1119 in Coronary Artery Disease (CAD)"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-20",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-20",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Ribocure Pharmaceuticals AB",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Stable Coronary Artery Disease"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "RBD1119"
+      },
+      {
+        "type": "DRUG",
+        "name": "Placebo"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Gabinet Kardiologiczno-Internistyczny",
+        "city": "Gdynia",
+        "country": "Poland",
+        "geoPoint": {
+          "lat": 54.51889,
+          "lon": 18.53188
+        }
+      },
+      {
+        "facility": "Cardiology Department, SPS Szpital Zachodni im św Jana Pawła II",
+        "city": "Grodzisk Mazowiecki",
+        "country": "Poland",
+        "geoPoint": {
+          "lat": 52.10387,
+          "lon": 20.6337
+        }
+      },
+      {
+        "facility": "Centrum Medyczne Vitamedicum itw",
+        "city": "Krakow",
+        "country": "Poland",
+        "geoPoint": {
+          "lat": 50.06143,
+          "lon": 19.93658
+        }
+      },
+      {
+        "facility": "Specjalistyczna Praktyka Lekarska Ewa Mirek Bryniarska",
+        "city": "Krakow",
+        "country": "Poland",
+        "geoPoint": {
+          "lat": 50.06143,
+          "lon": 19.93658
+        }
+      },
+      {
+        "facility": "Department of Cardiology, The Copper Health Centre MCZ",
+        "city": "Lubin",
+        "country": "Poland",
+        "geoPoint": {
+          "lat": 51.40089,
+          "lon": 16.20149
+        }
+      },
+      {
+        "facility": "Velocity Nova Sp. z o.o. site: Velocity Lublin",
+        "city": "Lublin",
+        "country": "Poland",
+        "geoPoint": {
+          "lat": 51.25058,
+          "lon": 22.57009
+        }
+      },
+      {
+        "facility": "balsam MEDICA medical centre",
+        "city": "Warsaw",
+        "country": "Poland",
+        "geoPoint": {
+          "lat": 52.22977,
+          "lon": 21.01178
+        }
+      },
+      {
+        "facility": "Centrum Medyczne LUX MED (LUX MED Sp. z o.o.)",
+        "city": "Warsaw",
+        "country": "Poland",
+        "geoPoint": {
+          "lat": 52.22977,
+          "lon": 21.01178
+        }
+      },
+      {
+        "facility": "Klinika Sienna",
+        "city": "Warsaw",
+        "country": "Poland",
+        "geoPoint": {
+          "lat": 52.22977,
+          "lon": 21.01178
+        }
+      },
+      {
+        "facility": "Przychodnia Care Access Warszawa",
+        "city": "Warsaw",
+        "country": "Poland",
+        "geoPoint": {
+          "lat": 52.22977,
+          "lon": 21.01178
+        }
+      },
+      {
+        "facility": "Velocity Nova Sp. z o.o. site: Velocity Zamość",
+        "city": "Zamość",
+        "country": "Poland",
+        "geoPoint": {
+          "lat": 50.72314,
+          "lon": 23.25196
+        }
+      },
+      {
+        "facility": "Kardiologi VO Hjärt- och lungmedicin",
+        "city": "Lund",
+        "country": "Sweden",
+        "geoPoint": {
+          "lat": 55.70584,
+          "lon": 13.19321
+        }
+      },
+      {
+        "facility": "Ribocure Clinic",
+        "city": "Mölndal",
+        "country": "Sweden",
+        "geoPoint": {
+          "lat": 57.6554,
+          "lon": 12.01378
+        }
+      },
+      {
+        "facility": "Örebro University Hospital",
+        "city": "Örebro",
+        "country": "Sweden",
+        "geoPoint": {
+          "lat": 59.27412,
+          "lon": 15.2066
+        }
+      },
+      {
+        "facility": "Dalecarlia Clinical Research Center",
+        "city": "Rättvik",
+        "country": "Sweden",
+        "geoPoint": {
+          "lat": 60.88632,
+          "lon": 15.11787
+        }
+      },
+      {
+        "facility": "Clinical Trial Consultants Stockholm",
+        "city": "Stockholm",
+        "country": "Sweden",
+        "geoPoint": {
+          "lat": 59.32938,
+          "lon": 18.06871
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07884136, first posted 2026-10-20; sponsor: Ribocure Pharmaceuticals AB. Phase 2. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Gdynia, Poland",
+      "latitude": 54.51889,
+      "longitude": 18.53188,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 16 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Grodzisk Mazowiecki, Poland",
+      "latitude": 52.10387,
+      "longitude": 20.6337,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 16 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Krakow, Poland",
+      "latitude": 50.06143,
+      "longitude": 19.93658,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 16 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[2,3].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Lubin, Poland",
+      "latitude": 51.40089,
+      "longitude": 16.20149,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 16 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[4].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Lublin, Poland",
+      "latitude": 51.25058,
+      "longitude": 22.57009,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 16 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[5].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Warsaw, Poland",
+      "latitude": 52.22977,
+      "longitude": 21.01178,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 16 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[6,7,8,9].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Zamość, Poland",
+      "latitude": 50.72314,
+      "longitude": 23.25196,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 16 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[10].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Lund, Sweden",
+      "latitude": 55.70584,
+      "longitude": 13.19321,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 16 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[11].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Mölndal, Sweden",
+      "latitude": 57.6554,
+      "longitude": 12.01378,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 16 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[12].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Örebro, Sweden",
+      "latitude": 59.27412,
+      "longitude": 15.2066,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 16 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[13].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Rättvik, Sweden",
+      "latitude": 60.88632,
+      "longitude": 15.11787,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 16 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[14].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Stockholm, Sweden",
+      "latitude": 59.32938,
+      "longitude": 18.06871,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 16 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[15].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

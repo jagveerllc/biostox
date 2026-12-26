@@ -1,0 +1,55 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2637876",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=aquaculture&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "ef9daa91325d2066c2962055ded8bb4f14313b03663ef90e0af3138e756c9f38",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2637876",
+    "title": "I-Corps:  Translation Potential of a marine-adapted radio frequency identification (RFID) and analytics platform for digital inventory management in shellfish aquaculture",
+    "date": "08/19/2026",
+    "startDate": "09/01/2026",
+    "awardeeName": "College of William & Mary Virginia Institute of Marine Science",
+    "awardeeCity": "GLOUCESTER POINT",
+    "awardeeStateCode": "VA",
+    "awardeeCountryCode": "US",
+    "perfCity": "GLOUCESTER POINT",
+    "perfStateCode": "VA",
+    "perfCountryCode": "US",
+    "program": "SENSORS AND SENSING SYSTEMS",
+    "fundProgramName": "I-Corps"
+  },
+  "editorialSummary": "NSF award 2637876, recorded 2026-08-19, supports College of William & Mary Virginia Institute of Marine Science. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "water",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “marine”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Gloucester Point, VA, United States",
+      "latitude": 37.270274,
+      "longitude": -76.497368,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Gloucester Point CDP, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 5131616, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "VA",
+      "GEOID": "5131616",
+      "NAME": "Gloucester Point CDP",
+      "INTPTLAT": "37.270274",
+      "INTPTLONG": "-76.497368"
+    }
+  ]
+}

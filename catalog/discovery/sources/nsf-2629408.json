@@ -1,0 +1,29 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2629408",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22protein+engineering%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "fb9bb1d0aa5c422bf999acffba03568fcb55ab5595601bc9a01c42621806ae3b",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2629408",
+    "title": "Collaborative Research: EAGER: A LiP-MS consortium to create MisFold-DB and determine the sequence, structure, and evolutionary determinants of protein misfolding",
+    "date": "08/03/2026",
+    "startDate": "08/01/2026",
+    "awardeeName": "Pennsylvania State Univ University Park",
+    "awardeeCity": "UNIVERSITY PARK",
+    "awardeeStateCode": "PA",
+    "awardeeCountryCode": "US",
+    "perfCity": "UNIVERSITY PARK",
+    "perfStateCode": "PA",
+    "perfCountryCode": "US",
+    "program": "Artificial Intelligence (AI), NANOSCALE BIO CORE, EAGER, Biotechnology",
+    "fundProgramName": "Cross-BIO Activities"
+  },
+  "editorialSummary": "NSF award 2629408, recorded 2026-08-03, supports Pennsylvania State Univ University Park. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [],
+  "geographySources": []
+}

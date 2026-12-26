@@ -1,0 +1,177 @@
+<div class="page" data-testid="quarter-page">
+  <header>
+    <p class="eyebrow">Quarter in review</p>
+    <h1>What changed in {{ title() }}</h1>
+    <p class="note">
+      Counted by the dates the sources give, for any topic or for all of biotechnology.
+    </p>
+  </header>
+  <app-topic-form [filters]="filters()" [all]="all()" allLabel="Show everything" [names]="names()">
+    <div class="segmented flex-wrap" role="group" aria-label="Quarter">
+      @for (choice of quarters(); track choice.id) {
+        <a
+          [routerLink]="[]"
+          [queryParams]="{ since: choice.id }"
+          queryParamsHandling="merge"
+          class="segment"
+          [class.segment-active]="quarter() === choice.id"
+          [attr.aria-current]="quarter() === choice.id ? 'true' : null"
+          >{{ choice.label }}</a
+        >
+      }
+    </div>
+  </app-topic-form>
+
+  @if (status() === 'error') {
+    <app-load-error message="The quarter could not be added up." (retry)="retry()" />
+  } @else if (review(); as review) {
+    @if (!empty()) {
+      <div class="actions">
+        <button type="button" class="btn btn-secondary btn-sm" (click)="copy()">
+          Copy for a slide
+        </button>
+        <app-download-button [file]="csv" />
+        <span class="note" role="status">{{
+          copied() === null
+            ? ''
+            : copied()
+              ? 'Copied, with the table and the links.'
+              : 'Your browser didn’t allow it. Select the text to copy it.'
+        }}</span>
+      </div>
+    }
+    <article #summary [attr.aria-busy]="status() === 'loading' || null">
+      <p class="note" role="status">
+        {{ day(review.from) }} to {{ day(review.through) }}, against {{ day(review.beforeFrom) }} to
+        {{ day(review.beforeThrough) }}.
+        @if (review.running) {
+          <span data-not-copied
+            >The quarter isn’t over, so both have {{ days() }} days. Sources publish some records
+            weeks late.</span
+          >
+        }
+      </p>
+      @if (empty()) {
+        <p class="message">Nothing found in either quarter.</p>
+      } @else {
+        <div class="rows" role="region" tabindex="0" aria-label="Numbers of the quarter">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">What</th>
+                <th scope="col">{{ review.label }}</th>
+                <th scope="col">
+                  {{ review.running ? 'Same days before' : 'Quarter before' }}
+                </th>
+                <th scope="col">Change</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (row of rows(); track row.id) {
+                <tr [class.phase]="row.phase">
+                  <th scope="row">{{ row.label }}</th>
+                  <td>
+                    @if (row.explore && row.now) {
+                      <a [routerLink]="['/w', slug(), 'explore']" [queryParams]="row.explore"
+                        >{{ row.now | regionNumber
+                        }}<span class="sr-only"> {{ row.label }} in Explore</span></a
+                      >
+                    } @else {
+                      {{ row.now | regionNumber }}
+                    }
+                  </td>
+                  @if (row.before === null) {
+                    <td colspan="2">not known</td>
+                  } @else {
+                    <td>{{ row.before | regionNumber }}</td>
+                    <td>{{ row.change }}</td>
+                  }
+                </tr>
+                @if (row.id === 'ResearchAward') {
+                  @for (sum of dollars(); track sum.label) {
+                    <tr class="phase">
+                      <th scope="row">{{ sum.label }}</th>
+                      <td>{{ usd(sum.now) }}</td>
+                      <td>{{ usd(sum.before) }}</td>
+                      <td></td>
+                    </tr>
+                  }
+                }
+              }
+            </tbody>
+          </table>
+        </div>
+        @for (list of review.lists; track list.kind) {
+          <section [attr.data-testid]="'quarter-' + list.kind">
+            <h2>{{ lists[list.kind] }}</h2>
+            <ul>
+              @for (item of list.items; track item.id) {
+                <li>
+                  <a [routerLink]="['/w', slug(), 'd', item.id]">{{ item.title }}</a>&ngsp;<small
+                    >{{ day(item.date) }}
+                    @if (item.organization) {
+                      · {{ item.organization }}
+                    }
+                    @if (item.phases.length) {
+                      · {{ phases(item.phases) }}
+                    }
+                    @if (item.whyStopped) {
+                      · “{{ item.whyStopped }}”
+                    }
+                  </small>
+                </li>
+              }
+            </ul>
+            @if (list.total > list.items.length) {
+              <p class="note" data-not-copied>
+                These are {{ list.items.length }} of {{ list.total | regionNumber }}.&ngsp;
+                @if (explore(list.kind); as params) {
+                  <a [routerLink]="['/w', slug(), 'explore']" [queryParams]="params"
+                    >See all in Explore →</a
+                  >
+                } @else {
+                  The CSV has the rest.
+                }
+              </p>
+            }
+          </section>
+        }
+        @for (group of review.newcomers; track group.kind) {
+          <section [attr.data-testid]="'quarter-new-' + group.kind">
+            <h2>
+              {{
+                group.kind === 'Organization'
+                  ? 'Organizations with their first study here'
+                  : 'Treatments with their first study here'
+              }}
+            </h2>
+            <ul class="names">
+              @for (item of group.items; track item.id) {
+                <li>
+                  <a [routerLink]="['/w', slug(), 's', item.id]">{{ item.label }}</a>
+                  @if (item.studies > 1) {
+                    &ngsp;<small>{{ item.studies | regionNumber }} studies</small>
+                  }
+                </li>
+              }
+            </ul>
+            @if (group.total > group.items.length) {
+              <p class="note" data-not-copied>
+                These are {{ group.items.length }} of {{ group.total | regionNumber }}.
+              </p>
+            }
+          </section>
+        }
+        <p class="note foot">
+          A first study is the first that {{ appName }} has for this topic.
+          @if (review.watchedSince) {
+            What stopped is counted from the day {{ appName }} saw it, since
+            {{ day(review.watchedSince) }}.
+          }
+        </p>
+      }
+    </article>
+  } @else {
+    <p class="note" role="status">Adding up the quarter…</p>
+  }
+</div>

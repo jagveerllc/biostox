@@ -1,0 +1,66 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2112169",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22cultured+meat%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "7fdf9ae4fd564a632480122a6115a450d096734b01aabdf548131f2e8a72668f",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2112169",
+    "title": "SBIR Phase I:  Fiber-Assisted Perfusion for Cultured Meat Production",
+    "date": "07/20/2021",
+    "startDate": "08/01/2021",
+    "awardeeName": "TENDER FOOD, INC",
+    "awardeeCity": "SOMERVILLE",
+    "awardeeStateCode": "MA",
+    "awardeeCountryCode": "US",
+    "perfCity": "Somerville",
+    "perfStateCode": "MA",
+    "perfCountryCode": "US",
+    "program": "BIO-RELATED MATERIALS RESEARCH",
+    "fundProgramName": "SBIR Phase I"
+  },
+  "editorialSummary": "NSF award 2112169, recorded 2021-07-20, supports TENDER FOOD, INC. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "cultivation",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Cultured Meat”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    },
+    {
+      "structureId": "consumer-food",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence.",
+      "locator": "NSF Awards API: title",
+      "role": "Reviewed application topic"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Somerville, MA, United States",
+      "latitude": 42.390445,
+      "longitude": -71.101033,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Somerville city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 2562535, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "MA",
+      "GEOID": "2562535",
+      "NAME": "Somerville city",
+      "INTPTLAT": "42.390445",
+      "INTPTLONG": "-71.101033"
+    }
+  ],
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

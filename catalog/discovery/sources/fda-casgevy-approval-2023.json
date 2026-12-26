@@ -1,0 +1,146 @@
+{
+  "captureFormat": "biostox-bounded-source-extraction-v1",
+  "captureKind": "BoundedExtraction",
+  "sourceUrl": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+  "sourceTitle": "FDA Approves First Gene Therapies to Treat Patients with Sickle Cell Disease",
+  "publisher": "U.S. Food and Drug Administration",
+  "publishedAt": "2023-12-08",
+  "retrievedAt": "2026-11-02",
+  "license": "FDA government-authored web text is public domain unless otherwise marked. Only bounded excerpts, bibliographic facts and editorial summaries retained; no third-party media.",
+  "captureNote": "This file retains selected passages and a curator-authored extraction. It is not a complete page capture. Its SHA-256 identifies these exact retained bytes only.",
+  "editorialSummary": "FDA approved Casgevy for sickle cell disease in patients aged 12 and older with recurrent vaso-occlusive crises. The treatment edits patients’ own blood stem cells before their return by transplantation.",
+  "selectedPassages": [
+    {
+      "locator": "Casgevy mechanism paragraphs and paragraph beginning Both products",
+      "text": "Patients’ hematopoietic (blood) stem cells are modified by genome editing using CRISPR/Cas9 technology."
+    }
+  ],
+  "associationBasis": [
+    {
+      "structureId": "cell-genome",
+      "role": "Reported mechanism",
+      "context": "Human autologous hematopoietic stem cells; ex vivo genome editing",
+      "explanation": "FDA explicitly describes CRISPR/Cas9 editing of DNA in patients’ blood stem cells. This maps to DNA, not a measured subnuclear location.",
+      "locator": "Casgevy mechanism paragraphs"
+    },
+    {
+      "structureId": "products",
+      "role": "Product output",
+      "context": "Human autologous cell therapy; manufacturing outcome",
+      "explanation": "The announcement identifies the edited blood stem cells as the therapeutic product returned to the patient. It does not specify a bioreactor process.",
+      "locator": "Paragraph beginning Both products"
+    }
+  ],
+  "supplementalSources": [
+    {
+      "kind": "ReviewedApplicantGeography",
+      "itemId": "fda-casgevy-approval-2023",
+      "city": "Boston",
+      "state": "MA",
+      "organization": "Vertex Pharmaceuticals Inc",
+      "sourceUrl": "https://www.fda.gov/media/174618/download?attachment=",
+      "locator": "PDF page 1, applicant address block",
+      "role": "Regulatory applicant location",
+      "reviewedOn": "2026-11-03",
+      "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+      "context": "FDA correspondence identifies Vertex Pharmaceuticals Inc in Boston, MA. This is the applicant mailing locality, not an inferred trial or manufacturing site.",
+      "coordinateSource": {
+        "USPS": "MA",
+        "GEOID": "2507000",
+        "NAME": "Boston city",
+        "INTPTLAT": "42.338551",
+        "INTPTLONG": "-71.018253",
+        "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+        "archiveSha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29"
+      }
+    }
+  ],
+  "geography": [
+    {
+      "label": "Boston, MA, United States",
+      "latitude": 42.338551,
+      "longitude": -71.018253,
+      "role": "Regulatory applicant location",
+      "context": "FDA correspondence identifies Vertex Pharmaceuticals Inc in Boston, MA. This is the applicant mailing locality, not an inferred trial or manufacturing site. Coordinate is the Census 2025 representative point for Boston city, not a facility position.",
+      "locator": "https://www.fda.gov/media/174618/download?attachment=; PDF page 1, applicant address block; Census GEOID 2507000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "notes": [],
+  "geographyReviewNote": "FDA applicant locality verified from the cited original correspondence. Place/township coordinates are representative points from the cited Census gazetteer. No street address, personal addressee or copied PDF prose is retained.",
+  "publicCompanies": [
+    {
+      "symbol": "CRSP",
+      "exchange": "Nasdaq",
+      "name": "CRISPR Therapeutics AG",
+      "role": "Development and commercialization partner",
+      "sourceUrl": "https://investors.vrtx.com/news-releases/news-release-details/vertex-and-crispr-therapeutics-announce-us-fda-approval",
+      "locator": "December 8, 2023 joint announcement; opening paragraph and About the Vertex and CRISPR Therapeutics Collaboration"
+    },
+    {
+      "symbol": "VRTX",
+      "exchange": "Nasdaq",
+      "name": "Vertex Pharmaceuticals Incorporated",
+      "role": "Development and commercialization partner",
+      "sourceUrl": "https://investors.vrtx.com/news-releases/news-release-details/vertex-and-crispr-therapeutics-announce-us-fda-approval",
+      "locator": "December 8, 2023 joint announcement; opening paragraph and About the Vertex and CRISPR Therapeutics Collaboration"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "CRSP",
+      "exchange": "Nasdaq",
+      "name": "CRISPR Therapeutics AG",
+      "cik": "0001674416",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = CRSP; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = CRSP",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "CRISPR Therapeutics AG"
+      },
+      "aliasEvidence": [],
+      "itemEvidence": {
+        "itemId": "fda-casgevy-approval-2023",
+        "role": "Development and commercialization partner",
+        "sourceUrl": "https://investors.vrtx.com/news-releases/news-release-details/vertex-and-crispr-therapeutics-announce-us-fda-approval",
+        "locator": "December 8, 2023 joint announcement; opening paragraph and About the Vertex and CRISPR Therapeutics Collaboration",
+        "note": "CRISPR Therapeutics is a named collaboration partner. This is a partnership relation, not an assertion that CRISPR is a Vertex subsidiary."
+      }
+    },
+    {
+      "symbol": "VRTX",
+      "exchange": "Nasdaq",
+      "name": "Vertex Pharmaceuticals Incorporated",
+      "cik": "0000875320",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = VRTX; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = VRTX",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "VERTEX PHARMACEUTICALS INC / MA"
+      },
+      "aliasEvidence": [],
+      "itemEvidence": {
+        "itemId": "fda-casgevy-approval-2023",
+        "role": "Development and commercialization partner",
+        "sourceUrl": "https://investors.vrtx.com/news-releases/news-release-details/vertex-and-crispr-therapeutics-announce-us-fda-approval",
+        "locator": "December 8, 2023 joint announcement; opening paragraph and About the Vertex and CRISPR Therapeutics Collaboration",
+        "note": "The joint approval announcement identifies both listed companies. Vertex leads global development, manufacturing and commercialization under the collaboration."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

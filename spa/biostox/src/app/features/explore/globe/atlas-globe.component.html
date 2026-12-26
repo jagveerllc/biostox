@@ -1,0 +1,174 @@
+<section
+  class="globe-frame dark-area"
+  aria-label="Interactive biotech globe"
+  data-testid="atlas-globe"
+>
+  <div #sceneHost class="globe-canvas" (keydown)="onKey($event)"></div>
+  <div class="globe-vignette" aria-hidden="true"></div>
+
+  @if (status() === 'loading') {
+    <div class="globe-message" role="status">
+      <span class="spinner spinner-sm" aria-hidden="true"></span>Preparing the globe…
+    </div>
+  }
+  @if (status() === 'unavailable') {
+    <div class="globe-fallback" role="status" data-testid="globe-fallback">
+      <span class="globe-fallback-icon" aria-hidden="true">◎</span>
+      <h2>3D view unavailable</h2>
+      <p>
+        This device could not open the WebGL globe. Choose a location below to continue exploring.
+      </p>
+    </div>
+  }
+
+  <div class="globe-mode">
+    <span class="globe-mode-dot" aria-hidden="true"></span>
+    <span>{{ status() === 'ready' ? '3D EARTH' : 'EARTH VIEW' }}</span>
+    <span class="globe-mode-divider" aria-hidden="true">/</span>
+    <span
+      >{{ locatedSites().length | regionNumber }}
+      {{ locatedSites().length === 1 ? 'PLACE' : 'PLACES' }}
+      @if (developments() !== null) {
+        · {{ developments() | regionNumber }}
+        {{ developments() === 1 ? 'DEVELOPMENT' : 'DEVELOPMENTS' }}
+      }
+    </span>
+  </div>
+
+  @if (status() === 'ready' && locatedSites().length) {
+    <app-globe-layers
+      [layer]="layer()"
+      [clusters]="clusters()"
+      (changed)="setLayer($event)"
+      (opened)="openCluster($event)"
+    />
+  }
+  @if (hoveredLabel() && status() === 'ready') {
+    <p class="globe-hover" aria-hidden="true">{{ hoveredLabel() }}</p>
+  }
+
+  <div class="globe-sites">
+    @if (clusterIds(); as ids) {
+      <label for="globe-site">{{ ids.size }} nearby places</label>
+      <button class="all-sites" type="button" (click)="clusterIds.set(null)">Show all</button>
+    } @else {
+      <label for="globe-site">{{ selectedSite() ? 'Selected location' : 'Locate a place' }}</label>
+    }
+    <select
+      id="globe-site"
+      [ngModel]="clusterIds() ? '' : (selectedSite()?.entityId ?? '')"
+      (ngModelChange)="choose($event)"
+      aria-label="Choose a location"
+      data-testid="globe-site-select"
+    >
+      <option value="" disabled>
+        {{
+          locatedSites().length
+            ? 'Choose a location to fly to'
+            : 'No locations supplied in this view'
+        }}
+      </option>
+      @for (site of options(); track site.entityId) {
+        <option [value]="site.entityId">
+          {{ site.label }}
+          @if (metrics?.active()) {
+            · {{ metrics?.title() }} {{ metrics?.point(site.entityId)?.label ?? '—' }}
+          }
+        </option>
+      }
+    </select>
+    @if (!clusterIds() && selectedSite(); as site) {
+      <p class="globe-coordinate">
+        {{ site.latitude.toFixed(2) }}°, {{ site.longitude.toFixed(2) }}°
+        @if (metrics?.active()) {
+          · {{ metrics?.title() }} <app-scene-value [id]="site.entityId" />
+        }
+      </p>
+    }
+  </div>
+
+  <div class="globe-controls" role="group" aria-label="Globe controls">
+    <button
+      type="button"
+      (click)="zoom(0.82)"
+      [disabled]="status() !== 'ready'"
+      aria-label="Zoom in"
+      title="Zoom in (+)"
+    >
+      +
+    </button>
+    <button
+      type="button"
+      (click)="zoom(1.22)"
+      [disabled]="status() !== 'ready'"
+      aria-label="Zoom out"
+      title="Zoom out (−)"
+    >
+      −
+    </button>
+    <span class="globe-control-rule" aria-hidden="true"></span>
+    <button
+      type="button"
+      (click)="rotate(-1)"
+      [disabled]="status() !== 'ready'"
+      aria-label="Rotate west"
+      title="Rotate west (left arrow)"
+    >
+      ‹
+    </button>
+    <button
+      type="button"
+      (click)="rotate(1)"
+      [disabled]="status() !== 'ready'"
+      aria-label="Rotate east"
+      title="Rotate east (right arrow)"
+    >
+      ›
+    </button>
+    <button
+      type="button"
+      (click)="reset()"
+      [disabled]="status() !== 'ready'"
+      aria-label="Reset globe"
+      title="Reset globe (Home)"
+    >
+      ⌖
+    </button>
+    <span class="globe-control-rule" aria-hidden="true"></span>
+    <button
+      type="button"
+      (click)="toggleMotion()"
+      [disabled]="reducedMotion() || status() !== 'ready'"
+      [attr.aria-pressed]="motionPaused() || reducedMotion()"
+      [attr.aria-label]="motionEnabled() ? 'Pause globe animation' : 'Resume globe animation'"
+      [title]="reducedMotion() ? 'Reduced motion preference is active' : 'Toggle marker animation'"
+    >
+      {{ motionEnabled() ? 'Ⅱ' : '▷' }}
+    </button>
+  </div>
+
+  <p class="globe-instructions">
+    @if (layer() === 'density') {
+      Density · {{ metrics?.active() ? metrics?.title() : 'Developments' }} by area
+    } @else if (layer() === 'clusters') {
+      Circles count nearby places · select one to zoom in
+    } @else {
+      Drag to orbit <span aria-hidden="true">·</span> Scroll or pinch to zoom
+    }
+  </p>
+  <p class="globe-attribution">
+    <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer"
+      >Made with Natural Earth</a
+    >
+    @if (surfaceUnavailable()) {
+      <span> · Basemap unavailable</span>
+    }
+  </p>
+  <span class="sr-only" aria-live="polite">{{
+    selectedSite() ? selectedSite()!.label + ' selected.' : ''
+  }}</span>
+  <span class="sr-only"
+    >Focus the globe and use arrow keys to orbit, plus/minus to zoom, and Home to reset. The
+    location selector provides the same selection without 3D interaction.</span
+  >
+</section>

@@ -1,0 +1,51 @@
+{
+  "captureFormat": "biostox-factual-announcement-extraction-v1",
+  "sourceUrl": "https://www.givaudan.com/media/trade-media/2024/givaudan-active-beauty-unveils-silk-icare",
+  "sourceTitle": "Givaudan Active Beauty unveils Silk-iCare™, the ultimate vegan biomimetic silk for skin perfection",
+  "publisher": "Givaudan",
+  "publishedAt": "2024-04-10",
+  "retrievedAt": "2026-11-04T03:25:00Z",
+  "captureNote": "Primary company announcements read through web research. Only factual fields and independently authored summaries retained; no article prose, media or contacts. MycoWorks is the named release issuer on PR Newswire.",
+  "facts": {
+    "ingredient": "Silk-iCare biomimetic silk protein",
+    "productionMethod": "Fermentation",
+    "application": "Cosmetic skin-care ingredient"
+  },
+  "editorialSummary": "Givaudan announced Silk-iCare, a cosmetic ingredient based on silk proteins produced through fermentation. The record identifies the ingredient and its stated application; it does not adopt the supplier’s skin-benefit or environmental claims.",
+  "associationBasis": [
+    {
+      "structureId": "consumer-care",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The release presents the ingredient for cosmetic skin-care use.",
+      "locator": "April 10, 2024 release; opening and production-method paragraphs"
+    },
+    {
+      "structureId": "industry-chemicals",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The source identifies a fermentation-made protein ingredient supplied for cosmetics.",
+      "locator": "April 10, 2024 release; opening and production-method paragraphs"
+    },
+    {
+      "structureId": "cultivation",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The source explicitly identifies fermentation as the production method.",
+      "locator": "April 10, 2024 release; opening and production-method paragraphs"
+    },
+    {
+      "structureId": "products",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The announced output is a cosmetic ingredient.",
+      "locator": "April 10, 2024 release; opening and production-method paragraphs"
+    }
+  ],
+  "geography": [],
+  "geographyNote": "Place names in the announcement are retained as facts where supplied; no verified coordinate binding was added.",
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

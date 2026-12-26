@@ -1,0 +1,104 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07904845",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=monoclonal+antibody&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "37f41f6fff6ea5834fb1f27c84790549f1b54efb1b928ebfd1d554fb8b690202",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07904845",
+      "briefTitle": "A Study of BON-C1393 in Adults With Advanced Solid Tumors"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-29",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "BeOne Medicines",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Solid Tumors",
+      "Advanced Solid Tumors"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "BON-C1393"
+      },
+      {
+        "type": "DRUG",
+        "name": "Bevacizumab"
+      },
+      {
+        "type": "DRUG",
+        "name": "Capecitabine"
+      }
+    ],
+    "locations": []
+  },
+  "editorialSummary": "Registry record NCT07904845, first posted 2026-10-29; sponsor: BeOne Medicines. Phase 1. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [],
+  "geographySources": [],
+  "publicCompanies": [
+    {
+      "symbol": "ONC",
+      "exchange": "Nasdaq",
+      "name": "BeOne Medicines Ltd.",
+      "role": "Lead sponsor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07904845",
+      "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = BeOne Medicines; retained snapshot facts.sponsor.name"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "ONC",
+      "exchange": "Nasdaq",
+      "name": "BeOne Medicines Ltd.",
+      "cik": "0001651308",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://ir.beonemedicines.com/news/beone-medicines-announces-us-fda-approval-for-tevimbra-based-regimen-for-first-line-her2-gea/007db6bf-fbd5-4c18-bdb1-eddce2a093bc",
+      "identityLocator": "August 25, 2026 release, opening paragraph identifying BeOne Medicines Ltd. and Nasdaq ONC",
+      "identityNote": "Use current ONC, not the former BeiGene BGNE ticker. The exact registry sponsor is BeOne Medicines.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = ONC",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "BeOne Medicines Ltd."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": {
+        "itemId": "ctg-nct07904845",
+        "role": "Lead sponsor",
+        "sourceUrl": "https://clinicaltrials.gov/study/NCT07904845",
+        "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = BeOne Medicines; retained snapshot facts.sponsor.name",
+        "sourceOrganization": "BeOne Medicines",
+        "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

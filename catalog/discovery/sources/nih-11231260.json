@@ -1,0 +1,80 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://reporter.nih.gov/project-details/11231260",
+  "publisher": "NIH RePORTER",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.reporter.nih.gov/v2/projects/search",
+  "apiRequestBody": {
+    "criteria": {
+      "fiscal_years": [
+        2025,
+        2026
+      ],
+      "advanced_text_search": {
+        "operator": "and",
+        "search_field": "projecttitle",
+        "search_text": "RNA"
+      }
+    },
+    "limit": 35,
+    "include_fields": [
+      "ApplId",
+      "FiscalYear",
+      "ProjectNum",
+      "CoreProjectNum",
+      "ProjectTitle",
+      "Organization",
+      "AwardNoticeDate",
+      "ProjectStartDate",
+      "ProjectDetailUrl"
+    ]
+  },
+  "responseSha256": "8a11c70903806c2202bdc9b11c14a2728f295f0972bf40bf4e7d256cfa4182b5",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "appl_id": 11231260,
+    "fiscal_year": 2026,
+    "project_num": "5R21AI187936-02",
+    "core_project_num": "R21AI187936",
+    "project_title": "Role of RNA structure in developmental RNA editing regulation in trypanosomes",
+    "project_start_date": "2024-11-13T00:00:00",
+    "award_notice_date": "2025-11-28T00:00:00",
+    "project_detail_url": "https://reporter.nih.gov/project-details/11231260",
+    "organization": {
+      "org_name": "TEXAS A&M AGRILIFE RESEARCH",
+      "org_city": "College Station",
+      "org_state": "TX",
+      "org_country": "UNITED STATES"
+    }
+  },
+  "editorialSummary": "NIH RePORTER lists award 5R21AI187936-02 to TEXAS A&M AGRILIFE RESEARCH, with award notice dated 2025-11-28. This is funded research, not evidence that the project has achieved its aims.",
+  "associationBasis": [
+    {
+      "structureId": "cell-rna",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “RNA”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "RePORTER Project API: project_title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "College Station, TX, United States",
+      "latitude": 30.58516,
+      "longitude": -96.29636,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for College Station city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "organization.org_city/org_state; Census 2025 Places GEOID 4815976, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "TX",
+      "GEOID": "4815976",
+      "NAME": "College Station city",
+      "INTPTLAT": "30.58516",
+      "INTPTLONG": "-96.29636"
+    }
+  ]
+}

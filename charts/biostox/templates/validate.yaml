@@ -1,0 +1,13 @@
+{{- /* Renders nothing: it stops an install whose values contradict each other. */}}
+{{- include "biostox.validate" . }}
+{{- if and .Values.config.ingestion.enabled (not .Values.worker.enabled) }}{{ fail "config.ingestion.enabled needs worker.enabled: the worker runs ingestion (or set config.ingestion.enabled=false)" }}{{ end }}
+{{- if and .Values.config.ingestion.ai.enabled (eq .Values.config.ai.provider "none") }}{{ fail "config.ingestion.ai.enabled requires config.ai.provider" }}{{ end }}
+{{- if and .Values.config.ingestion.ai.suggestNames (eq .Values.config.ai.provider "none") }}{{ fail "config.ingestion.ai.suggestNames requires config.ai.provider" }}{{ end }}
+{{- $symbols := dict }}
+{{- range .Values.config.markets.issuers }}
+{{- if hasKey $symbols .symbol }}{{ fail (printf "config.markets.issuers lists %s twice" .symbol) }}{{ end }}
+{{- $_ := set $symbols .symbol true }}
+{{- end }}
+{{- range $id, $feed := .Values.config.ingestion.feeds }}
+{{- if and (ne $id "fda-press-releases") (ne $id "nsf-news") (or (not $feed.url) (not $feed.publisher)) }}{{ fail (printf "config.ingestion.feeds.%s needs url and publisher" $id) }}{{ end }}
+{{- end }}

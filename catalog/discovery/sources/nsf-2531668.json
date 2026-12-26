@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2531668",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22food+safety%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "74fbaf3f807ad773646f09cdf901471b267a6d709bed36136248dcd8eb1faa63",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2531668",
+    "title": "Bioorthogonal Signal Transduction: Chemical Exponential Signal Amplification for Applications in Biosensing",
+    "date": "04/14/2026",
+    "startDate": "03/01/2026",
+    "awardeeName": "University of Utah",
+    "awardeeCity": "SALT LAKE CITY",
+    "awardeeStateCode": "UT",
+    "awardeeCountryCode": "US",
+    "perfCity": "SALT LAKE CITY",
+    "perfStateCode": "UT",
+    "perfCountryCode": "US",
+    "program": "SENSORS AND SENSING SYSTEMS, Sensor Technology",
+    "fundProgramName": "BIOSENS-Biosensing"
+  },
+  "editorialSummary": "NSF award 2531668, recorded 2026-04-14, supports University of Utah. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Salt Lake City, UT, United States",
+      "latitude": 40.776928,
+      "longitude": -111.930991,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Salt Lake City city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 4967000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "UT",
+      "GEOID": "4967000",
+      "NAME": "Salt Lake City city",
+      "INTPTLAT": "40.776928",
+      "INTPTLONG": "-111.930991"
+    }
+  ]
+}

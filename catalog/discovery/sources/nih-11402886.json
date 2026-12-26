@@ -1,0 +1,62 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://reporter.nih.gov/project-details/11402886",
+  "publisher": "NIH RePORTER",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.reporter.nih.gov/v2/projects/search",
+  "apiRequestBody": {
+    "criteria": {
+      "fiscal_years": [
+        2025,
+        2026
+      ],
+      "advanced_text_search": {
+        "operator": "and",
+        "search_field": "projecttitle",
+        "search_text": "brain"
+      }
+    },
+    "limit": 35,
+    "include_fields": [
+      "ApplId",
+      "FiscalYear",
+      "ProjectNum",
+      "CoreProjectNum",
+      "ProjectTitle",
+      "Organization",
+      "AwardNoticeDate",
+      "ProjectStartDate",
+      "ProjectDetailUrl"
+    ]
+  },
+  "responseSha256": "8862cbf7c3bb9f337df0611d5a5ddbc3e7ccc292587c59ed0fd2e04c1d66e735",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "appl_id": 11402886,
+    "fiscal_year": 2026,
+    "project_num": "1RM1DA066307-01",
+    "core_project_num": "RM1DA066307",
+    "project_title": "Brain-Focused Research on Antiretrovirals and Methamphetamine (Brain-FRAMe)",
+    "project_start_date": "2026-05-15T00:00:00",
+    "award_notice_date": "2026-05-08T00:00:00",
+    "project_detail_url": "https://reporter.nih.gov/project-details/11402886",
+    "organization": {
+      "org_name": "UNIVERSITY OF CALIFORNIA, SAN DIEGO",
+      "org_city": "LA JOLLA",
+      "org_state": "CA",
+      "org_country": "UNITED STATES"
+    }
+  },
+  "editorialSummary": "NIH RePORTER lists award 1RM1DA066307-01 to UNIVERSITY OF CALIFORNIA, SAN DIEGO, with award notice dated 2026-05-08. This is funded research, not evidence that the project has achieved its aims.",
+  "associationBasis": [
+    {
+      "structureId": "brain",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Brain”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "RePORTER Project API: project_title"
+    }
+  ],
+  "geography": [],
+  "geographySources": []
+}

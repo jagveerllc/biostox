@@ -1,0 +1,192 @@
+@if (layout.compact()) {
+  <div class="mobile-toolbar bx-bar" role="group" aria-label="Explore">
+    <button
+      type="button"
+      class="mobile-lenses"
+      data-toggle="lenses"
+      aria-controls="discovery-views"
+      [attr.aria-label]="view.lensLabel() + ', choose a view'"
+      [attr.aria-expanded]="layout.panel() === 'lenses'"
+      (click)="layout.togglePanel('lenses')"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="lensPaths[data.lens()]" /></svg>
+      {{ view.lensLabel() }}
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+    </button>
+    <button
+      type="button"
+      data-toggle="search"
+      aria-controls="discovery-search"
+      [attr.aria-expanded]="layout.panel() === 'search'"
+      (click)="layout.togglePanel('search')"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="10" cy="10" r="7" />
+        <path d="m15 15 6 6" />
+      </svg>
+      Search
+    </button>
+    <button
+      type="button"
+      class="mobile-filter"
+      data-toggle="filters"
+      [attr.aria-expanded]="layout.panel() === 'filters'"
+      (click)="layout.togglePanel('filters')"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8Z" /></svg>
+      Filters
+    </button>
+    <button
+      type="button"
+      data-toggle="tools"
+      [attr.aria-expanded]="layout.panel() === 'tools'"
+      (click)="layout.togglePanel('tools')"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M5 12h.1m6.9 0h.1m6.9 0h.1" stroke-width="4" />
+      </svg>
+      More
+    </button>
+    @if (layout.immersive()) {
+      <button type="button" class="exit-mobile" (click)="layout.toggleImmersive()">
+        Exit immersive view
+      </button>
+    }
+  </div>
+}
+<header class="explore-heading bx-heading">
+  <div>
+    <h1 [class.sr-only]="layout.compact()">
+      Explore<span class="title-detail"> biotechnology</span><span>.</span>
+    </h1>
+    @if (freshness(); as line) {
+      <button
+        type="button"
+        class="freshness"
+        [class.failing]="data.freshness()?.failing"
+        [attr.aria-label]="'Sources · ' + line"
+        [title]="line"
+        data-testid="freshness"
+        aria-haspopup="dialog"
+        (click)="sourcesOpen.set(true)"
+      >
+        <span class="freshness-dot" aria-hidden="true"></span
+        ><span class="source-label">{{ line }}</span
+        ><span class="source-short">Sources</span>
+      </button>
+    }
+  </div>
+  <form (ngSubmit)="view.search()" role="search">
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 24 24"
+      width="18"
+      height="18"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.8"
+    >
+      <circle cx="10" cy="10" r="7" />
+      <path d="m15 15 6 6" />
+    </svg>
+    <label class="sr-only" for="discovery-search">Search developments</label
+    ><input
+      id="discovery-search"
+      type="search"
+      name="query"
+      placeholder="Search developments…"
+      maxlength="200"
+      [ngModel]="view.searchDraft()"
+      (ngModelChange)="view.type($event)"
+    /><button type="submit">Search</button>
+  </form>
+  @if (data.slug(); as slug) {
+    <app-ask [slug]="slug" [context]="askContext()" [contextLabel]="askLabel()" />
+  }
+  <div class="layout-tools" role="group" aria-label="Explore layout">
+    <button
+      type="button"
+      class="journeys-toggle"
+      [attr.aria-expanded]="view.journeysOpen()"
+      [disabled]="!data.registryReady()"
+      (click)="toggleJourneys()"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M6 9v6a4 4 0 0 0 8 0V9a3 3 0 0 1 6 0v5M6 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM20 14a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"
+        />
+      </svg>
+      {{ view.journeysOpen() ? 'Close journey' : 'Journeys' }}
+    </button>
+    <button
+      type="button"
+      aria-label="Filters"
+      title="Toggle search and filters"
+      [attr.aria-pressed]="layout.visible().filters"
+      (click)="layout.toggle('filters')"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8Z" /></svg>
+    </button>
+    @if (hasGuide()) {
+      <button
+        type="button"
+        aria-label="Structure guide"
+        title="Toggle the structure guide"
+        [attr.aria-pressed]="layout.visible().guide"
+        (click)="layout.toggle('guide')"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 6h2m4 0h10M4 12h2m4 0h10M4 18h2m4 0h10" />
+        </svg>
+      </button>
+    }
+    <button
+      type="button"
+      aria-label="Results panel"
+      aria-controls="discovery-results"
+      title="Toggle developments and evidence"
+      [attr.aria-pressed]="layout.visible().results"
+      (click)="layout.toggle('results')"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="16" rx="2" />
+        <path d="M14 4v16" />
+      </svg>
+    </button>
+    <button
+      type="button"
+      #focusButton
+      class="focus-toggle"
+      [attr.aria-label]="layout.immersive() ? 'Exit immersive view' : 'Immersive view'"
+      [title]="layout.immersive() ? 'Exit immersive view (Esc)' : 'Enter immersive view'"
+      [attr.aria-pressed]="layout.immersive()"
+      (click)="layout.toggleImmersive()"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          [attr.d]="
+            layout.immersive()
+              ? 'M9 3v6H3m18 0h-6V3M3 15h6v6m6 0v-6h6'
+              : 'M9 3H3v6m18 0V3h-6M3 15v6h6m6 0h6v-6'
+          "
+        />
+      </svg>
+      <span>{{ layout.immersive() ? 'Exit' : 'Immersive' }}</span>
+    </button>
+    @if (layout.changed()) {
+      <button
+        type="button"
+        title="Restore all panels"
+        aria-label="Restore all panels"
+        (click)="layout.restore()"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 5v6h6M4 10a8 8 0 1 1 1.5 7" />
+        </svg>
+      </button>
+    }
+  </div>
+</header>
+@if (sourcesOpen() && data.slug(); as slug) {
+  <app-sources-drawer [slug]="slug" (closed)="sourcesOpen.set(false)" />
+}

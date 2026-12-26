@@ -1,0 +1,80 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://reporter.nih.gov/project-details/11293401",
+  "publisher": "NIH RePORTER",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.reporter.nih.gov/v2/projects/search",
+  "apiRequestBody": {
+    "criteria": {
+      "fiscal_years": [
+        2025,
+        2026
+      ],
+      "advanced_text_search": {
+        "operator": "and",
+        "search_field": "projecttitle",
+        "search_text": "membrane"
+      }
+    },
+    "limit": 35,
+    "include_fields": [
+      "ApplId",
+      "FiscalYear",
+      "ProjectNum",
+      "CoreProjectNum",
+      "ProjectTitle",
+      "Organization",
+      "AwardNoticeDate",
+      "ProjectStartDate",
+      "ProjectDetailUrl"
+    ]
+  },
+  "responseSha256": "b93db0d702ccc0744cc99c3c5e9672f2fcedd79e1d838b799e5701677696703e",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "appl_id": 11293401,
+    "fiscal_year": 2026,
+    "project_num": "5R01NS140424-02",
+    "core_project_num": "R01NS140424",
+    "project_title": "Sculpting Membrane Dynamics: Membrane-Remodeling Factors Shape Oligodendroglial Form and Function",
+    "project_start_date": "2025-03-01T00:00:00",
+    "award_notice_date": "2026-01-26T00:00:00",
+    "project_detail_url": "https://reporter.nih.gov/project-details/11293401",
+    "organization": {
+      "org_name": "UNIVERSITY OF TEXAS MED BR GALVESTON",
+      "org_city": "GALVESTON",
+      "org_state": "TX",
+      "org_country": "UNITED STATES"
+    }
+  },
+  "editorialSummary": "NIH RePORTER lists award 5R01NS140424-02 to UNIVERSITY OF TEXAS MED BR GALVESTON, with award notice dated 2026-01-26. This is funded research, not evidence that the project has achieved its aims.",
+  "associationBasis": [
+    {
+      "structureId": "cell-boundary",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Membrane Dynamics”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "RePORTER Project API: project_title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Galveston, TX, United States",
+      "latitude": 29.186328,
+      "longitude": -94.965758,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Galveston city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "organization.org_city/org_state; Census 2025 Places GEOID 4828068, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "TX",
+      "GEOID": "4828068",
+      "NAME": "Galveston city",
+      "INTPTLAT": "29.186328",
+      "INTPTLONG": "-94.965758"
+    }
+  ]
+}

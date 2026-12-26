@@ -1,0 +1,43 @@
+{
+  "captureFormat": "biostox-factual-announcement-extraction-v1",
+  "sourceUrl": "https://www.beckman.com/news/biomek-i3-benchtop-liquid-handler",
+  "sourceTitle": "Beckman Coulter Life Sciences Introduces the Biomek i3 Benchtop Liquid Handler, a Small but Mighty Addition to Its Portfolio of Automated Workstations",
+  "publisher": "Beckman Coulter Life Sciences",
+  "publishedAt": "2025-12-02",
+  "retrievedAt": "2026-11-04T03:35:31Z",
+  "captureNote": "Primary company announcements read through web research. Only factual fields and independently authored summaries retained; no article prose, media or contacts. MycoWorks is the named release issuer on PR Newswire.",
+  "facts": {
+    "instrument": "Biomek i3 Benchtop Liquid Handler",
+    "operation": "Automated liquid handling",
+    "intendedWorkflows": "Low- to medium-throughput research workflows",
+    "statedApplications": [
+      "Genomic workflows",
+      "Cell-based assays",
+      "Biochemical assays"
+    ],
+    "diagnosticQualification": "Not intended or validated for diagnosing disease or other conditions."
+  },
+  "editorialSummary": "Beckman Coulter Life Sciences announced a benchtop automated liquid handler for low- to medium-throughput research workflows. The source identifies genomic and assay applications and states that the instrument is not intended or validated for diagnosis.",
+  "associationBasis": [
+    {
+      "structureId": "lab-automation",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The announced instrument automates liquid handling and laboratory protocols. This is physical workflow automation, not generic AI research.",
+      "locator": "December 2, 2025 release; opening, workflow and research-use paragraphs"
+    },
+    {
+      "structureId": "lab-benches",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The release identifies liquid-handling equipment for research assays and sample workflows at bench scale.",
+      "locator": "December 2, 2025 release; opening, workflow and research-use paragraphs"
+    }
+  ],
+  "geography": [],
+  "geographyNote": "Place names in the announcement are retained as facts where supplied; no verified coordinate binding was added.",
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

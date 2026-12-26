@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2434393",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=biosensor&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "d8e675040ae8ad0ea42f5500026b056fde7bda47467dc16af1f939cd69d614a6",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2434393",
+    "title": "Design-by-Learning and Learning-from-Design: White-Box Data-Driven Design of 2D Material-Based Biosensors and Its Impact on Designers",
+    "date": "08/15/2025",
+    "startDate": "08/01/2025",
+    "awardeeName": "Texas A&M Engineering Experiment Station",
+    "awardeeCity": "COLLEGE STATION",
+    "awardeeStateCode": "TX",
+    "awardeeCountryCode": "US",
+    "perfCity": "COLLEGE STATION",
+    "perfStateCode": "TX",
+    "perfCountryCode": "US",
+    "program": "Artificial Intelligence (AI), Complex Systems, System Design and Simulation",
+    "fundProgramName": "EDSE-Engineering Design and Sy"
+  },
+  "editorialSummary": "NSF award 2434393, recorded 2025-08-15, supports Texas A&M Engineering Experiment Station. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "College Station, TX, United States",
+      "latitude": 30.58516,
+      "longitude": -96.29636,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for College Station city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 4815976, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "TX",
+      "GEOID": "4815976",
+      "NAME": "College Station city",
+      "INTPTLAT": "30.58516",
+      "INTPTLONG": "-96.29636"
+    }
+  ]
+}

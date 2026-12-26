@@ -1,0 +1,521 @@
+{
+  "revision": 1,
+  "reviewedOn": "2026-12-12",
+  "programs": [
+    {
+      "id": "casgevy",
+      "name": "Casgevy",
+      "category": "Therapeutics",
+      "aliases": [
+        "Exagamglogene autotemcel",
+        "Exa-cel",
+        "CTX001"
+      ],
+      "events": [
+        {
+          "developmentId": "ctg-nct03745287",
+          "role": "Study registration",
+          "application": "Sickle cell disease",
+          "source": {
+            "date": "2018-11-19",
+            "title": "CTX001 study in severe sickle cell disease",
+            "publisher": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT03745287",
+            "parties": [
+              {
+                "name": "Vertex Pharmaceuticals Incorporated",
+                "role": "Lead sponsor"
+              },
+              {
+                "name": "CRISPR Therapeutics",
+                "role": "Collaborator"
+              }
+            ]
+          }
+        },
+        {
+          "developmentId": "ctg-nct03655678",
+          "role": "Study registration",
+          "application": "Transfusion-dependent β-thalassemia",
+          "source": {
+            "date": "2018-08-31",
+            "title": "CTX001 study in transfusion-dependent β-thalassemia",
+            "publisher": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT03655678",
+            "parties": [
+              {
+                "name": "Vertex Pharmaceuticals Incorporated",
+                "role": "Lead sponsor"
+              },
+              {
+                "name": "CRISPR Therapeutics",
+                "role": "Collaborator"
+              }
+            ]
+          }
+        },
+        {
+          "developmentId": "ctg-nct04208529",
+          "role": "Study registration",
+          "application": "Long-term follow-up",
+          "source": {
+            "date": "2019-12-23",
+            "title": "Long-term follow-up of participants who received CTX001",
+            "publisher": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT04208529",
+            "parties": [
+              {
+                "name": "Vertex Pharmaceuticals Incorporated",
+                "role": "Lead sponsor"
+              },
+              {
+                "name": "CRISPR Therapeutics",
+                "role": "Collaborator"
+              }
+            ]
+          }
+        },
+        {
+          "developmentId": "ctg-nct05329649",
+          "role": "Study registration",
+          "application": "Sickle cell disease",
+          "source": {
+            "date": "2022-04-15",
+            "title": "Pediatric CTX001 study in severe sickle cell disease",
+            "publisher": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT05329649",
+            "parties": [
+              {
+                "name": "Vertex Pharmaceuticals Incorporated",
+                "role": "Lead sponsor"
+              },
+              {
+                "name": "CRISPR Therapeutics",
+                "role": "Collaborator"
+              }
+            ]
+          }
+        },
+        {
+          "developmentId": "ctg-nct05356195",
+          "role": "Study registration",
+          "application": "Transfusion-dependent β-thalassemia",
+          "source": {
+            "date": "2022-05-02",
+            "title": "Pediatric CTX001 study in transfusion-dependent β-thalassemia",
+            "publisher": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT05356195",
+            "parties": [
+              {
+                "name": "Vertex Pharmaceuticals Incorporated",
+                "role": "Lead sponsor"
+              },
+              {
+                "name": "CRISPR Therapeutics",
+                "role": "Collaborator"
+              }
+            ]
+          }
+        },
+        {
+          "developmentId": "fda-casgevy-approval-2023",
+          "role": "FDA approval",
+          "application": "Sickle cell disease"
+        },
+        {
+          "role": "FDA approval",
+          "application": "Transfusion-dependent β-thalassemia",
+          "source": {
+            "date": "2024-01-16",
+            "title": "FDA approval letter for Casgevy, STN 125785",
+            "publisher": "FDA",
+            "url": "https://www.fda.gov/media/175482/download",
+            "parties": []
+          }
+        },
+        {
+          "role": "Journal article",
+          "application": "Sickle cell disease",
+          "source": {
+            "date": "2024-05-09",
+            "title": "Exagamglogene Autotemcel for Severe Sickle Cell Disease",
+            "publisher": "New England Journal of Medicine",
+            "url": "https://doi.org/10.1056/NEJMoa2309676",
+            "parties": [],
+            "openAlexId": "W4395068280"
+          }
+        },
+        {
+          "role": "Journal article",
+          "application": "Transfusion-dependent β-thalassemia",
+          "source": {
+            "date": "2024-05-09",
+            "title": "Exagamglogene Autotemcel for Transfusion-Dependent β-Thalassemia",
+            "publisher": "New England Journal of Medicine",
+            "url": "https://doi.org/10.1056/NEJMoa2309673",
+            "parties": [],
+            "openAlexId": "W4395068362"
+          }
+        }
+      ],
+      "references": [
+        {
+          "label": "FDA product and labeling",
+          "url": "https://www.fda.gov/vaccines-blood-biologics/casgevy"
+        },
+        {
+          "label": "Package insert · STN 125787",
+          "url": "https://www.fda.gov/media/174615/download"
+        },
+        {
+          "label": "Package insert · STN 125785",
+          "url": "https://www.fda.gov/media/175481/download"
+        }
+      ]
+    },
+    {
+      "id": "leqembi",
+      "name": "Leqembi",
+      "category": "Therapeutics",
+      "aliases": [
+        "Lecanemab"
+      ],
+      "events": [
+        {
+          "developmentId": "ctg-nct03887455",
+          "role": "Study registration",
+          "application": "Alzheimer’s disease",
+          "source": {
+            "date": "2019-03-25",
+            "title": "Lecanemab in early Alzheimer’s disease",
+            "publisher": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT03887455",
+            "parties": [
+              {
+                "name": "Eisai Inc.",
+                "role": "Lead sponsor"
+              },
+              {
+                "name": "Biogen",
+                "role": "Collaborator"
+              }
+            ]
+          }
+        },
+        {
+          "role": "Journal article",
+          "application": "Alzheimer’s disease",
+          "source": {
+            "date": "2023-01-05",
+            "title": "Lecanemab in Early Alzheimer’s Disease",
+            "publisher": "New England Journal of Medicine",
+            "url": "https://doi.org/10.1056/NEJMoa2212948",
+            "parties": [],
+            "openAlexId": "W4310461604"
+          }
+        },
+        {
+          "developmentId": "fda-leqembi-traditional-approval-2023",
+          "role": "FDA traditional approval",
+          "application": "Alzheimer’s disease"
+        }
+      ]
+    },
+    {
+      "id": "kisunla",
+      "name": "Kisunla",
+      "category": "Therapeutics",
+      "aliases": [
+        "Donanemab",
+        "LY3002813"
+      ],
+      "events": [
+        {
+          "developmentId": "ctg-nct04437511",
+          "role": "Study registration",
+          "application": "Alzheimer’s disease",
+          "source": {
+            "date": "2020-06-18",
+            "title": "TRAILBLAZER-ALZ 2 study of donanemab",
+            "publisher": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT04437511",
+            "parties": [
+              {
+                "name": "Eli Lilly and Company",
+                "role": "Lead sponsor"
+              }
+            ]
+          }
+        },
+        {
+          "role": "Journal article",
+          "application": "Alzheimer’s disease",
+          "source": {
+            "date": "2023-08-08",
+            "title": "Donanemab in Early Symptomatic Alzheimer Disease",
+            "publisher": "JAMA",
+            "url": "https://doi.org/10.1001/jama.2023.13239",
+            "parties": [],
+            "openAlexId": "W4384522480"
+          }
+        },
+        {
+          "developmentId": "fda-kisunla-approval-2024",
+          "role": "FDA approval",
+          "application": "Alzheimer’s disease"
+        }
+      ]
+    },
+    {
+      "id": "ctx112",
+      "name": "CTX112",
+      "category": "Therapeutics",
+      "aliases": [],
+      "events": [
+        {
+          "developmentId": "ctg-nct07804004",
+          "role": "Study registration",
+          "application": "Neurologic autoimmune disease"
+        },
+        {
+          "developmentId": "ctg-nct07549698",
+          "role": "Study registration",
+          "application": "Hematologic autoimmune disease"
+        },
+        {
+          "developmentId": "ctg-nct06925542",
+          "role": "Study registration",
+          "application": "Systemic autoimmune disease"
+        }
+      ]
+    },
+    {
+      "id": "cajal-ctx001",
+      "name": "CTX001 · Cajal Therapeutics",
+      "category": "Therapeutics",
+      "aliases": [],
+      "events": [
+        {
+          "developmentId": "ctg-nct07901933",
+          "role": "Study registration",
+          "application": "Anemia in chronic kidney disease"
+        }
+      ]
+    },
+    {
+      "id": "bepirovirsen",
+      "name": "Bepirovirsen",
+      "category": "Therapeutics",
+      "aliases": [],
+      "events": [
+        {
+          "developmentId": "ctg-nct07905157",
+          "role": "Study registration",
+          "application": "Hepatitis B"
+        },
+        {
+          "developmentId": "ctg-nct07908459",
+          "role": "Follow-up study",
+          "application": "Hepatitis B"
+        }
+      ]
+    },
+    {
+      "id": "mrna-1010",
+      "name": "mRNA-1010",
+      "category": "Vaccines",
+      "aliases": [],
+      "events": [
+        {
+          "developmentId": "ctg-nct07884175",
+          "role": "Study registration",
+          "application": "Seasonal influenza"
+        },
+        {
+          "developmentId": "ctg-nct07870330",
+          "role": "Study registration",
+          "application": "Seasonal influenza"
+        }
+      ]
+    },
+    {
+      "id": "voranigo",
+      "name": "Voranigo",
+      "category": "Therapeutics",
+      "aliases": [
+        "Vorasidenib"
+      ],
+      "events": [
+        {
+          "developmentId": "fda-voranigo-approval-2024",
+          "role": "FDA approval",
+          "application": "IDH-mutant grade 2 glioma"
+        }
+      ]
+    },
+    {
+      "id": "ohtuvayre",
+      "name": "Ohtuvayre",
+      "category": "Therapeutics",
+      "aliases": [
+        "Ensifentrine"
+      ],
+      "events": [
+        {
+          "developmentId": "fda-ohtuvayre-approval-2024",
+          "role": "FDA approval",
+          "application": "Chronic obstructive pulmonary disease"
+        }
+      ]
+    },
+    {
+      "id": "fabhalta",
+      "name": "Fabhalta",
+      "category": "Therapeutics",
+      "aliases": [
+        "Iptacopan"
+      ],
+      "events": [
+        {
+          "developmentId": "fda-fabhalta-c3g-approval-2025",
+          "role": "FDA approval",
+          "application": "Complement 3 glomerulopathy"
+        }
+      ]
+    },
+    {
+      "id": "trikafta",
+      "name": "Trikafta",
+      "category": "Therapeutics",
+      "aliases": [
+        "Elexacaftor / tezacaftor / ivacaftor"
+      ],
+      "events": [
+        {
+          "developmentId": "fda-trikafta-original-approval-2019",
+          "role": "FDA approval",
+          "application": "Cystic fibrosis"
+        }
+      ]
+    },
+    {
+      "id": "camzyos",
+      "name": "Camzyos",
+      "category": "Therapeutics",
+      "aliases": [
+        "Mavacamten"
+      ],
+      "events": [
+        {
+          "developmentId": "fda-camzyos-approval-2022",
+          "role": "FDA approval",
+          "application": "Obstructive hypertrophic cardiomyopathy"
+        }
+      ]
+    },
+    {
+      "id": "miseq-i100",
+      "name": "MiSeq i100",
+      "category": "Laboratory",
+      "aliases": [],
+      "events": [
+        {
+          "developmentId": "illumina-miseq-i100-2024",
+          "role": "Supplier announcement",
+          "application": "Benchtop DNA sequencing"
+        }
+      ]
+    },
+    {
+      "id": "axioscan-7",
+      "name": "Axioscan 7 spatial biology",
+      "category": "Laboratory",
+      "aliases": [],
+      "events": [
+        {
+          "developmentId": "zeiss-axioscan-spatial-2025",
+          "role": "Supplier announcement",
+          "application": "Slide scanning"
+        }
+      ]
+    },
+    {
+      "id": "biomek-i3",
+      "name": "Biomek i3",
+      "category": "Laboratory",
+      "aliases": [],
+      "events": [
+        {
+          "developmentId": "beckman-biomek-i3-2025",
+          "role": "Supplier announcement",
+          "application": "Automated liquid handling"
+        }
+      ]
+    },
+    {
+      "id": "brewed-protein",
+      "name": "Brewed Protein fiber",
+      "category": "Materials",
+      "aliases": [],
+      "events": [
+        {
+          "developmentId": "spiber-stella-knitwear-2026",
+          "role": "Supplier announcement",
+          "application": "Knitwear"
+        }
+      ]
+    },
+    {
+      "id": "reishi",
+      "name": "Reishi",
+      "category": "Materials",
+      "aliases": [],
+      "events": [
+        {
+          "developmentId": "mycoworks-kobold-sofa-2025",
+          "role": "Supplier announcement",
+          "application": "Furniture upholstery"
+        }
+      ]
+    },
+    {
+      "id": "silk-icare",
+      "name": "Silk-iCare",
+      "category": "Consumer",
+      "aliases": [],
+      "events": [
+        {
+          "developmentId": "givaudan-silk-icare-2024",
+          "role": "Supplier announcement",
+          "application": "Cosmetic ingredients"
+        }
+      ]
+    },
+    {
+      "id": "progress-proteases",
+      "name": "Progress Beyond and Progress Go",
+      "category": "Consumer",
+      "aliases": [],
+      "events": [
+        {
+          "developmentId": "novonesis-progress-proteases-2025",
+          "role": "Supplier announcement",
+          "application": "Laundry detergents"
+        }
+      ]
+    },
+    {
+      "id": "evonik-rhamnolipids",
+      "name": "Evonik rhamnolipid biosurfactants",
+      "category": "Production",
+      "aliases": [],
+      "events": [
+        {
+          "developmentId": "evonik-rhamnolipid-production-2024",
+          "role": "Supplier announcement",
+          "application": "Household and personal care"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+ "messages": [
+  {
+   "status": "ok",
+   "category": "all",
+   "interval": "2026-12-06:2026-12-06",
+   "cursor": 0,
+   "count": 27,
+   "count_new_papers": "20",
+   "total": "27"
+  }
+ ],
+ "collection": [
+  {
+   "title": "Holder-Optimized Elastography Reveals Subcutaneous High-Velocity Areas Closely Corresponding to the Distribution of Lymphatic Vessels in Breast Cancer-Related Lymphedema",
+   "doi": "10.64898/2026.02.25.26344759",
+   "date": "2026-12-06",
+   "version": "3",
+   "type": "PUBLISHAHEADOFPRINT",
+   "license": "cc_no",
+   "category": "radiology and imaging",
+   "author_corresponding_institution": "Kaohsiung Veterans General Hospital",
+   "published": "NA",
+   "server": "medRxiv"
+  },
+  {
+   "title": "Accelerated biological ageing precedes epilepsy: a multi-omics cohort study in UK Biobank and All of Us",
+   "doi": "10.64898/2026.12.03.26369315",
+   "date": "2026-12-06",
+   "version": "2",
+   "type": "PUBLISHAHEADOFPRINT",
+   "license": "cc_by",
+   "category": "neurology",
+   "author_corresponding_institution": "University Hospital Zurich, Switzerland",
+   "published": "NA",
+   "server": "medRxiv"
+  },
+  {
+   "title": "A detectability floor for treatment-response labels in transcriptomics: a methodological audit using rheumatoid arthritis as a test case",
+   "doi": "10.64898/2026.10.04.26364671",
+   "date": "2026-12-06",
+   "version": "3",
+   "type": "PUBLISHAHEADOFPRINT",
+   "license": "cc_no",
+   "category": "rheumatology",
+   "author_corresponding_institution": "People's Hospital of Longhua, Shenzhen, Guangdong 518109, P.R. China",
+   "published": "NA",
+   "server": "medRxiv"
+  },
+  {
+   "title": "Locating findings along the whole colon from colonoscopy video alone: 3D reconstruction tested against CT colonography in simulation",
+   "doi": "10.64898/2026.12.01.26369442",
+   "date": "2026-12-06",
+   "version": "2",
+   "type": "PUBLISHAHEADOFPRINT",
+   "license": "cc_by_nc_nd",
+   "category": "gastroenterology",
+   "author_corresponding_institution": "Jeju National University Hospital,  Jeju, Republic of Korea",
+   "published": "NA",
+   "server": "medRxiv"
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+# Biostox frontend server.
+#
+# The nginx image entrypoint renders this template into /etc/nginx/conf.d/ at
+# startup. Only API_UPSTREAM, CSP_* and NGINX_LOCAL_RESOLVERS are substituted
+# (see NGINX_ENVSUBST_FILTER in the Dockerfile); every other $name below is an
+# nginx variable.
+
+# API_UPSTREAM reduced to scheme://host[:port]. Any path is dropped, because a
+# proxy_pass URL built from a variable replaces the request URI. Empty means
+# the /api/ proxy is disabled and those paths return 404.
+map "${API_UPSTREAM}" $biostox_api_upstream {
+    "~^(?<api_base>https?://[^/]+)" $api_base;
+    default                      "";
+}
+
+# The edge preserves Host (including its port) and overwrites X-Forwarded-Proto.
+# Ignore forwarded host headers and reject ambiguous scheme lists.
+map $http_x_forwarded_proto $biostox_forwarded_proto {
+    https   https;
+    http    http;
+    default $scheme;
+}
+map $biostox_forwarded_proto $biostox_hsts {
+    https   "max-age=31536000; includeSubDomains";
+    default "";
+}
+
+# Strict default policy plus the extra sources from CSP_*_SRC. The SPA has no
+# inline scripts. style-src needs 'unsafe-inline' because Angular injects
+# component styles at runtime. Fonts load locally.
+map "" $biostox_csp {
+    default "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self'; script-src 'self' ${CSP_SCRIPT_SRC}; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: ${CSP_IMG_SRC}; connect-src 'self' ${CSP_CONNECT_SRC}; frame-src 'self' ${CSP_FRAME_SRC}; worker-src 'self' blob:; manifest-src 'self'";
+}
+
+# Private feed addresses and unsubscribe links work without signing in, so whoever reads one in a log could use it.
+# Requests to them, and requests that name one as their referrer, aren't logged.
+map "$request_uri $http_referer" $biostox_access_log {
+    "~*^/(api/feeds/|api/digest/unsubscribe|unsubscribe)" 0;
+    "~* https?://[^/]+/unsubscribe"                      0;
+    default                                              1;
+}
+
+server {
+    listen 8080;
+    server_name _;
+    root /usr/share/nginx/html;
+    index index.html;
+
+    server_tokens off;
+    absolute_redirect off;
+    access_log /var/log/nginx/access.log main if=$biostox_access_log;
+
+    # Access tokens carry the workspaces claim (one product's entitlements for
+    # up to 50 workspaces), which can make the Authorization header about
+    # 12 KB, past nginx's default 8k per header line (the request would get a
+    # 400). 32k leaves room; Kestrel behind this accepts 64 KB of headers.
+    large_client_header_buffers 4 32k;
+
+    # Used when proxy_pass resolves API_UPSTREAM at request time, so a
+    # restarted backend container with a new IP is picked up.
+    resolver ${NGINX_LOCAL_RESOLVERS} valid=10s;
+    resolver_timeout 5s;
+
+    gzip on;
+    gzip_vary on;
+    gzip_proxied any;
+    gzip_comp_level 5;
+    gzip_min_length 1024;
+    gzip_types text/plain text/css text/javascript application/javascript application/json application/manifest+json image/svg+xml;
+
+    # Probe endpoint for this container.
+    location = /health {
+        include /etc/nginx/snippets/security-headers.conf;
+        access_log off;
+        default_type text/plain;
+        return 200 "ok\n";
+    }
+
+    # Backend routes, mirroring the Ingress/HTTPRoute split in Kubernetes.
+    location ^~ /api/ {
+        include /etc/nginx/snippets/api-proxy.conf;
+    }
+    # The MCP server and its OAuth protected-resource metadata (RFC 9728), both
+    # in the backend (docs/agents.md). Answers pass through unbuffered
+    # (api-proxy.conf); the backend refuses MCP requests over 1 MiB.
+    location = /mcp {
+        include /etc/nginx/snippets/api-proxy.conf;
+    }
+    location ^~ /.well-known/oauth-protected-resource {
+        include /etc/nginx/snippets/api-proxy.conf;
+    }
+    location ^~ /health/ {
+        access_log off;
+        include /etc/nginx/snippets/api-proxy.conf;
+    }
+
+    include /etc/nginx/snippets/app-files.conf;
+
+    # The app shell is never cached, so a new release is picked up at once.
+    location = /index.html {
+        root /tmp/instance-shell;
+        add_header Cache-Control "no-store" always;
+        include /etc/nginx/snippets/security-headers.conf;
+    }
+
+    location = /favicon.ico {
+        include /etc/nginx/snippets/security-headers.conf;
+        access_log off;
+        log_not_found off;
+        try_files $uri =404;
+    }
+
+    # Other static files are revalidated; unknown paths are client-side
+    # routes (/w/..., /ticker/..., /auth/callback, /signin) and fall back to the
+    # app shell.
+    location / {
+        try_files $uri /index.html;
+        add_header Cache-Control "no-cache" always;
+        include /etc/nginx/snippets/security-headers.conf;
+    }
+}

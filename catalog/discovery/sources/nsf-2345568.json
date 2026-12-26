@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2345568",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=bioremediation&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "c07cc71c7f6a6e02fffe91619de37ad3a9c35d0ba0f8279baf26707e416389d0",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2345568",
+    "title": "Collaborative Research: Linking Microbial Communities and Iron Geochemistry to Improve Acid Mine Drainage Bioremediation",
+    "date": "07/18/2024",
+    "startDate": "09/01/2024",
+    "awardeeName": "University of California-Davis",
+    "awardeeCity": "DAVIS",
+    "awardeeStateCode": "CA",
+    "awardeeCountryCode": "US",
+    "perfCity": "DAVIS",
+    "perfStateCode": "CA",
+    "perfCountryCode": "US",
+    "program": "",
+    "fundProgramName": "Geobiology & Low-Temp Geochem"
+  },
+  "editorialSummary": "NSF award 2345568, recorded 2024-07-18, supports University of California-Davis. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Davis, CA, United States",
+      "latitude": 38.556147,
+      "longitude": -121.737793,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Davis city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 0618100, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "CA",
+      "GEOID": "0618100",
+      "NAME": "Davis city",
+      "INTPTLAT": "38.556147",
+      "INTPTLONG": "-121.737793"
+    }
+  ]
+}

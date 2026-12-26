@@ -1,0 +1,89 @@
+{
+  "captureFormat": "biostox-bounded-source-extraction-v1",
+  "captureKind": "BoundedExtraction",
+  "sourceUrl": "https://www.energy.gov/cmei/fuels/articles/us-department-energy-awards-118-million-accelerate-domestic-biofuel-production",
+  "sourceTitle": "U.S. Department of Energy Awards $118 Million to Accelerate Domestic Biofuel Production",
+  "publisher": "U.S. Department of Energy",
+  "publishedAt": "2023-01-26",
+  "retrievedAt": "2026-11-02",
+  "license": "DOE government information is public domain; private contributed material may have separate rights. Only the government announcement row, metadata and editorial facts are retained; images and linked project documents excluded.",
+  "captureNote": "This file retains selected passages and a curator-authored extraction. It is not a complete page capture. Its SHA-256 identifies these exact retained bytes only.",
+  "editorialSummary": "DOE’s funding announcement lists a $2 million federal share for the University of Utah’s pre-pilot project combining biomass gasification and syngas fermentation for sustainable aviation fuels. Selection for funding is not evidence of commercial operation.",
+  "selectedPassages": [
+    {
+      "locator": "Selected projects table; Topic Area 1; University of Utah row",
+      "text": "Entrained-Flow Biomass Gasification with Syngas Fermentation for Production of Sustainable Aviation Fuels"
+    }
+  ],
+  "associationBasis": [
+    {
+      "structureId": "cultivation",
+      "role": "Awarded research",
+      "context": "Syngas fermentation; pre-pilot biorefinery development",
+      "explanation": "The selected project title explicitly includes syngas fermentation. The record concerns funding for process development.",
+      "locator": "Selected projects table, University of Utah row"
+    },
+    {
+      "structureId": "products",
+      "role": "Intended output",
+      "context": "Pre-pilot project; sustainable aviation fuels",
+      "explanation": "Sustainable aviation fuel is the project’s intended output, not a verified production quantity.",
+      "locator": "Selected projects table, University of Utah row"
+    },
+    {
+      "structureId": "industry-fuels",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence.",
+      "locator": "Selected projects table, University of Utah row",
+      "role": "Reviewed application topic"
+    }
+  ],
+  "supplementalSources": [],
+  "geography": [
+    {
+      "label": "Salt Lake City, Utah · place reference point",
+      "latitude": 40.776928,
+      "longitude": -111.930991,
+      "role": "Award recipient location",
+      "context": "DOE names Salt Lake City in its project table. Coordinates are the Census 2024 representative point for Salt Lake City city; they are not a laboratory or facility address.",
+      "locator": "DOE selected-projects table, University of Utah row; U.S. Census 2024 National Places Gazetteer, GEOID 4967000, INTPTLAT/INTPTLONG; see sources/geography-reference.json."
+    }
+  ],
+  "notes": [],
+  "geographicReference": {
+    "captureFormat": "biostox-bounded-source-extraction-v1",
+    "captureKind": "SelectedPublicGeographicFacts",
+    "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+    "publisher": "U.S. Census Bureau",
+    "title": "2024 National Places Gazetteer",
+    "retrievedAt": "2026-11-02",
+    "version": "2024",
+    "archiveFilename": "2024_Gaz_place_national.zip",
+    "archiveSha256": "cf262fc92b2326f7a8c62a89d156a60eb17d64d6d35f7a62310c43bb08972c06",
+    "memberFilename": "2024_Gaz_place_national.txt",
+    "sourceDocumentation": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2024.html",
+    "recordLayout": "https://www.census.gov/programs-surveys/geography/technical-documentation/records-layout/gaz-record-layouts/gaz24-record-layouts.html",
+    "coordinateMeaning": "INTPTLAT and INTPTLONG are Census representative internal points for named statistical places; neither precise facility locations nor calculated geometric centroids.",
+    "license": "Selected U.S. Census geographic facts and numeric coordinates; no imagery or third-party material retained.",
+    "records": [
+      {
+        "USPS": "UT",
+        "GEOID": "4967000",
+        "ANSICODE": "02411771",
+        "NAME": "Salt Lake City city",
+        "LSAD": "25",
+        "FUNCSTAT": "A",
+        "ALAND": "287205578",
+        "AWATER": "1163131",
+        "ALAND_SQMI": "110.891",
+        "AWATER_SQMI": "0.449",
+        "INTPTLAT": "40.776928",
+        "INTPTLONG": "-111.930991"
+      }
+    ]
+  },
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07903272",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=cell+therapy&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "d73379fe82aaf9c1891cebb1008fdb12a6f4c146c7eba22eb75fb1e86383651b",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07903272",
+      "briefTitle": "A Trial Comparing Ramantamig and Daratumumab (Ramantamig-D) Versus Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone in Participants With Newly Diagnosed Multiple Myeloma Who Are Transplant Eligible"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-29",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Janssen Research & Development, LLC",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Multiple Myeloma"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Ramantamig"
+      },
+      {
+        "type": "DRUG",
+        "name": "Daratumumab"
+      },
+      {
+        "type": "DRUG",
+        "name": "Bortezomib"
+      },
+      {
+        "type": "DRUG",
+        "name": "Lenalidomide"
+      },
+      {
+        "type": "DRUG",
+        "name": "Dexamethasone"
+      },
+      {
+        "type": "DRUG",
+        "name": "HDT+ASCT"
+      }
+    ],
+    "locations": []
+  },
+  "editorialSummary": "Registry record NCT07903272, first posted 2026-10-29; sponsor: Janssen Research & Development, LLC. Phase 3. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [],
+  "geographySources": [],
+  "publicCompanies": [
+    {
+      "symbol": "JNJ",
+      "exchange": "NYSE",
+      "name": "Johnson & Johnson",
+      "role": "Parent of lead sponsor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07903272",
+      "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Janssen Research & Development, LLC; retained snapshot facts.sponsor.name"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "JNJ",
+      "exchange": "NYSE",
+      "name": "Johnson & Johnson",
+      "cik": "0000200406",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000038/ex21-subsidiariesxform10xk.htm",
+      "identityLocator": "Exhibit 21, U.S. subsidiaries; Janssen Research & Development, LLC row",
+      "identityNote": "Janssen Research & Development, LLC is a Johnson & Johnson subsidiary. The original trial sponsor remains Janssen; JNJ is the listed parent.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = JNJ",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "JOHNSON & JOHNSON"
+      },
+      "aliasEvidence": [
+        {
+          "aliases": [
+            "Janssen Research & Development, LLC"
+          ],
+          "relationship": "Parent of sponsor",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000038/ex21-subsidiariesxform10xk.htm",
+          "locator": "Exhibit 21, U.S. subsidiaries; Janssen Research & Development, LLC row",
+          "note": "Janssen Research & Development, LLC is a Johnson & Johnson subsidiary. The original trial sponsor remains Janssen; JNJ is the listed parent."
+        }
+      ],
+      "itemEvidence": {
+        "itemId": "ctg-nct07903272",
+        "role": "Parent of lead sponsor",
+        "sourceUrl": "https://clinicaltrials.gov/study/NCT07903272",
+        "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Janssen Research & Development, LLC; retained snapshot facts.sponsor.name",
+        "sourceOrganization": "Janssen Research & Development, LLC",
+        "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

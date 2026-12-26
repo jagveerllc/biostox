@@ -1,0 +1,94 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07910526",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=skin+disease&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "a0da43248f16cbcf8de98c970e527eb8f0dfd9c6a2d792dd3f0367f003ea4890",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07910526",
+      "briefTitle": "Umbilical Cord Mesenchymal Stem Cell Secretome in Patients With Sjogren's Syndrome"
+    },
+    "status": {
+      "overallStatus": "COMPLETED",
+      "studyFirstPostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Universitas Sebelas Maret Hospital",
+      "class": "OTHER"
+    },
+    "conditions": [
+      "Sjogren's Syndrome"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "BIOLOGICAL",
+        "name": "Umbilical cord mesenchymal stem cell-derived secretome"
+      },
+      {
+        "type": "DRUG",
+        "name": "Placebo (0.9% sodium chloride)"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Universitas Sebelas Maret Hospital",
+        "city": "Sukoharjo",
+        "state": "Central Java",
+        "country": "Indonesia",
+        "geoPoint": {
+          "lat": -7.6725,
+          "lon": 110.83806
+        }
+      },
+      {
+        "facility": "Dr. Moewardi General Hospital",
+        "city": "Surakarta",
+        "state": "Central Java",
+        "country": "Indonesia",
+        "geoPoint": {
+          "lat": -7.55611,
+          "lon": 110.83167
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07910526, first posted 2026-11-02; sponsor: Universitas Sebelas Maret Hospital. Phase 1, Phase 2. Status at capture: completed. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Sukoharjo, Central Java, Indonesia",
+      "latitude": -7.6725,
+      "longitude": 110.83806,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 2 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Surakarta, Central Java, Indonesia",
+      "latitude": -7.55611,
+      "longitude": 110.83167,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 2 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

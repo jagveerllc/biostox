@@ -1,0 +1,9954 @@
+{
+ "schemaVersion": 1,
+ "retrievedAt": "2026-12-10T09:27:59Z",
+ "source": "U.S. Securities and Exchange Commission, EDGAR (U.S. government data). Candidates: companies in the XBRL frames of dei:EntityCommonStockSharesOutstanding for CY2026Q3I, CY2026Q2I, CY2026Q1I, CY2025Q4I, CY2025Q3I, CY2025Q2I, CY2025Q1I, CY2024Q4I, CY2024Q3I (https://data.sec.gov/api/xbrl/frames/dei/EntityCommonStockSharesOutstanding/shares/{period}.json); each one's name, tickers, exchanges and SIC code from https://data.sec.gov/submissions/CIK{cik}.json.",
+ "retained": "Companies with a ticker and one of the directory's SIC codes (2833, 2834, 2835, 2836, 3826, 8071, 8731), and every company market-identities.json or issuer-aliases.json names. Factual identifiers only; no filings, prices or addresses.",
+ "companies": [
+  {
+   "cik": "0000001800",
+   "name": "ABBOTT LABORATORIES",
+   "tickers": [
+    "ABT"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000010456",
+   "name": "BAXTER INTERNATIONAL INC",
+   "tickers": [
+    "BAX"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "3841",
+   "sicDescription": "Surgical & Medical Instruments & Apparatus"
+  },
+  {
+   "cik": "0000010795",
+   "name": "BECTON DICKINSON & CO",
+   "tickers": [
+    "BDX"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "3841",
+   "sicDescription": "Surgical & Medical Instruments & Apparatus"
+  },
+  {
+   "cik": "0000014272",
+   "name": "BRISTOL MYERS SQUIBB CO",
+   "tickers": [
+    "BMY",
+    "CELG-RI"
+   ],
+   "exchanges": [
+    "NYSE",
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000025743",
+   "name": "TherapeuticsMD, Inc.",
+   "tickers": [
+    "TXMD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000031791",
+   "name": "REVVITY, INC.",
+   "tickers": [
+    "RVTY"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0000034956",
+   "name": "TENAX THERAPEUTICS, INC.",
+   "tickers": [
+    "TENX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000059478",
+   "name": "ELI LILLY & Co",
+   "tickers": [
+    "LLY"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000070487",
+   "name": "NRC HEALTH",
+   "tickers": [
+    "NRC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8731",
+   "sicDescription": "Services-Commercial Physical & Biological Research"
+  },
+  {
+   "cik": "0000072444",
+   "name": "Vaxart, Inc.",
+   "tickers": [
+    "VXRT"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0000073290",
+   "name": "BIOMERICA INC",
+   "tickers": [
+    "BMRA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2835",
+   "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+  },
+  {
+   "cik": "0000078003",
+   "name": "PFIZER INC",
+   "tickers": [
+    "PFE"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000087802",
+   "name": "SCIENTIFIC INDUSTRIES INC",
+   "tickers": [
+    "SCND"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0000093314",
+   "name": "VOLITIONRX LTD",
+   "tickers": [
+    "VNRX"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2835",
+   "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+  },
+  {
+   "cik": "0000109657",
+   "name": "GT Biopharma, Inc.",
+   "tickers": [
+    "GTBP"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000200406",
+   "name": "JOHNSON & JOHNSON",
+   "tickers": [
+    "JNJ"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000275053",
+   "name": "NATURES SUNSHINE PRODUCTS INC",
+   "tickers": [
+    "NATR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000310158",
+   "name": "Merck & Co., Inc.",
+   "tickers": [
+    "MRK"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000315545",
+   "name": "PROVECTUS BIOPHARMACEUTICALS, INC.",
+   "tickers": [
+    "PVCT"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000318154",
+   "name": "AMGEN INC",
+   "tickers": [
+    "AMGN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0000318306",
+   "name": "ABEONA THERAPEUTICS INC.",
+   "tickers": [
+    "ABEO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000320017",
+   "name": "LISATA THERAPEUTICS, INC.",
+   "tickers": [
+    "LSTA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000353278",
+   "name": "NOVO NORDISK A S",
+   "tickers": [
+    "NVO",
+    "NONOF"
+   ],
+   "exchanges": [
+    "NYSE",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000711377",
+   "name": "NEOGEN CORP",
+   "tickers": [
+    "NEOG"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2835",
+   "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+  },
+  {
+   "cik": "0000715446",
+   "name": "Anixa Biosciences Inc",
+   "tickers": [
+    "ANIX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000725363",
+   "name": "CEL SCI CORP",
+   "tickers": [
+    "CVM"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0000727510",
+   "name": "Viskase Holdings, Inc.",
+   "tickers": [
+    "VISK"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0000728387",
+   "name": "Perspective Therapeutics, Inc.",
+   "tickers": [
+    "CATX"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000730272",
+   "name": "REPLIGEN CORP",
+   "tickers": [
+    "RGEN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0000744218",
+   "name": "Celldex Therapeutics, Inc.",
+   "tickers": [
+    "CLDX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2835",
+   "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+  },
+  {
+   "cik": "0000744825",
+   "name": "AMERICAN SHARED HOSPITAL SERVICES",
+   "tickers": [
+    "AMS"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0000748592",
+   "name": "Ernexa Therapeutics Inc.",
+   "tickers": [
+    "ERNA",
+    "ERNAW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000749647",
+   "name": "Imunon, Inc.",
+   "tickers": [
+    "IMNN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000768408",
+   "name": "CYANOTECH CORP",
+   "tickers": [
+    "CYAN"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0000771856",
+   "name": "CHAMPIONS ONCOLOGY, INC.",
+   "tickers": [
+    "CSBR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0000787253",
+   "name": "NATURAL ALTERNATIVES INTERNATIONAL INC",
+   "tickers": [
+    "NAII"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0000790526",
+   "name": "RadNet, Inc.",
+   "tickers": [
+    "RDNT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0000797564",
+   "name": "HST Global, Inc.",
+   "tickers": [
+    "HSTC"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000811641",
+   "name": "IMMUCELL CORP /DE/",
+   "tickers": [
+    "ICCC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2835",
+   "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+  },
+  {
+   "cik": "0000812306",
+   "name": "PROCYON CORP",
+   "tickers": [
+    "PCYN"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000812796",
+   "name": "SOLIGENIX, INC.",
+   "tickers": [
+    "SNGX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000818033",
+   "name": "HERON THERAPEUTICS, INC. /DE/",
+   "tickers": [
+    "HRTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000818686",
+   "name": "TEVA PHARMACEUTICAL INDUSTRIES LTD",
+   "tickers": [
+    "TEVA"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000822370",
+   "name": "Emmaus Life Sciences, Inc.",
+   "tickers": [
+    "EMMA"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000831609",
+   "name": "C21 Investments Inc.",
+   "tickers": [
+    "CWLXF"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0000832489",
+   "name": "GeoVax Labs, Inc.",
+   "tickers": [
+    "GOVX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000836564",
+   "name": "Mosaic ImmunoEngineering Inc.",
+   "tickers": [
+    "CPMV"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0000842023",
+   "name": "BIO-TECHNE Corp",
+   "tickers": [
+    "TECH"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0000849146",
+   "name": "Lifevantage Corp",
+   "tickers": [
+    "LFVN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000863894",
+   "name": "VERU INC.",
+   "tickers": [
+    "VERU"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000868278",
+   "name": "ProPhase Labs, Inc.",
+   "tickers": [
+    "PRPH"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000872589",
+   "name": "REGENERON PHARMACEUTICALS, INC.",
+   "tickers": [
+    "REGN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000873303",
+   "name": "Sarepta Therapeutics, Inc.",
+   "tickers": [
+    "SRPT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000874015",
+   "name": "IONIS PHARMACEUTICALS INC",
+   "tickers": [
+    "IONS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000874716",
+   "name": "IDEXX LABORATORIES INC /DE",
+   "tickers": [
+    "IDXX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2835",
+   "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+  },
+  {
+   "cik": "0000875045",
+   "name": "BIOGEN INC.",
+   "tickers": [
+    "BIIB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0000875320",
+   "name": "VERTEX PHARMACEUTICALS INC / MA",
+   "tickers": [
+    "VRTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000876343",
+   "name": "Lineage Cell Therapeutics, Inc.",
+   "tickers": [
+    "LCTX"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0000879169",
+   "name": "INCYTE CORP",
+   "tickers": [
+    "INCY"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8731",
+   "sicDescription": "Services-Commercial Physical & Biological Research"
+  },
+  {
+   "cik": "0000879407",
+   "name": "ARROWHEAD PHARMACEUTICALS, INC.",
+   "tickers": [
+    "ARWR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000882095",
+   "name": "GILEAD SCIENCES, INC.",
+   "tickers": [
+    "GILD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0000882291",
+   "name": "AETHLON MEDICAL INC",
+   "tickers": [
+    "AEMD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000882796",
+   "name": "BIOCRYST PHARMACEUTICALS INC",
+   "tickers": [
+    "BCRX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0000885590",
+   "name": "Bausch Health Companies Inc.",
+   "tickers": [
+    "BHC"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000885725",
+   "name": "BOSTON SCIENTIFIC CORP",
+   "tickers": [
+    "BSX"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "3841",
+   "sicDescription": "Surgical & Medical Instruments & Apparatus"
+  },
+  {
+   "cik": "0000886163",
+   "name": "LIGAND PHARMACEUTICALS INC",
+   "tickers": [
+    "LGND",
+    "LGNDZ",
+    "LGNXZ",
+    "LGNYZ",
+    "LGNZZ"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC",
+    "OTC",
+    "OTC",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000886744",
+   "name": "GERON CORP",
+   "tickers": [
+    "GERN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000887359",
+   "name": "Vericel Corp",
+   "tickers": [
+    "VCEL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0000888721",
+   "name": "TRINITY BIOTECH PLC",
+   "tickers": [
+    "TRIB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2835",
+   "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+  },
+  {
+   "cik": "0000890821",
+   "name": "Enveric Biosciences, Inc.",
+   "tickers": [
+    "ENVB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000894158",
+   "name": "Theriva Biologics, Inc.",
+   "tickers": [
+    "TOVX"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000896264",
+   "name": "USANA HEALTH SCIENCES INC",
+   "tickers": [
+    "USNA"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0000899460",
+   "name": "MANNKIND CORP",
+   "tickers": [
+    "MNKD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000899923",
+   "name": "MYRIAD GENETICS INC",
+   "tickers": [
+    "MYGN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2835",
+   "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+  },
+  {
+   "cik": "0000901832",
+   "name": "ASTRAZENECA PLC",
+   "tickers": [
+    "AZN"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000906709",
+   "name": "NEKTAR THERAPEUTICS",
+   "tickers": [
+    "NKTR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000907654",
+   "name": "Oruka Therapeutics, Inc.",
+   "tickers": [
+    "ORKA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000908259",
+   "name": "Oncotelic Therapeutics, Inc.",
+   "tickers": [
+    "OTLC"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000911216",
+   "name": "PALATIN TECHNOLOGIES INC",
+   "tickers": [
+    "PTN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000914475",
+   "name": "NEUROCRINE BIOSCIENCES INC",
+   "tickers": [
+    "NBIX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0000920148",
+   "name": "LABCORP HOLDINGS INC.",
+   "tickers": [
+    "LH"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0000921114",
+   "name": "Armata Pharmaceuticals, Inc.",
+   "tickers": [
+    "ARMP"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0000921299",
+   "name": "KYNTRA BIO, INC.",
+   "tickers": [
+    "KYNB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000925741",
+   "name": "BioCardia, Inc.",
+   "tickers": [
+    "BCDA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0000926617",
+   "name": "Aspira Women's Health Inc.",
+   "tickers": [
+    "AWHL"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2835",
+   "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+  },
+  {
+   "cik": "0000939767",
+   "name": "EXELIXIS, INC.",
+   "tickers": [
+    "EXEL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0000944809",
+   "name": "OPKO HEALTH, INC.",
+   "tickers": [
+    "OPK"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0000946644",
+   "name": "AIM ImmunoTech Inc.",
+   "tickers": [
+    "AIM"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0000949858",
+   "name": "ACHIEVE LIFE SCIENCES, INC.",
+   "tickers": [
+    "QUIT",
+    "ACHV"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2835",
+   "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+  },
+  {
+   "cik": "0001000694",
+   "name": "NOVAVAX INC",
+   "tickers": [
+    "NVAX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001000697",
+   "name": "WATERS CORP /DE/",
+   "tickers": [
+    "WAT"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0001001233",
+   "name": "SANGAMO THERAPEUTICS, INC",
+   "tickers": [
+    "SGMOQ"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001001316",
+   "name": "TG THERAPEUTICS, INC.",
+   "tickers": [
+    "TGTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001001907",
+   "name": "ASTROTECH Corp",
+   "tickers": [
+    "ASTC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0001005286",
+   "name": "LIFECORE BIOMEDICAL, INC. \\DE\\",
+   "tickers": [
+    "LFCR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001006281",
+   "name": "Protalix BioTherapeutics, Inc.",
+   "tickers": [
+    "PLX"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001010086",
+   "name": "SIGA TECHNOLOGIES INC",
+   "tickers": [
+    "SIGA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001011060",
+   "name": "Nordicus Partners Corp",
+   "tickers": [
+    "NORD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001015820",
+   "name": "QIAGEN N.V.",
+   "tickers": [
+    "QGEN"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001016504",
+   "name": "INTEGRATED BIOPHARMA INC",
+   "tickers": [
+    "INBP"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001018735",
+   "name": "NYMOX PHARMACEUTICAL CORP",
+   "tickers": [
+    "NYMXF"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2835",
+   "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+  },
+  {
+   "cik": "0001022079",
+   "name": "QUEST DIAGNOSTICS INC",
+   "tickers": [
+    "DGX"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0001022899",
+   "name": "Protagenic Therapeutics, Inc.\\new",
+   "tickers": [
+    "PTIX"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001023024",
+   "name": "ANI PHARMACEUTICALS INC",
+   "tickers": [
+    "ANIP"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001023549",
+   "name": "XTL BIOPHARMACEUTICALS LTD",
+   "tickers": [
+    "XTLB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001034842",
+   "name": "RIGEL PHARMACEUTICALS INC",
+   "tickers": [
+    "RIGL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001035354",
+   "name": "Eloxx Pharmaceuticals, Inc.",
+   "tickers": [
+    "ELOX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001035422",
+   "name": "CTT PHARMACEUTICAL HOLDINGS, INC.",
+   "tickers": [
+    "CTTH"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001037646",
+   "name": "METTLER TOLEDO INTERNATIONAL INC/",
+   "tickers": [
+    "MTD"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0001041024",
+   "name": "ROCKWELL MEDICAL, INC.",
+   "tickers": [
+    "RMTI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001042418",
+   "name": "Inhibitor Therapeutics, Inc.",
+   "tickers": [
+    "INTI"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001043961",
+   "name": "Precipio, Inc.",
+   "tickers": [
+    "PRPO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0001048477",
+   "name": "BIOMARIN PHARMACEUTICAL INC",
+   "tickers": [
+    "BMRN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001053369",
+   "name": "ELITE PHARMACEUTICALS INC /NV/",
+   "tickers": [
+    "ELTP"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001053691",
+   "name": "CervoMed Inc.",
+   "tickers": [
+    "CRVO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001055726",
+   "name": "INOVIO PHARMACEUTICALS, INC.",
+   "tickers": [
+    "INO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001056358",
+   "name": "MANNATECH INC",
+   "tickers": [
+    "MTEX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001060955",
+   "name": "ICON PLC",
+   "tickers": [
+    "ICLR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8731",
+   "sicDescription": "Services-Commercial Physical & Biological Research"
+  },
+  {
+   "cik": "0001061983",
+   "name": "CYTOKINETICS INC",
+   "tickers": [
+    "CYTK"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001062822",
+   "name": "LEXICON PHARMACEUTICALS, INC.",
+   "tickers": [
+    "LXRX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001069530",
+   "name": "FILANA THERAPEUTICS, INC.",
+   "tickers": [
+    "FLNA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001070081",
+   "name": "PTC THERAPEUTICS, INC.",
+   "tickers": [
+    "PTCT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001070494",
+   "name": "ACADIA PHARMACEUTICALS INC",
+   "tickers": [
+    "ACAD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001072379",
+   "name": "NORTHWEST BIOTHERAPEUTICS INC",
+   "tickers": [
+    "NWBO"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001075880",
+   "name": "KAZIA THERAPEUTICS LTD",
+   "tickers": [
+    "KZIA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001080014",
+   "name": "Innoviva, Inc.",
+   "tickers": [
+    "INVA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001081938",
+   "name": "CANNAPHARMARX, INC.",
+   "tickers": [
+    "CPMD"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001082554",
+   "name": "UNITED THERAPEUTICS Corp",
+   "tickers": [
+    "UTHR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001084201",
+   "name": "SINOVAC BIOTECH LTD",
+   "tickers": [
+    "SVA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001085277",
+   "name": "SKINVISIBLE, INC.",
+   "tickers": [
+    "SKVI"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001087294",
+   "name": "CUMBERLAND PHARMACEUTICALS INC",
+   "tickers": [
+    "CPIX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001088856",
+   "name": "CORCEPT THERAPEUTICS INC",
+   "tickers": [
+    "CORT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001090872",
+   "name": "AGILENT TECHNOLOGIES, INC.",
+   "tickers": [
+    "A"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0001094038",
+   "name": "Marker Therapeutics, Inc.",
+   "tickers": [
+    "MRKR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001095981",
+   "name": "CERENOME, INC.",
+   "tickers": [
+    "CNSY"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001098972",
+   "name": "AGENUS INC",
+   "tickers": [
+    "AGEN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001100682",
+   "name": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
+   "tickers": [
+    "CRL"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "8731",
+   "sicDescription": "Services-Commercial Physical & Biological Research"
+  },
+  {
+   "cik": "0001101026",
+   "name": "Zivo Bioscience, Inc.",
+   "tickers": [
+    "ZIVO"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001104506",
+   "name": "INSMED Inc",
+   "tickers": [
+    "INSM"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001106644",
+   "name": "CHINA PHARMA HOLDINGS, INC.",
+   "tickers": [
+    "CPHI"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001107421",
+   "name": "Alaunos Therapeutics, Inc.",
+   "tickers": [
+    "TCRT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001108205",
+   "name": "CURIS INC",
+   "tickers": [
+    "CRIS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001109354",
+   "name": "BRUKER CORP",
+   "tickers": [
+    "BRKR",
+    "BRKRP"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0001110803",
+   "name": "ILLUMINA, INC.",
+   "tickers": [
+    "ILMN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0001114448",
+   "name": "NOVARTIS AG",
+   "tickers": [
+    "NVS",
+    "NVSEF"
+   ],
+   "exchanges": [
+    "NYSE",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001119643",
+   "name": "NUTRA PHARMA CORP",
+   "tickers": [
+    "NPHC"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001119774",
+   "name": "COMPUGEN LTD",
+   "tickers": [
+    "CGEN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001121404",
+   "name": "Sanofi",
+   "tickers": [
+    "SNY",
+    "SNYNF"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001123494",
+   "name": "HARVARD BIOSCIENCE INC",
+   "tickers": [
+    "HBIO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0001124105",
+   "name": "GYRE THERAPEUTICS, INC.",
+   "tickers": [
+    "GYRE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001124524",
+   "name": "Cryoport, Inc.",
+   "tickers": [
+    "CYRX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001125345",
+   "name": "MACROGENICS INC",
+   "tickers": [
+    "MGNX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001129928",
+   "name": "ONCOLYTICS BIOTECH INC",
+   "tickers": [
+    "ONCY"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001130598",
+   "name": "Traws Pharma, Inc.",
+   "tickers": [
+    "TRAW"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001131343",
+   "name": "ALTERITY THERAPEUTICS LTD",
+   "tickers": [
+    "ATHE",
+    "PRNAF"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001131399",
+   "name": "GSK plc",
+   "tickers": [
+    "GSK",
+    "GLAXF"
+   ],
+   "exchanges": [
+    "NYSE",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001133416",
+   "name": "GALECTIN THERAPEUTICS INC",
+   "tickers": [
+    "GALT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001133519",
+   "name": "MEDICURE INC",
+   "tickers": [
+    "MCUJF"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001133818",
+   "name": "BIO-PATH HOLDINGS, INC.",
+   "tickers": [
+    "BPTH"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001133869",
+   "name": "CAPRICOR THERAPEUTICS, INC.",
+   "tickers": [
+    "CAPR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001134765",
+   "name": "Charlie's Holdings, Inc.",
+   "tickers": [
+    "CHUC"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001135951",
+   "name": "DR REDDYS LABORATORIES LTD",
+   "tickers": [
+    "RDY"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001137883",
+   "name": "BRAINSTORM CELL THERAPEUTICS INC.",
+   "tickers": [
+    "BCLI"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001145604",
+   "name": "NIKA PHARMACEUTICALS, INC",
+   "tickers": [
+    "NIKA"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001157075",
+   "name": "PharmaCyte Biotech, Inc.",
+   "tickers": [
+    "PMCB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001157601",
+   "name": "MADRIGAL PHARMACEUTICALS, INC.",
+   "tickers": [
+    "MDGL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001158780",
+   "name": "Pluri Inc.",
+   "tickers": [
+    "PLUR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001159036",
+   "name": "HALOZYME THERAPEUTICS, INC.",
+   "tickers": [
+    "HALO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001160308",
+   "name": "Savara Inc",
+   "tickers": [
+    "SVRA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001160420",
+   "name": "Adia Med, Inc.",
+   "tickers": [
+    "ADIA"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001162194",
+   "name": "TREELINE BIOSCIENCES, INC.",
+   "tickers": [
+    "LAB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001167379",
+   "name": "ALCON INC",
+   "tickers": [
+    "ALC"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "3851",
+   "sicDescription": "Ophthalmic Goods"
+  },
+  {
+   "cik": "0001173313",
+   "name": "ABVC BIOPHARMA, INC.",
+   "tickers": [
+    "ABVC",
+    "ECOC"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001174940",
+   "name": "ORAGENICS INC",
+   "tickers": [
+    "OGEN"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001175680",
+   "name": "CytoDyn Inc.",
+   "tickers": [
+    "CYDY"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001176309",
+   "name": "ORAMED PHARMACEUTICALS INC.",
+   "tickers": [
+    "ORMP"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001177648",
+   "name": "ENANTA PHARMACEUTICALS INC",
+   "tickers": [
+    "ENTA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001178253",
+   "name": "SCYNEXIS INC",
+   "tickers": [
+    "SCYX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001178670",
+   "name": "ALNYLAM PHARMACEUTICALS, INC.",
+   "tickers": [
+    "ALNY"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001187953",
+   "name": "CREATIVE MEDICAL TECHNOLOGY HOLDINGS, INC.",
+   "tickers": [
+    "CELZ"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001191070",
+   "name": "Neuphoria Therapeutics Inc.",
+   "tickers": [
+    "NEUP"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001205922",
+   "name": "VACCINEX, INC.",
+   "tickers": [
+    "VCNX"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001211583",
+   "name": "FENNEC PHARMACEUTICALS INC.",
+   "tickers": [
+    "FENC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001213037",
+   "name": "Cardiff Oncology, Inc.",
+   "tickers": [
+    "CRDF"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001213809",
+   "name": "DYADIC INTERNATIONAL INC",
+   "tickers": [
+    "DYAI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001217234",
+   "name": "CareDx, Inc.",
+   "tickers": [
+    "CDNA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0001226616",
+   "name": "MEDICINOVA INC",
+   "tickers": [
+    "MNOV"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001228627",
+   "name": "Opus Genetics, Inc.",
+   "tickers": [
+    "IRD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001231457",
+   "name": "GENELUX Corp",
+   "tickers": [
+    "GNLX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001232524",
+   "name": "Jazz Pharmaceuticals plc",
+   "tickers": [
+    "JAZZ"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001253689",
+   "name": "CRESCENT BIOPHARMA, INC.",
+   "tickers": [
+    "CBIO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001265521",
+   "name": "Polomar Health Services, Inc.",
+   "tickers": [
+    "PMHS"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001267565",
+   "name": "COLLEGIUM PHARMACEUTICAL, INC",
+   "tickers": [
+    "COLL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001274737",
+   "name": "EXAGEN INC.",
+   "tickers": [
+    "XGN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0001279704",
+   "name": "Cellectar Biosciences, Inc.",
+   "tickers": [
+    "CLRB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001280776",
+   "name": "IMMUNIC, INC.",
+   "tickers": [
+    "IMUX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001281895",
+   "name": "ROCKET PHARMACEUTICALS, INC.",
+   "tickers": [
+    "RCKT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001285819",
+   "name": "OMEROS CORP",
+   "tickers": [
+    "OMER"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001287098",
+   "name": "MAXCYTE, INC.",
+   "tickers": [
+    "MXCT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8731",
+   "sicDescription": "Services-Commercial Physical & Biological Research"
+  },
+  {
+   "cik": "0001290877",
+   "name": "Clinuvel Pharmaceuticals Ltd",
+   "tickers": [
+    "CUVL",
+    "CLVLF"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001295947",
+   "name": "Prestige Consumer Healthcare Inc.",
+   "tickers": [
+    "PBH"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001297184",
+   "name": "Amphastar Pharmaceuticals, Inc.",
+   "tickers": [
+    "AMPH"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001299130",
+   "name": "PACIFIC BIOSCIENCES OF CALIFORNIA, INC.",
+   "tickers": [
+    "PACB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0001310488",
+   "name": "BIOFORCE NANOSCIENCES HOLDINGS, INC.",
+   "tickers": [
+    "BFNH"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0001310630",
+   "name": "China Foods Holdings Ltd.",
+   "tickers": [
+    "CFOO"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001314052",
+   "name": "ANAVEX LIFE SCIENCES CORP.",
+   "tickers": [
+    "AVXL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001314102",
+   "name": "EyePoint, Inc.",
+   "tickers": [
+    "EYPT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0001321834",
+   "name": "Q/C TECHNOLOGIES, INC.",
+   "tickers": [
+    "QCLS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2835",
+   "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+  },
+  {
+   "cik": "0001326110",
+   "name": "ImmunityBio, Inc.",
+   "tickers": [
+    "IBRX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001326190",
+   "name": "Altimmune, Inc.",
+   "tickers": [
+    "ALT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001326205",
+   "name": "IGC Pharma, Inc.",
+   "tickers": [
+    "IGC"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001326732",
+   "name": "Xencor Inc",
+   "tickers": [
+    "XNCR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001335105",
+   "name": "NOMAD POWER SOLUTIONS, INC.",
+   "tickers": [
+    "NMAD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001339970",
+   "name": "aTYR PHARMA INC",
+   "tickers": [
+    "ATYR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001341235",
+   "name": "Aldeyra Therapeutics, Inc.",
+   "tickers": [
+    "ALDX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001343009",
+   "name": "CNBX Pharmaceuticals Inc.",
+   "tickers": [
+    "CNBX"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001345099",
+   "name": "MESOBLAST LTD",
+   "tickers": [
+    "MESO",
+    "MEOBF"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001346830",
+   "name": "Tvardi Therapeutics, Inc.",
+   "tickers": [
+    "TVRD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001347178",
+   "name": "Vanda Pharmaceuticals Inc.",
+   "tickers": [
+    "VNDA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001347242",
+   "name": "LIPELLA PHARMACEUTICALS INC.",
+   "tickers": [
+    "LIPO"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001348362",
+   "name": "Lexaria Bioscience Corp.",
+   "tickers": [
+    "LEXX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001355790",
+   "name": "International Stem Cell CORP",
+   "tickers": [
+    "ISCO"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001356090",
+   "name": "PRECIGEN, INC.",
+   "tickers": [
+    "PGEN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001357459",
+   "name": "PALISADE BIO, INC.",
+   "tickers": [
+    "PALI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001357874",
+   "name": "PRECISION BIOSCIENCES INC",
+   "tickers": [
+    "DTIL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001359931",
+   "name": "Protara Therapeutics, Inc.",
+   "tickers": [
+    "TARA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001360214",
+   "name": "HARROW, INC.",
+   "tickers": [
+    "HROW"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001367644",
+   "name": "Emergent BioSolutions Inc.",
+   "tickers": [
+    "EBS"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001368514",
+   "name": "ADMA BIOLOGICS, INC.",
+   "tickers": [
+    "ADMA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001370053",
+   "name": "ANAPTYSBIO, INC",
+   "tickers": [
+    "ANAB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001372299",
+   "name": "Ocugen, Inc.",
+   "tickers": [
+    "OCGN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001372514",
+   "name": "KIORA PHARMACEUTICALS INC",
+   "tickers": [
+    "KPRX",
+    "KPHMW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001374328",
+   "name": "FITLIFE BRANDS, INC.",
+   "tickers": [
+    "FTLF"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001374339",
+   "name": "ProMIS Neurosciences Inc.",
+   "tickers": [
+    "PMN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001374690",
+   "name": "Larimar Therapeutics, Inc.",
+   "tickers": [
+    "LRMR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001377121",
+   "name": "Protagonist Therapeutics, Inc",
+   "tickers": [
+    "PTGX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001379006",
+   "name": "NANOVIRICIDES, INC.",
+   "tickers": [
+    "NNVC"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001382101",
+   "name": "SUTRO BIOPHARMA, INC.",
+   "tickers": [
+    "STRO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001382574",
+   "name": "Scienture Holdings, Inc.",
+   "tickers": [
+    "SCNX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001384101",
+   "name": "VERACYTE, INC.",
+   "tickers": [
+    "VCYT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0001385818",
+   "name": "AYTU BIOPHARMA, INC",
+   "tickers": [
+    "AYTU"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001386570",
+   "name": "Niagen Bioscience, Inc.",
+   "tickers": [
+    "NAGE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001388320",
+   "name": "Actinium Pharmaceuticals, Inc.",
+   "tickers": [
+    "ATNM"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001390478",
+   "name": "SELLAS Life Sciences Group, Inc.",
+   "tickers": [
+    "SLS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001391135",
+   "name": "LFTD PARTNERS INC.",
+   "tickers": [
+    "LIFD"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001392449",
+   "name": "Green Planet Bio Engineering Co. Ltd.",
+   "tickers": [
+    "GPLB"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001393434",
+   "name": "OCULAR THERAPEUTIX, INC",
+   "tickers": [
+    "OCUL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001393772",
+   "name": "WEED, INC.",
+   "tickers": [
+    "BUDZ"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "8731",
+   "sicDescription": "Services-Commercial Physical & Biological Research"
+  },
+  {
+   "cik": "0001395064",
+   "name": "TAKEDA PHARMACEUTICAL CO LTD",
+   "tickers": [
+    "TAK",
+    "TKPHF"
+   ],
+   "exchanges": [
+    "NYSE",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001395937",
+   "name": "Syndax Pharmaceuticals Inc",
+   "tickers": [
+    "SNDX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001396814",
+   "name": "Pacira BioSciences, Inc.",
+   "tickers": [
+    "PCRX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001398733",
+   "name": "Aquestive Therapeutics, Inc.",
+   "tickers": [
+    "AQST"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001400118",
+   "name": "Sagimet Biosciences Inc.",
+   "tickers": [
+    "SGMT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001401040",
+   "name": "DiaMedica Therapeutics Inc.",
+   "tickers": [
+    "DMAC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001401667",
+   "name": "PUMA BIOTECHNOLOGY, INC.",
+   "tickers": [
+    "PBYI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001401914",
+   "name": "Dare Bioscience, Inc.",
+   "tickers": [
+    "DARE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001402328",
+   "name": "Sunshine Biopharma Inc.",
+   "tickers": [
+    "SBFM",
+    "SBFMW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001404281",
+   "name": "Eledon Pharmaceuticals, Inc.",
+   "tickers": [
+    "ELDN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001404644",
+   "name": "Neurogene Inc.",
+   "tickers": [
+    "NGNE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001408443",
+   "name": "Milestone Pharmaceuticals Inc.",
+   "tickers": [
+    "MIST"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001410098",
+   "name": "CorMedix Inc.",
+   "tickers": [
+    "CRMD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001411057",
+   "name": "Cannabis Bioscience International Holdings, Inc.",
+   "tickers": [
+    "CBIH"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "8731",
+   "sicDescription": "Services-Commercial Physical & Biological Research"
+  },
+  {
+   "cik": "0001411685",
+   "name": "Vistagen Therapeutics, Inc.",
+   "tickers": [
+    "VTGN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001411690",
+   "name": "Bionano Genomics, Inc.",
+   "tickers": [
+    "BNGO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0001412486",
+   "name": "Cocrystal Pharma, Inc.",
+   "tickers": [
+    "COCP"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001412558",
+   "name": "Evotec SE",
+   "tickers": [
+    "EVO",
+    "EVOTF"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001415397",
+   "name": "Raphael Pharmaceutical Inc.",
+   "tickers": [
+    "RAPH"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001416876",
+   "name": "First Choice Healthcare Solutions, Inc.",
+   "tickers": [
+    "FCHS"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0001420565",
+   "name": "Rein Therapeutics, Inc.",
+   "tickers": [
+    "RNTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001420720",
+   "name": "iBio, Inc.",
+   "tickers": [
+    "IBIO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001421642",
+   "name": "Satellos Bioscience Inc.",
+   "tickers": [
+    "MSLE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001421876",
+   "name": "Lakefront Biotherapeutics NV",
+   "tickers": [
+    "LKFT",
+    "GLPGF"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001422142",
+   "name": "Whitehawk Therapeutics, Inc.",
+   "tickers": [
+    "WHWK"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001422143",
+   "name": "Kura Oncology, Inc.",
+   "tickers": [
+    "KURA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001425205",
+   "name": "IOVANCE BIOTHERAPEUTICS, INC.",
+   "tickers": [
+    "IOVA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001426800",
+   "name": "ASSEMBLY BIOSCIENCES, INC.",
+   "tickers": [
+    "ASMB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001427570",
+   "name": "Vyome Holdings, Inc",
+   "tickers": [
+    "HIND"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001427925",
+   "name": "TALPHERA, INC.",
+   "tickers": [
+    "TLPH"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001430306",
+   "name": "Tonix Pharmaceuticals Holding Corp.",
+   "tickers": [
+    "TNXP"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001434265",
+   "name": "GENMAB A/S",
+   "tickers": [
+    "GMAB",
+    "GNMSF"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001434316",
+   "name": "FATE THERAPEUTICS INC",
+   "tickers": [
+    "FATE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001434647",
+   "name": "ZEVRA THERAPEUTICS, INC.",
+   "tickers": [
+    "ZVRA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001437402",
+   "name": "ARDELYX, INC.",
+   "tickers": [
+    "ARDX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001438533",
+   "name": "Travere Therapeutics, Inc.",
+   "tickers": [
+    "TVTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001439222",
+   "name": "AGIOS PHARMACEUTICALS, INC.",
+   "tickers": [
+    "AGIO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001439725",
+   "name": "BIODESIX INC",
+   "tickers": [
+    "BDSX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0001444192",
+   "name": "Grace Therapeutics, Inc.",
+   "tickers": [
+    "GRCE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001445815",
+   "name": "BIOXYTRAN, INC",
+   "tickers": [
+    "BIXT"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001446847",
+   "name": "IRONWOOD PHARMACEUTICALS INC",
+   "tickers": [
+    "IRWD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001447028",
+   "name": "Arbutus Biopharma Corp",
+   "tickers": [
+    "ABUS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001447362",
+   "name": "CASTLE BIOSCIENCES INC",
+   "tickers": [
+    "CSTL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0001453687",
+   "name": "Cartesian Therapeutics, Inc.",
+   "tickers": [
+    "RNAC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001455365",
+   "name": "COGNITION THERAPEUTICS INC",
+   "tickers": [
+    "CGTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001464165",
+   "name": "BetterLife Pharma Inc.",
+   "tickers": [
+    "BETRF"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001468639",
+   "name": "Vicapsys Life Sciences, Inc.",
+   "tickers": [
+    "VICP"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001468748",
+   "name": "Kodiak Sciences Inc.",
+   "tickers": [
+    "KOD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001472012",
+   "name": "Immunome Inc.",
+   "tickers": [
+    "IMNM"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001472091",
+   "name": "PDS Biotechnology Corp",
+   "tickers": [
+    "PDSB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001477845",
+   "name": "Annovis Bio, Inc.",
+   "tickers": [
+    "ANVS"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001478242",
+   "name": "IQVIA HOLDINGS INC.",
+   "tickers": [
+    "IQV"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "8731",
+   "sicDescription": "Services-Commercial Physical & Biological Research"
+  },
+  {
+   "cik": "0001478320",
+   "name": "Adaptive Biotechnologies Corp",
+   "tickers": [
+    "ADPT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001479419",
+   "name": "KALA BIO, Inc.",
+   "tickers": [
+    "KALA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001479615",
+   "name": "Silence Therapeutics plc",
+   "tickers": [
+    "SLN",
+    "SLNCF"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001488039",
+   "name": "ATOSSA THERAPEUTICS, INC.",
+   "tickers": [
+    "ATOS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001493137",
+   "name": "Lifeloc Technologies, Inc",
+   "tickers": [
+    "LCTC"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0001497253",
+   "name": "VivoSim Labs, INC.",
+   "tickers": [
+    "VIVS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001498382",
+   "name": "TuHURA Biosciences, Inc./NV",
+   "tickers": [
+    "HURA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001498403",
+   "name": "BioLineRx Ltd.",
+   "tickers": [
+    "BLRX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001501697",
+   "name": "X4 Pharmaceuticals, Inc",
+   "tickers": [
+    "XFOR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001501796",
+   "name": "Aura Biosciences, Inc.",
+   "tickers": [
+    "AURA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001501989",
+   "name": "CytomX Therapeutics, Inc.",
+   "tickers": [
+    "CTMX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001503274",
+   "name": "Quanterix Corp",
+   "tickers": [
+    "QTRX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0001503802",
+   "name": "Karyopharm Therapeutics Inc.",
+   "tickers": [
+    "KPTIQ"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001506184",
+   "name": "IMMUTEP Ltd",
+   "tickers": [
+    "IMMP",
+    "PRRUF"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001506251",
+   "name": "Citius Pharmaceuticals, Inc.",
+   "tickers": [
+    "CTXR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001509261",
+   "name": "Rezolute, Inc.",
+   "tickers": [
+    "RZLT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001510964",
+   "name": "CV Sciences, Inc.",
+   "tickers": [
+    "CVSI"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001512762",
+   "name": "Coherus Oncology, Inc.",
+   "tickers": [
+    "CHRS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001513525",
+   "name": "Azora Therapeutics, Inc. (DE)",
+   "tickers": [
+    "AZR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001514183",
+   "name": "Silo Pharma, Inc.",
+   "tickers": [
+    "SILO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001514946",
+   "name": "AXIM BIOTECHNOLOGIES, INC.",
+   "tickers": [
+    "AXIM"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001515673",
+   "name": "Ultragenyx Pharmaceutical Inc.",
+   "tickers": [
+    "RARE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001516551",
+   "name": "Skye Bioscience, Inc.",
+   "tickers": [
+    "SKYE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001517022",
+   "name": "Akebia Therapeutics, Inc.",
+   "tickers": [
+    "AKBA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001517681",
+   "name": "Propanc Biopharma, Inc.",
+   "tickers": [
+    "PPCB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001520262",
+   "name": "Alkermes plc.",
+   "tickers": [
+    "ALKS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001521036",
+   "name": "Lantheus Holdings, Inc.",
+   "tickers": [
+    "LNTH"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2835",
+   "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+  },
+  {
+   "cik": "0001522767",
+   "name": "MARIMED INC.",
+   "tickers": [
+    "MRMD"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001526119",
+   "name": "Verastem, Inc.",
+   "tickers": [
+    "VSTM"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001527599",
+   "name": "SYNLOGIC, INC.",
+   "tickers": [
+    "SYBX"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001527728",
+   "name": "Lunai Bioworks Inc.",
+   "tickers": [
+    "LNAI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001527753",
+   "name": "Personalis, Inc.",
+   "tickers": [
+    "PSNL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0001533040",
+   "name": "Phio Pharmaceuticals Corp.",
+   "tickers": [
+    "PHIO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001533743",
+   "name": "Processa Pharmaceuticals, Inc.",
+   "tickers": [
+    "PCSA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001534120",
+   "name": "Avalo Therapeutics, Inc.",
+   "tickers": [
+    "AVTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001534133",
+   "name": "CalciMedica, Inc.",
+   "tickers": [
+    "CALC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001534248",
+   "name": "Chemomab Therapeutics Ltd.",
+   "tickers": [
+    "CMMB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001534525",
+   "name": "Xenetic Biosciences, Inc.",
+   "tickers": [
+    "XBIO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001535955",
+   "name": "Lipocine Inc.",
+   "tickers": [
+    "LPCN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001536196",
+   "name": "Can-Fite BioPharma Ltd.",
+   "tickers": [
+    "CANF"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001538495",
+   "name": "Earth Science Tech, Inc.",
+   "tickers": [
+    "ETST"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001540159",
+   "name": "Edesa Biotech, Inc.",
+   "tickers": [
+    "EDSA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001540171",
+   "name": "Avalyn Pharma Inc.",
+   "tickers": [
+    "AVLN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001541157",
+   "name": "Akari Therapeutics Plc",
+   "tickers": [
+    "AKTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001544227",
+   "name": "Tempest Therapeutics, Inc.",
+   "tickers": [
+    "TPST"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001549595",
+   "name": "Nurix Therapeutics, Inc.",
+   "tickers": [
+    "NRIX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001551152",
+   "name": "AbbVie Inc.",
+   "tickers": [
+    "ABBV"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001553643",
+   "name": "RELMADA THERAPEUTICS, INC.",
+   "tickers": [
+    "RLMD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001553846",
+   "name": "RedHill Biopharma Ltd.",
+   "tickers": [
+    "RDHL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001555279",
+   "name": "908 Devices Inc.",
+   "tickers": [
+    "MASS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0001555280",
+   "name": "Zoetis Inc.",
+   "tickers": [
+    "ZTS"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001557376",
+   "name": "Zeo ScientifiX, Inc.",
+   "tickers": [
+    "ZEOX"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001557746",
+   "name": "Aclaris Therapeutics, Inc.",
+   "tickers": [
+    "ACRS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001558569",
+   "name": "iSpecimen Inc.",
+   "tickers": [
+    "ISPC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8731",
+   "sicDescription": "Services-Commercial Physical & Biological Research"
+  },
+  {
+   "cik": "0001559053",
+   "name": "PROTHENA CORP PUBLIC LTD CO",
+   "tickers": [
+    "PRTA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001562733",
+   "name": "Synergy CHC Corp.",
+   "tickers": [
+    "SNYRQ"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001563880",
+   "name": "Trevi Therapeutics, Inc.",
+   "tickers": [
+    "TRVI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001566044",
+   "name": "Yarrow Bioscience, Inc.",
+   "tickers": [
+    "YARW"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001567264",
+   "name": "INTENSITY THERAPEUTICS, INC.",
+   "tickers": [
+    "INTS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001567529",
+   "name": "KAMADA LTD",
+   "tickers": [
+    "KMDA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001569340",
+   "name": "Cell Source, Inc.",
+   "tickers": [
+    "CLCS"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001570562",
+   "name": "Evolus, Inc.",
+   "tickers": [
+    "EOLS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001574232",
+   "name": "Addex Therapeutics Ltd.",
+   "tickers": [
+    "ADXN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001574235",
+   "name": "Pulmatrix, Inc.",
+   "tickers": [
+    "PULM"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001575142",
+   "name": "BIOADAPTIVES, INC.",
+   "tickers": [
+    "BDPT"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001576280",
+   "name": "Guardant Health, Inc.",
+   "tickers": [
+    "GH"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0001576885",
+   "name": "Acumen Pharmaceuticals, Inc.",
+   "tickers": [
+    "ABOS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001579428",
+   "name": "Axsome Therapeutics, Inc.",
+   "tickers": [
+    "AXSM"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001580149",
+   "name": "BIOVIE INC.",
+   "tickers": [
+    "BIVI",
+    "BIVIW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001581178",
+   "name": "EUPRAXIA PHARMACEUTICALS INC.",
+   "tickers": [
+    "EPRX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001581280",
+   "name": "Twist Bioscience Corp",
+   "tickers": [
+    "TWST"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001582313",
+   "name": "Xenon Pharmaceuticals Inc.",
+   "tickers": [
+    "XENE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001582554",
+   "name": "Matinas BioPharma Holdings, Inc.",
+   "tickers": [
+    "MTNB"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001583648",
+   "name": "PALVELLA THERAPEUTICS, INC.",
+   "tickers": [
+    "PVLA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001583771",
+   "name": "Hepion Pharmaceuticals, Inc.",
+   "tickers": [
+    "HEPA",
+    "CTRVP"
+   ],
+   "exchanges": [
+    "OTC",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001585364",
+   "name": "PERRIGO Co plc",
+   "tickers": [
+    "PRGO"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001586554",
+   "name": "Target Group Inc.",
+   "tickers": [
+    "CBDY"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001589150",
+   "name": "Regen BioPharma Inc",
+   "tickers": [
+    "RGBP",
+    "RGBPP"
+   ],
+   "exchanges": [
+    "OTC",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001590560",
+   "name": "uniQure N.V.",
+   "tickers": [
+    "QURE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001590750",
+   "name": "Viridian Therapeutics, Inc.\\DE",
+   "tickers": [
+    "VRDN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001590877",
+   "name": "REGENXBIO Inc.",
+   "tickers": [
+    "RGNX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001593899",
+   "name": "Atea Pharmaceuticals, Inc.",
+   "tickers": [
+    "AVIR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001593984",
+   "name": "MediWound Ltd.",
+   "tickers": [
+    "MDWD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001595097",
+   "name": "Corbus Pharmaceuticals Holdings, Inc.",
+   "tickers": [
+    "CRBP"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001595248",
+   "name": "Genprex, Inc.",
+   "tickers": [
+    "GNPX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001595353",
+   "name": "EoCene Ltd.",
+   "tickers": [
+    "EOCN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001598599",
+   "name": "Innate Pharma SA",
+   "tickers": [
+    "IPHA",
+    "IPHYF"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001598646",
+   "name": "Minerva Neurosciences, Inc.",
+   "tickers": [
+    "NERV"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001599298",
+   "name": "Summit Therapeutics Inc.",
+   "tickers": [
+    "SMMT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001600620",
+   "name": "Aurinia Pharmaceuticals Inc.",
+   "tickers": [
+    "AUPH"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001601485",
+   "name": "Elicio Therapeutics, Inc.",
+   "tickers": [
+    "ELTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001601830",
+   "name": "RECURSION PHARMACEUTICALS, INC.",
+   "tickers": [
+    "RXRX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001601936",
+   "name": "Altamira Therapeutics Ltd.",
+   "tickers": [
+    "CYTOF"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001603345",
+   "name": "Agentix Corp.",
+   "tickers": [
+    "AGTX"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001603454",
+   "name": "Celcuity Inc.",
+   "tickers": [
+    "CELC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0001604464",
+   "name": "Atara Biotherapeutics, Inc.",
+   "tickers": [
+    "ATRA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001604821",
+   "name": "Natera, Inc.",
+   "tickers": [
+    "NTRA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0001607678",
+   "name": "Viking Therapeutics, Inc.",
+   "tickers": [
+    "VKTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001609809",
+   "name": "Seres Therapeutics, Inc.",
+   "tickers": [
+    "MCRB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001610820",
+   "name": "BriaCell Therapeutics Corp.",
+   "tickers": [
+    "BCTX",
+    "BCTXL",
+    "BCTXZ"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001611746",
+   "name": "SciSparc Ltd.",
+   "tickers": [
+    "SPRC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001611747",
+   "name": "Scinai Immunotherapeutics Ltd.",
+   "tickers": [
+    "SCNI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001612042",
+   "name": "Ascendis Pharma A/S",
+   "tickers": [
+    "ASND"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001612940",
+   "name": "ProQR Therapeutics N.V.",
+   "tickers": [
+    "PRQR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001613103",
+   "name": "Medtronic plc",
+   "tickers": [
+    "MDT"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "3845",
+   "sicDescription": "Electromedical & Electrotherapeutic Apparatus"
+  },
+  {
+   "cik": "0001613780",
+   "name": "DBV Technologies S.A.",
+   "tickers": [
+    "DBVT",
+    "DBVTF"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001614744",
+   "name": "PURPLE BIOTECH LTD.",
+   "tickers": [
+    "PPBT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001615219",
+   "name": "Decoy Therapeutics Inc.",
+   "tickers": [
+    "DCOY"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001618835",
+   "name": "Evofem Biosciences, Inc.",
+   "tickers": [
+    "EVFM",
+    "EVFMD"
+   ],
+   "exchanges": [
+    "OTC",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001619856",
+   "name": "Caribou Biosciences, Inc.",
+   "tickers": [
+    "CRBU"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001620463",
+   "name": "LeonaBio, Inc.",
+   "tickers": [
+    "LONA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001620737",
+   "name": "ORGANIGRAM GLOBAL INC.",
+   "tickers": [
+    "OGI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001621221",
+   "name": "ARTELO BIOSCIENCES, INC.",
+   "tickers": [
+    "ARTL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001621227",
+   "name": "Adaptimmune Therapeutics PLC",
+   "tickers": [
+    "ADAPY"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001622229",
+   "name": "Cogent Biosciences, Inc.",
+   "tickers": [
+    "COGT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001623526",
+   "name": "Stoke Therapeutics, Inc.",
+   "tickers": [
+    "STOK"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001625297",
+   "name": "Supernus, Inc.",
+   "tickers": [
+    "SUPN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001626878",
+   "name": "XBiotech Inc.",
+   "tickers": [
+    "XBIT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001626971",
+   "name": "Corvus Pharmaceuticals, Inc.",
+   "tickers": [
+    "CRVS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001628171",
+   "name": "Revolution Medicines, Inc.",
+   "tickers": [
+    "RVMD",
+    "RVMDW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001630176",
+   "name": "HEALTHY EXTRACTS INC.",
+   "tickers": [
+    "HYEX"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001631574",
+   "name": "Wave Life Sciences, Inc.",
+   "tickers": [
+    "WVE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001635077",
+   "name": "Aclarion, Inc.",
+   "tickers": [
+    "ACON",
+    "ACONW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0001635088",
+   "name": "Roivant Sciences Ltd.",
+   "tickers": [
+    "ROIV"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001636282",
+   "name": "Spyre Therapeutics, Inc.",
+   "tickers": [
+    "SYRE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001636651",
+   "name": "Ovid Therapeutics Inc.",
+   "tickers": [
+    "OVID"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001637715",
+   "name": "OnKure Therapeutics, Inc.",
+   "tickers": [
+    "OKUR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001638097",
+   "name": "Entera Bio Ltd.",
+   "tickers": [
+    "ENTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001638287",
+   "name": "MetaVia Inc.",
+   "tickers": [
+    "MTVA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001640266",
+   "name": "Voyager Therapeutics, Inc.",
+   "tickers": [
+    "VYGR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001641281",
+   "name": "Bolt Biotherapeutics, Inc.",
+   "tickers": [
+    "BOLT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001642380",
+   "name": "Insight Molecular Diagnostics Inc.",
+   "tickers": [
+    "IMDX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2835",
+   "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+  },
+  {
+   "cik": "0001643918",
+   "name": "Biodexa Pharmaceuticals Plc",
+   "tickers": [
+    "BDRX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001644963",
+   "name": "AVENUE THERAPEUTICS, INC.",
+   "tickers": [
+    "ATXI"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001645460",
+   "name": "Cue Biopharma, Inc.",
+   "tickers": [
+    "CUE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001645469",
+   "name": "Monopar Therapeutics",
+   "tickers": [
+    "MNPR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001648257",
+   "name": "HUTCHMED (China) Ltd",
+   "tickers": [
+    "HCM",
+    "HMDCF"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001649094",
+   "name": "Vaxcyte, Inc.",
+   "tickers": [
+    "PCVX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001649904",
+   "name": "RHYTHM PHARMACEUTICALS, INC.",
+   "tickers": [
+    "RYTM"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001649989",
+   "name": "Outlook Therapeutics, Inc.",
+   "tickers": [
+    "OTLK"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001650648",
+   "name": "4D Molecular Therapeutics, Inc.",
+   "tickers": [
+    "FDMT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001650664",
+   "name": "Editas Medicine, Inc.",
+   "tickers": [
+    "EDIT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001651308",
+   "name": "BeOne Medicines Ltd.",
+   "tickers": [
+    "ONC",
+    "BEIGF"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001651625",
+   "name": "AC Immune SA",
+   "tickers": [
+    "ACIU"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001652130",
+   "name": "Intellia Therapeutics, Inc.",
+   "tickers": [
+    "NTLA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2835",
+   "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+  },
+  {
+   "cik": "0001652935",
+   "name": "ACTUATE THERAPEUTICS, INC.",
+   "tickers": [
+    "ACTU"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001653087",
+   "name": "Alector, Inc.",
+   "tickers": [
+    "ALEC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001655759",
+   "name": "ARVINAS, INC.",
+   "tickers": [
+    "ARVN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001655923",
+   "name": "Alpha Cognition Inc.",
+   "tickers": [
+    "ACOG"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001656472",
+   "name": "Cronos Group Inc.",
+   "tickers": [
+    "CRON"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001658551",
+   "name": "Amylyx Pharmaceuticals, Inc.",
+   "tickers": [
+    "AMLX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001658678",
+   "name": "BioStem Technologies, Inc.",
+   "tickers": [
+    "BSEM"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001659617",
+   "name": "Moleculin Biotech, Inc.",
+   "tickers": [
+    "MBRX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001660046",
+   "name": "Immuron Ltd",
+   "tickers": [
+    "IMRN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001660334",
+   "name": "Verrica Pharmaceuticals Inc.",
+   "tickers": [
+    "VRCA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001661059",
+   "name": "NextCure, Inc.",
+   "tickers": [
+    "NXTC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001661181",
+   "name": "Organogenesis Holdings Inc.",
+   "tickers": [
+    "ORGO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001661998",
+   "name": "Q32 Bio Inc.",
+   "tickers": [
+    "QTTB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001662579",
+   "name": "C4 Therapeutics, Inc.",
+   "tickers": [
+    "CCCC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001662774",
+   "name": "IRulya Therapeutics Inc.",
+   "tickers": [
+    "IRLA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001664710",
+   "name": "Keros Therapeutics, Inc.",
+   "tickers": [
+    "KROS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001668243",
+   "name": "UroGen Pharma Ltd.",
+   "tickers": [
+    "URGN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001668397",
+   "name": "Medpace Holdings, Inc.",
+   "tickers": [
+    "MEDP"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8731",
+   "sicDescription": "Services-Commercial Physical & Biological Research"
+  },
+  {
+   "cik": "0001671502",
+   "name": "Quoin Pharmaceuticals Ltd.",
+   "tickers": [
+    "QNRX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001671584",
+   "name": "Aptevo Therapeutics Inc.",
+   "tickers": [
+    "APVO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001671858",
+   "name": "ARS Pharmaceuticals, Inc.",
+   "tickers": [
+    "SPRY"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001671927",
+   "name": "Immunocore Holdings plc",
+   "tickers": [
+    "IMCR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001672619",
+   "name": "Enliven Therapeutics, Inc.",
+   "tickers": [
+    "ELVN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001672688",
+   "name": "Absci Corp",
+   "tickers": [
+    "ABSI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8731",
+   "sicDescription": "Services-Commercial Physical & Biological Research"
+  },
+  {
+   "cik": "0001674416",
+   "name": "CRISPR Therapeutics AG",
+   "tickers": [
+    "CRSP"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001674930",
+   "name": "Fulgent Genetics, Inc.",
+   "tickers": [
+    "FLGT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0001676725",
+   "name": "IDEAYA Biosciences, Inc.",
+   "tickers": [
+    "IDYA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001677077",
+   "name": "Alzamend Neuro, Inc.",
+   "tickers": [
+    "ALZN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001677940",
+   "name": "BeyondSpring Inc.",
+   "tickers": [
+    "BYSI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001678660",
+   "name": "Prelude Therapeutics Inc",
+   "tickers": [
+    "PRLD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001679628",
+   "name": "JUPITER NEUROSCIENCES, INC.",
+   "tickers": [
+    "JUNS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001680367",
+   "name": "Shattuck Labs, Inc.",
+   "tickers": [
+    "STTK"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001680581",
+   "name": "Fulcrum Therapeutics, Inc.",
+   "tickers": [
+    "FULC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001681087",
+   "name": "Tectonic Therapeutic, Inc.",
+   "tickers": [
+    "TECX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001682852",
+   "name": "Moderna, Inc.",
+   "tickers": [
+    "MRNA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001683541",
+   "name": "AURORA CANNABIS INC",
+   "tickers": [
+    "ACB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001683553",
+   "name": "SPRUCE BIOSCIENCES, INC.",
+   "tickers": [
+    "SPRB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001684144",
+   "name": "Zomedica Corp.",
+   "tickers": [
+    "ZOMDF"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001684693",
+   "name": "Sol-Gel Technologies Ltd.",
+   "tickers": [
+    "SLGL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001689375",
+   "name": "Entrada Therapeutics, Inc.",
+   "tickers": [
+    "TRDA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001689548",
+   "name": "Praxis Precision Medicines, Inc.",
+   "tickers": [
+    "PRAX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001690585",
+   "name": "Dianthus Therapeutics, Inc. /DE/",
+   "tickers": [
+    "DNTH"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001691082",
+   "name": "LB PHARMACEUTICALS INC",
+   "tickers": [
+    "LBRX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001695473",
+   "name": "TRAFALGAR INTERNATIONAL, INC.",
+   "tickers": [
+    "TRFA"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001697862",
+   "name": "ARGENX SE",
+   "tickers": [
+    "ARGX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001697884",
+   "name": "VITASPRING BIOMEDICAL CO. LTD.",
+   "tickers": [
+    "VSBC"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "8731",
+   "sicDescription": "Services-Commercial Physical & Biological Research"
+  },
+  {
+   "cik": "0001698530",
+   "name": "EXICURE, INC.",
+   "tickers": [
+    "XCUR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001699031",
+   "name": "GRAIL, Inc.",
+   "tickers": [
+    "GRAL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0001699382",
+   "name": "PMV Pharmaceuticals, Inc.",
+   "tickers": [
+    "PMVP"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001701108",
+   "name": "Spero Therapeutics, Inc.",
+   "tickers": [
+    "SPRO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001701478",
+   "name": "Azitra, Inc.",
+   "tickers": [
+    "AZTR"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001701541",
+   "name": "Black Diamond Therapeutics, Inc.",
+   "tickers": [
+    "BDTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001702123",
+   "name": "Cardiol Therapeutics Inc.",
+   "tickers": [
+    "CRDL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001703057",
+   "name": "AbCellera Biologics Inc.",
+   "tickers": [
+    "ABCL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001703647",
+   "name": "Korro Bio, Inc.",
+   "tickers": [
+    "KRRO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001706431",
+   "name": "Vir Biotechnology, Inc.",
+   "tickers": [
+    "VIR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001707502",
+   "name": "Solid Biosciences Inc.",
+   "tickers": [
+    "SLDB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001708599",
+   "name": "Serina Therapeutics, Inc.",
+   "tickers": [
+    "SER"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001708688",
+   "name": "InflaRx N.V.",
+   "tickers": [
+    "IFRX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001709626",
+   "name": "NuCana plc",
+   "tickers": [
+    "NCNA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001709941",
+   "name": "BioAge Labs, Inc.",
+   "tickers": [
+    "BIOA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001710072",
+   "name": "Edgewise Therapeutics, Inc.",
+   "tickers": [
+    "EWTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001710340",
+   "name": "Eton Pharmaceuticals, Inc.",
+   "tickers": [
+    "ETON"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001711141",
+   "name": "Leef Brands Inc.",
+   "tickers": [
+    "LEEEF"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001711279",
+   "name": "Krystal Biotech, Inc.",
+   "tickers": [
+    "KRYS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001711754",
+   "name": "Inmune Bio Inc.",
+   "tickers": [
+    "INMB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001711786",
+   "name": "Rocket One Inc.",
+   "tickers": [
+    "RKTO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001712762",
+   "name": "bioAffinity Technologies, Inc.",
+   "tickers": [
+    "BIAF",
+    "BIAFW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "8731",
+   "sicDescription": "Services-Commercial Physical & Biological Research"
+  },
+  {
+   "cik": "0001714899",
+   "name": "Denali Therapeutics Inc.",
+   "tickers": [
+    "DNLI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001715925",
+   "name": "MindWalk Holdings Corp.",
+   "tickers": [
+    "HYFT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001716947",
+   "name": "Ensysce Biosciences, Inc.",
+   "tickers": [
+    "ENSC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001719406",
+   "name": "NRX Pharmaceuticals, Inc.",
+   "tickers": [
+    "NRXP"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001719714",
+   "name": "Mereo BioPharma Group plc",
+   "tickers": [
+    "MREO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001720580",
+   "name": "Adicet Bio, Inc.",
+   "tickers": [
+    "ACET"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001720893",
+   "name": "BX Liquidation, Inc.",
+   "tickers": [
+    "BTAIQ"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001722482",
+   "name": "Avantor, Inc.",
+   "tickers": [
+    "AVTR"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0001723059",
+   "name": "Bio Essence Corp",
+   "tickers": [
+    "BIOE"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001723069",
+   "name": "Tiziana Life Sciences Ltd",
+   "tickers": [
+    "TLSA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001723128",
+   "name": "Amneal Pharmaceuticals, Inc.",
+   "tickers": [
+    "AMRX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001723464",
+   "name": "BIOHARVEST SCIENCES INC.",
+   "tickers": [
+    "BHST"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001723980",
+   "name": "China SXT Pharmaceuticals, Inc.",
+   "tickers": [
+    "SXTC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001724521",
+   "name": "Arcus Biosciences, Inc.",
+   "tickers": [
+    "RCUS"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001725160",
+   "name": "Zentalis Pharmaceuticals, Inc.",
+   "tickers": [
+    "ZNTL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001726445",
+   "name": "Seer, Inc.",
+   "tickers": [
+    "SEER"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0001727196",
+   "name": "Scholar Rock Holding Corp",
+   "tickers": [
+    "SRRK"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001728117",
+   "name": "Gossamer Bio, Inc.",
+   "tickers": [
+    "GOSS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001728328",
+   "name": "Mentari Therapeutics, Inc.",
+   "tickers": [
+    "MTRI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001729427",
+   "name": "CNS Pharmaceuticals, Inc.",
+   "tickers": [
+    "CNSP"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001730463",
+   "name": "Autolus Therapeutics plc",
+   "tickers": [
+    "AUTL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001731348",
+   "name": "Tilray Brands, Inc.",
+   "tickers": [
+    "TLRY"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001735438",
+   "name": "MeiraGTx Holdings plc",
+   "tickers": [
+    "MGTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001736243",
+   "name": "Acurx Pharmaceuticals, Inc.",
+   "tickers": [
+    "ACXP"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001736730",
+   "name": "Camp4 Therapeutics Corp",
+   "tickers": [
+    "CAMP"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001737287",
+   "name": "Allogene Therapeutics, Inc.",
+   "tickers": [
+    "ALLO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001737523",
+   "name": "BioNexus Gene Lab Corp",
+   "tickers": [
+    "BGLC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0001737927",
+   "name": "Canopy Growth Corp",
+   "tickers": [
+    "CGC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001737953",
+   "name": "Replimune Group, Inc.",
+   "tickers": [
+    "REPL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001738021",
+   "name": "Compass Therapeutics, Inc.",
+   "tickers": [
+    "CMPX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001739104",
+   "name": "Elanco Animal Health Inc",
+   "tickers": [
+    "ELAN"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001739410",
+   "name": "Avenzo Therapeutics, Inc.",
+   "tickers": [
+    "AVZO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001740279",
+   "name": "IN8BIO, INC.",
+   "tickers": [
+    "INAB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001742927",
+   "name": "REVIVA PHARMACEUTICALS HOLDINGS, INC.",
+   "tickers": [
+    "RVPH"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001743881",
+   "name": "BridgeBio Pharma, Inc.",
+   "tickers": [
+    "BBIO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001745114",
+   "name": "MOLECULAR PARTNERS AG",
+   "tickers": [
+    "MOLN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001745648",
+   "name": "Apnimed, Inc.",
+   "tickers": [
+    "APMD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001745999",
+   "name": "Beam Therapeutics Inc.",
+   "tickers": [
+    "BEAM"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001746466",
+   "name": "Equillium, Inc.",
+   "tickers": [
+    "EQ"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001746473",
+   "name": "PLIANT THERAPEUTICS, INC.",
+   "tickers": [
+    "PLRX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001750149",
+   "name": "Inhibikase Therapeutics, Inc.",
+   "tickers": [
+    "IKT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001750284",
+   "name": "Olema Oncology, Inc.",
+   "tickers": [
+    "OLMA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001751912",
+   "name": "NERVGEN PHARMA CORP.",
+   "tickers": [
+    "NGEN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001752828",
+   "name": "Celularity Inc",
+   "tickers": [
+    "CELU"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001754068",
+   "name": "Kalaris Therapeutics, Inc.",
+   "tickers": [
+    "KLRS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001755237",
+   "name": "Korsana Biosciences, Inc.",
+   "tickers": [
+    "KRSA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001756390",
+   "name": "Ascend Wellness Holdings, Inc.",
+   "tickers": [
+    "AAWH"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001756594",
+   "name": "Inventiva S.A.",
+   "tickers": [
+    "IVA",
+    "IVEVF"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001757499",
+   "name": "Shuttle Pharmaceuticals Holdings, Inc.",
+   "tickers": [
+    "SHPH"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001759138",
+   "name": "Cabaletta Bio, Inc.",
+   "tickers": [
+    "CABA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001759425",
+   "name": "Mirum Pharmaceuticals, Inc.",
+   "tickers": [
+    "MIRM"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001760854",
+   "name": "Nanobiotix S.A.",
+   "tickers": [
+    "NBTX",
+    "NNBXF"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001761918",
+   "name": "Erasca, Inc.",
+   "tickers": [
+    "ERAS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001763329",
+   "name": "AIBOTICS THERAPIES, INC.",
+   "tickers": [
+    "AIBT"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001763950",
+   "name": "Lantern Pharma Inc.",
+   "tickers": [
+    "LTRN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001764013",
+   "name": "Immunovant, Inc.",
+   "tickers": [
+    "IMVT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001766140",
+   "name": "Unicycive Therapeutics, Inc.",
+   "tickers": [
+    "UNCY"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001766600",
+   "name": "SNDL Inc.",
+   "tickers": [
+    "SNDL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001768224",
+   "name": "Arcturus Therapeutics Holdings Inc.",
+   "tickers": [
+    "ARCT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001768446",
+   "name": "Climb Bio, Inc.",
+   "tickers": [
+    "CLYM"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001770069",
+   "name": "MapLight Therapeutics, Inc.",
+   "tickers": [
+    "MPLT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001770121",
+   "name": "Sana Biotechnology, Inc.",
+   "tickers": [
+    "SANA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001771885",
+   "name": "Quantum Biopharma Ltd.",
+   "tickers": [
+    "QNTM"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001771910",
+   "name": "ADC Therapeutics SA",
+   "tickers": [
+    "ADCT"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001774857",
+   "name": "Aardvark Therapeutics, Inc.",
+   "tickers": [
+    "AARD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001776111",
+   "name": "MBX Biosciences, Inc.",
+   "tickers": [
+    "MBX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001776985",
+   "name": "BioNTech SE",
+   "tickers": [
+    "BNTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001778016",
+   "name": "NovaBridge Biosciences",
+   "tickers": [
+    "NBP"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001781174",
+   "name": "Acrivon Therapeutics, Inc.",
+   "tickers": [
+    "ACRV"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001781983",
+   "name": "Aprea Therapeutics, Inc.",
+   "tickers": [
+    "APRE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001782107",
+   "name": "Onconetix, Inc.",
+   "tickers": [
+    "ONCO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001782223",
+   "name": "Pyxis Oncology, Inc.",
+   "tickers": [
+    "PYXS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001782303",
+   "name": "Boundless Bio, Inc.",
+   "tickers": [
+    "BOLD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001782999",
+   "name": "PureTech Health plc",
+   "tickers": [
+    "PTCHF",
+    "PRTCY"
+   ],
+   "exchanges": [
+    "OTC",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001783036",
+   "name": "NewcelX Ltd.",
+   "tickers": [
+    "NCEL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001783183",
+   "name": "Phathom Pharmaceuticals, Inc.",
+   "tickers": [
+    "PHAT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001785279",
+   "name": "Metagenomi Therapeutics, Inc.",
+   "tickers": [
+    "MGX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001785530",
+   "name": "Werewolf Therapeutics, Inc.",
+   "tickers": [
+    "HOWL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001787297",
+   "name": "Remix Therapeutics, Inc.",
+   "tickers": [
+    "RMTX",
+    "PASG"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001787306",
+   "name": "Arcutis Biotherapeutics, Inc.",
+   "tickers": [
+    "ARQT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001787400",
+   "name": "Nkarta, Inc.",
+   "tickers": [
+    "NKTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001787740",
+   "name": "Valion Bio, Inc.",
+   "tickers": [
+    "VBIO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001788028",
+   "name": "Jasper Therapeutics, Inc.",
+   "tickers": [
+    "JSPR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001789192",
+   "name": "Nexentis Technologies Inc.",
+   "tickers": [
+    "NXTS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001789769",
+   "name": "Instil Bio, Inc.",
+   "tickers": [
+    "TIL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001789972",
+   "name": "Cullinan Therapeutics, Inc.",
+   "tickers": [
+    "CGEM"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001792030",
+   "name": "IM Cannabis Corp.",
+   "tickers": [
+    "IMCC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001792044",
+   "name": "Viatris Inc",
+   "tickers": [
+    "VTRS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001795091",
+   "name": "OS Therapies Inc",
+   "tickers": [
+    "OSTX"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001796280",
+   "name": "Oric Pharmaceuticals, Inc.",
+   "tickers": [
+    "ORIC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001798749",
+   "name": "Jade Biosciences, Inc.",
+   "tickers": [
+    "JBIO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001799788",
+   "name": "Greenwich LifeSciences, Inc.",
+   "tickers": [
+    "GLSI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001800315",
+   "name": "Damora Therapeutics, Inc.",
+   "tickers": [
+    "DMRA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001801198",
+   "name": "Legend Biotech Corp",
+   "tickers": [
+    "LEGN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001801834",
+   "name": "PRF Technologies Ltd.",
+   "tickers": [
+    "PRFX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001802369",
+   "name": "ADARx Pharmaceuticals, Inc.",
+   "tickers": [
+    "ADRX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001802665",
+   "name": "Harmony Biosciences Holdings, Inc.",
+   "tickers": [
+    "HRMY"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001806310",
+   "name": "Taysha Gene Therapies, Inc.",
+   "tickers": [
+    "TSHA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001806952",
+   "name": "Lyell Immunopharma, Inc.",
+   "tickers": [
+    "LYEL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001807120",
+   "name": "Design Therapeutics, Inc.",
+   "tickers": [
+    "DSGN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001808805",
+   "name": "Nautilus Biotechnology, Inc.",
+   "tickers": [
+    "NAUT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0001808898",
+   "name": "Benitec Biopharma Inc.",
+   "tickers": [
+    "BNTC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001809196",
+   "name": "Immatics N.V.",
+   "tickers": [
+    "IMTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001809616",
+   "name": "Universe Pharmaceuticals INC",
+   "tickers": [
+    "UPC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001810182",
+   "name": "ALX ONCOLOGY HOLDINGS INC",
+   "tickers": [
+    "ALXO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001810560",
+   "name": "REVELATION BIOSCIENCES, INC.",
+   "tickers": [
+    "REVB",
+    "REVBW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001811063",
+   "name": "Nuvation Bio Inc.",
+   "tickers": [
+    "NUVB"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001811115",
+   "name": "Renalytix plc",
+   "tickers": [
+    "RNLXY",
+    "RENXF"
+   ],
+   "exchanges": [
+    "OTC",
+    "OTC"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0001812360",
+   "name": "FOXO TECHNOLOGIES INC.",
+   "tickers": [
+    "FOXO",
+    "FOXOW"
+   ],
+   "exchanges": [
+    "OTC",
+    "OTC"
+   ],
+   "sic": "8731",
+   "sicDescription": "Services-Commercial Physical & Biological Research"
+  },
+  {
+   "cik": "0001812364",
+   "name": "Relay Therapeutics, Inc.",
+   "tickers": [
+    "RLAY"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001813814",
+   "name": "Definium Therapeutics, Inc.",
+   "tickers": [
+    "DFTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001815442",
+   "name": "Kymera Therapeutics, Inc.",
+   "tickers": [
+    "KYMR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001815776",
+   "name": "LENZ Therapeutics, Inc.",
+   "tickers": [
+    "LENZ"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001815903",
+   "name": "Petros Pharmaceuticals, Inc.",
+   "tickers": [
+    "PTPI"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001815974",
+   "name": "Anebulo Pharmaceuticals, Inc.",
+   "tickers": [
+    "ANEB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001816590",
+   "name": "COMPASS Pathways plc",
+   "tickers": [
+    "CMPS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001816736",
+   "name": "Disc Medicine, Inc.",
+   "tickers": [
+    "IRON"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001816815",
+   "name": "Bon Natural Life Ltd",
+   "tickers": [
+    "BON"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001817229",
+   "name": "Vor Biopharma Inc.",
+   "tickers": [
+    "VOR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001817241",
+   "name": "Artiva Biotherapeutics, Inc.",
+   "tickers": [
+    "ARTV"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001817713",
+   "name": "Janux Therapeutics, Inc.",
+   "tickers": [
+    "JANX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001818382",
+   "name": "Humacyte, Inc.",
+   "tickers": [
+    "HUMA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001818794",
+   "name": "Dyne Therapeutics, Inc.",
+   "tickers": [
+    "DYN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001818838",
+   "name": "Adagene Inc.",
+   "tickers": [
+    "ADAG"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001818844",
+   "name": "Dogwood Therapeutics, Inc.",
+   "tickers": [
+    "DWTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001819133",
+   "name": "Tango Therapeutics, Inc.",
+   "tickers": [
+    "TNGX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001819411",
+   "name": "Gain Therapeutics, Inc.",
+   "tickers": [
+    "GANX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001819576",
+   "name": "Liquidia Corp",
+   "tickers": [
+    "LQDA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001819790",
+   "name": "Tarsus Pharmaceuticals, Inc.",
+   "tickers": [
+    "TARS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001820190",
+   "name": "Scilex Holding Co",
+   "tickers": [
+    "SCLX",
+    "SCLXW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001821586",
+   "name": "MoonLake Immunotherapeutics",
+   "tickers": [
+    "MLTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001821825",
+   "name": "Organon & Co.",
+   "tickers": [
+    "OGN"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001822462",
+   "name": "Foghorn Therapeutics Inc.",
+   "tickers": [
+    "FHTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001822791",
+   "name": "Clene Inc.",
+   "tickers": [
+    "CLNN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001824293",
+   "name": "GRI Bio, Inc.",
+   "tickers": [
+    "GRI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001824893",
+   "name": "Surrozen, Inc./DE",
+   "tickers": [
+    "SRZN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001826457",
+   "name": "Monte Rosa Therapeutics, Inc.",
+   "tickers": [
+    "GLUE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001827401",
+   "name": "BRIGHT MINDS BIOSCIENCES INC.",
+   "tickers": [
+    "DRUG"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001827635",
+   "name": "Veradermics, Inc",
+   "tickers": [
+    "MANE"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001828253",
+   "name": "Evaxion A/S",
+   "tickers": [
+    "EVAX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001828316",
+   "name": "Pharming Group N.V.",
+   "tickers": [
+    "PHAR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001828673",
+   "name": "HCW Biologics Inc.",
+   "tickers": [
+    "HCWB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001829247",
+   "name": "BullFrog AI Holdings, Inc.",
+   "tickers": [
+    "BFRG",
+    "BFRGW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001829635",
+   "name": "Transcode Therapeutics, Inc.",
+   "tickers": [
+    "RNAZ"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001829667",
+   "name": "Regencell Bioscience Holdings Ltd",
+   "tickers": [
+    "RGC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001829802",
+   "name": "Faeth Therapeutics, Inc.",
+   "tickers": [
+    "FTH"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001830487",
+   "name": "Pharvaris N.V.",
+   "tickers": [
+    "PHVS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001831828",
+   "name": "Vera Therapeutics, Inc.",
+   "tickers": [
+    "VERA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001831915",
+   "name": "Cytek Biosciences, Inc.",
+   "tickers": [
+    "CTKB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0001832038",
+   "name": "Invivyd, Inc.",
+   "tickers": [
+    "IVVD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001833141",
+   "name": "Helus Pharma Inc.",
+   "tickers": [
+    "HELP"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001833214",
+   "name": "SAB Biotherapeutics, Inc.",
+   "tickers": [
+    "SABS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001835022",
+   "name": "Coya Therapeutics, Inc.",
+   "tickers": [
+    "COYA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001835268",
+   "name": "Connect Biopharma Holdings Ltd",
+   "tickers": [
+    "CNTB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001835579",
+   "name": "ImageneBio, Inc.",
+   "tickers": [
+    "IMA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001835597",
+   "name": "PepGen Inc.",
+   "tickers": [
+    "PEPG"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001836564",
+   "name": "Valneva SE",
+   "tickers": [
+    "VALN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001837254",
+   "name": "Functional Brands Inc.",
+   "tickers": [
+    "MEHA"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001837607",
+   "name": "AEON Biopharma, Inc.",
+   "tickers": [
+    "AEON"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001838716",
+   "name": "Genenta Science S.p.A.",
+   "tickers": [
+    "SAEN",
+    "GNTA"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001839140",
+   "name": "Revium Rx.",
+   "tickers": [
+    "RVRC"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001839970",
+   "name": "BlossomHill Therapeutics, Inc.",
+   "tickers": [
+    "BLSM"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001840229",
+   "name": "MiNK Therapeutics, Inc.",
+   "tickers": [
+    "INKT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001840233",
+   "name": "Xilio Therapeutics, Inc.",
+   "tickers": [
+    "XLO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001840439",
+   "name": "Biomea Fusion, Inc.",
+   "tickers": [
+    "BMEA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001840563",
+   "name": "PMGC Holdings Inc.",
+   "tickers": [
+    "ELAB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001841330",
+   "name": "Pasithea Therapeutics Corp.",
+   "tickers": [
+    "KTTA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001841387",
+   "name": "Candel Therapeutics, Inc.",
+   "tickers": [
+    "CADL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001842295",
+   "name": "Maze Therapeutics, Inc.",
+   "tickers": [
+    "MAZE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001842952",
+   "name": "Context Therapeutics Inc.",
+   "tickers": [
+    "CNTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001844417",
+   "name": "Estrella Immunopharma, Inc.",
+   "tickers": [
+    "ESLA",
+    "ESLAW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001846253",
+   "name": "OmniAb, Inc.",
+   "tickers": [
+    "OABI",
+    "OABIW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "8731",
+   "sicDescription": "Services-Commercial Physical & Biological Research"
+  },
+  {
+   "cik": "0001847345",
+   "name": "Aspire-Lakewood Holdings, Inc.",
+   "tickers": [
+    "ASBP",
+    "ASBPW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001849296",
+   "name": "OKYO Pharma Ltd",
+   "tickers": [
+    "OKYO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001849380",
+   "name": "OneMedNet Corp",
+   "tickers": [
+    "ONMD",
+    "ONMDW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "8731",
+   "sicDescription": "Services-Commercial Physical & Biological Research"
+  },
+  {
+   "cik": "0001850119",
+   "name": "Century Therapeutics, Inc.",
+   "tickers": [
+    "IPSC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001850767",
+   "name": "Accustem Sciences Inc.",
+   "tickers": [
+    "ACUT"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001850902",
+   "name": "Alpha Teknova, Inc.",
+   "tickers": [
+    "TKNO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2835",
+   "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+  },
+  {
+   "cik": "0001851484",
+   "name": "CITIUS ONCOLOGY, INC.",
+   "tickers": [
+    "CTOR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001853816",
+   "name": "Dermata Therapeutics, Inc.",
+   "tickers": [
+    "DRMA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001853921",
+   "name": "Scribe Therapeutics, Inc.",
+   "tickers": [
+    "SCTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001854270",
+   "name": "Senti Biosciences Holdings, Inc.",
+   "tickers": [
+    "SNTI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001855129",
+   "name": "GH Research PLC",
+   "tickers": [
+    "GHRS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001855175",
+   "name": "Contineum Therapeutics, Inc.",
+   "tickers": [
+    "CTNM"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001855485",
+   "name": "Calidi Biotherapeutics, Inc.",
+   "tickers": [
+    "CLDI",
+    "CLDWW"
+   ],
+   "exchanges": [
+    "NYSE",
+    "OTC"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001855644",
+   "name": "Zura Bio Ltd",
+   "tickers": [
+    "ZURA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001857030",
+   "name": "Intercure Ltd.",
+   "tickers": [
+    "INCR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001857044",
+   "name": "Indaptus Therapeutics, Inc.",
+   "tickers": [
+    "INDP"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001858685",
+   "name": "Biofrontera Inc.",
+   "tickers": [
+    "BFRI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001858848",
+   "name": "Tenaya Therapeutics, Inc.",
+   "tickers": [
+    "TNYA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001859007",
+   "name": "ZyVersa Therapeutics, Inc.",
+   "tickers": [
+    "ZVSA"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001860657",
+   "name": "Allarity Therapeutics, Inc.",
+   "tickers": [
+    "ALLR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001860742",
+   "name": "Bausch & Lomb Corp",
+   "tickers": [
+    "BLCO"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "3851",
+   "sicDescription": "Ophthalmic Goods"
+  },
+  {
+   "cik": "0001860871",
+   "name": "Tevogen Inc.",
+   "tickers": [
+    "TVGN",
+    "TVGNW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001861123",
+   "name": "Eikon Therapeutics, Inc.",
+   "tickers": [
+    "EIKN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001862150",
+   "name": "Cingulate Inc.",
+   "tickers": [
+    "CING",
+    "CINGW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001863127",
+   "name": "Tyra Biosciences, Inc.",
+   "tickers": [
+    "TYRA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001867096",
+   "name": "Xeris Biopharma Holdings, Inc.",
+   "tickers": [
+    "XERS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001868279",
+   "name": "ArriVent BioPharma, Inc.",
+   "tickers": [
+    "AVBP"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001869105",
+   "name": "BridgeBio Oncology Therapeutics, Inc.",
+   "tickers": [
+    "BBOT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001869974",
+   "name": "Ocean Biomedical, Inc.",
+   "tickers": [
+    "OCEA"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001870144",
+   "name": "Cardio Diagnostics Holdings, Inc.",
+   "tickers": [
+    "CDIO",
+    "CDIOW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2835",
+   "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+  },
+  {
+   "cik": "0001870404",
+   "name": "CERO THERAPEUTICS HOLDINGS, INC.",
+   "tickers": [
+    "CERO",
+    "CEROW"
+   ],
+   "exchanges": [
+    "OTC",
+    "OTC"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001872529",
+   "name": "MDxHealth SA",
+   "tickers": [
+    "MDXH"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0001873093",
+   "name": "CytoMed Therapeutics Ltd",
+   "tickers": [
+    "GDTC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001873835",
+   "name": "Immix Biopharma, Inc.",
+   "tickers": [
+    "IMMX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001873875",
+   "name": "Incannex Healthcare Inc.",
+   "tickers": [
+    "IXHL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001874252",
+   "name": "Quantum Cyber N.V.",
+   "tickers": [
+    "QUCY"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001875091",
+   "name": "NeuroSense Therapeutics Ltd.",
+   "tickers": [
+    "NRSN",
+    "NRSNW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001875558",
+   "name": "Nuvectis Pharma, Inc.",
+   "tickers": [
+    "NVCT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001876431",
+   "name": "Prenetics Global Ltd",
+   "tickers": [
+    "PRE",
+    "PRENW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001878313",
+   "name": "MAIA Biotechnology, Inc.",
+   "tickers": [
+    "MAIA"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001879270",
+   "name": "Cannaisseur Group Inc.",
+   "tickers": [
+    "TCRG"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001880438",
+   "name": "AN2 Therapeutics, Inc.",
+   "tickers": [
+    "ANTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001882782",
+   "name": "Odyssey Therapeutics, Inc.",
+   "tickers": [
+    "ODTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001885522",
+   "name": "Neumora Therapeutics, Inc.",
+   "tickers": [
+    "NMRA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001885680",
+   "name": "TFA Therapeutics, Inc.",
+   "tickers": [
+    "RAJAF"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001885827",
+   "name": "Virax Biolabs Group Ltd",
+   "tickers": [
+    "VRAX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2835",
+   "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+  },
+  {
+   "cik": "0001888886",
+   "name": "Structure Therapeutics Inc.",
+   "tickers": [
+    "GPCR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001889109",
+   "name": "BELITE BIO, INC",
+   "tickers": [
+    "BLTE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001892500",
+   "name": "Clearmind Medicine Inc.",
+   "tickers": [
+    "CMND"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001893219",
+   "name": "Abpro Holdings, Inc.",
+   "tickers": [
+    "ABPO",
+    "ABPWW"
+   ],
+   "exchanges": [
+    "OTC",
+    "OTC"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001894525",
+   "name": "Apimeds Pharmaceuticals US, Inc.",
+   "tickers": [
+    "APUS"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001894562",
+   "name": "Prime Medicine, Inc.",
+   "tickers": [
+    "PRME"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001896212",
+   "name": "CDT Equity Inc.",
+   "tickers": [
+    "CDT",
+    "CDTTW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001898416",
+   "name": "Alvotech",
+   "tickers": [
+    "ALVO",
+    "ALVOW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001900304",
+   "name": "Haleon plc",
+   "tickers": [
+    "HLN",
+    "HLNCF"
+   ],
+   "exchanges": [
+    "NYSE",
+    "OTC"
+   ],
+   "sic": "2844",
+   "sicDescription": "Perfumes, Cosmetics & Other Toilet Preparations"
+  },
+  {
+   "cik": "0001903784",
+   "name": "Vogenx, Inc.",
+   "tickers": [
+    "VOGX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001904286",
+   "name": "MIRA PHARMACEUTICALS, INC.",
+   "tickers": [
+    "MIRA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001906324",
+   "name": "QuidelOrtho Corp",
+   "tickers": [
+    "QDEL"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2835",
+   "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+  },
+  {
+   "cik": "0001907108",
+   "name": "Lexeo Therapeutics, Inc.",
+   "tickers": [
+    "LXEO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001907223",
+   "name": "Greenland Mines Ltd",
+   "tickers": [
+    "GRML",
+    "GRMLW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001909747",
+   "name": "Jushi Holdings Inc.",
+   "tickers": [
+    "JUSH"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2833",
+   "sicDescription": "Medicinal Chemicals & Botanical Products"
+  },
+  {
+   "cik": "0001913577",
+   "name": "Semnur Pharmaceuticals, Inc.",
+   "tickers": [
+    "SMNR",
+    "SMNRW"
+   ],
+   "exchanges": [
+    "OTC",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001919246",
+   "name": "Pelthos Therapeutics Inc.",
+   "tickers": [
+    "PTHS"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001920092",
+   "name": "Gelteq Ltd",
+   "tickers": [
+    "GELS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001932393",
+   "name": "GE HealthCare Technologies Inc.",
+   "tickers": [
+    "GEHC"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "3844",
+   "sicDescription": "X-Ray Apparatus & Tubes & Related Irradiation Apparatus"
+  },
+  {
+   "cik": "0001933414",
+   "name": "Mineralys Therapeutics, Inc.",
+   "tickers": [
+    "MLYS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001935979",
+   "name": "Biohaven Ltd.",
+   "tickers": [
+    "BHVN"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001936258",
+   "name": "NewAmsterdam Pharma Co N.V.",
+   "tickers": [
+    "NAMS",
+    "NAMSW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001937653",
+   "name": "Zymeworks Inc.",
+   "tickers": [
+    "ZYME"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001937993",
+   "name": "Cadrenal Therapeutics, Inc.",
+   "tickers": [
+    "CVKD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001938571",
+   "name": "ADAPTIN BIO, INC.",
+   "tickers": [
+    "APTN"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001941029",
+   "name": "Advanced Biomed Inc.",
+   "tickers": [
+    "ADVB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0001944885",
+   "name": "Apollomics Inc.",
+   "tickers": [
+    "APLM",
+    "APLMW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001946563",
+   "name": "60 DEGREES PHARMACEUTICALS, INC.",
+   "tickers": [
+    "SXTP",
+    "SXTPW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001949257",
+   "name": "Radiopharm Theranostics Ltd",
+   "tickers": [
+    "RADX",
+    "RDPTF"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001953926",
+   "name": "Zenas BioPharma, Inc.",
+   "tickers": [
+    "ZBIO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001954488",
+   "name": "Jyong Biotech Ltd.",
+   "tickers": [
+    "MENS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001956827",
+   "name": "Abivax S.A.",
+   "tickers": [
+    "ABVX",
+    "AAVXF"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001958777",
+   "name": "FibroBiologics, Inc.",
+   "tickers": [
+    "FBLG"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001962011",
+   "name": "Kairos Pharma, LTD.",
+   "tickers": [
+    "KAPA"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001962738",
+   "name": "CASI Pharmaceuticals, Inc.",
+   "tickers": [
+    "CASIF"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001965040",
+   "name": "Fortrea Holdings Inc.",
+   "tickers": [
+    "FTRE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0001971387",
+   "name": "Liminatus Pharma, Inc.",
+   "tickers": [
+    "LIMN",
+    "LIMNW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001971532",
+   "name": "Telomir Pharmaceuticals, Inc.",
+   "tickers": [
+    "TELO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001975641",
+   "name": "Zhengye Biotechnology Holding Ltd",
+   "tickers": [
+    "ZYBT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001979414",
+   "name": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+   "tickers": [
+    "NTHI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001980845",
+   "name": "enGene Therapeutics Inc.",
+   "tickers": [
+    "ENGN",
+    "ENGNW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001984086",
+   "name": "Septerna, Inc.",
+   "tickers": [
+    "SEPN"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001985062",
+   "name": "PSYENCE BIOMEDICAL LTD.",
+   "tickers": [
+    "PBM",
+    "PBMWW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001991792",
+   "name": "CG Oncology, Inc.",
+   "tickers": [
+    "CGON"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001994702",
+   "name": "Kyverna Therapeutics, Inc.",
+   "tickers": [
+    "KYTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0001997296",
+   "name": "Medicus Pharma Ltd.",
+   "tickers": [
+    "MDCX",
+    "MDCXW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0001998781",
+   "name": "IB Acquisition Corp.",
+   "tickers": [
+    "IBAC",
+    "IBACR"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "8731",
+   "sicDescription": "Services-Commercial Physical & Biological Research"
+  },
+  {
+   "cik": "0001999480",
+   "name": "Alto Neuroscience, Inc.",
+   "tickers": [
+    "ANRO"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002000775",
+   "name": "Vesicor Therapeutics Holdings, Inc.",
+   "tickers": [
+    "VESI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0002007191",
+   "name": "Telix Pharmaceuticals Ltd",
+   "tickers": [
+    "TLX",
+    "TLPPF"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "OTC"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002007919",
+   "name": "Inhibrx Biosciences, Inc.",
+   "tickers": [
+    "INBX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0002010788",
+   "name": "EXOZYMES INC.",
+   "tickers": [
+    "EXOZ"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0002011674",
+   "name": "YD Bio Ltd",
+   "tickers": [
+    "YDES",
+    "YDESW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0002012593",
+   "name": "Rapport Therapeutics, Inc.",
+   "tickers": [
+    "RAPP"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002017526",
+   "name": "Freenome, Inc.",
+   "tickers": [
+    "FRNM"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0002019410",
+   "name": "Caris Life Sciences, Inc.",
+   "tickers": [
+    "CAI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0002020932",
+   "name": "AgomAb Therapeutics NV",
+   "tickers": [
+    "AGMB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0002022416",
+   "name": "Silexion Therapeutics Corp",
+   "tickers": [
+    "SLXN",
+    "SLXNW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0002022626",
+   "name": "Upstream Bio, Inc.",
+   "tickers": [
+    "UPB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002023016",
+   "name": "Turn Therapeutics Inc.",
+   "tickers": [
+    "TTRX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002023311",
+   "name": "ASCENTAGE PHARMA GROUP INTERNATIONAL",
+   "tickers": [
+    "AAPG"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002023658",
+   "name": "Bicara Therapeutics Inc.",
+   "tickers": [
+    "BCAX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002025942",
+   "name": "Curanex Pharmaceuticals Inc",
+   "tickers": [
+    "CURX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002029039",
+   "name": "Nasus Pharma Ltd",
+   "tickers": [
+    "NSRX"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002036042",
+   "name": "Sionna Therapeutics, Inc.",
+   "tickers": [
+    "SION"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002042347",
+   "name": "Seaport Therapeutics, Inc.",
+   "tickers": [
+    "SPTX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002044725",
+   "name": "Evommune, Inc.",
+   "tickers": [
+    "EVMN"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002056611",
+   "name": "Latigo Biotherapeutics, Inc.",
+   "tickers": [
+    "LTGO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002058707",
+   "name": "Attovia Therapeutics, Inc.",
+   "tickers": [
+    "ATTO"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0002071288",
+   "name": "Lumexa Imaging Holdings, Inc.",
+   "tickers": [
+    "LMRI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "8071",
+   "sicDescription": "Services-Medical Laboratories"
+  },
+  {
+   "cik": "0002075320",
+   "name": "Polaryx Therapeutics, Inc.",
+   "tickers": [
+    "PLYX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002079272",
+   "name": "Lakewood-Amedex Biotherapeutics Inc.",
+   "tickers": [
+    "LABT"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002088082",
+   "name": "Electra Therapeutics, Inc.",
+   "tickers": [
+    "ETRA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0002091349",
+   "name": "First Tracks Biotherapeutics, Inc.",
+   "tickers": [
+    "TRAX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002093101",
+   "name": "Atrium Therapeutics, Inc.",
+   "tickers": [
+    "RNA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002094256",
+   "name": "Clywedog Therapeutics Holdings, Inc.",
+   "tickers": [
+    "CLYD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002096997",
+   "name": "Kailera Therapeutics, Inc.",
+   "tickers": [
+    "KLRA"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002100782",
+   "name": "Generate Biomedicines, Inc.",
+   "tickers": [
+    "GENB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002104204",
+   "name": "Alamar Biosciences, Inc.",
+   "tickers": [
+    "ALMR"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "3826",
+   "sicDescription": "Laboratory Analytical Instruments"
+  },
+  {
+   "cik": "0002114044",
+   "name": "Hemab Therapeutics Holdings, Inc.",
+   "tickers": [
+    "COAG"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0002123613",
+   "name": "Kardigan, Inc.",
+   "tickers": [
+    "KARD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002130606",
+   "name": "Obsidian Therapeutics, Inc.",
+   "tickers": [
+    "OBX"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002131524",
+   "name": "Braveheart Bio, Inc.",
+   "tickers": [
+    "BRVE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  },
+  {
+   "cik": "0002139097",
+   "name": "TRex Bio, Inc.",
+   "tickers": [
+    "TRXB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2836",
+   "sicDescription": "Biological Products, (No Diagnostic Substances)"
+  },
+  {
+   "cik": "0002143850",
+   "name": "CITY THERAPEUTICS, INC.",
+   "tickers": [
+    "CTY"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": "2834",
+   "sicDescription": "Pharmaceutical Preparations"
+  }
+ ]
+}

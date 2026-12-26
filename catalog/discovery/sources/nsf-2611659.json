@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2611659",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22genome+editing%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "73d93e5e579f5f5ba4c49015ee267ce011dde2fea6be92704470acdcdccfa4b6",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2611659",
+    "title": "Single-Cell Resolution of The Genetic Basis of Regulatory Evolution in Threespine Stickleback",
+    "date": "07/10/2026",
+    "startDate": "07/15/2026",
+    "awardeeName": "University of Oregon Eugene",
+    "awardeeCity": "EUGENE",
+    "awardeeStateCode": "OR",
+    "awardeeCountryCode": "US",
+    "perfCity": "EUGENE",
+    "perfStateCode": "OR",
+    "perfCountryCode": "US",
+    "program": "Biotechnology",
+    "fundProgramName": "Tools, Inform & Func Geno"
+  },
+  "editorialSummary": "NSF award 2611659, recorded 2026-07-10, supports University of Oregon Eugene. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Eugene, OR, United States",
+      "latitude": 44.056848,
+      "longitude": -123.119019,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Eugene city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 4123850, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "OR",
+      "GEOID": "4123850",
+      "NAME": "Eugene city",
+      "INTPTLAT": "44.056848",
+      "INTPTLONG": "-123.119019"
+    }
+  ]
+}

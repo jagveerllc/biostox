@@ -1,0 +1,82 @@
+.page > * {
+  max-width: 1240px;
+}
+header .note {
+  max-width: 78ch;
+}
+.trials {
+  margin-top: 24px;
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  line-height: 1.6;
+}
+th,
+td {
+  min-width: 220px;
+  padding: 10px 16px 10px 0;
+  border-bottom: 1px solid var(--color-line);
+  text-align: left;
+  vertical-align: top;
+  color: var(--color-fg-2);
+  overflow-wrap: anywhere;
+}
+th[scope='col'] {
+  font: 500 14px/1.45 var(--font-display);
+}
+th[scope='col'] > a {
+  color: var(--color-fg);
+}
+th[scope='col'] > a:hover {
+  text-decoration: underline;
+}
+th[scope='col'] span {
+  display: flex;
+  gap: 12px;
+  margin-top: 6px;
+  font: 11px var(--font-mono);
+  color: var(--color-fg-3);
+}
+thead td,
+th[scope='row'] {
+  width: 130px;
+  min-width: 110px;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--color-fg-3);
+}
+.results td {
+  padding-top: 14px;
+}
+.source {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 12px;
+  text-decoration: underline;
+}
+form {
+  margin-top: 28px;
+}
+label {
+  font-size: 13px;
+}
+form > div {
+  display: flex;
+  gap: 8px;
+  max-width: 320px;
+  margin: 8px 0;
+}
+@media (max-width: 600px) {
+  th,
+  td {
+    min-width: 200px;
+  }
+  thead td,
+  th[scope='row'] {
+    min-width: 98px;
+    width: 98px;
+  }
+}

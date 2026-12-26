@@ -1,0 +1,149 @@
+using Biostox.Application.Markets;
+using Biostox.Domain.Follows;
+using Biostox.Domain.Markets;
+using Biostox.Infrastructure.Intelligence;
+using Microsoft.EntityFrameworkCore;
+
+namespace Biostox.Infrastructure.MarketData;
+
+/// <summary>What one pass did: issuers refreshed, issuers whose provider returned nothing, and issuers skipped as fresh.</summary>
+public sealed record MarketSyncPass(int Refreshed, int Failed, int Fresh);
+
+/// <summary>
+/// The market-data worker's passes. Quotes come from Finnhub; daily closes from Polygon, or from
+/// Finnhub when Polygon isn't configured. Requests go one at a time, so each provider's pacer
+/// (<c>RequestsPerMinute</c>) only ever delays them. A provider that fails or returns nothing changes nothing: the
+/// last good values stay with their dates.
+/// </summary>
+public sealed class MarketDataSync(IntelligenceDbContext db, IFinnhubClient finnhub, IPolygonClient polygon, TimeProvider clock)
+{
+    public static readonly TimeSpan QuoteInterval = TimeSpan.FromMinutes(15);
+
+    /// <summary>A quote stored less than this long ago is fresh, so a restarted worker doesn't fetch it again.</summary>
+    public static readonly TimeSpan QuoteFreshFor = QuoteInterval - TimeSpan.FromMinutes(1);
+
+    /// <summary>How far back daily closes go: six months for the 6M chart, and a week more so it starts full.</summary>
+    public const int HistoryMonths = 6;
+
+    private const int HistoryExtraDays = 7;
+
+    /// <summary>
+    /// Fetches a quote for each issuer in use whose stored quote isn't fresh. While the US market is closed the last
+    /// quote after its close stays fresh, so nights and weekends ask for nothing.
+    /// </summary>
+    public async Task<MarketSyncPass> RefreshQuotesAsync(CancellationToken cancellationToken)
+    {
+        if (!finnhub.IsConfigured)
+            return new MarketSyncPass(0, 0, 0);
+
+        var issuers = await InUse().OrderBy(i => i.Symbol).Select(i => new { i.Symbol, i.Exchange }).ToListAsync(cancellationToken);
+        var stored = await db.MarketQuotes.ToDictionaryAsync(q => q.Symbol, cancellationToken);
+        int refreshed = 0, failed = 0, fresh = 0;
+        foreach (var issuer in issuers)
+        {
+            var currency = MarketCurrency.Of(issuer.Exchange);
+            if (stored.TryGetValue(issuer.Symbol, out var existing) && (existing.RefreshedAt > clock.GetUtcNow() - QuoteFreshFor
+                || (currency == "USD" && !UsMarketHours.TradedSince(existing.RefreshedAt, clock.GetUtcNow()))))
+            {
+                fresh++;
+                continue;
+            }
+
+            var quote = await finnhub.GetQuoteAsync(issuer.Symbol, cancellationToken);
+            if (quote is null || quote.CurrentPrice <= 0)
+            {
+                failed++;
+                continue;
+            }
+
+            var now = clock.GetUtcNow();
+            var asOf = quote.Timestamp > 0 ? DateTimeOffset.FromUnixTimeSeconds(quote.Timestamp) : now;
+            if (existing is null)
+                db.MarketQuotes.Add(new MarketQuote(issuer.Symbol, quote.CurrentPrice, quote.Change, quote.ChangePercent, currency, asOf,
+                    MarketProviders.Finnhub, now));
+            else
+                existing.Update(quote.CurrentPrice, quote.Change, quote.ChangePercent, currency, asOf, MarketProviders.Finnhub, now);
+            await db.SaveChangesAsync(cancellationToken);
+            refreshed++;
+        }
+        return new MarketSyncPass(refreshed, failed, fresh);
+    }
+
+    /// <summary>
+    /// Replaces each issuer's daily closes with the provider's last six months (one request per issuer). With
+    /// <paramref name="skipFresh"/> (a worker's first pass after it starts) issuers whose closes from this provider
+    /// already reach yesterday are skipped, so a restart doesn't fetch them again; the daily passes fetch every issuer.
+    /// </summary>
+    public async Task<MarketSyncPass> RefreshHistoryAsync(bool skipFresh, CancellationToken cancellationToken)
+    {
+        var provider = polygon.IsConfigured ? MarketProviders.Polygon : finnhub.IsConfigured ? MarketProviders.Finnhub : null;
+        if (provider is null)
+            return new MarketSyncPass(0, 0, 0);
+
+        var now = clock.GetUtcNow();
+        var today = DateOnly.FromDateTime(now.UtcDateTime);
+        var from = today.AddMonths(-HistoryMonths).AddDays(-HistoryExtraDays);
+        var symbols = await InUse().OrderBy(i => i.Symbol).Select(i => i.Symbol).ToListAsync(cancellationToken);
+        var latest = await db.MarketBars.AsNoTracking().Where(b => b.Provider == provider)
+            .GroupBy(b => b.Symbol).Select(g => new { g.Key, Date = g.Max(b => b.Date) })
+            .ToDictionaryAsync(x => x.Key, x => x.Date, cancellationToken);
+        int refreshed = 0, failed = 0, fresh = 0;
+        foreach (var symbol in symbols)
+        {
+            if (skipFresh && latest.TryGetValue(symbol, out var last) && last >= today.AddDays(-1))
+            {
+                fresh++;
+                continue;
+            }
+
+            var fromSeconds = new DateTimeOffset(from.ToDateTime(TimeOnly.MinValue), TimeSpan.Zero).ToUnixTimeSeconds();
+            var candles = provider == MarketProviders.Polygon
+                ? await polygon.GetCandlesAsync(symbol, "D", fromSeconds, now.ToUnixTimeSeconds(), cancellationToken)
+                : await finnhub.GetCandlesAsync(symbol, "D", fromSeconds, now.ToUnixTimeSeconds(), cancellationToken);
+            var bars = Bars(symbol, candles, provider, from);
+            if (bars.Count == 0)
+            {
+                failed++;
+                continue;
+            }
+
+            await ReplaceBarsAsync(symbol, bars, cancellationToken);
+            refreshed++;
+        }
+        return new MarketSyncPass(refreshed, failed, fresh);
+    }
+
+    /// <summary>
+    /// The issuers whose prices someone can see: linked to a stored development, or followed. The bundled directory
+    /// lists hundreds of listed companies, most never named by a record; fetching them all would spend the providers'
+    /// request budgets for nothing.
+    /// </summary>
+    private IQueryable<Domain.Intelligence.Issuer> InUse() =>
+        db.Issuers.AsNoTracking().Where(i =>
+            db.DevelopmentIssuers.Any(d => d.Symbol == i.Symbol) ||
+            db.Follows.Any(f => f.TargetKind == FollowKind.Company && f.TargetId == i.Symbol));
+
+    private static List<MarketBar> Bars(string symbol, FinnhubCandleData? candles, string provider, DateOnly from)
+    {
+        if (candles is null || candles.Timestamps.Count != candles.Close.Count)
+            return [];
+        return candles.Timestamps.Zip(candles.Close)
+            .Where(p => p.Second > 0)
+            .Select(p => (Date: DateOnly.FromDateTime(DateTimeOffset.FromUnixTimeSeconds(p.First).UtcDateTime), Close: p.Second))
+            .Where(p => p.Date >= from)
+            .GroupBy(p => p.Date).Select(g => g.Last())
+            .Select(p => new MarketBar(symbol, p.Date, p.Close, provider))
+            .ToList();
+    }
+
+    private Task ReplaceBarsAsync(string symbol, IReadOnlyList<MarketBar> bars, CancellationToken cancellationToken) =>
+        db.Database.CreateExecutionStrategy().ExecuteAsync(async () =>
+        {
+            db.ChangeTracker.Clear();
+            await using var transaction = await db.Database.BeginTransactionAsync(cancellationToken);
+            await db.MarketBars.Where(b => b.Symbol == symbol).ExecuteDeleteAsync(cancellationToken);
+            db.MarketBars.AddRange(bars);
+            await db.SaveChangesAsync(cancellationToken);
+            await transaction.CommitAsync(cancellationToken);
+        });
+}

@@ -1,0 +1,32 @@
+# Vertex AI, market data on a paid plan, the live sources with AI, a feed and an issuer of your own, and curators.
+config:
+  ai:
+    provider: vertex
+    projectId: example-project
+    location: global
+    thinkingLevel: low
+  marketData:
+    polygon: { requestsPerMinute: 300 }
+    finnhub: { requestsPerMinute: 0 }
+  markets:
+    issuers:
+      - symbol: VRTX
+        exchange: Nasdaq
+        name: Vertex Pharmaceuticals
+        identitySourceUrl: https://www.sec.gov/
+        aliases: [Vertex]
+  catalogs:
+    curators: ["user|a", "user|b"]
+  assistant:
+    maxModelCallsPerWorkspacePerDay: 0
+  ingestion:
+    sources:
+      nsf: { enabled: false }
+      sec: { userAgent: Example Labs admin@example.org }
+    ai: { enabled: true, maxTokensPerDay: 5000000 }
+    feeds:
+      nsf-news: { enabled: false }
+      example-news: { url: https://news.example.org/feed.xml, publisher: Example }
+secrets:
+  polygonApiKey: placeholder-polygon-api-key
+  finnhubApiKey: placeholder-finnhub-api-key

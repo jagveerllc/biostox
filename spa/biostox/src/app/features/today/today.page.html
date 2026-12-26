@@ -1,0 +1,210 @@
+<div class="bx-surface">
+  <div class="wrap">
+    <header>
+      <div>
+        <p class="eyebrow">{{ day }}</p>
+        <h1>Today</h1>
+        <p>Your private briefing · {{ workspaceName() }}</p>
+      </div>
+      <div class="actions">
+        <button type="button" (click)="reload()">Refresh</button>
+      </div>
+    </header>
+    @if (choosing()) {
+      <section data-testid="follow-setup">
+        <app-follow-setup [slug]="slug()" [forTeam]="choose() === 'team'" (done)="chosen()" />
+      </section>
+    }
+    @if (followsFailed()) {
+      <app-load-error compact message="What you follow could not be loaded." (retry)="reload()" />
+    }
+    <div class="pair">
+      @if (followsAny()) {
+        <section>
+          <div class="row">
+            <h2>{{ teamFollows() ? 'From your follows and your team’s' : 'From your follows' }}</h2>
+            @if (!choosing()) {
+              <button type="button" data-testid="follow-more" (click)="choosing.set(true)">
+                Follow more
+              </button>
+            }
+          </div>
+          @if (inbox().value; as news) {
+            @for (item of updates(); track item.id) {
+              <a class="story" [routerLink]="['/w', slug(), 'd', item.id]"
+                ><small>{{ item.tag }} · {{ formatDay(item.at) }}</small
+                >{{ item.title }}</a
+              >
+            } @empty {
+              @if (news.nextCursor || news.nextChangesCursor || news.total) {
+                <p>
+                  More updates may match your follows.
+                  <a [routerLink]="['/w', slug(), 'new']">Continue in New →</a>
+                </p>
+              } @else {
+                <p>You’re up to date. Nothing that matches your follows has arrived.</p>
+              }
+            }
+            <a class="more" [routerLink]="['/w', slug(), 'new']" data-testid="review-new">{{
+              news.total ? 'Review all ' + (news.total | regionNumber) + ' in New →' : 'Open New →'
+            }}</a>
+          } @else {
+            <p role="status">
+              {{ inbox().status === 'error' ? 'Updates unavailable.' : 'Checking for updates…' }}
+            </p>
+          }
+        </section>
+      }
+      @if (assigned().value; as mine) {
+        @if (mine.items.length) {
+          <section data-testid="assigned-to-you">
+            <h2>Assigned to you</h2>
+            @for (record of mine.items; track record.id) {
+              <a class="story" [routerLink]="['/w', slug(), 'd', record.id]"
+                ><small
+                  >{{ record.tags.join(', ') || kindLabel(record.kind) }} · changed
+                  {{ formatDay(record.updatedAt) }}</small
+                >{{ record.title }}</a
+              >
+            }
+            <a
+              class="more"
+              [routerLink]="['/w', slug(), 'notes']"
+              [queryParams]="{ assignee: 'me' }"
+              >{{ mine.nextCursor ? 'All' : 'Open' }} in Notes →</a
+            >
+          </section>
+        }
+      }
+      <section>
+        <div class="row">
+          <h2>Next 90 days</h2>
+          @if (followsAny()) {
+            <button
+              type="button"
+              [attr.aria-pressed]="watching()"
+              (click)="watching.set(!watching())"
+            >
+              Following only
+            </button>
+          }
+        </div>
+        <p>Registry and FDA target dates can move. Results may come later.</p>
+        @if (upcoming().value; as due) {
+          @for (s of due; track s.id) {
+            <a class="story" [routerLink]="['/w', slug(), 'd', s.id]"
+              ><small>{{
+                s.due ? formatDay(s.due.date) + ' · ' + s.due.label : 'Date unavailable'
+              }}</small
+              >{{ s.title }}</a
+            >
+          } @empty {
+            <p>
+              {{
+                watching()
+                  ? 'Nothing you follow is due in the next 90 days.'
+                  : 'Nothing is due in the next 90 days.'
+              }}
+            </p>
+          }
+        } @else {
+          <p role="status">
+            {{
+              upcoming().status === 'error' ? 'Could not load milestones.' : 'Loading milestones…'
+            }}
+          </p>
+        }
+        <a
+          class="more"
+          [routerLink]="['/w', slug(), 'calendar']"
+          [queryParams]="{ following: watching() ? 1 : null }"
+          >Open Calendar →</a
+        >
+      </section>
+    </div>
+    <section>
+      <div class="row">
+        <h2>Workspace views</h2>
+        <a [routerLink]="['/w', slug(), 'views']">All saved views →</a>
+      </div>
+      @if (views().value; as saved) {
+        <div class="actions">
+          @for (view of saved.slice(0, 6); track view.id) {
+            <a
+              class="chip"
+              [routerLink]="['/w', slug(), 'explore']"
+              [queryParams]="params(view.query)"
+              >{{ view.name }} ↗</a
+            >
+          } @empty {
+            <p>Views saved to this workspace will appear here.</p>
+          }
+        </div>
+      } @else {
+        <p role="status">
+          {{ views().status === 'error' ? 'Views unavailable.' : 'Loading views…' }}
+        </p>
+      }
+    </section>
+    <section class="activity">
+      <div class="row">
+        <h2>Research activity</h2>
+        <div class="actions" role="group" aria-label="Research period">
+          @for (w of windows; track w.id) {
+            <button type="button" [attr.aria-pressed]="w.id === since()" (click)="since.set(w.id)">
+              {{ w.label }}
+            </button>
+          }
+        </div>
+      </div>
+      @if (overview().value; as data) {
+        <div class="totals">
+          @for (k of summary; track k.label) {
+            <a
+              [routerLink]="['/w', slug(), 'explore']"
+              [queryParams]="{ since: since(), kinds: k.id, lens: k.lens, list: 'all' }"
+            >
+              <span>{{ k.label }}</span><strong>{{
+                (k.id ? (data.facets?.kinds?.[k.id] ?? 0) : data.total) | regionNumber
+              }}</strong>
+            </a>
+          }
+        </div>
+        @if (data.total) {
+          <app-today-trends [slug]="slug()" [since]="since()" [revision]="refresh()" />
+        } @else if (since() !== 'all') {
+          <p>
+            No records in this period.
+            <button type="button" (click)="since.set('all')">See all time</button>
+          </p>
+        } @else {
+          <p>No records yet. They appear after the first update of a source.</p>
+        }
+        <p class="foot">
+          <a [routerLink]="['/w', slug(), 'quarter']">What changed this quarter →</a> · Counts use
+          record dates. Topics can overlap.
+          {{
+            data.freshness.updatedAt
+              ? 'Last source update ' + fullDate(data.freshness.updatedAt)
+              : 'Bundled collection'
+          }}
+        </p>
+        @if (data.freshness.failing; as failing) {
+          <p class="foot">
+            {{ failing === 1 ? '1 source' : failing + ' sources' }} couldn’t be read, so recent
+            records may be missing. <a [routerLink]="['/w', slug(), 'explore']">Explore</a> shows
+            which, under its title.
+          </p>
+        }
+      } @else {
+        <p role="status">
+          {{
+            overview().status === 'error'
+              ? 'Could not load activity. Choose Refresh to try again.'
+              : 'Loading activity…'
+          }}
+        </p>
+      }
+    </section>
+  </div>
+</div>

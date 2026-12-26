@@ -1,0 +1,233 @@
+{
+ "studies": [
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07968233",
+     "briefTitle": "A Study of GH56 Capsules in Participants With MTAP-Deleted Locally Advanced or Metastatic Solid Tumors (G-MAP 203）"
+    },
+    "statusModule": {
+     "overallStatus": "NOT_YET_RECRUITING",
+     "startDateStruct": {
+      "date": "2026-12-26"
+     },
+     "completionDateStruct": {
+      "date": "2029-04-29"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2026-12-01"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-12-04"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Suzhou Genhouse Bio Co., Ltd.",
+      "class": "OTHER"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Advanced Solid Tumors With MTAP Deletion"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "enrollmentInfo": {
+      "count": 200
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "GH56 Capsule"
+      }
+     ]
+    },
+    "contactsLocationsModule": {}
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07975721",
+     "briefTitle": "A Study to Investigate the Efficacy and Safety of (S)-Pindolol Benzoate (ACM-001.1) in Patients With Cancer Cachexia Due to Non-Small-Cell Lung Cancer (NSCLC)."
+    },
+    "statusModule": {
+     "overallStatus": "NOT_YET_RECRUITING",
+     "startDateStruct": {
+      "date": "2026-11-30"
+     },
+     "completionDateStruct": {
+      "date": "2028-12-31"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2026-12-04"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-12-04"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Actimed Therapeutics Ltd",
+      "class": "INDUSTRY"
+     },
+     "collaborators": [
+      {
+       "name": "Society on Sarcopenia, Cachexia and Wasting Diseases (SCWD)"
+      },
+      {
+       "name": "Universität Duisburg-Essen"
+      }
+     ]
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Cancer Cachexia",
+      "Non Small Cell Lung Cancer Stage IIIB",
+      "Non Small Cell Lung Cancer (Stage IV)"
+     ],
+     "keywords": [
+      "Cancer Cachexia",
+      "Non Small Cell Lung Cancer",
+      "S-pindolol",
+      "Espindolol",
+      "ACM-001.1"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "enrollmentInfo": {
+      "count": 175
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "(S)-pindolol benzoate"
+      },
+      {
+       "type": "DRUG",
+       "name": "Placebo to (S)-pindolol"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "city": "Berlin",
+       "country": "Germany",
+       "geoPoint": {
+        "lat": 52.52437,
+        "lon": 13.41053
+       }
+      },
+      {
+       "city": "Göttingen",
+       "country": "Germany",
+       "geoPoint": {
+        "lat": 51.53443,
+        "lon": 9.93228
+       }
+      },
+      {
+       "city": "Belgrade",
+       "country": "Serbia",
+       "geoPoint": {
+        "lat": 44.80401,
+        "lon": 20.46513
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07976306",
+     "briefTitle": "Pharmacokinetics of a Modified-Release Oral Minoxidil Capsule (MINX) Versus Immediate-Release Minoxidil in Men With Hair Loss"
+    },
+    "statusModule": {
+     "overallStatus": "NOT_YET_RECRUITING",
+     "startDateStruct": {
+      "date": "2027-01-15"
+     },
+     "completionDateStruct": {
+      "date": "2027-03"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2026-12-04"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-12-04"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Anagen LLC",
+      "class": "INDUSTRY"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Healthy"
+     ],
+     "keywords": [
+      "minoxidil",
+      "pharmacokinetics",
+      "modified release",
+      "crossover",
+      "bioavailability",
+      "androgenetic alopecia"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "enrollmentInfo": {
+      "count": 20
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "MINX (minoxidil 5 mg modified-release capsule)"
+      },
+      {
+       "type": "DRUG",
+       "name": "Minoxidil immediate-release 5 mg"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "city": "New York",
+       "state": "New York",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 40.71427,
+        "lon": -74.00597
+       }
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "nextPageToken": "next-page"
+}

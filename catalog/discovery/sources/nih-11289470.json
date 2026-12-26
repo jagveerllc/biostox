@@ -1,0 +1,80 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://reporter.nih.gov/project-details/11289470",
+  "publisher": "NIH RePORTER",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.reporter.nih.gov/v2/projects/search",
+  "apiRequestBody": {
+    "criteria": {
+      "fiscal_years": [
+        2025,
+        2026
+      ],
+      "advanced_text_search": {
+        "operator": "and",
+        "search_field": "projecttitle",
+        "search_text": "pancreas"
+      }
+    },
+    "limit": 35,
+    "include_fields": [
+      "ApplId",
+      "FiscalYear",
+      "ProjectNum",
+      "CoreProjectNum",
+      "ProjectTitle",
+      "Organization",
+      "AwardNoticeDate",
+      "ProjectStartDate",
+      "ProjectDetailUrl"
+    ]
+  },
+  "responseSha256": "26a15d2e8bf2400d4bb61b8e2853172e80c5cba4869f61b272190e631e8d34ae",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "appl_id": 11289470,
+    "fiscal_year": 2026,
+    "project_num": "5U24DK138515-03",
+    "core_project_num": "U24DK138515",
+    "project_title": "PanKbase: a community hub for integrated pancreas knowledge",
+    "project_start_date": "2024-02-01T00:00:00",
+    "award_notice_date": "2026-01-30T00:00:00",
+    "project_detail_url": "https://reporter.nih.gov/project-details/11289470",
+    "organization": {
+      "org_name": "UNIVERSITY OF MICHIGAN AT ANN ARBOR",
+      "org_city": "ANN ARBOR",
+      "org_state": "MI",
+      "org_country": "UNITED STATES"
+    }
+  },
+  "editorialSummary": "NIH RePORTER lists award 5U24DK138515-03 to UNIVERSITY OF MICHIGAN AT ANN ARBOR, with award notice dated 2026-01-30. This is funded research, not evidence that the project has achieved its aims.",
+  "associationBasis": [
+    {
+      "structureId": "pancreas",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “pancreas”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "RePORTER Project API: project_title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Ann Arbor, MI, United States",
+      "latitude": 42.276147,
+      "longitude": -83.73086,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Ann Arbor city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "organization.org_city/org_state; Census 2025 Places GEOID 2603000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "MI",
+      "GEOID": "2603000",
+      "NAME": "Ann Arbor city",
+      "INTPTLAT": "42.276147",
+      "INTPTLONG": "-83.73086"
+    }
+  ]
+}

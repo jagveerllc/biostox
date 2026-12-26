@@ -1,0 +1,79 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07908953",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=skin+disease&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "a0da43248f16cbcf8de98c970e527eb8f0dfd9c6a2d792dd3f0367f003ea4890",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07908953",
+      "briefTitle": "Prospective Evaluation of Recombinant Pbserum Plus® and Pbserum HA 2.0® in Aesthetic and Regenerative Bioremodeling"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Antony Barbosa Institute",
+      "class": "OTHER"
+    },
+    "conditions": [
+      "Skin Laxity",
+      "Localized Adiposity",
+      "Cellulite",
+      "Tissue Fibrosis",
+      "Pathological Scarring"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Recombinant Hyaluronic Acid (pbserum HA 2.0®)"
+      },
+      {
+        "type": "DRUG",
+        "name": "pbserum Plus®"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Antony Barbosa Institute",
+        "city": "Belo Horizonte",
+        "state": "Minas Gerais",
+        "country": "Brazil",
+        "geoPoint": {
+          "lat": -19.92083,
+          "lon": -43.93778
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07908953, first posted 2026-11-02; sponsor: Antony Barbosa Institute. NA. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Belo Horizonte, Minas Gerais, Brazil",
+      "latitude": -19.92083,
+      "longitude": -43.93778,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 1 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

@@ -1,0 +1,239 @@
+<div class="page" data-testid="subject-page">
+  <nav class="crumbs" aria-label="Subject">
+    <a [routerLink]="['/w', slug(), 'explore']" [queryParams]="{ lens: 'network' }">← Network</a>
+    @if (subject(); as subject) {
+      <span class="crumb-actions">
+        <a
+          [routerLink]="['/w', slug(), 'explore']"
+          [queryParams]="{ lens: 'network', subject: subject.id }"
+          >Open in Explore →</a
+        >
+        <app-ask
+          [slug]="slug()"
+          [context]="{ filters: { subject: subject.id, since: 'all' } }"
+          [contextLabel]="'About: ' + subject.label"
+          [label]="'Ask about this ' + kind().toLowerCase()"
+        />
+      </span>
+    }
+  </nav>
+
+  @switch (load().status) {
+    @case ('ready') {
+      @if (subject(); as subject) {
+        <header>
+          <p class="eyebrow">{{ kind() }}</p>
+          <h1>{{ subject.label }}</h1>
+          @if (names().shown) {
+            <p class="note names">
+              Also called {{ names().shown
+              }}{{ names().more > 0 ? ' and ' + names().more + ' more names' : '' }}
+            </p>
+          }
+          <p class="actions">
+            <app-follow-button kind="subject" [targetId]="subject.id" [label]="subject.label" />
+            @if (subject.symbol; as symbol) {
+              <a [routerLink]="['/w', slug(), 'c', symbol]">Company page · {{ symbol }} →</a>
+            }
+            @if (subject.programId; as program) {
+              <a [routerLink]="['/w', slug(), 'programs', program]">Reviewed program →</a>
+            }
+          </p>
+        </header>
+
+        <section aria-labelledby="records-heading">
+          <h2 id="records-heading">Records</h2>
+          @if (kinds().length) {
+            <ul class="kinds">
+              @for (kind of kinds(); track kind.id) {
+                <li>
+                  <a
+                    [routerLink]="['/w', slug(), 'explore']"
+                    [queryParams]="{ lens: 'network', subject: subject.id, kinds: kind.id }"
+                    ><strong>{{ kind.count | regionNumber }}</strong> {{ kind.label }}</a
+                  >
+                </li>
+              }
+            </ul>
+            <p class="note">
+              <a [routerLink]="['/w', slug(), 'quarter']" [queryParams]="{ subject: subject.id }"
+                >What changed this quarter →</a
+              >
+              @if (subject.kind === 'Condition' || subject.kind === 'Intervention') {
+                <a [routerLink]="['/w', slug(), 'nearby']" [queryParams]="{ subject: subject.id }"
+                  >Trials recruiting near a place →</a
+                >
+              }
+            </p>
+          } @else {
+            <p class="note">No records name {{ subject.label }} any more.</p>
+          }
+        </section>
+
+        @if (labels().length) {
+          <section aria-labelledby="label-heading" data-testid="subject-labels">
+            <h2 id="label-heading">What the FDA label says it is for</h2>
+            @for (label of labels(); track label.url) {
+              <div class="label">
+                <h3>{{ label.products.join(', ') }}</h3>
+                <app-indications [lines]="label.indications" />
+                <p class="note">
+                  @if (label.url; as url) {
+                    <a [href]="url" target="_blank" rel="noopener noreferrer"
+                      >Label at DailyMed ↗</a
+                    >
+                  }
+                  @if (label.date; as date) {
+                    of {{ day(date) }}
+                  }
+                  · Approved
+                  @for (approval of label.approvals; track approval.id; let last = $last) {
+                    <a [routerLink]="['/w', slug(), 'd', approval.id]"
+                      >{{ day(approval.approved) }} ({{ approval.number }})</a
+                    >{{ last ? '' : ', ' }}
+                  }
+                </p>
+              </div>
+            }
+            @if (labels().length < subject.labels.length) {
+              <button type="button" class="more" (click)="allLabels.set(true)">
+                Show all {{ subject.labels.length }} labels
+              </button>
+            }
+          </section>
+        }
+
+        @if (subject.expiries; as listed) {
+          <section aria-labelledby="expiry-heading" data-testid="subject-expiries">
+            <h2 id="expiry-heading">Patents and exclusivity</h2>
+            <ol class="expiries">
+              @for (event of expiries(); track $index) {
+                <li>
+                  <time [attr.datetime]="event.date">{{ day(event.date) }}</time>&ngsp;<span
+                    >{{ event.kind }}{{ event.detail ? ' · ' + shortDetail(event.detail) : '' }}
+                    <small
+                      >{{ event.name }} · {{ event.application }} · {{ event.applicant }}</small
+                    >
+                  </span>
+                </li>
+              }
+            </ol>
+            @if (expiries().length < listed.items.length) {
+              <button type="button" class="more" (click)="allExpiries.set(true)">
+                Show all {{ listed.items.length }} dates
+              </button>
+            }
+            <p class="note">
+              Only drugs of the listed companies here have dates. Companies submit the patent dates,
+              and none of these dates says when a competitor can launch. From the FDA:
+              @for (list of listed.lists; track list.name; let first = $first) {
+                {{ first ? '' : ' · '
+                }}<a [href]="list.url" target="_blank" rel="noopener noreferrer"
+                  >{{ list.name }} ({{ day(list.date) }}) ↗</a
+                >
+              }
+            </p>
+          </section>
+        }
+
+        @if (subject.kinds.ClinicalStudy) {
+          <section aria-labelledby="landscape-heading" data-testid="landscape">
+            <h2 id="landscape-heading">{{ landscape().title }}</h2>
+            <app-landscape
+              [slug]="slug()"
+              [of]="{ subject: subject.id }"
+              [name]="subject.label"
+              [choices]="landscape().rows"
+              [usual]="usual()"
+            />
+          </section>
+        }
+
+        @if (withResults()) {
+          <section aria-labelledby="results-heading" data-testid="subject-results">
+            <h2 id="results-heading">Trials with posted results</h2>
+            <app-trials-with-results [slug]="slug()" [subject]="subject.id" />
+          </section>
+        }
+
+        @if (due().length) {
+          <section aria-labelledby="due-heading" data-testid="subject-due">
+            <h2 id="due-heading">Due next</h2>
+            <p class="note">
+              {{ usual().length ? 'Company drug trials' : 'Studies' }} by their primary completion
+              date (else their completion date), as the registry last gave it.
+              <a
+                [routerLink]="['/w', slug(), 'calendar']"
+                [queryParams]="{
+                  subject: subject.id,
+                  within: 365,
+                  study: usual().length ? null : 'any',
+                }"
+                >{{ dueTotal() > due().length ? 'All ' + dueTotal() + ' in' : 'Open' }} Calendar
+                →</a
+              >
+            </p>
+            <ol class="studies">
+              @for (item of due(); track item.study.id) {
+                <li>
+                  @if (item.due; as due) {
+                    <span class="due" [title]="full(due.date)">
+                      {{ day(due.date) }}
+                      <small>{{ due.label }}</small>
+                    </span>
+                  }
+                  <app-study-row [study]="item.study" [slug]="slug()" />
+                </li>
+              }
+            </ol>
+          </section>
+        }
+
+        <section aria-labelledby="funding-heading" data-testid="subject-funding">
+          <h2 id="funding-heading">
+            {{ subject.kind === 'Organization' ? 'Research awards' : 'Who gets research funding' }}
+          </h2>
+          <app-funding
+            [slug]="slug()"
+            [filters]="awards()"
+            [sumOnly]="subject.kind === 'Organization'"
+          />
+        </section>
+
+        @if (newest().value?.items?.length) {
+          <section aria-labelledby="newest-heading">
+            <h2 id="newest-heading">Newest records</h2>
+            <ul class="newest">
+              @for (record of newest().value!.items; track record.id) {
+                <li>
+                  <span>{{ day(record.date) }} · {{ kindLabel(record.kind) }}</span>
+                  <a [routerLink]="['/w', slug(), 'd', record.id]">{{ record.title }}</a>
+                </li>
+              }
+            </ul>
+          </section>
+        }
+        <p class="note foot">
+          Names appear as sources give them. {{ appName }} joins the names it knows to mean the
+          same, so a name it doesn’t know may have a page of its own.
+        </p>
+      }
+    }
+    @case ('error') {
+      @if (notFound()) {
+        <div class="message" role="alert">
+          <h1>This page isn’t available</h1>
+          <p>No record here names it any more, or the link is mistyped.</p>
+          <a [routerLink]="['/w', slug(), 'explore']" [queryParams]="{ lens: 'network' }"
+            >Browse subjects →</a
+          >
+        </div>
+      } @else {
+        <app-load-error message="The page could not be loaded." (retry)="retry()" />
+      }
+    }
+    @default {
+      <p class="message" role="status">Loading…</p>
+    }
+  }
+</div>

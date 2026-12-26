@@ -1,0 +1,59 @@
+{
+ "response": {
+  "award": [
+   {
+    "id": "2702506",
+    "title": "CAREER: Nonlinear Factor Analysis for Sensing and Learning",
+    "date": "11/03/2026",
+    "startDate": "11/01/2026",
+    "expDate": "04/30/2027",
+    "awardeeName": "University of Minnesota-Twin Cities",
+    "awardeeCity": "MINNEAPOLIS",
+    "awardeeStateCode": "MN",
+    "awardeeCountryCode": "US",
+    "fundProgramName": "CSCS: Circuits and Systems for",
+    "estimatedTotalAmt": "500000",
+    "fundsObligatedAmt": "114668",
+    "agency": "NSF",
+    "transType": "Continuing Grant"
+   },
+   {
+    "id": "2701488",
+    "title": "CAREER: Uncovering small RNA and chromatin modifying pathway interactions that regulate transcriptome homeostasis",
+    "date": "10/14/2026",
+    "startDate": "10/01/2026",
+    "expDate": "01/31/2030",
+    "awardeeName": "University of Georgia Research Foundation Inc",
+    "awardeeCity": "ATHENS",
+    "awardeeStateCode": "GA",
+    "awardeeCountryCode": "US",
+    "fundProgramName": "Genetic Mechanisms, Cross-BIO Activities",
+    "estimatedTotalAmt": "1200000",
+    "fundsObligatedAmt": "109215",
+    "agency": "NSF",
+    "transType": "Continuing Grant"
+   },
+   {
+    "id": "2703165",
+    "title": "MFB: Defining a molecular grammar for ribonucleoprotein particle trafficking",
+    "date": "10/27/2026",
+    "startDate": "10/01/2026",
+    "expDate": "07/31/2028",
+    "awardeeName": "University of California-Irvine",
+    "awardeeCity": "IRVINE",
+    "awardeeStateCode": "CA",
+    "awardeeCountryCode": "US",
+    "fundProgramName": "CHEMISTRY PROJECTS, Cross-BIO Activities",
+    "estimatedTotalAmt": "1200000",
+    "fundsObligatedAmt": "569913",
+    "agency": "NSF",
+    "transType": "Standard Grant"
+   }
+  ],
+  "metadata": {
+   "offset": 0,
+   "rpp": 3,
+   "totalCount": 3
+  }
+ }
+}

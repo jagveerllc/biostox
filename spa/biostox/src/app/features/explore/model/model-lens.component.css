@@ -1,0 +1,123 @@
+:host {
+  display: block;
+  height: 100%;
+  min-width: 0;
+}
+.model-lens {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 256px;
+  height: 100%;
+}
+.heading-side {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.scene-host ::ng-deep canvas {
+  display: block;
+  cursor: grab;
+  outline-offset: -4px;
+  touch-action: none;
+}
+.selection-indicator {
+  position: absolute;
+  z-index: 2;
+  top: 16px;
+  left: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  max-width: calc(100% - 36px);
+  padding: 8px 11px;
+  border: 1px solid #ffe0a3a6;
+  border-radius: 4px;
+  background: #282b26ed;
+  box-shadow: 0 0 20px #ffd48a1f;
+  color: #ffe0a3;
+  font: 10px/1.5 var(--font-mono);
+  pointer-events: none;
+}
+.selection-indicator::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ffe0a3;
+  box-shadow: 0 0 9px #ffd48a;
+}
+.selection-indicator strong {
+  font-weight: 500;
+  color: #fff3d8;
+}
+.selection-value {
+  border-left: 1px solid #ffe0a364;
+  padding-left: 8px;
+  font-variant-numeric: tabular-nums;
+}
+.selection-value:empty {
+  display: none;
+}
+.intro {
+  margin: 0 0 14px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--color-fg-3);
+}
+.part-list {
+  display: grid;
+  gap: 5px;
+  margin-bottom: 14px;
+}
+.bx-option {
+  padding: 9px 10px;
+}
+.part-dot {
+  width: 8px;
+  height: 8px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--part-color);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--part-color) 10%, transparent);
+}
+.part-name {
+  flex: 1;
+  min-width: 0;
+  font-size: 13px;
+}
+.part-name small {
+  display: block;
+  color: var(--color-fg-3);
+  font-size: 11px;
+  line-height: 1.45;
+}
+.part-detail {
+  margin: 0;
+  padding-left: 11px;
+  border-left: 1px solid var(--color-line-strong);
+  color: var(--color-fg-2);
+  font-size: 12px;
+  line-height: 1.6;
+}
+/* Without 3D or a diagram, the list is the lens. */
+.guide-only {
+  display: block;
+}
+.guide-only .bx-stage {
+  display: none;
+}
+.guide-only .part-list {
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+}
+@media (max-width: 850px) {
+  .part-list {
+    grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+  }
+  .selection-indicator {
+    top: 7px;
+    left: 8px;
+    gap: 4px;
+    padding: 4px 7px;
+  }
+}

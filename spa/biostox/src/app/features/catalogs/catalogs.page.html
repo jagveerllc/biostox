@@ -1,0 +1,188 @@
+<section class="catalog-page bx-surface" aria-label="Catalogs">
+  <header class="page-heading">
+    <div>
+      <h1>Catalogs</h1>
+      <p class="intro">Find biotech software, models, instruments, companies and datasets.</p>
+      <button type="button" class="suggest-button" (click)="suggesting.set(true)">
+        Suggest a tool <span aria-hidden="true">+</span>
+      </button>
+    </div>
+    @if (data.status() === 'ready') {
+      <div class="directory-meta">
+        <span
+          ><strong>{{ data.entries() | regionNumber }}</strong> unique entries</span
+        >
+        <span
+          ><strong>{{ catalogs().length }}</strong> catalogs</span
+        >
+        @if (data.updatedAt(); as updated) {
+          <small>Updated {{ updated.slice(0, 10) }}</small>
+        }
+      </div>
+    }
+  </header>
+
+  @if (data.status() === 'idle' || (data.status() === 'loading' && !catalogs().length)) {
+    <section class="status-panel" role="status" aria-live="polite">
+      <span class="status-mark" aria-hidden="true">◌</span>
+      <h2>Loading catalogs</h2>
+      <p>Gathering the directory and its filter tags.</p>
+    </section>
+  } @else if (data.status() === 'error') {
+    <app-load-error
+      message="Catalogs could not be loaded."
+      [detail]="data.error()"
+      (retry)="retry()"
+    />
+  } @else {
+    <app-catalog-grid
+      [catalogs]="catalogs()"
+      [activeId]="activeCatalog()?.id ?? null"
+      (chosen)="chooseCatalog($event)"
+    />
+
+    <section
+      class="browse-layout"
+      aria-label="Catalog browser"
+      [attr.aria-busy]="data.status() === 'loading'"
+    >
+      <app-catalog-filters
+        class="filters"
+        [entries]="data.entries()"
+        [allSelected]="!requestedCatalog()"
+        [catalog]="activeCatalog()"
+        [facets]="facets()"
+        [selectedTags]="selectedTags()"
+        (catalogChosen)="chooseCatalog($event)"
+        (tagToggled)="toggleTag($event)"
+      />
+
+      <div class="browser-content">
+        <div class="results-toolbar">
+          <div>
+            <p class="eyebrow">{{ activeCatalog() ? 'BROWSING CATALOG' : 'THE DIRECTORY' }}</p>
+            <h2>{{ activeCatalog()?.name ?? 'All catalogs' }}</h2>
+          </div>
+          <form class="search-form" (ngSubmit)="search()" role="search">
+            <label class="sr-only" for="catalog-search">Search catalog entries</label>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 21l-6-6m2-6a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z" />
+            </svg>
+            <input
+              id="catalog-search"
+              name="query"
+              type="search"
+              maxlength="200"
+              [ngModel]="searchDraft()"
+              (ngModelChange)="searchDraft.set($event)"
+              placeholder="Search catalogs…"
+            />
+            <button type="submit">Search</button>
+          </form>
+        </div>
+
+        @if (requestedCatalog() && data.unknownCatalog()) {
+          <div class="notice" role="status">
+            This catalog is unavailable.
+            <button type="button" (click)="chooseCatalog(null)">Browse all catalogs</button>
+          </div>
+        }
+        @if (selectedItem(); as item) {
+          <app-catalog-item-detail
+            [entry]="item"
+            [catalogs]="catalogs()"
+            [curator]="curation.isCurator()"
+            (catalogSelected)="chooseCatalog($event, true)"
+            (hidden)="hideItem(item)"
+            (closed)="closeItem()"
+          />
+        } @else if (itemError() === 'unavailable') {
+          <div class="notice" role="status">
+            This entry is unavailable.
+            <button type="button" (click)="closeItem()">Close details</button>
+          </div>
+        } @else if (itemError()) {
+          <app-load-error compact message="This entry could not be loaded." (retry)="retryItem()" />
+        }
+
+        <div class="results-summary" aria-live="polite">
+          <span
+            ><strong>{{ data.total() | regionNumber }}</strong>
+            {{ data.total() === 1 ? 'entry' : 'entries' }}
+            @if (query()) {
+              <span> for “{{ query() }}”</span>
+            }
+          </span>
+          @if (hasFilters()) {
+            <button type="button" class="text-button" (click)="clearFilters()">
+              Clear filters
+            </button>
+          }
+        </div>
+        @if (selectedTags().length) {
+          <div class="active-tags" aria-label="Selected tags">
+            @for (tag of selectedTags(); track $index) {
+              <button
+                type="button"
+                (click)="toggleTag(tag)"
+                [attr.aria-label]="'Remove ' + tagLabel(tag) + ' filter'"
+              >
+                {{ tagLabel(tag) }} <span aria-hidden="true">×</span>
+              </button>
+            }
+          </div>
+        }
+        <div class="item-grid">
+          @for (item of items(); track item.id) {
+            <app-catalog-item-card
+              [item]="item"
+              [tagLabels]="cardTagLabels(item)"
+              [catalogLabel]="catalogName(item.memberships[0].catalogId)"
+              [selected]="item.id === itemId()"
+              (openEntry)="openItem(item.id, $event)"
+            />
+          } @empty {
+            @if (data.status() === 'ready') {
+              <div class="empty-state">
+                <span aria-hidden="true">⌕</span>
+                <h3>No matching entries</h3>
+                <p>Try a broader search or remove a tag to see more of this catalog.</p>
+                @if (hasFilters()) {
+                  <button type="button" class="primary-button" (click)="clearFilters()">
+                    Clear filters
+                  </button>
+                }
+              </div>
+            }
+          }
+        </div>
+        @if (data.hasMore()) {
+          <div class="load-more">
+            <button type="button" (click)="data.loadMore()" [disabled]="data.loadingMore()">
+              {{ data.loadingMore() ? 'Loading…' : 'Show more entries' }}
+              <span aria-hidden="true">↓</span></button
+            ><small
+              >Showing {{ items().length | regionNumber }} of
+              {{ data.total() | regionNumber }}</small
+            >
+          </div>
+        }
+        <p class="directory-footnote">
+          Entries can appear in more than one catalog. Tags describe their role within each catalog.
+          Browse the linked sources for product details and access terms. Missing something?
+          <button type="button" class="text-button" (click)="suggesting.set(true)">
+            Suggest a tool</button
+          >.
+        </p>
+      </div>
+    </section>
+  }
+</section>
+
+@if (suggesting()) {
+  <app-suggest-tool-dialog
+    [catalogs]="catalogs()"
+    [catalogId]="activeCatalog()?.id ?? null"
+    (closed)="suggesting.set(false)"
+  />
+}

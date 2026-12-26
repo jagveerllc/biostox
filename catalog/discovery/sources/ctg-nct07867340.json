@@ -1,0 +1,158 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07867340",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=gene+therapy&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "666358374a5cf1b30ff1ca1a8acb80c5627866599ecfa1e625f3914a63c636f3",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07867340",
+      "briefTitle": "A Study of Single and Multiple Doses of LY5625573 in Healthy Participants, Including Japanese and Chinese Populations, and Participants With Inflammation (High C-Reactive Protein)"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-09",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-09",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Eli Lilly and Company",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "C-Reactive Protein"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "LY5625573"
+      },
+      {
+        "type": "DRUG",
+        "name": "Midazolam"
+      },
+      {
+        "type": "DRUG",
+        "name": "Placebo"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Collaborative Neuroscience Network - CNS",
+        "city": "Los Alamitos",
+        "state": "California",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 33.80307,
+          "lon": -118.07256
+        }
+      },
+      {
+        "facility": "Fortrea Clinical Research Unit",
+        "city": "Dallas",
+        "state": "Texas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 32.78306,
+          "lon": -96.80667
+        }
+      },
+      {
+        "facility": "Lilly Centre for Clinical Pharmacology",
+        "city": "Singapore",
+        "country": "Singapore",
+        "geoPoint": {
+          "lat": 1.28967,
+          "lon": 103.85007
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07867340, first posted 2026-10-09; sponsor: Eli Lilly and Company. Phase 1. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Los Alamitos, California, United States",
+      "latitude": 33.80307,
+      "longitude": -118.07256,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 3 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Dallas, Texas, United States",
+      "latitude": 32.78306,
+      "longitude": -96.80667,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 3 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Singapore, Singapore",
+      "latitude": 1.28967,
+      "longitude": 103.85007,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 3 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[2].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": [],
+  "publicCompanies": [
+    {
+      "symbol": "LLY",
+      "exchange": "NYSE",
+      "name": "Eli Lilly and Company",
+      "role": "Lead sponsor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07867340",
+      "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Eli Lilly and Company; retained snapshot facts.sponsor.name"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "LLY",
+      "exchange": "NYSE",
+      "name": "Eli Lilly and Company",
+      "cik": "0000059478",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = LLY; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = LLY",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "ELI LILLY & Co"
+      },
+      "aliasEvidence": [],
+      "itemEvidence": {
+        "itemId": "ctg-nct07867340",
+        "role": "Lead sponsor",
+        "sourceUrl": "https://clinicaltrials.gov/study/NCT07867340",
+        "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Eli Lilly and Company; retained snapshot facts.sponsor.name",
+        "sourceOrganization": "Eli Lilly and Company",
+        "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

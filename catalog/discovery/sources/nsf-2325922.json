@@ -1,0 +1,48 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2325922",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22soil+microbiome%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "759fe3c798f51450dda1b86d135af695e6a499dc024a34d6de1e7b415b70fe1a",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2325922",
+    "title": "Collaborative Research: BoCP-Design: Climate change alteration of soils functional biodiversity of the Paramos, Colombia",
+    "date": "07/25/2023",
+    "startDate": "10/01/2023",
+    "awardeeName": "Pennsylvania State Univ University Park",
+    "awardeeCity": "UNIVERSITY PARK",
+    "awardeeStateCode": "PA",
+    "awardeeCountryCode": "US",
+    "perfCity": "University Park",
+    "perfStateCode": "PA",
+    "perfCountryCode": "US",
+    "program": "USGCRP, WOMEN, MINORITY, DISABLED, NEC",
+    "fundProgramName": "ANT Organisms & Ecosystems"
+  },
+  "editorialSummary": "NSF award 2325922, recorded 2023-07-25, supports Pennsylvania State Univ University Park. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "soil",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “soils”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    },
+    {
+      "structureId": "climate",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies climate-change effects on soil functional biodiversity in the Colombian Paramos.",
+      "locator": "NSF Awards API: title",
+      "role": "Reviewed application topic"
+    }
+  ],
+  "geography": [],
+  "geographySources": [],
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

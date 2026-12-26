@@ -1,0 +1,54 @@
+.globe-layers {
+  position: absolute;
+  z-index: 3;
+  top: 14px;
+  left: 18px;
+  display: flex;
+  padding: 3px;
+  border: 1px solid #28435e;
+  background: #071624ed;
+  border-radius: 8px;
+  color: #b9d2ec;
+  font-size: 11px;
+}
+.globe-layers button {
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+.globe-layers button[aria-pressed='true'] {
+  color: var(--lens-accent, #99cbff);
+  background: #153a5e;
+}
+.globe-cluster {
+  position: absolute;
+  z-index: 2;
+  transform: translate(-50%, -50%);
+  min-width: 30px;
+  height: 30px;
+  padding: 0 6px;
+  background: #072338ed;
+  border: 1px solid #7dc4ff;
+  color: #dff3ff;
+  border-radius: 24px;
+  font: 600 11px/1.2 var(--font-mono, monospace);
+  box-shadow:
+    0 0 0 4px #4598e644,
+    0 3px 16px #020b15;
+}
+.globe-cluster:hover,
+.globe-cluster:focus-visible {
+  background: #254ead;
+}
+
+@container (max-width: 680px) {
+  .globe-layers {
+    top: 43px;
+  }
+}
+@container (max-width: 560px) {
+  .globe-layers {
+    top: 96px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}

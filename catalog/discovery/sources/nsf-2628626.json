@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2628626",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22protein+engineering%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "fb9bb1d0aa5c422bf999acffba03568fcb55ab5595601bc9a01c42621806ae3b",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2628626",
+    "title": "BBSRC-NSF/BIO: Engineering novel protein-based synthetic cells using carboxysome building blocks",
+    "date": "07/09/2026",
+    "startDate": "07/15/2026",
+    "awardeeName": "Regents of the University of Michigan - Ann Arbor",
+    "awardeeCity": "ANN ARBOR",
+    "awardeeStateCode": "MI",
+    "awardeeCountryCode": "US",
+    "perfCity": "ANN ARBOR",
+    "perfStateCode": "MI",
+    "perfCountryCode": "US",
+    "program": "Advanced Manufacturing, Biotechnology",
+    "fundProgramName": "Cross-BIO Activities"
+  },
+  "editorialSummary": "NSF award 2628626, recorded 2026-07-09, supports Regents of the University of Michigan - Ann Arbor. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Ann Arbor, MI, United States",
+      "latitude": 42.276147,
+      "longitude": -83.73086,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Ann Arbor city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 2603000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "MI",
+      "GEOID": "2603000",
+      "NAME": "Ann Arbor city",
+      "INTPTLAT": "42.276147",
+      "INTPTLONG": "-83.73086"
+    }
+  ]
+}

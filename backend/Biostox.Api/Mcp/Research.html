@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biostox research</title>
+<style>
+:root{color-scheme:light dark;--ink:#152a24;--muted:#536961;--green:#087451;--bar:#087451;--line:#dde9e2;--tint:#eef7f2;--bg:#fff}
+@media(prefers-color-scheme:dark){:root{--ink:#edf6f3;--muted:#a3bcb1;--green:#69e6b4;--bar:#44d597;--line:#2b4139;--tint:#182e26;--bg:#102019}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
+main{padding:16px;max-width:800px;margin:auto}
+header,.line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.brand{display:flex;gap:6px;align-items:center;font-weight:720;font-size:15px;letter-spacing:-.35px}
+svg{color:var(--green);flex:none}
+h1{font-size:clamp(20px,4.7vw,26px);line-height:1.2;margin:19px 0 4px;letter-spacing:-.65px}
+p{margin:5px 0}
+small,.muted,time{color:var(--muted);font-size:12px}
+button,select{background:var(--tint);border:1px solid transparent;border-radius:8px;font:inherit;color:var(--green);font-weight:600;padding:7px 11px;cursor:pointer}
+button:hover,button:focus-visible,select:hover,select:focus-visible{border-color:var(--green)}
+section{margin:12px 0 0}
+article{border-top:1px solid var(--line);padding:12px 0}
+article p{font-size:13px}
+summary{cursor:pointer;font-weight:610}
+details[open] summary{margin-bottom:8px}
+.range{display:flex;align-items:center;gap:7px;flex:1}
+.track{height:9px;flex:1;border-radius:5px;overflow:hidden;background:var(--tint)}
+.bar{background:var(--bar);border-radius:5px;height:100%}
+.group{display:grid;grid-template-columns:minmax(70px,32%) 1fr;align-items:center;gap:14px;padding:10px 0}
+.group strong{font-size:13px;font-weight:580}
+.number{color:var(--green);font-weight:650;min-width:38px;text-align:right;font-variant-numeric:tabular-nums}
+.tag{font-size:12px;color:var(--green);background:var(--tint);border-radius:6px;padding:3px 7px}
+#more{width:100%;margin-top:8px}
+#more[hidden],button[hidden]{display:none}
+#note{font-size:12px;color:var(--muted);margin:10px 0 0}
+h2{font:inherit;font-weight:620;margin:6px 0}
+</style>
+<main>
+<header>
+  <div class="brand"><svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"><path d="M4 3c0 10 16 8 16 18M20 3C20 13 4 11 4 21M6 6h12m-12 12h12M11 3h2m-2 18h2"/></svg>Biostox</div>
+  <button type="button" id="open" hidden>Open in Biostox</button>
+</header>
+<h1>Research</h1>
+<div class="line"><small id="context"></small><select id="metric" aria-label="Compare groups by" hidden><option value="activity">Records</option><option value="awards">Awards</option><option value="companies">Companies</option><option value="recent">Recent records</option></select></div>
+<section aria-live="polite"></section>
+<button type="button" id="more" hidden>Show more</button>
+<p id="note"></p>
+</main>
+<script>
+'use strict';
+const main = document.querySelector('main'), rows = document.querySelector('section');
+const metric = document.querySelector('#metric'), more = document.querySelector('#more');
+const origin = '__APP_ORIGIN__';
+let ready = false, request = 0;
+const send = (method, params, reply = false) => {
+  if (parent !== window) parent.postMessage({jsonrpc:'2.0',method,params,...(reply ? {id:++request} : {})}, '*');
+};
+function element(tag, text, css) {
+  const node = document.createElement(tag);
+  node.textContent = text ?? '';
+  if (css) node.className = css;
+  return node;
+}
+function link(button, href) {
+  button.hidden = true;
+  try {
+    const url = new URL(href);
+    if (url.origin !== origin || url.username || url.password ||
+        !/^\/w\/[a-z0-9-]+\/(?:explore|today|(?:programs|d|c)\/[a-z0-9_.-]+)$/i.test(url.pathname)) return;
+    button.hidden = false;
+    button.onclick = () => {
+      if (!ready && window.openai?.openExternal) window.openai.openExternal({href:url.href});
+      else send('ui/open-link', {url:url.href}, true);
+    };
+  } catch {}
+}
+const join = values => values.filter(x => x !== undefined && x !== null && x !== '').join(' · ');
+function card(row) {
+  const wrap = element('article');
+  const top = element('div', '', 'line');
+  const date = row.due || row.date || row.upTo?.slice(0,10);
+  const label = row.publisher || row.category || row.role || row.stage || row.kind;
+  if (label) top.append(element('span', label, 'tag'));
+  if (date) top.append(element('time', date));
+  wrap.append(top, element('h2', row.title || row.name || row.symbol));
+  if (row.symbol) {
+    wrap.append(element('p',join([row.studyCount+' studies',row.upcomingCount+(row.upcomingAtLimit?'+':'')+' due within a year'])));
+    for (const fact of row.latest || [])
+      wrap.append(element('p',join([fact.metric,Number(fact.value).toLocaleString()+' '+fact.currency,
+        fact.start ? fact.start+' – '+fact.end : 'As of '+fact.end]),'muted'));
+  }
+  if (row.evidenceCount != null) wrap.append(element('p',row.evidenceCount+' evidence records','muted'));
+  if (row.companies?.length) wrap.append(element('p',row.companies.join(' · '),'muted'));
+  const body = row.summary || row.applications?.join(', ') || row.interventions?.join(', ');
+  if (body) {
+    const detail = element('details');
+    detail.append(element('summary',row.summary ? 'Summary' : 'Details'),element('p',body));
+    wrap.append(detail);
+  }
+  const open = element('button', 'View record');
+  open.type = 'button';
+  link(open, row.appUrl || row.url);
+  if (!open.hidden) wrap.append(open);
+  return wrap;
+}
+function bars(list) {
+  const value = row => Math.max(0, Number(row[metric.value]) || 0);
+  list.sort((a,b) => value(b) - value(a));
+  const max = Math.max(1,...list.map(value));
+  return row => {
+    const wrap = element('div','','group'), range = element('div','','range');
+    const track = element('div','','track'), bar = element('div','','bar');
+    bar.style.width = (value(row)/max*100)+'%';
+    track.append(bar);
+    range.append(track,element('span',value(row).toLocaleString(),'number'));
+    wrap.append(element('strong',row.label || row.key),range);
+    return wrap;
+  };
+}
+function render(data) {
+  if (!data || typeof data !== 'object') return;
+  let title, subtitle, list, note = '';
+  const metrics = Array.isArray(data.values);
+  metric.hidden = !metrics;
+  metric.value = 'activity';
+  link(document.querySelector('#open'), data.appUrl);
+  if (metrics) {
+    title = (data.summary?.activity || 0).toLocaleString()+' research records';
+    subtitle = join([data.lens==='bioprocess'?'Production':data.lens?.replace(/^./,x=>x.toUpperCase()),data.from && data.from+' – '+data.through]);
+    list = data.values.slice();
+    note = 'Groups may overlap. Totals count each record once.';
+  } else if (data.program) {
+    title = data.program.name;
+    list = data.timeline;
+    subtitle = 'Evidence timeline · Reviewed '+data.reviewedOn;
+  } else if (data.programs) {
+    title = 'Reviewed programs';
+    list = data.programs;
+    subtitle = list.length+' programs';
+  } else if (data.updates) {
+    title = 'Today';
+    list = data.updates.concat(data.readouts || []);
+    subtitle = join([data.updates.length+' updates',(data.readouts?.length || 0)+' upcoming studies']);
+    note = 'Reading here leaves your review history unchanged.';
+  } else if (data.companies) {
+    title = 'Pipeline comparison';
+    list = data.companies;
+    subtitle = 'Clinical studies and latest reported SEC figures';
+    note = data.mixedPeriods ? 'Reporting periods differ. Compare like periods and currencies only.' :
+      'Check the period and currency before comparing figures.';
+  } else if (data.until) {
+    title = 'Upcoming studies';
+    list = data.items;
+    subtitle = data.from+' – '+data.until;
+    note = 'Registry completion dates may be estimates.';
+  } else {
+    title = 'Research results';
+    list = data.items;
+    subtitle = (data.total ?? list?.length ?? 0)+' matching records';
+  }
+  document.querySelector('h1').textContent = title;
+  document.querySelector('#context').textContent = subtitle;
+  document.querySelector('#note').textContent = join([note,data.truncated ? 'Partial results' : '']);
+  if (!Array.isArray(list)) list = [];
+  let count = metrics ? 7 : 4;
+  function paint() {
+    const build = metrics ? bars(list) : card;
+    rows.replaceChildren(...list.slice(0,count).map(build));
+    if (!list.length) rows.append(element('p','No matching records here.'));
+    more.hidden = count >= list.length;
+    more.textContent = 'Show more ('+(list.length-count)+')';
+  }
+  metric.onchange = paint;
+  more.onclick = () => { count += 6; paint(); };
+  paint();
+}
+window.addEventListener('message', event => {
+  if (event.source !== parent || event.data?.jsonrpc !== '2.0') return;
+  const {id,result,method,params} = event.data;
+  if (id === 1 && result && !ready) {
+    ready = true;
+    send('ui/notifications/initialized',{});
+    new ResizeObserver(() => send('ui/notifications/size-changed',{height:main.offsetHeight})).observe(main);
+  }
+  if (method === 'ui/notifications/tool-result') render(params?.structuredContent);
+});
+send('ui/initialize',{appInfo:{name:'Biostox',version:'1.0.0'},appCapabilities:{},protocolVersion:'2026-01-26'},true);
+window.addEventListener('openai:set_globals', event => render(event.detail?.globals?.toolOutput));
+render(window.openai?.toolOutput);
+</script>
+</html>

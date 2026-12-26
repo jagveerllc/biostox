@@ -1,0 +1,249 @@
+<section class="network" aria-label="Source connections">
+  @if (subject(); as focus) {
+    <button class="back action" type="button" (click)="subjectSelected.emit(null)">
+      ← Browse all subjects
+    </button>
+    <div class="focus-card focused">
+      <div>
+        <span class="eyebrow">{{ kindNames[focus.kind] }}</span>
+        <h2>{{ focus.label }}</h2>
+        @if (focus.alsoCalled.length) {
+          <p class="text-xs wrap-anywhere text-fg-3">Also {{ focus.alsoCalled.join(', ') }}</p>
+        }
+        @if (focusedIdentity(); as identity) {
+          <app-organization-link [identity]="identity" />
+        }
+        <a class="action" [routerLink]="['/w', slug(), 's', focus.id]">Open page →</a>
+      </div>
+      <button type="button" class="show-results action" (click)="resultsRequested.emit()">
+        Read {{ total() | regionNumber }} {{ total() === 1 ? 'development' : 'developments' }} →
+      </button>
+    </div>
+    @if (!connectionsLoading() && connections().length) {
+      <app-connection-map
+        [focus]="focus"
+        [connections]="connections()"
+        (picked)="subjectSelected.emit($event)"
+        (read)="resultsRequested.emit()"
+      />
+    }
+    <div class="section-heading">
+      <h3>Also named in these developments</h3>
+      <p>Choose a subject to explore its connections.</p>
+    </div>
+    @if (connectionsLoading()) {
+      <p class="empty" role="status">Loading connections…</p>
+    } @else {
+      <div class="subject-grid connections">
+        @for (connection of connections(); track connection.id) {
+          <button
+            type="button"
+            class="subject-card"
+            [attr.data-kind]="connection.kind"
+            (click)="subjectSelected.emit(connection.id)"
+          >
+            <span class="eyebrow">{{ kindNames[connection.kind] }}</span>
+            <strong>{{ connection.label }}</strong>
+            <span class="card-footer"
+              >{{ connection.count | regionNumber }} shared
+              {{ connection.count === 1 ? 'development' : 'developments'
+              }}<span aria-hidden="true">→</span></span
+            >
+          </button>
+        } @empty {
+          <p class="empty">
+            These developments name no other subjects. You can still read the evidence for
+            {{ focus.label }} in the results.
+          </p>
+        }
+      </div>
+    }
+    <p class="scope-note">
+      Shared sources show where subjects are mentioned together. They do not establish a partnership
+      or a biological interaction.
+    </p>
+  } @else if (item(); as selected) {
+    <button class="back action" type="button" (click)="subjectSelected.emit(null)">
+      ← Browse all subjects
+    </button>
+    <div class="focus-card">
+      <span class="eyebrow">SUBJECTS IN THIS DEVELOPMENT</span>
+      <h2>{{ selected.title }}</h2>
+      <p>Select a subject to find its other developments in your current results.</p>
+    </div>
+    <div class="subject-grid">
+      @for (subject of itemSubjects(); track subject.id) {
+        <button
+          type="button"
+          class="subject-card"
+          [attr.data-kind]="subject.kind"
+          (click)="subjectSelected.emit(subject.id)"
+        >
+          <span class="eyebrow">{{ kindNames[subject.kind] }}</span>
+          <strong>{{ subject.label }}</strong>
+          @if (metrics?.active()) {
+            <span>{{ metrics?.title() }} · {{ metrics?.point(subject.id)?.label ?? '—' }}</span>
+          }
+          <span class="card-footer"
+            >{{ subject.relations.join(' · ') }}<span aria-hidden="true">→</span></span
+          >
+        </button>
+      } @empty {
+        <p class="empty">
+          No named subjects are supplied for this development. Its source evidence is still
+          available in the results.
+        </p>
+      }
+    </div>
+  } @else {
+    <header class="overview">
+      <div>
+        <p class="eyebrow">Network</p>
+        <h2>Source connections</h2>
+        <p>
+          Pick a subject to map the organizations, treatments and technologies named alongside it.
+        </p>
+        <label class="subject-search">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            aria-hidden="true"
+          >
+            <circle cx="10.5" cy="10.5" r="6.5" />
+            <path d="m16 16 5 5" />
+          </svg>
+          <input
+            id="network-search"
+            type="search"
+            aria-label="Find a subject"
+            placeholder="Find a subject, e.g. CRISPR"
+            maxlength="100"
+            [value]="query()"
+            (input)="type($any($event.target).value)"
+          />
+        </label>
+      </div>
+      <div class="groups" role="group" aria-label="Subject types">
+        <button
+          type="button"
+          class="all"
+          [attr.aria-pressed]="!kind()"
+          (click)="kindChanged.emit(null)"
+        >
+          <svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-width="8">
+            <circle cx="50" cy="50" r="45" stroke="var(--color-surface-3)" />
+            @for (segment of segments(); track segment.kind) {
+              @if (segment.share) {
+                <circle
+                  [attr.data-kind]="segment.kind"
+                  cx="50"
+                  cy="50"
+                  r="45"
+                  pathLength="100"
+                  stroke="currentColor"
+                  transform="rotate(-90 50 50)"
+                  [attr.stroke-dasharray]="segment.share + ' 100'"
+                  [attr.stroke-dashoffset]="-segment.offset"
+                  [attr.opacity]="!kind() || kind() === segment.kind ? 1 : 0.28"
+                />
+              }
+            }
+          </svg>
+          <strong>{{ allCount() }}</strong> All subjects
+        </button>
+        @for (entry of kinds; track entry.kind) {
+          <button
+            type="button"
+            class="type-filter"
+            [attr.data-kind]="entry.kind"
+            [attr.aria-pressed]="kind() === entry.kind"
+            (click)="kindChanged.emit(entry.kind)"
+          >
+            {{ entry.label }} <span>{{ count(entry.kind) }}</span>
+          </button>
+        }
+      </div>
+    </header>
+    @if (directory().status === 'loading') {
+      <p class="empty" role="status">Loading source connections…</p>
+    } @else if (directory().status === 'error') {
+      <div class="empty" role="alert">
+        <p>Subjects could not be loaded.</p>
+      </div>
+    } @else {
+      <p class="directory-count" role="status">
+        <strong
+          >{{ directory().total | regionNumber }}
+          {{ directory().total === 1 ? 'subject' : 'subjects' }}</strong
+        >
+        in your results
+      </p>
+      <div class="subject-grid">
+        @for (subject of directory().items; track subject.id) {
+          <button
+            type="button"
+            class="subject-card"
+            [attr.data-kind]="subject.kind"
+            (click)="subjectSelected.emit(subject.id)"
+          >
+            <span class="eyebrow">{{ kindNames[subject.kind] }}</span>
+            <strong>{{ subject.label }}</strong>
+            @if (subject.alsoCalled.length) {
+              <span class="text-xs wrap-anywhere text-fg-3"
+                >Also {{ subject.alsoCalled.join(', ') }}</span
+              >
+            }
+            @if (metrics?.active()) {
+              <span>{{ metrics?.title() }} · {{ metrics?.point(subject.id)?.label ?? '—' }}</span>
+            }
+            <span class="card-footer"
+              >{{ subject.count | regionNumber }}
+              {{ subject.count === 1 ? 'development' : 'developments'
+              }}<span aria-hidden="true">→</span></span
+            >
+          </button>
+        } @empty {
+          <div class="empty">
+            <p>
+              {{
+                query() || kind()
+                  ? 'No subjects match this name and type.'
+                  : 'No named subjects are supplied for your current results.'
+              }}
+            </p>
+            @if (query() || kind()) {
+              <button class="back action" type="button" (click)="resetSearch()">
+                Reset subject search
+              </button>
+            }
+          </div>
+        }
+      </div>
+      @if (directory().hasMore) {
+        <nav class="pagination" aria-label="More subjects">
+          <span>{{ directory().items.length }} of {{ directory().total | regionNumber }}</span>
+          <button
+            class="action"
+            type="button"
+            [disabled]="directory().moreStatus === 'loading'"
+            (click)="moreRequested.emit()"
+          >
+            {{
+              directory().moreStatus === 'loading'
+                ? 'Loading…'
+                : directory().moreStatus === 'error'
+                  ? 'Try again'
+                  : 'Show more subjects'
+            }}
+          </button>
+        </nav>
+      }
+    }
+    <p class="scope-note">
+      Counts reflect the current results. Names known to mean the same are joined; others appear as
+      the source gives them.
+    </p>
+  }
+</section>

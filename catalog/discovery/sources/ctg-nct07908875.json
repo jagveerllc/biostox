@@ -1,0 +1,56 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07908875",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=liver+disease&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "d583be1ca3fd3f6fc9ba511c9bb0b8f7f574c794a64fc645d2faaa1f4b02cc03",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07908875",
+      "briefTitle": "Upfront Lipid-Lowering Therapy With Statins Combined With Hybutimibe in Patients With Acute Ischemic Stroke or Transient Ischemic Attack."
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "First Affiliated Hospital of Wannan Medical College",
+      "class": "OTHER"
+    },
+    "conditions": [
+      "Ischemia Stroke",
+      "TIA (Transient Ischemic Attack)"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Atorvastatin"
+      },
+      {
+        "type": "DRUG",
+        "name": "Hybutimibe 10mg QD"
+      }
+    ],
+    "locations": []
+  },
+  "editorialSummary": "Registry record NCT07908875, first posted 2026-11-02; sponsor: First Affiliated Hospital of Wannan Medical College. Phase 3. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [],
+  "geographySources": []
+}

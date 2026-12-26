@@ -1,0 +1,151 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07841990",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=RNA&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "941b38bb40ad22a2735524a3e5eec3a8335f35ce5085d891208276eb4312323d",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07841990",
+      "briefTitle": "Substudy-01: A Study of Long-Acting HIV-1 Treatments Taken by Mouth in People With HIV-1 With Undetectable Virus Levels"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-09-25",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Gilead Sciences",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "HIV-1 Infection"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "B/F/TAF"
+      },
+      {
+        "type": "DRUG",
+        "name": "GS-3242"
+      },
+      {
+        "type": "DRUG",
+        "name": "Lenacapavir"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Midway Immunology and Research Center",
+        "city": "Ft. Pierce",
+        "state": "Florida",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 27.44671,
+          "lon": -80.32561
+        }
+      },
+      {
+        "facility": "The Crofoot Research Center, INC",
+        "city": "Houston",
+        "state": "Texas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 29.76328,
+          "lon": -95.36327
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07841990, first posted 2026-09-25; sponsor: Gilead Sciences. Phase 2. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Ft. Pierce, Florida, United States",
+      "latitude": 27.44671,
+      "longitude": -80.32561,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 2 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Houston, Texas, United States",
+      "latitude": 29.76328,
+      "longitude": -95.36327,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 2 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": [],
+  "publicCompanies": [
+    {
+      "symbol": "GILD",
+      "exchange": "Nasdaq",
+      "name": "Gilead Sciences, Inc.",
+      "role": "Lead sponsor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07841990",
+      "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Gilead Sciences; retained snapshot facts.sponsor.name"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "GILD",
+      "exchange": "Nasdaq",
+      "name": "Gilead Sciences, Inc.",
+      "cik": "0000882095",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.gilead.com/news/news-details/2017/gilead-sciences-completes-acquisition-of-kite-pharma-inc",
+      "identityLocator": "October 3, 2017 completion announcement; paragraph stating Kite became a wholly-owned subsidiary",
+      "identityNote": "The registry label Kite, A Gilead Company refers to the acquired Kite business. GILD is the listed parent; preserve Kite as the named study sponsor.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = GILD",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "GILEAD SCIENCES, INC."
+      },
+      "aliasEvidence": [
+        {
+          "aliases": [
+            "Kite, A Gilead Company"
+          ],
+          "relationship": "Parent of sponsor",
+          "sourceUrl": "https://www.gilead.com/news/news-details/2017/gilead-sciences-completes-acquisition-of-kite-pharma-inc",
+          "locator": "October 3, 2017 completion announcement; paragraph stating Kite became a wholly-owned subsidiary",
+          "note": "The registry label Kite, A Gilead Company refers to the acquired Kite business. GILD is the listed parent; preserve Kite as the named study sponsor."
+        }
+      ],
+      "itemEvidence": {
+        "itemId": "ctg-nct07841990",
+        "role": "Lead sponsor",
+        "sourceUrl": "https://clinicaltrials.gov/study/NCT07841990",
+        "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Gilead Sciences; retained snapshot facts.sponsor.name",
+        "sourceOrganization": "Gilead Sciences",
+        "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

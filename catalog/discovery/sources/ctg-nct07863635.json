@@ -1,0 +1,209 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07863635",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=RNA&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "941b38bb40ad22a2735524a3e5eec3a8335f35ce5085d891208276eb4312323d",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07863635",
+      "briefTitle": "A Study to Investigate the Immunogenicity and Safety of mRNA COVID-19 Variant-containing Formulations"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-07",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-27",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "ModernaTX, Inc.",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "SARS-CoV-2"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "BIOLOGICAL",
+        "name": "mRNA-1273"
+      },
+      {
+        "type": "BIOLOGICAL",
+        "name": "mRNA-1283"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Delricht Research @ Overland",
+        "city": "Overland Park",
+        "state": "Kansas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 38.98223,
+          "lon": -94.67079
+        }
+      },
+      {
+        "facility": "Delricht Research @ Louisville",
+        "city": "Louisville",
+        "state": "Kentucky",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 38.25424,
+          "lon": -85.75941
+        }
+      },
+      {
+        "facility": "Delricht Research @ Charlotte",
+        "city": "Charlotte",
+        "state": "North Carolina",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 35.22709,
+          "lon": -80.84313
+        }
+      },
+      {
+        "facility": "Delricht Research @ Magnolia Family Medicine",
+        "city": "Hendersonville",
+        "state": "Tennessee",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 36.30477,
+          "lon": -86.62
+        }
+      },
+      {
+        "facility": "Delricht Research @ Zomnir Family Medicine",
+        "city": "Prosper",
+        "state": "Texas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 33.23623,
+          "lon": -96.80111
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07863635, first posted 2026-10-07; sponsor: ModernaTX, Inc.. Phase 4. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [
+    {
+      "structureId": "cell-rna",
+      "role": "Study topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Clinical registry context; no efficacy finding is implied.",
+      "explanation": "The source title explicitly names “mRNA”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "protocolSection.identificationModule.briefTitle"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Overland Park, Kansas, United States",
+      "latitude": 38.98223,
+      "longitude": -94.67079,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 5 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Louisville, Kentucky, United States",
+      "latitude": 38.25424,
+      "longitude": -85.75941,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 5 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Charlotte, North Carolina, United States",
+      "latitude": 35.22709,
+      "longitude": -80.84313,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 5 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[2].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Hendersonville, Tennessee, United States",
+      "latitude": 36.30477,
+      "longitude": -86.62,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 5 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[3].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Prosper, Texas, United States",
+      "latitude": 33.23623,
+      "longitude": -96.80111,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 5 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[4].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": [],
+  "publicCompanies": [
+    {
+      "symbol": "MRNA",
+      "exchange": "Nasdaq",
+      "name": "Moderna, Inc.",
+      "role": "Parent of lead sponsor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07863635",
+      "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = ModernaTX, Inc.; retained snapshot facts.sponsor.name"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "MRNA",
+      "exchange": "Nasdaq",
+      "name": "Moderna, Inc.",
+      "cik": "0001682852",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/exhibit211subsidiaries1231.htm",
+      "identityLocator": "Exhibit 21.1, subsidiaries as of December 31, 2025; ModernaTX, Inc. row",
+      "identityNote": "ModernaTX, Inc. is listed among Moderna, Inc. subsidiaries. MRNA identifies the listed parent, not a separate ModernaTX share.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = MRNA",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "Moderna, Inc."
+      },
+      "aliasEvidence": [
+        {
+          "aliases": [
+            "ModernaTX, Inc."
+          ],
+          "relationship": "Parent of sponsor",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/exhibit211subsidiaries1231.htm",
+          "locator": "Exhibit 21.1, subsidiaries as of December 31, 2025; ModernaTX, Inc. row",
+          "note": "ModernaTX, Inc. is listed among Moderna, Inc. subsidiaries. MRNA identifies the listed parent, not a separate ModernaTX share."
+        }
+      ],
+      "itemEvidence": {
+        "itemId": "ctg-nct07863635",
+        "role": "Parent of lead sponsor",
+        "sourceUrl": "https://clinicaltrials.gov/study/NCT07863635",
+        "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = ModernaTX, Inc.; retained snapshot facts.sponsor.name",
+        "sourceOrganization": "ModernaTX, Inc.",
+        "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

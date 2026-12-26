@@ -1,0 +1,45 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT09990001",
+          "briefTitle": "E2E Stub Study of AZD0000 in Chronic Heart Failure"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "startDateStruct": { "date": "2027-01-15" },
+          "primaryCompletionDateStruct": { "date": "2027-09-30", "type": "ESTIMATED" },
+          "completionDateStruct": { "date": "2029-06-30" },
+          "studyFirstPostDateStruct": { "date": "2026-12-05" },
+          "lastUpdatePostDateStruct": { "date": "2026-12-05" }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": { "name": "AstraZeneca", "class": "INDUSTRY" }
+        },
+        "conditionsModule": {
+          "conditions": ["Chronic Heart Failure"],
+          "keywords": ["heart failure", "end-to-end test record"]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": ["PHASE2"],
+          "enrollmentInfo": { "count": 120 }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            { "type": "DRUG", "name": "AZD0000" },
+            { "type": "DRUG", "name": "Placebo" }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            { "city": "Boston", "state": "Massachusetts", "country": "United States", "geoPoint": { "lat": 42.35843, "lon": -71.05977 } },
+            { "city": "Gothenburg", "country": "Sweden", "geoPoint": { "lat": 57.70716, "lon": 11.96679 } }
+          ]
+        }
+      },
+      "hasResults": false
+    }
+  ]
+}

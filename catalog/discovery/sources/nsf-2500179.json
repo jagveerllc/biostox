@@ -1,0 +1,66 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2500179",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22soil+microbiome%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "759fe3c798f51450dda1b86d135af695e6a499dc024a34d6de1e7b415b70fe1a",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2500179",
+    "title": "Research Initiation Award: Molecular Dissection and Manipulation of Gene Networks and Soil Microbiome to Improve Low Nitrogen Tolerance in Quinoa",
+    "date": "08/18/2026",
+    "startDate": "09/01/2026",
+    "awardeeName": "Alabama State University",
+    "awardeeCity": "MONTGOMERY",
+    "awardeeStateCode": "AL",
+    "awardeeCountryCode": "US",
+    "perfCity": "MONTGOMERY",
+    "perfStateCode": "AL",
+    "perfCountryCode": "US",
+    "program": "Biotechnology, EXP PROG TO STIM COMP RES, UNDERGRADUATE EDUCATION",
+    "fundProgramName": "Hist Black Colleges and Univ"
+  },
+  "editorialSummary": "NSF award 2500179, recorded 2026-08-18, supports Alabama State University. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "soil",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Soil”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    },
+    {
+      "structureId": "agriculture",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies gene networks and soil microbiomes for low-nitrogen tolerance in quinoa.",
+      "locator": "NSF Awards API: title",
+      "role": "Reviewed application topic"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Montgomery, AL, United States",
+      "latitude": 32.348503,
+      "longitude": -86.267307,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Montgomery city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 0151000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "AL",
+      "GEOID": "0151000",
+      "NAME": "Montgomery city",
+      "INTPTLAT": "32.348503",
+      "INTPTLONG": "-86.267307"
+    }
+  ],
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

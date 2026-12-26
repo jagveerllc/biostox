@@ -1,0 +1,66 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2516839",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22food+safety%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "74fbaf3f807ad773646f09cdf901471b267a6d709bed36136248dcd8eb1faa63",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2516839",
+    "title": "Investigating PFAS Bioaccumulation Behavior, Uptake Mechanisms, and Food Quality Implications in Edible Crops",
+    "date": "07/21/2025",
+    "startDate": "11/01/2025",
+    "awardeeName": "SUNY at Albany",
+    "awardeeCity": "ALBANY",
+    "awardeeStateCode": "NY",
+    "awardeeCountryCode": "US",
+    "perfCity": "ALBANY",
+    "perfStateCode": "NY",
+    "perfCountryCode": "US",
+    "program": "",
+    "fundProgramName": "EnvE-Environmental Engineering"
+  },
+  "editorialSummary": "NSF award 2516839, recorded 2025-07-21, supports SUNY at Albany. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "consumer-food",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence.",
+      "locator": "NSF Awards API: title",
+      "role": "Reviewed application topic"
+    },
+    {
+      "structureId": "agriculture",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies PFAS uptake and food-quality implications in edible crops.",
+      "locator": "NSF Awards API: title",
+      "role": "Reviewed application topic"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Albany, NY, United States",
+      "latitude": 42.665745,
+      "longitude": -73.798353,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Albany city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 3601000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "NY",
+      "GEOID": "3601000",
+      "NAME": "Albany city",
+      "INTPTLAT": "42.665745",
+      "INTPTLONG": "-73.798353"
+    }
+  ],
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "revision": "2026-12-26.1",
+  "reviewedOn": "2026-11-04",
+  "catalogs": [
+    {
+      "id": "ml-models",
+      "name": "ML Models",
+      "description": "Models for predicting, understanding and designing biological systems."
+    },
+    {
+      "id": "open-source-software",
+      "name": "Open Source Software",
+      "description": "Open tools for biological analysis, laboratory workflows and research."
+    },
+    {
+      "id": "commercial-software",
+      "name": "Commercial Software",
+      "description": "Platforms for research, design, analysis and laboratory operations."
+    },
+    {
+      "id": "instruments",
+      "name": "Instruments",
+      "description": "Equipment for sequencing, imaging, automation and bioprocessing."
+    },
+    {
+      "id": "companies",
+      "name": "Companies",
+      "description": "Organizations building biotechnology across health, industry and the environment."
+    },
+    {
+      "id": "datasets",
+      "name": "Datasets",
+      "description": "Reference data and research collections for biology and machine learning."
+    }
+  ]
+}

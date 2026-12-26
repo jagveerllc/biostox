@@ -1,0 +1,307 @@
+---
+title: Configuration
+description: "Every Biostox setting, its default and its Helm value."
+---
+
+[Shared settings](shared-settings.md) has what every app reads the same way: the app's address, Accounts, the name and look,
+links, menus, proxies and request limits. This page has the rest. A setting is an environment variable with `__` in place of
+`:`, for example `Ai__Provider`, and an entry of a list has a number: `Catalogs__Curators__0`. Compose passes everything in
+`.env` to the API and the worker. With Helm, set the value in the third column. The API and the worker need the same settings.
+
+Everything here but `App:SigningSecret` is optional, and all but the live sources is off by default. Something that is off never stops the
+server. A wrong value does, and so does a provider without its key: the message names the setting.
+
+`config/appsettings.extra.json` next to the API is read last, as JSON (`{"Ingestion": {"Feeds": {...}}}`), so what it sets
+wins. The chart writes `config.extraAppSettings`, feeds and issuers there. Lists from two places are merged entry by entry:
+keep a whole list in one place.
+
+- [The app](#the-app)
+- [Ingestion](#ingestion)
+- [Catalogs](#catalogs)
+- [Agents and MCP](#agents-and-mcp)
+- [Ask (the assistant)](#ask-the-assistant)
+- [AI](#ai)
+- [Market data](#market-data)
+- [Database](#database)
+- [Worker](#worker)
+- [Helm Secret keys](#helm-secret-keys)
+
+## The app
+
+| Setting | Default | Helm | Meaning |
+| --- | --- | --- | --- |
+| `App:Role` | `api` | set by the chart | `api`, `worker` (the live sources and other background work) or `all` for both in one process |
+| `App:SigningSecret` | required | Secret key `signing-secret` | A random text of 32 characters or more, the same for all servers: `openssl rand -hex 32`. It encrypts the addresses that [briefings](workspaces.md#briefings) are posted to. To replace it, move the one from before to [`App:PreviousSigningSecrets`](shared-settings.md#server) |
+| `Features:assistant` | `true` | `config.features.assistant` | `false` turns [Ask](#ask-the-assistant) off for everyone, even with AI on |
+| `Commerce:Resources:assistant` | none | `config.commerce.resources.assistant` | Sells Ask on its own: a question then needs this purchase in Accounts |
+| `ASPNETCORE_ENVIRONMENT` | `Production` | `config.environment` | `Development` adds Swagger |
+| `Logging:LogLevel:Default` | `Information` | `config.extraAppSettings.Logging` | Standard ASP.NET Core logging |
+
+The pages of the menu, for [`Navigation:Order` and `Hidden`](shared-settings.md#links-and-menus), are `today`, `explore`, `calendar`,
+`programs` and `catalogs`. `Navigation:LandingPage` takes one of these, `new` or `views`. Without it, Biostox opens on Today.
+
+## Ingestion
+
+The worker keeps Explore fresh from public sources that need no key. [Sources](sources.md) says what each one provides, how
+often and how far back it is read, and its terms. A source that fails shows its error in Explore's Sources drawer, waits (5
+minutes, doubling to 6 hours, or what its `Retry-After` says) and never stops another one. Requests to one server stay at
+least 1.1 seconds apart.
+
+In the table, `<Source>` is `ClinicalTrials`, `NihReporter`, `Nsf`, `OpenFda`, `BioRxiv`, `MedRxiv`, `Sec`, `FdaMeetings`,
+`PubMed` or `BioTools`. Helm values are under `config.ingestion`, with the source in lower camel case (`sources.nihReporter`).
+
+| Setting | Default | Helm | Meaning |
+| --- | --- | --- | --- |
+| `Ingestion:Enabled` | `true` | `enabled` | `false` pauses every source. Stored records stay |
+| `Ingestion:Sources:<Source>:Enabled` | `true` | `sources.<source>.enabled` | |
+| `Ingestion:Sources:Sec:UserAgent` | none | `sources.sec.userAgent` | **The SEC source is off without it.** Your name and a contact email, as the SEC asks of automated clients: `Example Labs admin@example.org`. It also turns on [company figures](sources.md#company-financials-exclusivity-and-patents). Sent only to the SEC |
+| `Ingestion:Sources:PubMed:Email` | none | `sources.pubMed.email` | A contact address for PubMed, so that it can write to you before it blocks you |
+| `Ingestion:Feeds:<id>` | `fda-press-releases`, `nsf-news` | `feeds.<id>` | An RSS or Atom feed ([below](#feeds)) |
+| `Ingestion:Ai:Enabled` | `false` | `ai.enabled` | [AI enrichment](#ai-enrichment) of new records. Needs `Ai:Provider` |
+| `Ingestion:Ai:SuggestNames` | `false` | `ai.suggestNames` | AI [suggests which names mean the same drug or condition](sources.md#suggested-matches), for the [curators](#catalogs) to decide. Needs `Ai:Provider` |
+| `Ingestion:Ai:MaxTokensPerDay` | `200000` | `ai.maxTokensPerDay` | 1000 to 100000000 tokens per UTC day, for the whole server |
+
+### Feeds
+
+A feed has an ID of 1 to 55 lowercase letters, digits or hyphens. A new one needs `Url` and `Publisher`, and can have a
+`Label`, `Terms` (shown in the Sources drawer) and `Enabled`. Settings for a default feed's ID change that feed. Feeds are
+read every hour. One in your own network also has to be in [`Outbound:AllowedHosts`](shared-settings.md#server).
+
+```json
+{
+  "Ingestion": {
+    "Feeds": {
+      "example-news": {
+        "Url": "https://news.example.org/feed.xml",
+        "Publisher": "Example Agency",
+        "Terms": "The publisher's reuse terms."
+      },
+      "nsf-news": { "Enabled": false }
+    }
+  }
+}
+```
+
+Check a feed's reuse terms before adding it: Biostox stores each item's title,
+link, date and the feed's own summary (at most 500 characters) and shows them to
+every workspace.
+
+### AI enrichment
+
+Enrichment sends each new or changed record once, newest first, as
+untrusted data, and asks for a short summary and extra topic links, each
+quoting a passage of the record verbatim; output that fails those checks
+changes nothing. Accepted links are labelled with their basis (`ai`) and the
+record carries the provider, model and prompt version. It runs after the
+sources on each poll, a few records at a time, stops for the day at
+`MaxTokensPerDay`, and pauses for 15 minutes when the provider fails (a
+failed or timed-out call counts against the day's tokens at its estimate,
+since the provider may have billed it). Its tokens are the installation's cost: they are not metered to any workspace.
+Suggestions of names share the day's tokens and the pause, and don't need enrichment. A thousand names take about 250,000 tokens.
+Ingestion itself never needs AI.
+
+## Catalogs
+
+| Setting | Default | Helm | Meaning |
+| --- | --- | --- | --- |
+| `Catalogs:Curators` | none | `config.catalogs.curators` | The subjects (`sub`) in Accounts of the people who [review suggested tools](catalogs.md#suggest-a-tool-and-curation) and [names](sources.md#suggested-matches) and can hide entries, for the whole server. At most 100 |
+
+## Agents and MCP
+
+`Features:apiKeys`, `Features:mcp`, `Features:connectors` and the limits are [shared settings](shared-settings.md#features).
+[Set up your assistant](connect.md#turn-it-on-for-an-installation) says how to turn connections on in Accounts.
+
+| Setting | Default | Helm | Meaning |
+| --- | --- | --- | --- |
+| `Tools:MaxResultBytes` | `131072` | `config.tools.maxResultBytes` | 65536 to 4194304: the most one tool result may hold, in bytes. Longer lists are cut and say so. Ask uses the same tools |
+
+## Ask (the assistant)
+
+[Ask](agents.md#ask-the-in-app-assistant) needs an [AI provider](#ai) and a plan with `ai`. Helm values are under
+`config.assistant`.
+
+| Setting | Default | Helm | Meaning |
+| --- | --- | --- | --- |
+| `Assistant:RequestsPerHour` | `30` | `requestsPerHour` | 1 to 10000 questions a person may ask in an hour, one at a time |
+| `Assistant:MaxModelCallsPerWorkspacePerDay` | `500` | `maxModelCallsPerWorkspacePerDay` | Model calls of a workspace per UTC day. `0` is no limit |
+
+Fixed limits: a question is at most 2,000 characters. Its answer takes at most 6 tool steps, 8 model calls (repairs of
+unusable replies included) and 40,000 prompt tokens over all the calls. A model call may write 32,768 tokens, its thinking
+included, and a turn ends within 90 seconds of the question. One API process answers 4 questions at once, and three times as
+many can wait. A question and its answer are kept for 30 days, and a conversation until 30 days after its last question. A turn
+still running two minutes after its question (its API process stopped) is marked
+failed, at startup and every minute.
+
+## AI
+
+[Ask](#ask-the-assistant) and [enrichment](#ai-enrichment) need a provider: `gemini`, `vertex`, `openai` or `anthropic`. The
+provider, its key and its models are [shared settings](shared-settings.md#ai). Without one the app doesn't show Ask, and a question
+to the API answers 404 `feature-disabled`.
+
+Ask takes several short steps for each question, so long thinking gains nothing: with `Ai:ThinkingLevel=low`, Gemini Helium
+answered the same questions about twice as fast, for less than half the tokens, and more often completely.
+
+### Offering more than one model
+
+`Ai:Model` is the default: Ask uses it unless the person asking picks another one of `Ai:Models`, and enrichment always uses it.
+Without `Ai:Models` there is nothing to pick. A name that you leave out is made from the ID: `gemini-4-neon` shows as "Gemini 4
+Neon". Next to a model with a `UsageMultiplier` of 2 the menu says "(2x usage)".
+
+To charge each model at what it costs you, pick a price for one `ai_token`, such as the default model's price for an input token.
+Each weight is the model's own price for that kind of token divided by it: output that costs five times as much gets
+`OutputMultiplier: 5`, and cached input that costs a twentieth gets `CachedInputMultiplier: 0.05`. Thinking counts as output.
+
+```yaml
+config:
+  ai:
+    provider: vertex
+    projectId: my-project
+    model: gemini-3.5-flash-lite
+    models:
+      - { id: gemini-3.5-flash-lite, name: Flash Lite, outputMultiplier: 4 }
+      - { id: gemini-4-neon, usageMultiplier: 2, outputMultiplier: 8, cachedInputMultiplier: 0.5 }
+```
+
+With Compose, write `Ai__Models__0__Id=gemini-4-neon`, `Ai__Models__0__UsageMultiplier=2` and so on in `.env`.
+
+### Using a local model with Ollama
+
+1. Install [Ollama](https://ollama.com) on the host and pull a model, such as `ollama pull llama3.2`.
+2. With Compose, set in `.env`:
+
+   ```dotenv
+   Ai__Provider=openai
+   Ai__BaseUrl=http://host.docker.internal:11434/v1
+   Ai__Model=llama3.2
+   ```
+
+   `host.docker.internal` is the host, seen from the containers. On Linux, make Ollama listen beyond the host itself with
+   `OLLAMA_HOST=0.0.0.0`.
+3. In Kubernetes, run Ollama as a Service and use its address, such as `http://ollama.ollama.svc.cluster.local:11434/v1`, for
+   `config.ai.baseUrl`. With `networkPolicy.enabled`, add an `extraEgress` rule for its pods.
+
+Small local models write noticeably weaker answers than hosted ones.
+
+## Market data
+
+The Markets lens shows the public companies linked to developments. With a
+market data key it also shows each company's price, change and a chart of
+daily closes. Two providers serve it, called only by the worker (never by the
+API or the browser):
+
+| Provider | Used for | Free tier |
+|---|---|---|
+| [Finnhub](https://finnhub.io) | Quotes (price and change since the previous close). Daily closes too when Polygon isn't configured, if the plan includes them | Yes, 60 requests per minute |
+| [Polygon](https://polygon.io) | Daily closes for the charts | Yes, 5 requests per minute, end-of-day data |
+
+| Setting | Default | Helm | Meaning |
+| --- | --- | --- | --- |
+| `Finnhub:ApiKey`, `Polygon:ApiKey` | | Secret keys `finnhub-api-key`, `polygon-api-key` | |
+| `Finnhub:RequestsPerMinute` | `60` | `config.marketData.finnhub.requestsPerMinute` | What the worker sends at most, spaced evenly. The default is the free plan's limit. `0` turns the spacing off |
+| `Polygon:RequestsPerMinute` | `5` | `config.marketData.polygon.requestsPerMinute` | The same for Polygon |
+| `Markets:Issuers` | none | `config.markets.issuers` | Public companies to add to the bundled directory, or bundled ones to replace (same symbol). Each has a `Symbol` as the providers know it, an `Exchange`, a `Name`, an `IdentitySourceUrl` (where you checked it) and `Aliases` (at least one) |
+
+Each key works on its own. With either, the worker caches in the database:
+
+- a **quote** for every company about every 15 minutes, from Finnhub. While
+  the U.S. market is closed the last quote stays, and nothing is asked;
+- **daily closes** for the last six months once a day, from Polygon (or from
+  Finnhub without Polygon), one request per company.
+
+Requests go one at a time, so the worker stays within `RequestsPerMinute`: 700
+companies at 50 a minute take 14 minutes, and a lower limit makes quotes come
+less often.
+When a provider answers that it had too many requests, the worker waits as long
+as it says, at most 30 seconds, and asks again, three times in all. Two
+installations with the same key share its limit: give each its part in
+`RequestsPerMinute`.
+A request that fails or returns nothing changes nothing: the last good price
+stays, with its date. With only Polygon the lens shows each company's last
+close instead of a quote; with only Finnhub on a plan without daily candles
+it shows quotes without charts. The API's Markets endpoints read only that
+cache; without a key they return no prices at all, and a key that isn't set
+never stops startup. Run one worker replica: each process paces its own
+requests.
+
+**Adding companies.** The bundled directory lists the 28 identities reviewed
+with the collection and the pharmaceutical, biotech, diagnostics and research
+companies SEC EDGAR lists on U.S. exchanges ([sources](sources.md#market-data)).
+Verify any company you add the same way (symbol, exchange and legal name from
+an authoritative listing) before you list it: Biostox shows it as a verified
+listing. An entry for a bundled symbol replaces its identity and aliases, and
+the bundled directory's aliases are no longer added to it. Its aliases are the exact
+organization names (case, spacing and trailing punctuation ignored) that
+link a development's lead sponsor, collaborator, awardee, or an approval's
+sponsor or applicant to it. The
+process that migrates the database (`Database:Migrate` `startup` or `only`)
+applies the list on every start, after the bundled identities, and links the
+stored developments that name an alias. Correcting a configured alias
+also removes stale name matches and updates search. Reviewed and CIK links
+stay intact. Removing the whole entry leaves the stored company and its links.
+
+```json
+{
+  "Markets": {
+    "Issuers": [
+      {
+        "Symbol": "VRTX",
+        "Exchange": "Nasdaq",
+        "Name": "Vertex Pharmaceuticals Incorporated",
+        "IdentitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "Aliases": ["Vertex Pharmaceuticals Incorporated"]
+      }
+    ]
+  }
+}
+```
+
+**Display licences.** The providers license their data. Free plans are
+generally for personal use, and showing prices to the other users of your
+installation, or publicly, may need the provider's display or
+redistribution licence (and exchange agreements). Check each provider's terms
+before you turn market data on for others; see
+[self-hosting](self-hosting.md#market-data-providers).
+
+## Database
+
+[Shared settings](shared-settings.md#database) has the settings. Biostox keeps users, workspaces, usage records and the
+intelligence tables (records, subjects, companies, catalogs, follows and saved views) in one database. Whoever updates it also
+loads the bundled records, companies and catalogs, and the worker never does. Several servers may start at once. The database is
+made if it doesn't exist, and the user then needs the `CREATEDB` privilege. `/health/ready` checks it.
+
+The chart's `database.migrate` maps onto this:
+
+| `database.migrate` | Behaviour |
+|---|---|
+| `auto` (default) | `startup` with the bundled PostgreSQL, `job` with an external database |
+| `job` | A pre-install/pre-upgrade hook Job runs `Database:Migrate=only`; API pods use `skip`. The Job runs as `database.migrationJob.serviceAccount.name` (default `{release}-biostox-migrate`) |
+| `startup` | API pods migrate when they start |
+| `skip` | Nothing runs migrations; you do |
+
+## Worker
+
+The worker serves `/health/live` and `/health/ready` on port 8080 and starts after the API has migrated the database. It runs:
+
+| Work | When |
+| --- | --- |
+| The [live sources](#ingestion) | `Ingestion:Enabled` (the default) |
+| [Market data](#market-data) | A Finnhub or Polygon key |
+| Company figures from the SEC | `Ingestion:Sources:Sec:UserAgent` |
+| Charges to deliver, deleted accounts and deleted Teams | Always |
+
+Run one worker (`worker.replicaCount: 1`, the default). A second one can't run a source twice, but it would repeat the
+requests for prices and company figures.
+
+## Helm Secret keys
+
+The chart reads every secret from one Secret: `secrets.existingSecret`, or one it creates from the `secrets.*` values. With
+your own, every key that your settings need has to be there, or the pods don't start (`CreateContainerConfigError`).
+
+| Key | Value when the chart creates the Secret | Needed |
+| --- | --- | --- |
+| `accounts-client-secret` | `secrets.accountsClientSecret` | Always |
+| `signing-secret` | `secrets.signingSecret` | Always: `App:SigningSecret` |
+| `previous-signing-secret-0` to `-2` | `secrets.previousSigningSecrets` | No: `App:PreviousSigningSecrets` |
+| `database-password` | `secrets.databasePassword` (generated once for the bundled PostgreSQL) | Unless `externalDatabase.existingSecret` has it |
+| `ai-api-key` | `secrets.aiApiKey` | With `config.ai.provider: gemini` or `anthropic` |
+| `finnhub-api-key`, `polygon-api-key` | `secrets.finnhubApiKey`, `secrets.polygonApiKey` | No |

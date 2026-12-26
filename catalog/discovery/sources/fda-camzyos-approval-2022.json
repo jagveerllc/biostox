@@ -1,0 +1,123 @@
+{
+  "captureFormat": "biostox-bounded-source-extraction-v1",
+  "captureKind": "BoundedExtraction",
+  "sourceUrl": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-drug-improve-heart-function-adults-rare-heart-condition",
+  "sourceTitle": "FDA approves new drug to improve heart function in adults with rare heart condition",
+  "publisher": "U.S. Food and Drug Administration",
+  "publishedAt": "2022-04-29",
+  "retrievedAt": "2026-11-02",
+  "license": "FDA government-authored web text is public domain unless otherwise marked. Only bounded excerpts, bibliographic facts and editorial summaries retained; no third-party media.",
+  "captureNote": "This file retains selected passages and a curator-authored extraction. It is not a complete page capture. Its SHA-256 identifies these exact retained bytes only.",
+  "editorialSummary": "FDA approved mavacamten for adults with symptomatic NYHA class II–III obstructive hypertrophic cardiomyopathy. The source describes thickening of the heart muscle and obstruction of blood flow.",
+  "selectedPassages": [
+    {
+      "locator": "Action; Disease or Condition",
+      "text": "oHCM is a rare disease that occurs when the heart muscle thickens"
+    }
+  ],
+  "associationBasis": [
+    {
+      "structureId": "heart",
+      "role": "Indication",
+      "context": "Human adults; symptomatic obstructive hypertrophic cardiomyopathy",
+      "explanation": "The source explicitly describes heart-muscle thickening and obstructed cardiac blood flow.",
+      "locator": "Disease or Condition"
+    }
+  ],
+  "supplementalSources": [
+    {
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/214998Orig1s000Approv.pdf",
+      "title": "Camzyos approval package, NDA 214998",
+      "locator": "Cover page",
+      "editorialSummary": "The approval package gives April 28, 2022 as the approval date; the FDA web announcement was published April 29."
+    },
+    {
+      "kind": "ReviewedApplicantGeography",
+      "itemId": "fda-camzyos-approval-2022",
+      "city": "Brisbane",
+      "state": "CA",
+      "organization": "MyoKardia, Inc.",
+      "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/214998Orig1s000ltr.pdf",
+      "locator": "PDF page 1, applicant address block",
+      "role": "Regulatory applicant location",
+      "reviewedOn": "2026-11-03",
+      "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+      "context": "FDA correspondence identifies MyoKardia, Inc. in Brisbane, CA. This is the applicant mailing locality, not an inferred trial or manufacturing site.",
+      "coordinateSource": {
+        "USPS": "CA",
+        "GEOID": "0608310",
+        "NAME": "Brisbane city",
+        "INTPTLAT": "37.67575",
+        "INTPTLONG": "-122.383302",
+        "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+        "archiveSha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29"
+      }
+    }
+  ],
+  "geography": [
+    {
+      "label": "Brisbane, CA, United States",
+      "latitude": 37.67575,
+      "longitude": -122.383302,
+      "role": "Regulatory applicant location",
+      "context": "FDA correspondence identifies MyoKardia, Inc. in Brisbane, CA. This is the applicant mailing locality, not an inferred trial or manufacturing site. Coordinate is the Census 2025 representative point for Brisbane city, not a facility position.",
+      "locator": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/214998Orig1s000ltr.pdf; PDF page 1, applicant address block; Census GEOID 0608310, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "notes": [],
+  "geographyReviewNote": "FDA applicant locality verified from the cited original correspondence. Place/township coordinates are representative points from the cited Census gazetteer. No street address, personal addressee or copied PDF prose is retained.",
+  "publicCompanies": [
+    {
+      "symbol": "BMY",
+      "exchange": "NYSE",
+      "name": "Bristol Myers Squibb Company",
+      "role": "Product developer / parent of historical applicant",
+      "sourceUrl": "https://news.bms.com/news/corporate-financial/2022/U.S.-Food-and-Drug-Administration-Approves-Camzyos-mavacamten-for-the-Treatment-of-Adults-With-Symptomatic-New-York-Heart-Association-Class-II-III-ObstructiveHypertrophic-Cardiomyopathy-HCM-to-Improve-Functional-Capacity-and-Symptoms/default.aspx",
+      "locator": "April 28, 2022 release, opening paragraph identifying Bristol Myers Squibb (NYSE: BMY)"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "BMY",
+      "exchange": "NYSE",
+      "name": "Bristol Myers Squibb Company",
+      "cik": "0000014272",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://news.bms.com/news/corporate-financial/2020/Bristol-Myers-Squibb-Completes-Acquisition-of-MyoKardia-Strengthening-Companys-Leading-Cardiovascular-Franchise/default.aspx",
+      "identityLocator": "November 17, 2020 completion announcement; acquisition and mavacamten paragraphs",
+      "identityNote": "Bristol Myers Squibb completed the MyoKardia acquisition in 2020. MyoKardia is not treated as a current separately listed company.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = BMY",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "BRISTOL MYERS SQUIBB CO"
+      },
+      "aliasEvidence": [
+        {
+          "aliases": [
+            "MyoKardia",
+            "MyoKardia, Inc."
+          ],
+          "relationship": "Acquired subsidiary",
+          "sourceUrl": "https://news.bms.com/news/corporate-financial/2020/Bristol-Myers-Squibb-Completes-Acquisition-of-MyoKardia-Strengthening-Companys-Leading-Cardiovascular-Franchise/default.aspx",
+          "locator": "November 17, 2020 completion announcement; acquisition and mavacamten paragraphs",
+          "note": "Bristol Myers Squibb completed the MyoKardia acquisition in 2020. MyoKardia is not treated as a current separately listed company."
+        }
+      ],
+      "itemEvidence": {
+        "itemId": "fda-camzyos-approval-2022",
+        "role": "Product developer / parent of historical applicant",
+        "sourceUrl": "https://news.bms.com/news/corporate-financial/2022/U.S.-Food-and-Drug-Administration-Approves-Camzyos-mavacamten-for-the-Treatment-of-Adults-With-Symptomatic-New-York-Heart-Association-Class-II-III-ObstructiveHypertrophic-Cardiomyopathy-HCM-to-Improve-Functional-Capacity-and-Symptoms/default.aspx",
+        "locator": "April 28, 2022 release, opening paragraph identifying Bristol Myers Squibb (NYSE: BMY)",
+        "note": "BMS announced the Camzyos approval after acquiring MyoKardia in 2020. The original FDA applicant identity is retained independently."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

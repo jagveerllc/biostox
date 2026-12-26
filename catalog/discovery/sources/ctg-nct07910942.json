@@ -1,0 +1,101 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07910942",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=cell+therapy&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "b3d7b2f63ba2dbc161752ccce82690d4a79b3f04231557d18bc0d0ffe3dee292",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07910942",
+      "briefTitle": "A Phase 1 Trial of KAN-001 With Pembrolizumab, With or Without Chemotherapy, in Participants With PD-L1-Positive Non-Small Cell Lung Cancer"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Kanvas Biosciences",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Non-Small Cell Lung Cancer"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "BIOLOGICAL",
+        "name": "KAN-001"
+      },
+      {
+        "type": "BIOLOGICAL",
+        "name": "Pembrolizumab"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Taylor Cancer Research Center",
+        "city": "Maumee",
+        "state": "Ohio",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 41.56283,
+          "lon": -83.65382
+        }
+      },
+      {
+        "facility": "Centre hospitalier de l'Université de Montréal (CHUM)",
+        "city": "Montreal",
+        "state": "Quebec",
+        "country": "Canada",
+        "geoPoint": {
+          "lat": 45.50884,
+          "lon": -73.58781
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07910942, first posted 2026-11-02; sponsor: Kanvas Biosciences. Phase 1. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [
+    {
+      "structureId": "lungs",
+      "role": "Study topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Clinical registry context; no efficacy finding is implied.",
+      "explanation": "The source title explicitly names “Lung”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "protocolSection.identificationModule.briefTitle"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Maumee, Ohio, United States",
+      "latitude": 41.56283,
+      "longitude": -83.65382,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 2 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Montreal, Quebec, Canada",
+      "latitude": 45.50884,
+      "longitude": -73.58781,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 2 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

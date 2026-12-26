@@ -1,0 +1,202 @@
+{
+  "revision": "2026-12-07.1",
+  "reviewedOn": "2026-12-07",
+  "linksRecordedOn": "2026-10-03",
+  "tools": 63,
+  "imported": 36,
+  "merged": 26,
+  "excluded": [
+    {
+      "tool": "chopchop",
+      "reason": "No catalog fits: a free service that is neither open source under a stated licence, a model nor a dataset."
+    }
+  ],
+  "catalogCounts": {
+    "commercial-software": 2,
+    "datasets": 4,
+    "ml-models": 6,
+    "open-source-software": 29
+  },
+  "tagCounts": {
+    "commercial-software": {
+      "structural-biology": 2
+    },
+    "datasets": {
+      "genomics": 2,
+      "molecular-biology": 1,
+      "single-cell": 1
+    },
+    "ml-models": {
+      "programming-libraries": 1,
+      "protein-design": 2,
+      "protein-language-models": 1,
+      "single-cell": 1,
+      "structural-biology": 4,
+      "structure-prediction": 2
+    },
+    "open-source-software": {
+      "cheminformatics": 4,
+      "genomics": 9,
+      "image-analysis": 1,
+      "lab-automation": 1,
+      "lab-management": 2,
+      "machine-learning": 6,
+      "molecular-biology": 1,
+      "programming-libraries": 12,
+      "single-cell": 2,
+      "structural-biology": 6,
+      "workflow-management": 2
+    }
+  },
+  "merges": [
+    {
+      "tool": "alphafold3",
+      "into": "alphafold-3",
+      "by": "url"
+    },
+    {
+      "tool": "boltz",
+      "into": "boltz-2",
+      "by": "url"
+    },
+    {
+      "tool": "evo2",
+      "into": "evo-2",
+      "by": "url"
+    },
+    {
+      "tool": "rfdiffusion",
+      "into": "rfdiffusion",
+      "by": "url"
+    },
+    {
+      "tool": "proteinmpnn",
+      "into": "proteinmpnn",
+      "by": "url"
+    },
+    {
+      "tool": "scanpy",
+      "into": "scanpy",
+      "by": "url"
+    },
+    {
+      "tool": "seurat",
+      "into": "seurat",
+      "by": "url"
+    },
+    {
+      "tool": "scvi-tools",
+      "into": "scvi-tools",
+      "by": "url"
+    },
+    {
+      "tool": "cellpose",
+      "into": "cellpose",
+      "by": "url"
+    },
+    {
+      "tool": "napari",
+      "into": "napari",
+      "by": "url"
+    },
+    {
+      "tool": "fiji",
+      "into": "fiji",
+      "by": "url"
+    },
+    {
+      "tool": "qupath",
+      "into": "qupath",
+      "by": "url"
+    },
+    {
+      "tool": "stardist",
+      "into": "stardist",
+      "by": "url"
+    },
+    {
+      "tool": "nextflow",
+      "into": "nextflow",
+      "by": "url"
+    },
+    {
+      "tool": "snakemake",
+      "into": "snakemake",
+      "by": "url"
+    },
+    {
+      "tool": "galaxy",
+      "into": "galaxy",
+      "by": "url"
+    },
+    {
+      "tool": "biopython",
+      "into": "biopython",
+      "by": "url"
+    },
+    {
+      "tool": "gromacs",
+      "into": "gromacs",
+      "by": "review",
+      "reason": "Matched by name only (the directory links the source repository, Bio.Dev the project site)."
+    },
+    {
+      "tool": "openmm",
+      "into": "openmm",
+      "by": "url"
+    },
+    {
+      "tool": "rdkit",
+      "into": "rdkit",
+      "by": "url"
+    },
+    {
+      "tool": "benchling",
+      "into": "benchling-platform",
+      "by": "review",
+      "reason": "Bio.Dev lists the Benchling platform at its home page; the directory has it as Benchling Platform."
+    },
+    {
+      "tool": "opentrons",
+      "into": "company-opentrons",
+      "by": "review",
+      "reason": "Bio.Dev describes the Opentrons robots and their Python API; the directory has the company and both robots (Opentrons Flex, OT-2)."
+    },
+    {
+      "tool": "uniprot",
+      "into": "uniprot",
+      "by": "url"
+    },
+    {
+      "tool": "rcsb-pdb",
+      "into": "protein-data-bank",
+      "by": "url"
+    },
+    {
+      "tool": "alphafold-db",
+      "into": "alphafold-protein-structure-database",
+      "by": "url"
+    },
+    {
+      "tool": "snapgene",
+      "into": "snapgene",
+      "by": "url"
+    }
+  ],
+  "distinct": [
+    {
+      "tool": "cellxgene-census",
+      "website": "https://github.com/chanzuckerberg/cellxgene-census",
+      "reason": "The Census data API shares a home page with CZ CELLxGENE Discover; its repository is its website here."
+    }
+  ],
+  "droppedLinks": [
+    {
+      "tool": "elabftw",
+      "url": "https://doi.org/10.5334/jors.146",
+      "status": "DOI not registered (404)"
+    }
+  ],
+  "snapshotSha256": "26433ff1dbbf4714214e1aca7928fb1a5d5aa89922532640d17fb798b86bd3ad",
+  "biodevSha256": "3244e32bf357aba97694720d28f90936ec833cb641debf796df1d525ec77f0f8"
+}

@@ -1,0 +1,96 @@
+{
+ "studies": [
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07911553",
+     "briefTitle": "A Study to Evaluate Surovatamig Combined With R-CHOP in Participants of 18 to < 80 Years of Age With Previously Untreated Large B-cell Lymphoma With IPI Score 2 to 5"
+    },
+    "statusModule": {
+     "overallStatus": "NOT_YET_RECRUITING",
+     "startDateStruct": {
+      "date": "2026-12-22"
+     },
+     "completionDateStruct": {
+      "date": "2032-09-01"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2026-11-02"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-11-02"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "AstraZeneca",
+      "class": "INDUSTRY"
+     },
+     "collaborators": [
+      {
+       "name": "Parexel"
+      }
+     ]
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Large B-cell Lymphoma"
+     ],
+     "keywords": [
+      "IgG4 fully human CD19xCD3 bispecific T-cell engager",
+      "B-cell lymphoma",
+      "Polatuzumab vedotin",
+      "Prednisone",
+      "Rituximab",
+      "Cyclophosphamide",
+      "Vincristine",
+      "Doxorubicin",
+      "Surovatamig"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 1200
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "Surovatamig"
+      },
+      {
+       "type": "DRUG",
+       "name": "Rituximab"
+      },
+      {
+       "type": "DRUG",
+       "name": "Cyclophosphamide"
+      },
+      {
+       "type": "DRUG",
+       "name": "Doxorubicin"
+      },
+      {
+       "type": "DRUG",
+       "name": "Vincristine"
+      },
+      {
+       "type": "DRUG",
+       "name": "Prednisone"
+      },
+      {
+       "type": "DRUG",
+       "name": "Polatuzumab vedotin"
+      }
+     ]
+    },
+    "contactsLocationsModule": {}
+   }
+  }
+ ]
+}

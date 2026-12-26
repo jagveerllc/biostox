@@ -1,0 +1,62 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://reporter.nih.gov/project-details/11455309",
+  "publisher": "NIH RePORTER",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.reporter.nih.gov/v2/projects/search",
+  "apiRequestBody": {
+    "criteria": {
+      "fiscal_years": [
+        2025,
+        2026
+      ],
+      "advanced_text_search": {
+        "operator": "and",
+        "search_field": "projecttitle",
+        "search_text": "pancreas"
+      }
+    },
+    "limit": 35,
+    "include_fields": [
+      "ApplId",
+      "FiscalYear",
+      "ProjectNum",
+      "CoreProjectNum",
+      "ProjectTitle",
+      "Organization",
+      "AwardNoticeDate",
+      "ProjectStartDate",
+      "ProjectDetailUrl"
+    ]
+  },
+  "responseSha256": "26a15d2e8bf2400d4bb61b8e2853172e80c5cba4869f61b272190e631e8d34ae",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "appl_id": 11455309,
+    "fiscal_year": 2026,
+    "project_num": "1R01ES038122-01A1",
+    "core_project_num": "R01ES038122",
+    "project_title": "PFAS impacts on exocrine pancreas development, function, and recovery",
+    "project_start_date": "2026-08-13T00:00:00",
+    "award_notice_date": "2026-08-12T00:00:00",
+    "project_detail_url": "https://reporter.nih.gov/project-details/11455309",
+    "organization": {
+      "org_name": "UNIVERSITY OF MASSACHUSETTS AMHERST",
+      "org_city": "HADLEY",
+      "org_state": "MA",
+      "org_country": "UNITED STATES"
+    }
+  },
+  "editorialSummary": "NIH RePORTER lists award 1R01ES038122-01A1 to UNIVERSITY OF MASSACHUSETTS AMHERST, with award notice dated 2026-08-12. This is funded research, not evidence that the project has achieved its aims.",
+  "associationBasis": [
+    {
+      "structureId": "pancreas",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “pancreas”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "RePORTER Project API: project_title"
+    }
+  ],
+  "geography": [],
+  "geographySources": []
+}

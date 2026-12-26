@@ -1,0 +1,80 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://reporter.nih.gov/project-details/11537934",
+  "publisher": "NIH RePORTER",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.reporter.nih.gov/v2/projects/search",
+  "apiRequestBody": {
+    "criteria": {
+      "fiscal_years": [
+        2025,
+        2026
+      ],
+      "advanced_text_search": {
+        "operator": "and",
+        "search_field": "projecttitle",
+        "search_text": "RNA"
+      }
+    },
+    "limit": 35,
+    "include_fields": [
+      "ApplId",
+      "FiscalYear",
+      "ProjectNum",
+      "CoreProjectNum",
+      "ProjectTitle",
+      "Organization",
+      "AwardNoticeDate",
+      "ProjectStartDate",
+      "ProjectDetailUrl"
+    ]
+  },
+  "responseSha256": "8a11c70903806c2202bdc9b11c14a2728f295f0972bf40bf4e7d256cfa4182b5",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "appl_id": 11537934,
+    "fiscal_year": 2026,
+    "project_num": "7R01AI155416-05",
+    "core_project_num": "R01AI155416",
+    "project_title": "Regulation of RNA sensing and viral restriction by RNA structures",
+    "project_start_date": "2026-07-01T00:00:00",
+    "award_notice_date": "2026-07-17T00:00:00",
+    "project_detail_url": "https://reporter.nih.gov/project-details/11537934",
+    "organization": {
+      "org_name": "WASHINGTON UNIVERSITY",
+      "org_city": "SAINT LOUIS",
+      "org_state": "MO",
+      "org_country": "UNITED STATES"
+    }
+  },
+  "editorialSummary": "NIH RePORTER lists award 7R01AI155416-05 to WASHINGTON UNIVERSITY, with award notice dated 2026-07-17. This is funded research, not evidence that the project has achieved its aims.",
+  "associationBasis": [
+    {
+      "structureId": "cell-rna",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “RNA”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "RePORTER Project API: project_title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Saint Louis, MO, United States",
+      "latitude": 38.635699,
+      "longitude": -90.244582,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for St. Louis city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "organization.org_city/org_state; Census 2025 Places GEOID 2965000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "MO",
+      "GEOID": "2965000",
+      "NAME": "St. Louis city",
+      "INTPTLAT": "38.635699",
+      "INTPTLONG": "-90.244582"
+    }
+  ]
+}

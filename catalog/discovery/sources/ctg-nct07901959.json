@@ -1,0 +1,96 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07901959",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=gene+therapy&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "19fdbb4f781a18afd3e0733aea9131acd00ba15673e5f793077d74161c75003e",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07901959",
+      "briefTitle": "Safety and Tolerability of Metformin and Naproxen for Cancer Prevention in Fanconi Anemia"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-28",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-28",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Rockefeller University",
+      "class": "OTHER"
+    },
+    "conditions": [
+      "Fanconi Anemia",
+      "Head and Neck Cancer",
+      "Squamous Cell Carcinoma",
+      "Squamous Cell Cancer of Head and Neck (SCCHN)"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Metformin"
+      },
+      {
+        "type": "DRUG",
+        "name": "Naproxen Sodium"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "University of MInnesota",
+        "city": "Minneapolis",
+        "state": "Minnesota",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 44.97997,
+          "lon": -93.26384
+        }
+      },
+      {
+        "facility": "The Rockefeller University",
+        "city": "New York",
+        "state": "New York",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 40.71427,
+          "lon": -74.00597
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07901959, first posted 2026-10-28; sponsor: Rockefeller University. Phase 1. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Minneapolis, Minnesota, United States",
+      "latitude": 44.97997,
+      "longitude": -93.26384,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 2 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "New York, New York, United States",
+      "latitude": 40.71427,
+      "longitude": -74.00597,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 2 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2444610",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=fermentation&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "3b281c9b9d9007f8515699d77e06f77bb7dfafc5b25d6dac7a9ea594987583da",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2444610",
+    "title": "Doctoral Dissertation Research: Investigating the gut microbiome’s impact on fiber digestibility",
+    "date": "02/03/2025",
+    "startDate": "02/15/2025",
+    "awardeeName": "Northern Illinois University",
+    "awardeeCity": "DEKALB",
+    "awardeeStateCode": "IL",
+    "awardeeCountryCode": "US",
+    "perfCity": "DEKALB",
+    "perfStateCode": "IL",
+    "perfCountryCode": "US",
+    "program": "Biological Anthropology, GRADUATE INVOLVEMENT",
+    "fundProgramName": "Bio Anthro DDRI"
+  },
+  "editorialSummary": "NSF award 2444610, recorded 2025-02-03, supports Northern Illinois University. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Dekalb, IL, United States",
+      "latitude": 41.928186,
+      "longitude": -88.747585,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for DeKalb city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 1719161, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "IL",
+      "GEOID": "1719161",
+      "NAME": "DeKalb city",
+      "INTPTLAT": "41.928186",
+      "INTPTLONG": "-88.747585"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+<div class="controls">
+  <div class="segmented" role="group" aria-label="Rows">
+    @for (tab of tabs(); track tab.id) {
+      <a
+        [routerLink]="[]"
+        [queryParams]="tab.params"
+        queryParamsHandling="merge"
+        scroll="manual"
+        class="segment"
+        [class.segment-active]="rows().id === tab.id"
+        [attr.aria-current]="rows().id === tab.id ? 'true' : null"
+        >{{ tab.label }}</a
+      >
+    }
+  </div>
+  <app-study-scope [study]="study()" [usual]="usual()" [without]="phaseIds" />
+</div>
+
+@if (status() === 'error') {
+  <app-load-error compact message="The studies could not be counted." (retry)="retry()" />
+} @else if (landscape(); as landscape) {
+  @if (landscape.rows.length) {
+    <p class="note" role="status">
+      {{ landscape.studies | regionNumber }} {{ landscape.studies === 1 ? 'study' : 'studies' }} by
+      {{ landscape.total | regionNumber }} {{ rows().one }}{{ landscape.total === 1 ? '' : 's'
+      }}{{ studyLine() ? ' · ' + studyLine() : '' }}
+    </p>
+    <div
+      class="counts"
+      role="region"
+      tabindex="0"
+      [attr.aria-label]="'Studies by ' + rows().one + ' and phase'"
+      [attr.aria-busy]="status() === 'loading' || null"
+    >
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">{{ rows().label }}</th>
+            @for (phase of phases; track phase.id) {
+              <th scope="col">{{ phase.label }}</th>
+            }
+            @if (noPhase()) {
+              <th scope="col">No phase</th>
+            }
+            <th scope="col">Studies</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (row of shown(); track row.id) {
+            <tr>
+              <th scope="row">
+                <a [routerLink]="['/w', slug(), 's', row.id]">{{ row.label }}</a>
+              </th>
+              @for (phase of phases; track phase.id) {
+                @let count = row.phases[phase.id];
+                <td>
+                  @if (count) {
+                    <a
+                      class="cell"
+                      [style.--shade]="shade(count)"
+                      [routerLink]="['/w', slug(), 'explore']"
+                      [queryParams]="studies(row.id, phase.id)"
+                      [title]="phase.label + ' studies of ' + name() + ' and ' + row.label"
+                      >{{ count | regionNumber
+                      }}<span class="sr-only">
+                        {{ phase.label }} studies of {{ name() }} and {{ row.label }}</span
+                      ></a
+                    >
+                  } @else {
+                    <span class="sr-only">0</span>
+                  }
+                </td>
+              }
+              @if (noPhase()) {
+                <td>{{ row.noPhase || '' }}</td>
+              }
+              <td>
+                <a
+                  class="cell"
+                  [routerLink]="['/w', slug(), 'explore']"
+                  [queryParams]="studies(row.id)"
+                  >{{ row.studies | regionNumber
+                  }}<span class="sr-only"> studies of {{ name() }} and {{ row.label }}</span></a
+                >
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+    <p class="note">
+      A study in two phases counts in both.
+      @if (landscape.total > landscape.rows.length && all()) {
+        These are the {{ landscape.rows.length }} with the most studies. The CSV has more.
+      }
+    </p>
+    <div class="actions">
+      @if (landscape.rows.length > shown().length) {
+        <button type="button" class="btn btn-secondary btn-sm" (click)="all.set(true)">
+          Show {{ landscape.total > landscape.rows.length ? 'the first' : 'all' }}
+          {{ landscape.rows.length }}
+        </button>
+      }
+      <app-download-button [file]="csv" />
+    </div>
+  } @else {
+    <p class="note" role="status">
+      @if (landscape.studies) {
+        {{ landscape.studies | regionNumber }}
+        {{ landscape.studies === 1 ? 'study names' : 'studies name' }} no {{ rows().one }} besides
+        {{ name() }}.
+      } @else {
+        No studies of {{ name() }} here{{ study().length ? ' with these filters' : '' }}.
+      }
+      @if (study().length) {
+        <a
+          [routerLink]="[]"
+          [queryParams]="everyStudy()"
+          queryParamsHandling="merge"
+          scroll="manual"
+          >Count every study →</a
+        >
+      }
+    </p>
+  }
+} @else {
+  <p class="note" role="status">Counting the studies…</p>
+}

@@ -1,0 +1,219 @@
+:host {
+  display: block;
+  min-width: 0;
+  container-type: inline-size;
+}
+.market-explorer {
+  min-height: 100%;
+  padding: clamp(16px, 3cqi, 28px);
+  color: var(--color-fg);
+}
+.market-heading,
+.market-toolbar,
+.grid-heading,
+.selected-company {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+h2,
+h3 {
+  font: 500 24px/1.2 var(--font-display);
+  letter-spacing: -0.03em;
+  margin: 6px 0;
+}
+.market-intro,
+.empty-state p {
+  color: var(--color-fg-3);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.market-toolbar {
+  padding: 18px 0;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--color-line);
+}
+.company-search {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  width: min(100%, 300px);
+  padding: 10px 12px;
+  background: var(--color-canvas);
+  border: 1px solid var(--color-line-strong);
+  border-radius: 8px;
+}
+.company-search svg {
+  width: 17px;
+  color: var(--color-fg-3);
+}
+.company-search input {
+  flex: 1;
+  min-width: 0;
+  outline: none;
+  font-size: 13px;
+}
+.company-search:focus-within {
+  outline: 2px solid var(--accent-fg);
+}
+.scope-controls,
+.view-controls,
+.sort-controls,
+.period-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+button {
+  color: var(--color-fg-2);
+  font-size: 12px;
+  padding: 8px 12px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+}
+button:hover {
+  color: var(--color-fg);
+  border-color: var(--color-line-strong);
+}
+button[aria-pressed='true'],
+.empty-state button,
+.more button {
+  color: var(--accent-fg);
+  border-color: var(--color-accent-line);
+  background: var(--color-accent-soft);
+}
+.scope-controls span {
+  margin-left: 6px;
+  font: 11px var(--font-mono);
+}
+.selected-company {
+  position: relative;
+  margin-bottom: 16px;
+  border: 1px solid var(--color-warning-fg);
+  border-radius: 10px;
+  padding: 16px 46px 16px 18px;
+  background: color-mix(in srgb, var(--color-warning-fg) 8%, transparent);
+}
+.selected-name {
+  flex: 1;
+  min-width: 0;
+}
+.selected-name .eyebrow {
+  color: var(--color-warning-fg);
+}
+h3 {
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+.selected-name p:last-child,
+.grid-heading {
+  color: var(--color-fg-2);
+  font-size: 12px;
+}
+.company-link {
+  color: var(--accent-fg);
+}
+.company-link:hover {
+  text-decoration: underline;
+}
+.selected-price {
+  display: grid;
+  gap: 5px;
+  text-align: right;
+}
+.selected-price strong {
+  font: 500 19px/1.2 var(--font-mono);
+}
+.selected-price small,
+.selected-price span {
+  font-size: 11px;
+  color: var(--color-fg-2);
+}
+.clear-selection {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  font-size: 20px;
+  line-height: 1;
+  padding: 6px 9px;
+}
+.grid-heading {
+  padding-bottom: 14px;
+}
+.grid-heading > span {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.period-controls button {
+  font: 12px var(--font-mono);
+}
+.more {
+  margin-top: 18px;
+}
+.market-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 265px), 1fr));
+  gap: 12px;
+}
+.empty-state {
+  grid-column: 1 / -1;
+  padding: 36px 12px;
+  text-align: center;
+}
+.empty-state button {
+  margin-top: 12px;
+}
+.market-note {
+  display: flex;
+  gap: 10px;
+  padding-top: 20px;
+  color: var(--color-fg-3);
+  font-size: 12px;
+  line-height: 1.6;
+}
+.note-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-fg);
+  flex: none;
+  margin-top: 6px;
+}
+@container (max-width: 740px) {
+  .company-search {
+    width: 100%;
+  }
+}
+@container (max-width: 520px) {
+  .selected-price {
+    text-align: left;
+    flex-basis: 100%;
+  }
+}
+@media (forced-colors: active) {
+  button[aria-pressed='true'] {
+    border-color: Highlight;
+  }
+}
+
+@media (max-width: 850px) {
+  .market-heading .eyebrow {
+    display: none;
+  }
+  .company-search {
+    width: 100%;
+  }
+  .company-search input {
+    font-size: 16px;
+  }
+  .market-toolbar {
+    padding-block: 12px;
+    gap: 6px;
+  }
+  .market-toolbar button {
+    min-height: 40px;
+  }
+}

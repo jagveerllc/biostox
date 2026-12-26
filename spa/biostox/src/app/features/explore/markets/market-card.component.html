@@ -1,0 +1,101 @@
+<article
+  class="market-card"
+  [class.selected]="selected()"
+  [class.priced]="marketData"
+  [attr.data-symbol]="row().company.symbol"
+>
+  <button
+    type="button"
+    class="company-button"
+    [attr.aria-pressed]="selected()"
+    (click)="chosen.emit()"
+    (keydown.arrowleft)="chart()?.move(-1, $event)"
+    (keydown.arrowright)="chart()?.move(1, $event)"
+    (blur)="chart()?.clear()"
+  >
+    <span class="card-identity">
+      <span class="company-identity">
+        <span class="company-meta"
+          ><strong>{{ row().company.symbol }}</strong
+          ><span>{{ row().company.exchange }}</span>
+          @if (row().following) {
+            <span class="following-badge">Following</span>
+          }
+        </span>
+        <span class="company-name">{{ row().company.name }}</span>
+      </span>
+      @if (selected()) {
+        <span class="selected-check" aria-hidden="true">✓</span>
+      }
+    </span>
+    @if (marketData) {
+      <span class="card-price">
+        @if (row().quote; as quote) {
+          <strong class="quote-price"
+            >{{ price(quote.price, quote.currency) }} <span>{{ quote.currency }}</span></strong
+          >
+          <span
+            class="day-change"
+            [class.positive]="quote.change > 0"
+            [class.negative]="quote.change < 0"
+            >{{ signed(quote.change) }} ({{ percent(quote.changePercent) }}) <small>1D</small></span
+          >
+        } @else if (row().lastClose; as close) {
+          <strong class="quote-price"
+            >{{ price(close.close, row().currency) }} <span>{{ row().currency }}</span></strong
+          >
+          <span class="day-change"><small>Last close</small></span>
+        } @else {
+          <span class="unavailable-price">{{
+            listLoading() || row().history?.status === 'loading'
+              ? 'Loading price…'
+              : 'Price unavailable'
+          }}</span>
+        }
+      </span>
+      <app-market-price-chart
+        [symbol]="row().company.symbol"
+        [history]="row().history?.bars ?? []"
+        [currency]="row().currency"
+        [period]="period()"
+        [loading]="row().history?.status === 'loading'"
+      />
+    }
+    @if (!marketData && maxMatches()) {
+      <span class="comparison" aria-hidden="true">
+        <span [style.width.%]="(100 * row().matches) / maxMatches()"></span>
+      </span>
+    }
+    <span [appRecordMetric]="row().company.symbol"></span>
+    <span class="card-developments">
+      <span
+        ><strong>{{ row().matches | regionNumber }}</strong>
+        {{ row().matches === 1 ? 'development' : 'developments' }}
+        @if (row().linked !== null && row().linked !== row().matches) {
+          <small>of {{ row().linked | regionNumber }} linked</small>
+        }
+      </span>
+      <span class="explore-link">Explore <span aria-hidden="true">→</span></span>
+    </span>
+  </button>
+  @if (marketData) {
+    <div class="card-source">
+      @if (row().quote; as quote) {
+        <span class="quote-source"
+          >Prices from {{ quote.provider }}, as of
+          <time [attr.datetime]="quote.asOf">{{ asOf(quote.asOf) }}</time></span
+        >
+        @if (row().history?.provider && row().history?.provider !== quote.provider) {
+          <span class="quote-source">Chart: daily closes from {{ row().history?.provider }}</span>
+        }
+      } @else if (row().lastClose; as close) {
+        <span class="quote-source"
+          >Prices from {{ row().history?.provider }}, as of the close on
+          <time [attr.datetime]="close.date">{{ tradingDay(close.date) }}</time></span
+        >
+      } @else {
+        <span>No price from the provider yet</span>
+      }
+    </div>
+  }
+</article>

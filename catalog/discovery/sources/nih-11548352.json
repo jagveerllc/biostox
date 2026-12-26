@@ -1,0 +1,80 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://reporter.nih.gov/project-details/11548352",
+  "publisher": "NIH RePORTER",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.reporter.nih.gov/v2/projects/search",
+  "apiRequestBody": {
+    "criteria": {
+      "fiscal_years": [
+        2025,
+        2026
+      ],
+      "advanced_text_search": {
+        "operator": "and",
+        "search_field": "projecttitle",
+        "search_text": "genome editing"
+      }
+    },
+    "limit": 35,
+    "include_fields": [
+      "ApplId",
+      "FiscalYear",
+      "ProjectNum",
+      "CoreProjectNum",
+      "ProjectTitle",
+      "Organization",
+      "AwardNoticeDate",
+      "ProjectStartDate",
+      "ProjectDetailUrl"
+    ]
+  },
+  "responseSha256": "ebd0d6440878ea0d567e726e3d8a8d22ee5c750bb3cbcc0ea59c5a5a816d8003",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "appl_id": 11548352,
+    "fiscal_year": 2026,
+    "project_num": "3U19NS132304-04S1",
+    "core_project_num": "U19NS132304",
+    "project_title": "Preclinical Genome Editing for Rare Neurological Diseases",
+    "project_start_date": "2023-05-16T00:00:00",
+    "award_notice_date": "2026-08-26T00:00:00",
+    "project_detail_url": "https://reporter.nih.gov/project-details/11548352",
+    "organization": {
+      "org_name": "JACKSON LABORATORY",
+      "org_city": "BAR HARBOR",
+      "org_state": "ME",
+      "org_country": "UNITED STATES"
+    }
+  },
+  "editorialSummary": "NIH RePORTER lists award 3U19NS132304-04S1 to JACKSON LABORATORY, with award notice dated 2026-08-26. This is funded research, not evidence that the project has achieved its aims.",
+  "associationBasis": [
+    {
+      "structureId": "cell-genome",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Genome”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "RePORTER Project API: project_title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Bar Harbor, ME, United States",
+      "latitude": 44.381307,
+      "longitude": -68.211131,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Bar Harbor CDP, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "organization.org_city/org_state; Census 2025 Places GEOID 2302830, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "ME",
+      "GEOID": "2302830",
+      "NAME": "Bar Harbor CDP",
+      "INTPTLAT": "44.381307",
+      "INTPTLONG": "-68.211131"
+    }
+  ]
+}

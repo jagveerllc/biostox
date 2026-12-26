@@ -1,0 +1,80 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://reporter.nih.gov/project-details/11350905",
+  "publisher": "NIH RePORTER",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.reporter.nih.gov/v2/projects/search",
+  "apiRequestBody": {
+    "criteria": {
+      "fiscal_years": [
+        2025,
+        2026
+      ],
+      "advanced_text_search": {
+        "operator": "and",
+        "search_field": "projecttitle",
+        "search_text": "membrane"
+      }
+    },
+    "limit": 35,
+    "include_fields": [
+      "ApplId",
+      "FiscalYear",
+      "ProjectNum",
+      "CoreProjectNum",
+      "ProjectTitle",
+      "Organization",
+      "AwardNoticeDate",
+      "ProjectStartDate",
+      "ProjectDetailUrl"
+    ]
+  },
+  "responseSha256": "b93db0d702ccc0744cc99c3c5e9672f2fcedd79e1d838b799e5701677696703e",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "appl_id": 11350905,
+    "fiscal_year": 2026,
+    "project_num": "5RM1GM149406-04",
+    "core_project_num": "RM1GM149406",
+    "project_title": "Understanding how membrane composition directs membrane protein structure and function",
+    "project_start_date": "2023-06-01T00:00:00",
+    "award_notice_date": "2026-06-11T00:00:00",
+    "project_detail_url": "https://reporter.nih.gov/project-details/11350905",
+    "organization": {
+      "org_name": "YALE UNIVERSITY",
+      "org_city": "NEW HAVEN",
+      "org_state": "CT",
+      "org_country": "UNITED STATES"
+    }
+  },
+  "editorialSummary": "NIH RePORTER lists award 5RM1GM149406-04 to YALE UNIVERSITY, with award notice dated 2026-06-11. This is funded research, not evidence that the project has achieved its aims.",
+  "associationBasis": [
+    {
+      "structureId": "cell-boundary",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “membrane protein”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "RePORTER Project API: project_title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "New Haven, CT, United States",
+      "latitude": 41.310809,
+      "longitude": -72.924953,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for New Haven city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "organization.org_city/org_state; Census 2025 Places GEOID 0952000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "CT",
+      "GEOID": "0952000",
+      "NAME": "New Haven city",
+      "INTPTLAT": "41.310809",
+      "INTPTLONG": "-72.924953"
+    }
+  ]
+}

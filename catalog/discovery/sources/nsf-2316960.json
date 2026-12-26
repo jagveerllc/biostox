@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2316960",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22soil+microbiome%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "759fe3c798f51450dda1b86d135af695e6a499dc024a34d6de1e7b415b70fe1a",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2316960",
+    "title": "Bacterial-based Biosensor Digital Twin for Microbial Community Sensing (US-Ireland-R&D Partnership)",
+    "date": "08/30/2023",
+    "startDate": "09/01/2023",
+    "awardeeName": "University of Nebraska-Lincoln",
+    "awardeeCity": "LINCOLN",
+    "awardeeStateCode": "NE",
+    "awardeeCountryCode": "US",
+    "perfCity": "Lincoln",
+    "perfStateCode": "NE",
+    "perfCountryCode": "US",
+    "program": "International Partnerships, SENSORS AND SENSING SYSTEMS, US/IRELAND R & D, Sensor Technology, EXP PROG TO STIM COMP RES",
+    "fundProgramName": "EPSCoR Co-Funding, BIOSENS-Biosensing"
+  },
+  "editorialSummary": "NSF award 2316960, recorded 2023-08-30, supports University of Nebraska-Lincoln. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Lincoln, NE, United States",
+      "latitude": 40.810284,
+      "longitude": -96.674856,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Lincoln city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 3128000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "NE",
+      "GEOID": "3128000",
+      "NAME": "Lincoln city",
+      "INTPTLAT": "40.810284",
+      "INTPTLONG": "-96.674856"
+    }
+  ]
+}

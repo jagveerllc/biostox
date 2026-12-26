@@ -1,0 +1,133 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07903506",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=cell+therapy&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "d73379fe82aaf9c1891cebb1008fdb12a6f4c146c7eba22eb75fb1e86383651b",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07903506",
+      "briefTitle": "To Evaluate Safety and Efficacy of Anitocabtagene Autoleucel Versus Autologous Stem Cell Transplant in Newly Diagnosed Multiple Myeloma"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-29",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Kite, A Gilead Company",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Newly Diagnosed Multiple Myeloma"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Anitocabtagene Autoleucel"
+      },
+      {
+        "type": "DRUG",
+        "name": "Isatuximab"
+      },
+      {
+        "type": "DRUG",
+        "name": "Bortezomib"
+      },
+      {
+        "type": "DRUG",
+        "name": "Lenalidomide"
+      },
+      {
+        "type": "DRUG",
+        "name": "Dexamethasone"
+      },
+      {
+        "type": "DRUG",
+        "name": "Fludarabine"
+      },
+      {
+        "type": "DRUG",
+        "name": "Cyclophosphamide"
+      },
+      {
+        "type": "DRUG",
+        "name": "Melphalan"
+      }
+    ],
+    "locations": []
+  },
+  "editorialSummary": "Registry record NCT07903506, first posted 2026-10-29; sponsor: Kite, A Gilead Company. Phase 3. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [],
+  "geographySources": [],
+  "publicCompanies": [
+    {
+      "symbol": "GILD",
+      "exchange": "Nasdaq",
+      "name": "Gilead Sciences, Inc.",
+      "role": "Parent of lead sponsor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07903506",
+      "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Kite, A Gilead Company; retained snapshot facts.sponsor.name"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "GILD",
+      "exchange": "Nasdaq",
+      "name": "Gilead Sciences, Inc.",
+      "cik": "0000882095",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.gilead.com/news/news-details/2017/gilead-sciences-completes-acquisition-of-kite-pharma-inc",
+      "identityLocator": "October 3, 2017 completion announcement; paragraph stating Kite became a wholly-owned subsidiary",
+      "identityNote": "The registry label Kite, A Gilead Company refers to the acquired Kite business. GILD is the listed parent; preserve Kite as the named study sponsor.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = GILD",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "GILEAD SCIENCES, INC."
+      },
+      "aliasEvidence": [
+        {
+          "aliases": [
+            "Kite, A Gilead Company"
+          ],
+          "relationship": "Parent of sponsor",
+          "sourceUrl": "https://www.gilead.com/news/news-details/2017/gilead-sciences-completes-acquisition-of-kite-pharma-inc",
+          "locator": "October 3, 2017 completion announcement; paragraph stating Kite became a wholly-owned subsidiary",
+          "note": "The registry label Kite, A Gilead Company refers to the acquired Kite business. GILD is the listed parent; preserve Kite as the named study sponsor."
+        }
+      ],
+      "itemEvidence": {
+        "itemId": "ctg-nct07903506",
+        "role": "Parent of lead sponsor",
+        "sourceUrl": "https://clinicaltrials.gov/study/NCT07903506",
+        "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Kite, A Gilead Company; retained snapshot facts.sponsor.name",
+        "sourceOrganization": "Kite, A Gilead Company",
+        "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

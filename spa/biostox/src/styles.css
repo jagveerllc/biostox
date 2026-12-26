@@ -1,0 +1,6 @@
+@import 'tailwindcss';
+@import '@jagveer/design/tailwind.css';
+@import '@jagveer/design/instance.css';
+@import './styles/discovery.css';
+@import './accent.css';
+@source '../node_modules/@jagveer/platform/fesm2022/*.mjs';

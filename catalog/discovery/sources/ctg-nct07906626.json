@@ -1,0 +1,90 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07906626",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=lung+cancer&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "b5a7383534f3f179e4777c66350a5db08e605000ee20f6e89fb9a798192941c6",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07906626",
+      "briefTitle": "Snakehead Fish Extract and Curcumin Co-Supplementation in Advanced Lung Cancer on Inflammation, Nutritional Status, and Quality of Life"
+    },
+    "status": {
+      "overallStatus": "COMPLETED",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-30",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Universitas Sumatera Utara",
+      "class": "OTHER"
+    },
+    "conditions": [
+      "Lung Cancer (NSCLC)"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Snakehead Fish Extract and Curcumin"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Universitas Sumatera Utara",
+        "city": "Medan",
+        "state": "North Sumatra",
+        "country": "Indonesia",
+        "geoPoint": {
+          "lat": 3.58333,
+          "lon": 98.66667
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07906626, first posted 2026-10-30; sponsor: Universitas Sumatera Utara. NA. Status at capture: completed. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [
+    {
+      "structureId": "lungs",
+      "role": "Study topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Clinical registry context; no efficacy finding is implied.",
+      "explanation": "The source title explicitly names “Lung”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "protocolSection.identificationModule.briefTitle"
+    },
+    {
+      "structureId": "consumer-food",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained title names a nutritional co-supplementation study. This is clinical research in advanced lung cancer, not dietary advice or an established consumer benefit.",
+      "locator": "protocolSection.identificationModule.briefTitle",
+      "role": "Reviewed application topic"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Medan, North Sumatra, Indonesia",
+      "latitude": 3.58333,
+      "longitude": 98.66667,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 1 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": [],
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

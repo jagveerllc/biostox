@@ -1,0 +1,55 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2601782",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=aquaculture&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "ef9daa91325d2066c2962055ded8bb4f14313b03663ef90e0af3138e756c9f38",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2601782",
+    "title": "Collaborative Research: An Integrative Approach To Examine Freshwater Mussel Physiological Responses to Multiple Stressors",
+    "date": "07/15/2026",
+    "startDate": "01/01/2027",
+    "awardeeName": "Auburn University",
+    "awardeeCity": "AUBURN",
+    "awardeeStateCode": "AL",
+    "awardeeCountryCode": "US",
+    "perfCity": "AUBURN",
+    "perfStateCode": "AL",
+    "perfCountryCode": "US",
+    "program": "Artificial Intelligence (AI), Biotechnology, EXP PROG TO STIM COMP RES",
+    "fundProgramName": "Cell, Dev, & Physio"
+  },
+  "editorialSummary": "NSF award 2601782, recorded 2026-07-15, supports Auburn University. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "water",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Freshwater”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Auburn, AL, United States",
+      "latitude": 32.607122,
+      "longitude": -85.490959,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Auburn city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 0103076, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "AL",
+      "GEOID": "0103076",
+      "NAME": "Auburn city",
+      "INTPTLAT": "32.607122",
+      "INTPTLONG": "-85.490959"
+    }
+  ]
+}

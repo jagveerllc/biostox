@@ -1,0 +1,311 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07901751",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=gene+therapy&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "19fdbb4f781a18afd3e0733aea9131acd00ba15673e5f793077d74161c75003e",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07901751",
+      "briefTitle": "Study to Evaluate the Efficacy of a Single Intravitreal Injection of RTx-015 in Participants With Retinitis Pigmentosa (PERCEPT)"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-28",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-28",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Ray Therapeutics, Inc.",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Retinitis Pigmentosa (RP)",
+      "Inherited Retinal Diseases"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "RTx-015"
+      },
+      {
+        "type": "OTHER",
+        "name": "Sham Control"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "RayTx Clinical Site",
+        "city": "Phoenix",
+        "state": "Arizona",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 33.44838,
+          "lon": -112.07404
+        }
+      },
+      {
+        "facility": "RayTx Clinical Site",
+        "city": "Bakersfield",
+        "state": "California",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 35.37329,
+          "lon": -119.01871
+        }
+      },
+      {
+        "facility": "RayTx Clinical Site",
+        "city": "Beverly Hills",
+        "state": "California",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 34.07362,
+          "lon": -118.40036
+        }
+      },
+      {
+        "facility": "RayTx Clinical Site",
+        "city": "Santa Barbara",
+        "state": "California",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 34.42083,
+          "lon": -119.69819
+        }
+      },
+      {
+        "facility": "RayTx Clinical Site",
+        "city": "Deerfield Beach",
+        "state": "Florida",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 26.31841,
+          "lon": -80.09977
+        }
+      },
+      {
+        "facility": "RayTx Clinical Site",
+        "city": "‘Aiea",
+        "state": "Hawaii",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 21.38222,
+          "lon": -157.93361
+        }
+      },
+      {
+        "facility": "RayTx Clinical Site",
+        "city": "Oak Park",
+        "state": "Illinois",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 41.88503,
+          "lon": -87.7845
+        }
+      },
+      {
+        "facility": "RayTx Clinical Site",
+        "city": "Detroit",
+        "state": "Michigan",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 42.33143,
+          "lon": -83.04575
+        }
+      },
+      {
+        "facility": "RayTx Clinical Site",
+        "city": "Edina",
+        "state": "Minnesota",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 44.88969,
+          "lon": -93.34995
+        }
+      },
+      {
+        "facility": "RayTx Clinical Site",
+        "city": "Bloomfield",
+        "state": "New Jersey",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 40.80677,
+          "lon": -74.18542
+        }
+      },
+      {
+        "facility": "RayTx Clinical Site",
+        "city": "Greensboro",
+        "state": "North Carolina",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 36.07264,
+          "lon": -79.79198
+        }
+      },
+      {
+        "facility": "RayTx Clinical Site",
+        "city": "Portland",
+        "state": "Oregon",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 45.52345,
+          "lon": -122.67621
+        }
+      },
+      {
+        "facility": "RayTx Clinical Site",
+        "city": "Mt. Pleasant",
+        "state": "South Carolina",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 32.79407,
+          "lon": -79.86259
+        }
+      },
+      {
+        "facility": "RayTx Clinical Site",
+        "city": "San Antonio",
+        "state": "Texas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 29.42412,
+          "lon": -98.49363
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07901751, first posted 2026-10-28; sponsor: Ray Therapeutics, Inc.. Phase 2, Phase 3. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Phoenix, Arizona, United States",
+      "latitude": 33.44838,
+      "longitude": -112.07404,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 14 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Bakersfield, California, United States",
+      "latitude": 35.37329,
+      "longitude": -119.01871,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 14 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Beverly Hills, California, United States",
+      "latitude": 34.07362,
+      "longitude": -118.40036,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 14 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[2].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Santa Barbara, California, United States",
+      "latitude": 34.42083,
+      "longitude": -119.69819,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 14 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[3].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Deerfield Beach, Florida, United States",
+      "latitude": 26.31841,
+      "longitude": -80.09977,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 14 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[4].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "‘Aiea, Hawaii, United States",
+      "latitude": 21.38222,
+      "longitude": -157.93361,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 14 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[5].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Oak Park, Illinois, United States",
+      "latitude": 41.88503,
+      "longitude": -87.7845,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 14 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[6].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Detroit, Michigan, United States",
+      "latitude": 42.33143,
+      "longitude": -83.04575,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 14 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[7].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Edina, Minnesota, United States",
+      "latitude": 44.88969,
+      "longitude": -93.34995,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 14 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[8].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Bloomfield, New Jersey, United States",
+      "latitude": 40.80677,
+      "longitude": -74.18542,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 14 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[9].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Greensboro, North Carolina, United States",
+      "latitude": 36.07264,
+      "longitude": -79.79198,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 14 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[10].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Portland, Oregon, United States",
+      "latitude": 45.52345,
+      "longitude": -122.67621,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 14 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[11].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Mt. Pleasant, South Carolina, United States",
+      "latitude": 32.79407,
+      "longitude": -79.86259,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 14 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[12].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "San Antonio, Texas, United States",
+      "latitude": 29.42412,
+      "longitude": -98.49363,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 14 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[13].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

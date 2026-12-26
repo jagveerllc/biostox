@@ -1,0 +1,2849 @@
+{
+  "schemaVersion": 1,
+  "revision": "2026-12-26.1",
+  "reviewedOn": "2026-11-04",
+  "catalogs": [
+    {
+      "id": "ml-models",
+      "name": "ML Models",
+      "description": "Models for predicting, understanding and designing biological systems."
+    },
+    {
+      "id": "open-source-software",
+      "name": "Open Source Software",
+      "description": "Open tools for biological analysis, laboratory workflows and research."
+    },
+    {
+      "id": "commercial-software",
+      "name": "Commercial Software",
+      "description": "Platforms for research, design, analysis and laboratory operations."
+    },
+    {
+      "id": "instruments",
+      "name": "Instruments",
+      "description": "Equipment for sequencing, imaging, automation and bioprocessing."
+    },
+    {
+      "id": "companies",
+      "name": "Companies",
+      "description": "Organizations building biotechnology across health, industry and the environment."
+    },
+    {
+      "id": "datasets",
+      "name": "Datasets",
+      "description": "Reference data and research collections for biology and machine learning."
+    }
+  ],
+  "items": [
+    {
+      "id": "company-10x-genomics",
+      "name": "10x Genomics",
+      "description": "Develops instruments and assays for single-cell and spatial analysis of biological samples.",
+      "website": "https://www.10xgenomics.com/",
+      "organization": "10x Genomics",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "lab-tools",
+            "single-cell",
+            "spatial-biology"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Xenium platform — 10x Genomics",
+          "url": "https://www.10xgenomics.com/platforms/xenium",
+          "accessedOn": "2026-11-04"
+        },
+        {
+          "title": "Chromium X — 10x Genomics",
+          "url": "https://www.10xgenomics.com/instruments/chromium-x",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-agilent-technologies",
+      "name": "Agilent Technologies",
+      "description": "Provides analytical instruments, including Seahorse systems for studying live-cell energy metabolism.",
+      "website": "https://www.agilent.com/",
+      "organization": "Agilent Technologies",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "lab-tools",
+            "analytical-instruments",
+            "cell-analysis"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Seahorse XF Pro — Agilent instrument specification",
+          "url": "https://www.agilent.com/cs/library/specifications/public/specification-sheet-seahorse-xf-pro-5994-4264en-agilent.pdf",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "alphafold-2",
+      "name": "AlphaFold 2",
+      "description": "Predicts protein structures from amino-acid sequences. The official implementation also includes AlphaFold-Multimer models for protein complexes.",
+      "website": "https://github.com/google-deepmind/alphafold",
+      "organization": "Google DeepMind",
+      "license": "Apache-2.0 code; model parameters are CC-BY-4.0.",
+      "memberships": [
+        {
+          "catalogId": "ml-models",
+          "tags": [
+            "structure-prediction",
+            "protein-folding",
+            "molecular-interactions"
+          ]
+        },
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "structural-biology",
+            "protein-analysis"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "AlphaFold 2 — official project",
+          "url": "https://github.com/google-deepmind/alphafold",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "alphafold-3",
+      "name": "AlphaFold 3",
+      "description": "Models structures of biomolecular complexes involving proteins and other molecular components. Its inference code and model parameters are distributed under separate terms.",
+      "website": "https://github.com/google-deepmind/alphafold3",
+      "organization": "Google DeepMind",
+      "license": "Apache-2.0 source code; model parameters require access under the separate AlphaFold 3 terms.",
+      "memberships": [
+        {
+          "catalogId": "ml-models",
+          "tags": [
+            "structure-prediction",
+            "molecular-interactions"
+          ]
+        },
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "structural-biology",
+            "protein-analysis"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "AlphaFold 3 — official project",
+          "url": "https://github.com/google-deepmind/alphafold3",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "alphafold-protein-structure-database",
+      "name": "AlphaFold Protein Structure Database",
+      "description": "Provides predicted protein structures from AlphaFold with downloadable models and confidence information. It is maintained through a collaboration between Google DeepMind and EMBL-EBI.",
+      "website": "https://alphafold.ebi.ac.uk/",
+      "organization": "Google DeepMind and EMBL-EBI",
+      "license": "CC-BY-4.0.",
+      "memberships": [
+        {
+          "catalogId": "datasets",
+          "tags": [
+            "protein-structures",
+            "structure-prediction",
+            "proteins"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "AlphaFold Protein Structure Database — official project",
+          "url": "https://alphafold.ebi.ac.uk/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "ambr-250-high-throughput",
+      "name": "Ambr 250 High Throughput",
+      "description": "Automated multi-parallel bioreactor platform for bioprocess development using single-use culture vessels.",
+      "website": "https://www.sartorius.com/en/products/fermentation-bioreactors/ambr-multi-parallel-bioreactors/ambr-250-high-throughput",
+      "organization": "Sartorius",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "bioprocessing",
+            "fermentation",
+            "lab-automation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ambr 250 High Throughput — Sartorius",
+          "url": "https://www.sartorius.com/en/products/fermentation-bioreactors/ambr-multi-parallel-bioreactors/ambr-250-high-throughput",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "ambr-250-modular",
+      "name": "Ambr 250 Modular",
+      "description": "Parallel benchtop bioreactor system using small single-use vessels for process characterization and optimization.",
+      "website": "https://www.sartorius.com/en/products/fermentation-bioreactors/ambr-multi-parallel-bioreactors/ambr-250-modular",
+      "organization": "Sartorius",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "bioprocessing",
+            "fermentation",
+            "cell-culture"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ambr 250 Modular — Sartorius",
+          "url": "https://www.sartorius.com/en/products/fermentation-bioreactors/ambr-multi-parallel-bioreactors/ambr-250-modular",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "antismash",
+      "name": "antiSMASH",
+      "description": "Detects secondary-metabolite biosynthetic gene clusters in microbial genomes and provides sequence analysis of the identified regions.",
+      "website": "https://github.com/antismash/antismash",
+      "organization": "antiSMASH developers",
+      "license": "AGPL-3.0-or-later.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "genome-mining",
+            "natural-products",
+            "industrial-biotech"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "antiSMASH — official repository",
+          "url": "https://github.com/antismash/antismash",
+          "accessedOn": "2026-11-04"
+        },
+        {
+          "title": "antiSMASH — introduction",
+          "url": "https://docs.antismash.secondarymetabolites.org/intro/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-beckman-coulter-life-sciences",
+      "name": "Beckman Coulter Life Sciences",
+      "description": "Provides laboratory instruments including automated liquid handlers and flow cytometers.",
+      "website": "https://www.beckman.com/",
+      "organization": "Beckman Coulter Life Sciences",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "lab-tools",
+            "lab-automation",
+            "cell-analysis"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Biomek i7 — Beckman Coulter Life Sciences",
+          "url": "https://www.beckman.com/liquid-handlers/biomek-i-series-automated-workstations/biomek-i7",
+          "accessedOn": "2026-11-04"
+        },
+        {
+          "title": "CytoFLEX — Beckman Coulter Life Sciences",
+          "url": "https://www.beckman.com/flow-cytometry/research-flow-cytometers/cytoflex",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "benchling-bioprocess",
+      "name": "Benchling Bioprocess",
+      "description": "Connects process-development experiments, recipes, batch execution, and analysis. It helps teams organize data across bioprocess development workflows.",
+      "website": "https://www.benchling.com/bioprocess",
+      "organization": "Benchling",
+      "license": "Commercial product; vendor licensing terms apply.",
+      "memberships": [
+        {
+          "catalogId": "commercial-software",
+          "tags": [
+            "bioprocessing",
+            "process-development",
+            "industrial-biotech"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Benchling Bioprocess — official project",
+          "url": "https://www.benchling.com/bioprocess",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "benchling-platform",
+      "name": "Benchling Platform",
+      "description": "Connects biological research data and laboratory workflows, including electronic lab notebooks, sample tracking, and instrument integrations.",
+      "website": "https://www.benchling.com/platform",
+      "organization": "Benchling",
+      "license": "Commercial product; vendor licensing terms apply.",
+      "memberships": [
+        {
+          "catalogId": "commercial-software",
+          "tags": [
+            "electronic-lab-notebooks",
+            "lab-management",
+            "scientific-data-management"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Benchling Platform — official project",
+          "url": "https://www.benchling.com/platform",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-bio-rad-laboratories",
+      "name": "Bio-Rad Laboratories",
+      "description": "Supplies life-science instruments and assays, including droplet digital PCR systems for nucleic-acid measurements.",
+      "website": "https://www.bio-rad.com/",
+      "organization": "Bio-Rad Laboratories",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "lab-tools",
+            "digital-pcr",
+            "genomics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bio-Rad — droplet digital PCR portfolio",
+          "url": "https://www.bio-rad.com/en-us/life-science/droplet-digital-pcr?ID=M9HE2R15",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "bioflo-320",
+      "name": "BioFlo 320",
+      "description": "Bioprocess control station supporting autoclavable and single-use culture vessels for fermentation and cell culture.",
+      "website": "https://www.eppendorf.com/media/MAIN/01-Lab-Academy/Bioprocessing/BioFlo320/Brochure_BioFlo-320_refresher_Final.pdf",
+      "organization": "Eppendorf",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "bioprocessing",
+            "fermentation",
+            "cell-culture"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "BioFlo 320 — Eppendorf product brochure",
+          "url": "https://www.eppendorf.com/media/MAIN/01-Lab-Academy/Bioprocessing/BioFlo320/Brochure_BioFlo-320_refresher_Final.pdf",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "biomek-i7",
+      "name": "Biomek i7",
+      "description": "Automated liquid-handling workstation with configurable pipetting heads, labware positions and workflow integration.",
+      "website": "https://www.beckman.com/liquid-handlers/biomek-i-series-automated-workstations/biomek-i7",
+      "organization": "Beckman Coulter Life Sciences",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "liquid-handling",
+            "lab-automation",
+            "sample-preparation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Biomek i7 Automated Workstation — Beckman Coulter",
+          "url": "https://www.beckman.com/liquid-handlers/biomek-i-series-automated-workstations/biomek-i7",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-biontech",
+      "name": "BioNTech",
+      "description": "Develops immunotherapies and vaccines, with research programs in cancer and infectious diseases that include mRNA approaches.",
+      "website": "https://www.biontech.com/int/en/home.html",
+      "organization": "BioNTech",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "biopharma",
+            "immunotherapy",
+            "mrna",
+            "vaccines"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "BioNTech — research and pipeline overview",
+          "url": "https://www.biontech.com/int/en/home.html",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "biopython",
+      "name": "Biopython",
+      "description": "A Python library collection for computational molecular biology. It supports working with biological sequences and common bioinformatics data formats.",
+      "website": "https://github.com/biopython/biopython",
+      "organization": "Biopython contributors",
+      "license": "Permissive Biopython License Agreement; some files also offer BSD-3-Clause.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "bioinformatics",
+            "sequence-analysis"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Biopython — official repository",
+          "url": "https://github.com/biopython/biopython",
+          "accessedOn": "2026-11-04"
+        },
+        {
+          "title": "Biopython — license",
+          "url": "https://raw.githubusercontent.com/biopython/biopython/master/LICENSE.rst",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "biostat-b",
+      "name": "Biostat B",
+      "description": "Benchtop bioreactor control system for cell cultivation and microbial fermentation.",
+      "website": "https://www.sartorius.com/en/products/fermentation-bioreactors/benchtop-bioreactors",
+      "organization": "Sartorius",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "bioprocessing",
+            "fermentation",
+            "cell-culture"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Benchtop bioreactor portfolio — Sartorius",
+          "url": "https://www.sartorius.com/en/products/fermentation-bioreactors/benchtop-bioreactors",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "boltz-2",
+      "name": "Boltz-2",
+      "description": "Predicts biomolecular complex structures and protein–ligand binding affinity. The project provides inference code and pretrained model weights.",
+      "website": "https://github.com/jwohlwend/boltz",
+      "organization": "Boltz team",
+      "license": "MIT code and model weights.",
+      "memberships": [
+        {
+          "catalogId": "ml-models",
+          "tags": [
+            "structure-prediction",
+            "binding-affinity",
+            "drug-discovery"
+          ]
+        },
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "structural-biology",
+            "protein-analysis"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Boltz-2 — official project",
+          "url": "https://github.com/jwohlwend/boltz",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "cellpose",
+      "name": "Cellpose",
+      "description": "Segments cells and nuclei in microscopy images, including two-dimensional and three-dimensional data. Its workflows also support adapting models to new image collections.",
+      "website": "https://github.com/MouseLand/cellpose",
+      "organization": "Cellpose developers",
+      "license": "BSD-3-Clause code; the project identifies its model training data and annotated dataset as CC-BY-NC.",
+      "memberships": [
+        {
+          "catalogId": "ml-models",
+          "tags": [
+            "image-segmentation",
+            "microscopy"
+          ]
+        },
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "microscopy",
+            "image-analysis"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Cellpose — official project",
+          "url": "https://github.com/MouseLand/cellpose",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "cellprofiler",
+      "name": "CellProfiler",
+      "description": "Builds image-analysis pipelines to quantify biological phenotypes. Measurements can be extracted from cells and other objects across image collections.",
+      "website": "https://github.com/CellProfiler/CellProfiler",
+      "organization": "CellProfiler project",
+      "license": "BSD-3-Clause.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "microscopy",
+            "image-analysis",
+            "phenotyping"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "CellProfiler — official repository",
+          "url": "https://github.com/CellProfiler/CellProfiler",
+          "accessedOn": "2026-11-04"
+        },
+        {
+          "title": "CellProfiler — license",
+          "url": "https://raw.githubusercontent.com/CellProfiler/CellProfiler/main/LICENSE",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "chai-1",
+      "name": "Chai-1",
+      "description": "Predicts molecular structures involving proteins, small molecules, DNA, RNA, and glycosylations in a unified model.",
+      "website": "https://github.com/chaidiscovery/chai-lab",
+      "organization": "Chai Discovery",
+      "license": "Apache-2.0 code and model weights.",
+      "memberships": [
+        {
+          "catalogId": "ml-models",
+          "tags": [
+            "structure-prediction",
+            "molecular-interactions"
+          ]
+        },
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "structural-biology",
+            "protein-analysis"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Chai-1 — official project",
+          "url": "https://github.com/chaidiscovery/chai-lab",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "chembl",
+      "name": "ChEMBL",
+      "description": "A curated collection of bioactive molecules and experimental activity measurements. Its records connect chemical structures with biological targets and assays.",
+      "website": "https://www.ebi.ac.uk/chembl/",
+      "organization": "EMBL-EBI",
+      "license": "CC-BY-SA-3.0.",
+      "memberships": [
+        {
+          "catalogId": "datasets",
+          "tags": [
+            "bioactivity",
+            "drug-discovery",
+            "chemical-structures"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ChEMBL — official project",
+          "url": "https://www.ebi.ac.uk/chembl/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "chromium-x",
+      "name": "Chromium X",
+      "description": "Instrument that automates cell partitioning for Chromium single-cell workflows.",
+      "website": "https://www.10xgenomics.com/instruments/chromium-x",
+      "organization": "10x Genomics",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "single-cell",
+            "sample-preparation",
+            "genomics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Chromium X — 10x Genomics",
+          "url": "https://www.10xgenomics.com/instruments/chromium-x",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "cobrapy",
+      "name": "COBRApy",
+      "description": "Models metabolic networks using constraint-based methods. It supports flux-balance analysis and related investigations of metabolic behavior.",
+      "website": "https://github.com/opencobra/cobrapy",
+      "organization": "OpenCOBRA",
+      "license": "GPL-2.0.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "metabolic-modeling",
+            "systems-biology",
+            "industrial-biotech"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "COBRApy — official project",
+          "url": "https://github.com/opencobra/cobrapy",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "cytoflex",
+      "name": "CytoFLEX",
+      "description": "Benchtop flow cytometer for multicolor cell analysis with configurable detection channels.",
+      "website": "https://www.beckman.com/flow-cytometry/research-flow-cytometers/cytoflex",
+      "organization": "Beckman Coulter Life Sciences",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "flow-cytometry",
+            "cell-analysis"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "CytoFLEX Flow Cytometer — Beckman Coulter",
+          "url": "https://www.beckman.com/flow-cytometry/research-flow-cytometers/cytoflex",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "cellxgene-discover",
+      "name": "CZ CELLxGENE Discover",
+      "description": "A portal for exploring and downloading standardized single-cell datasets. Users can inspect gene expression and browse collections from different tissues and organisms.",
+      "website": "https://cellxgene.cziscience.com/",
+      "organization": "Chan Zuckerberg Initiative",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "datasets",
+          "tags": [
+            "single-cell",
+            "gene-expression",
+            "cell-atlases"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "CZ CELLxGENE Discover — official project",
+          "url": "https://cellxgene.cziscience.com/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "deseq2",
+      "name": "DESeq2",
+      "description": "Analyzes differential expression in sequencing count data using negative-binomial models. It is distributed as an R package through Bioconductor.",
+      "website": "https://bioconductor.org/packages/release/bioc/html/DESeq2.html",
+      "organization": "DESeq2 developers",
+      "license": "LGPL-3.0-or-later.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "transcriptomics",
+            "differential-expression",
+            "bioinformatics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "DESeq2 — official project",
+          "url": "https://bioconductor.org/packages/release/bioc/html/DESeq2.html",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "ensembl-plants",
+      "name": "Ensembl Plants",
+      "description": "Provides plant genome assemblies, gene annotations, and comparative-genomics resources. The cited overview is the June 2026 archive.",
+      "website": "https://plants.ensembl.org/",
+      "organization": "EMBL-EBI",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "datasets",
+          "tags": [
+            "plant-science",
+            "agricultural-biotech",
+            "comparative-genomics",
+            "genome-assemblies"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ensembl Plants — June 2026 archived overview",
+          "url": "https://jun2026-plants.ensembl.org/info/about/index.html",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "esm-2",
+      "name": "ESM-2",
+      "description": "A family of protein language models that produces learned representations of protein sequences. It is distributed through the archived Meta ESM repository.",
+      "website": "https://github.com/facebookresearch/esm",
+      "organization": "Meta FAIR",
+      "license": "MIT source repository; consult the linked checkpoints for model distribution details.",
+      "memberships": [
+        {
+          "catalogId": "ml-models",
+          "tags": [
+            "protein-language-models",
+            "sequence-modeling"
+          ]
+        },
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "sequence-analysis",
+            "protein-analysis"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ESM-2 — official project",
+          "url": "https://github.com/facebookresearch/esm",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "esmfold",
+      "name": "ESMFold",
+      "description": "Predicts protein structures directly from sequence using representations from ESM-2. The original implementation is available in the archived Meta ESM repository.",
+      "website": "https://github.com/facebookresearch/esm",
+      "organization": "Meta FAIR",
+      "license": "MIT source repository; consult the linked checkpoints for model distribution details.",
+      "memberships": [
+        {
+          "catalogId": "ml-models",
+          "tags": [
+            "structure-prediction",
+            "protein-language-models"
+          ]
+        },
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "structural-biology",
+            "protein-analysis"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ESMFold — official project",
+          "url": "https://github.com/facebookresearch/esm",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "european-nucleotide-archive",
+      "name": "European Nucleotide Archive",
+      "description": "Archives nucleotide sequencing data from raw reads through genome assemblies and functional annotations. It provides a public reference for sequence-based research.",
+      "website": "https://www.ebi.ac.uk/ena/browser/about",
+      "organization": "EMBL-EBI",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "datasets",
+          "tags": [
+            "genomics",
+            "nucleotide-sequences",
+            "sequencing-reads"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "EMBL-EBI — What is ENA?",
+          "url": "https://www.ebi.ac.uk/training/online/courses/ena-quick-tour/what-is-ena/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "evo-2",
+      "name": "Evo 2",
+      "description": "A DNA language model for genomic sequence modeling and representation learning. Its official repository links pretrained checkpoints and the OpenGenome2 training collection.",
+      "website": "https://github.com/ArcInstitute/evo2",
+      "organization": "Arc Institute",
+      "license": "Apache-2.0 source code; check the linked model cards for checkpoint-specific terms.",
+      "memberships": [
+        {
+          "catalogId": "ml-models",
+          "tags": [
+            "sequence-modeling",
+            "genomics",
+            "foundation-models"
+          ]
+        },
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "sequence-analysis",
+            "genomics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Evo 2 — official project",
+          "url": "https://github.com/ArcInstitute/evo2",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "fastp",
+      "name": "fastp",
+      "description": "Preprocesses short-read FASTQ data with quality control, adapter trimming, filtering, and read-processing utilities.",
+      "website": "https://github.com/OpenGene/fastp",
+      "organization": "OpenGene",
+      "license": "MIT.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "sequence-analysis",
+            "quality-control",
+            "genomics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "fastp — official project",
+          "url": "https://github.com/OpenGene/fastp",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "fiji",
+      "name": "Fiji",
+      "description": "An ImageJ distribution assembled for scientific image analysis. It bundles plugins used in life-science imaging workflows.",
+      "website": "https://github.com/fiji/fiji",
+      "organization": "Fiji community",
+      "license": "GPL-3.0 top-level project; bundled components retain their individual licenses.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "microscopy",
+            "image-analysis",
+            "data-visualization"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fiji — official project",
+          "url": "https://github.com/fiji/fiji",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "flowjo",
+      "name": "FlowJo",
+      "description": "Analyzes flow-cytometry data with gating, visualization, and population-analysis workflows. It also provides clustering and dimensionality-reduction tools.",
+      "website": "https://www.flowjo.com/flowjo/overview",
+      "organization": "FlowJo",
+      "license": "Commercial product; vendor licensing terms apply.",
+      "memberships": [
+        {
+          "catalogId": "commercial-software",
+          "tags": [
+            "flow-cytometry",
+            "cell-analysis",
+            "data-visualization"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "FlowJo — official project",
+          "url": "https://www.flowjo.com/flowjo/overview",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "galaxy",
+      "name": "Galaxy",
+      "description": "A web-based platform for running scientific analyses and composing workflows. It records analysis histories that can be shared and reproduced.",
+      "website": "https://galaxyproject.org/",
+      "organization": "Galaxy community",
+      "license": "MIT source code; documentation and bundled assets have separate terms.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "workflow-management",
+            "bioinformatics",
+            "reproducibility"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Galaxy — official community hub",
+          "url": "https://galaxyproject.org/",
+          "accessedOn": "2026-11-04"
+        },
+        {
+          "title": "Galaxy — source license",
+          "url": "https://raw.githubusercontent.com/galaxyproject/galaxy/dev/LICENSE.txt",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "gene-expression-omnibus",
+      "name": "Gene Expression Omnibus",
+      "description": "A public repository of functional-genomics experiments, including array-based and sequencing studies. Researchers can search experiments and download associated data.",
+      "website": "https://www.ncbi.nlm.nih.gov/geo/",
+      "organization": "NCBI",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "datasets",
+          "tags": [
+            "transcriptomics",
+            "functional-genomics",
+            "gene-expression"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCBI — Gene Expression Omnibus",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/index.cgi",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "genedata-screener",
+      "name": "Genedata Screener",
+      "description": "Organizes and analyzes assay data from discovery-screening workflows. It supports data quality review and analysis across multiple assay and instrument types.",
+      "website": "https://www.genedata.com/platform/screener",
+      "organization": "Genedata",
+      "license": "Commercial product; vendor licensing terms apply.",
+      "memberships": [
+        {
+          "catalogId": "commercial-software",
+          "tags": [
+            "assay-analysis",
+            "drug-discovery",
+            "scientific-data-management"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Genedata Screener — official project",
+          "url": "https://www.genedata.com/platform/screener",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "geneious-prime",
+      "name": "Geneious Prime",
+      "description": "Combines sequence assembly, alignment, variant analysis, and molecular biology design tools in a desktop research environment.",
+      "website": "https://www.geneious.com/features/prime",
+      "organization": "Geneious",
+      "license": "Commercial product; vendor licensing terms apply.",
+      "memberships": [
+        {
+          "catalogId": "commercial-software",
+          "tags": [
+            "sequence-analysis",
+            "molecular-cloning",
+            "genomics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Geneious Prime — official project",
+          "url": "https://www.geneious.com/features/prime",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-ginkgo-bioworks",
+      "name": "Ginkgo Bioworks",
+      "description": "Develops autonomous laboratory systems and offers remotely accessed experimental work through its cloud lab and research services.",
+      "website": "https://www.ginkgo.bio/",
+      "organization": "Ginkgo Bioworks",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "lab-automation",
+            "synthetic-biology",
+            "research-services"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ginkgo Bioworks — autonomous labs",
+          "url": "https://www.ginkgo.bio/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "graphpad-prism",
+      "name": "GraphPad Prism",
+      "description": "Combines statistical analysis with scientific graphing. Its analysis tools include nonlinear regression and dose-response curve fitting.",
+      "website": "https://www.graphpad.com/features",
+      "organization": "GraphPad",
+      "license": "Commercial product; vendor licensing terms apply.",
+      "memberships": [
+        {
+          "catalogId": "commercial-software",
+          "tags": [
+            "statistics",
+            "data-visualization",
+            "dose-response-analysis"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "GraphPad Prism — official project",
+          "url": "https://www.graphpad.com/features",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "gridion",
+      "name": "GridION",
+      "description": "Benchtop nanopore sequencing system that operates independent MinION flow cells.",
+      "website": "https://nanoporetech.com/products/sequence",
+      "organization": "Oxford Nanopore Technologies",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "sequencing",
+            "nanopore",
+            "genomics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Oxford Nanopore sequencing devices",
+          "url": "https://nanoporetech.com/products/sequence",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "gromacs",
+      "name": "GROMACS",
+      "description": "A toolkit for molecular simulation, including molecular-dynamics studies of proteins and other molecular systems.",
+      "website": "https://github.com/gromacs/gromacs",
+      "organization": "GROMACS developers",
+      "license": "LGPL-2.1-or-later.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "molecular-simulation",
+            "structural-biology"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "GROMACS — official project",
+          "url": "https://github.com/gromacs/gromacs",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "ilastik",
+      "name": "ilastik",
+      "description": "Provides interactive machine-learning workflows for image analysis and segmentation. Researchers can train image classifiers through graphical annotation.",
+      "website": "https://github.com/ilastik/ilastik",
+      "organization": "ilastik developers",
+      "license": "GPL-2.0-or-later with the project plugin exception; dependencies have separate terms.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "microscopy",
+            "image-analysis",
+            "image-segmentation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ilastik — official repository",
+          "url": "https://github.com/ilastik/ilastik",
+          "accessedOn": "2026-11-04"
+        },
+        {
+          "title": "ilastik — license and plugin exception",
+          "url": "https://raw.githubusercontent.com/ilastik/ilastik/main/LICENSE",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-illumina",
+      "name": "Illumina",
+      "description": "Develops sequencing instruments and associated genomic analysis products for research and clinical laboratory workflows.",
+      "website": "https://www.illumina.com/",
+      "organization": "Illumina",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "lab-tools",
+            "sequencing",
+            "genomics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Illumina sequencing platform comparison",
+          "url": "https://www.illumina.com/systems/sequencing-platforms.html",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-indigo-ag",
+      "name": "Indigo Ag",
+      "description": "Offers agricultural biological products and regenerative agriculture programs, including soil-carbon services.",
+      "website": "https://www.indigoag.com/",
+      "organization": "Indigo Ag",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "agricultural-biotech",
+            "microbial-products",
+            "soil-carbon"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Indigo Ag — official website",
+          "url": "https://www.indigoag.com/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-insitro",
+      "name": "insitro",
+      "description": "Combines automated cellular experiments, human genetics and machine learning to study disease and develop therapeutics.",
+      "website": "https://www.insitro.com/",
+      "organization": "insitro",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "drug-discovery",
+            "artificial-intelligence",
+            "human-genetics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "insitro — official website",
+          "url": "https://www.insitro.com/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "kraken-2",
+      "name": "Kraken 2",
+      "description": "Assigns taxonomic classifications to sequencing reads. It is used to analyze the organism composition of sequence datasets.",
+      "website": "https://github.com/DerrickWood/kraken2",
+      "organization": "Kraken 2 developers",
+      "license": "MIT.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "metagenomics",
+            "taxonomic-classification",
+            "sequence-analysis"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kraken 2 — official project",
+          "url": "https://github.com/DerrickWood/kraken2",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "labware-lims",
+      "name": "LabWare LIMS",
+      "description": "Manages laboratory samples, test results, inventory, and reporting. The platform includes instrument interfaces and workflows for quality-control and environmental-monitoring laboratories.",
+      "website": "https://www.labware.com/lims",
+      "organization": "LabWare",
+      "license": "Commercial product; vendor licensing terms apply.",
+      "memberships": [
+        {
+          "catalogId": "commercial-software",
+          "tags": [
+            "lab-management",
+            "sample-management",
+            "quality-control",
+            "environmental-monitoring"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "LabWare LIMS — official project",
+          "url": "https://www.labware.com/lims",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-lanzatech",
+      "name": "LanzaTech",
+      "description": "Uses gas fermentation to convert carbon-containing industrial emissions and waste-derived gases into ethanol and chemical building blocks.",
+      "website": "https://lanzatech.com/",
+      "organization": "LanzaTech",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "industrial-biotech",
+            "carbon-recycling",
+            "fermentation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "LanzaTech — official website",
+          "url": "https://lanzatech.com/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "leica-stellaris",
+      "name": "Leica STELLARIS",
+      "description": "Confocal microscopy platform for fluorescence imaging, including live-cell and multiplex spatial imaging workflows.",
+      "website": "https://www.leica-microsystems.com/products/confocal-microscopes/p/stellaris",
+      "organization": "Leica Microsystems",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "microscopy",
+            "confocal-imaging",
+            "live-cell-imaging"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "STELLARIS confocal platform — Leica Microsystems",
+          "url": "https://www.leica-microsystems.com/products/confocal-microscopes/p/stellaris",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "maestro",
+      "name": "Maestro",
+      "description": "A graphical environment for molecular modeling and simulation workflows. Researchers can inspect molecular interactions and exchange structures with other Schrödinger tools.",
+      "website": "https://www.schrodinger.com/platform/products/maestro/",
+      "organization": "Schrödinger",
+      "license": "Commercial product; vendor licensing terms apply.",
+      "memberships": [
+        {
+          "catalogId": "commercial-software",
+          "tags": [
+            "molecular-modeling",
+            "drug-discovery",
+            "structural-biology"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Maestro — official project",
+          "url": "https://www.schrodinger.com/platform/products/maestro/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "mgnify",
+      "name": "MGnify",
+      "description": "Provides analyzed microbiome sequence datasets with taxonomic and functional annotations. Its resources cover metagenomic, metatranscriptomic, amplicon, and assembled data.",
+      "website": "https://www.ebi.ac.uk/metagenomics/",
+      "organization": "EMBL-EBI",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "datasets",
+          "tags": [
+            "metagenomics",
+            "microbiomes",
+            "environmental-biology",
+            "functional-annotation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "EMBL-EBI — What is MGnify?",
+          "url": "https://www.ebi.ac.uk/training/online/courses/mgnify-quick-tour/what-is-mgnify/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "minion",
+      "name": "MinION",
+      "description": "Portable nanopore sequencing device for reading DNA and RNA with real-time data access.",
+      "website": "https://nanoporetech.com/products/sequence",
+      "organization": "Oxford Nanopore Technologies",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "sequencing",
+            "nanopore",
+            "portable-instruments"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Oxford Nanopore sequencing devices",
+          "url": "https://nanoporetech.com/products/sequence",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "miseq-i100",
+      "name": "MiSeq i100 Series",
+      "description": "Benchtop sequencing instruments for applications including microbial genomes, targeted sequencing and gene-expression studies.",
+      "website": "https://www.illumina.com/systems/sequencing-platforms.html",
+      "organization": "Illumina",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "sequencing",
+            "genomics",
+            "microbial-genomics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Illumina sequencing platform comparison",
+          "url": "https://www.illumina.com/systems/sequencing-platforms.html",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "mmseqs2",
+      "name": "MMseqs2",
+      "description": "Searches and clusters protein and nucleotide sequences. It provides command-line workflows for comparing large sequence collections.",
+      "website": "https://github.com/soedinglab/MMseqs2",
+      "organization": "MMseqs2 developers",
+      "license": "MIT.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "sequence-analysis",
+            "bioinformatics",
+            "sequence-search"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "MMseqs2 — official repository",
+          "url": "https://github.com/soedinglab/MMseqs2",
+          "accessedOn": "2026-11-04"
+        },
+        {
+          "title": "MMseqs2 — license",
+          "url": "https://raw.githubusercontent.com/soedinglab/MMseqs2/master/LICENSE.md",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-moderna",
+      "name": "Moderna",
+      "description": "Develops medicines based on messenger RNA, with research spanning disease prevention and treatment.",
+      "website": "https://www.modernatx.com/en-US",
+      "organization": "Moderna",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "biopharma",
+            "mrna",
+            "drug-development"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Moderna — official website",
+          "url": "https://www.modernatx.com/en-US",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-mycoworks",
+      "name": "MycoWorks",
+      "description": "Develops mycelium-based materials, including Reishi, through its Fine Mycelium platform. Its website identifies DFX Corporation as its current owner and operator.",
+      "website": "https://www.mycoworks.com/",
+      "organization": "MycoWorks",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "industrial-biotech",
+            "biomaterials",
+            "mycelium"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "MycoWorks — Fine Mycelium materials",
+          "url": "https://www.mycoworks.com/materials",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "napari",
+      "name": "napari",
+      "description": "An interactive viewer for multidimensional scientific images. It supports image exploration and annotation within Python-based analysis workflows.",
+      "website": "https://github.com/napari/napari",
+      "organization": "napari community",
+      "license": "BSD-3-Clause.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "microscopy",
+            "image-analysis",
+            "data-visualization"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "napari — official project",
+          "url": "https://github.com/napari/napari",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "nextflow",
+      "name": "Nextflow",
+      "description": "Defines and runs reproducible computational workflows across local systems, compute clusters, and cloud environments.",
+      "website": "https://github.com/nextflow-io/nextflow",
+      "organization": "Seqera",
+      "license": "Apache-2.0.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "workflow-management",
+            "bioinformatics",
+            "reproducibility"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nextflow — official project",
+          "url": "https://github.com/nextflow-io/nextflow",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "nextseq-2000",
+      "name": "NextSeq 2000",
+      "description": "Benchtop sequencing instrument supporting exome, transcriptome and single-cell profiling workflows.",
+      "website": "https://www.illumina.com/systems/sequencing-platforms.html",
+      "organization": "Illumina",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "sequencing",
+            "genomics",
+            "single-cell"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Illumina sequencing platform comparison",
+          "url": "https://www.illumina.com/systems/sequencing-platforms.html",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "novaseq-x",
+      "name": "NovaSeq X Series",
+      "description": "Production-scale sequencing instruments for large genomic and transcriptomic projects.",
+      "website": "https://www.illumina.com/systems/sequencing-platforms/novaseq-x-plus.html",
+      "organization": "Illumina",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "sequencing",
+            "genomics",
+            "transcriptomics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "NovaSeq X Series — Illumina",
+          "url": "https://www.illumina.com/systems/sequencing-platforms/novaseq-x-plus.html",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-novonesis",
+      "name": "Novonesis",
+      "description": "Develops enzyme, microbial and probiotic products for industrial processes, food, agriculture and health applications.",
+      "website": "https://www.novonesis.com/en",
+      "organization": "Novonesis",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "industrial-biotech",
+            "food-biotech",
+            "agricultural-biotech",
+            "enzymes"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Novonesis — official website",
+          "url": "https://www.novonesis.com/en",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "opengenome2",
+      "name": "OpenGenome2",
+      "description": "A curated collection of genomic sequences drawn from public resources across domains of life. The collection was assembled for training the Evo 2 genomic language models.",
+      "website": "https://huggingface.co/datasets/arcinstitute/opengenome2",
+      "organization": "Arc Institute",
+      "license": "Apache-2.0 as declared by the dataset card; constituent source attribution remains relevant.",
+      "memberships": [
+        {
+          "catalogId": "datasets",
+          "tags": [
+            "genomics",
+            "foundation-model-training",
+            "metagenomics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "OpenGenome2 — official project",
+          "url": "https://huggingface.co/datasets/arcinstitute/opengenome2",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "openmm",
+      "name": "OpenMM",
+      "description": "Provides molecular simulation tools usable as an application or a programming library. Its execution backends support GPU-accelerated simulations.",
+      "website": "https://github.com/openmm/openmm",
+      "organization": "OpenMM developers",
+      "license": "MIT and LGPL components; consult the project license inventory.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "molecular-simulation",
+            "structural-biology"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "OpenMM — official project",
+          "url": "https://github.com/openmm/openmm",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-opentrons",
+      "name": "Opentrons",
+      "description": "Develops laboratory liquid-handling robots, modular accessories and software for automating experimental workflows.",
+      "website": "https://opentrons.com/",
+      "organization": "Opentrons",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "lab-tools",
+            "lab-automation",
+            "liquid-handling"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Opentrons Flex — official introduction",
+          "url": "https://docs.opentrons.com/flex/introduction/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "opentrons-flex",
+      "name": "Opentrons Flex",
+      "description": "Modular liquid-handling robot with configurable pipettes, gripper and on-deck modules for laboratory workflows.",
+      "website": "https://docs.opentrons.com/flex/introduction/",
+      "organization": "Opentrons",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "liquid-handling",
+            "lab-automation",
+            "sample-preparation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Opentrons Flex — official introduction",
+          "url": "https://docs.opentrons.com/flex/introduction/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "opentrons-ot-2",
+      "name": "Opentrons OT-2",
+      "description": "Liquid-handling robot with swappable pipettes and modules, controlled through an app, Python API or protocol designer.",
+      "website": "https://docs.opentrons.com/ot-2/introduction/",
+      "organization": "Opentrons",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "liquid-handling",
+            "lab-automation",
+            "sample-preparation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "OT-2 — official introduction",
+          "url": "https://docs.opentrons.com/ot-2/introduction/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "orbitrap-astral",
+      "name": "Orbitrap Astral",
+      "description": "Mass spectrometer combining quadrupole, Orbitrap and Astral analyzers for proteomics and other molecular measurements.",
+      "website": "https://www.thermofisher.com/us/en/home/industrial/mass-spectrometry/liquid-chromatography-mass-spectrometry-lc-ms/lc-ms-systems/orbitrap-lc-ms/orbitrap-astral-mass-spectrometer.html?icid=Default_WB46711",
+      "organization": "Thermo Fisher Scientific",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "mass-spectrometry",
+            "proteomics",
+            "analytical-instruments"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Orbitrap Astral Mass Spectrometer — Thermo Fisher Scientific",
+          "url": "https://www.thermofisher.com/us/en/home/industrial/mass-spectrometry/liquid-chromatography-mass-spectrometry-lc-ms/lc-ms-systems/orbitrap-lc-ms/orbitrap-astral-mass-spectrometer.html?icid=Default_WB46711",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-oxford-nanopore",
+      "name": "Oxford Nanopore Technologies",
+      "description": "Develops nanopore sequencing devices and flow cells for DNA and RNA analysis, from portable instruments to larger systems.",
+      "website": "https://nanoporetech.com/",
+      "organization": "Oxford Nanopore Technologies",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "lab-tools",
+            "sequencing",
+            "genomics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Oxford Nanopore sequencing devices",
+          "url": "https://nanoporetech.com/products/sequence",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-pacbio",
+      "name": "PacBio",
+      "description": "Develops HiFi long-read sequencing systems for genomic, transcriptomic and epigenetic studies.",
+      "website": "https://www.pacb.com/",
+      "organization": "PacBio",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "lab-tools",
+            "sequencing",
+            "genomics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "PacBio sequencing systems",
+          "url": "https://www.pacb.com/sequencing-systems/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-pairwise",
+      "name": "Pairwise",
+      "description": "Develops and licenses gene-editing technology for plant breeding and crop improvement.",
+      "website": "https://www.pairwise.com/",
+      "organization": "Pairwise",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "agricultural-biotech",
+            "gene-editing",
+            "crop-improvement"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Pairwise — official website",
+          "url": "https://www.pairwise.com/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-perfect-day",
+      "name": "Perfect Day",
+      "description": "Produces animal-free milk protein through precision fermentation for use in food ingredients.",
+      "website": "https://perfectday.com/",
+      "organization": "Perfect Day",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "food-biotech",
+            "precision-fermentation",
+            "alternative-proteins"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Perfect Day ProFerm — animal-free milk protein",
+          "url": "https://perfectday.com/proferm/",
+          "accessedOn": "2026-11-04"
+        },
+        {
+          "title": "Perfect Day — precision fermentation overview",
+          "url": "https://perfectday.com/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-pivot-bio",
+      "name": "Pivot Bio",
+      "description": "Develops agricultural microbial products that supply plant-available nitrogen through microbes associated with crop roots.",
+      "website": "https://www.pivotbio.com/",
+      "organization": "Pivot Bio",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "agricultural-biotech",
+            "microbial-products",
+            "crop-nutrition"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Pivot Bio — science and technology",
+          "url": "https://www.pivotbio.com/our-technology",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "plantcv",
+      "name": "PlantCV",
+      "description": "A modular image-analysis toolkit for plant phenotyping. Its workflows extract measurements from plant images for biological and agricultural research.",
+      "website": "https://github.com/danforthcenter/plantcv",
+      "organization": "Donald Danforth Plant Science Center",
+      "license": "MPL-2.0.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "plant-science",
+            "phenotyping",
+            "agricultural-biotech",
+            "image-analysis"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "PlantCV — official project",
+          "url": "https://github.com/danforthcenter/plantcv",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "promethion",
+      "name": "PromethION",
+      "description": "Nanopore sequencing platform for larger genomic, transcriptomic and multiomic projects.",
+      "website": "https://nanoporetech.com/products/sequence/promethion",
+      "organization": "Oxford Nanopore Technologies",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "sequencing",
+            "nanopore",
+            "multiomics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "PromethION — Oxford Nanopore",
+          "url": "https://nanoporetech.com/products/sequence/promethion",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "protein-data-bank",
+      "name": "Protein Data Bank",
+      "description": "An archive of experimentally determined three-dimensional structures of biological macromolecules. RCSB PDB provides a portal for exploring those structures.",
+      "website": "https://www.rcsb.org/",
+      "organization": "Worldwide Protein Data Bank and RCSB PDB",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "datasets",
+          "tags": [
+            "protein-structures",
+            "structural-biology",
+            "experimental-data"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "RCSB PDB — About RCSB PDB",
+          "url": "https://www.rcsb.org/pages/about-us/index",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "proteinmpnn",
+      "name": "ProteinMPNN",
+      "description": "Designs protein amino-acid sequences conditioned on a protein backbone. The implementation includes models for full-backbone and alpha-carbon inputs.",
+      "website": "https://github.com/dauparas/ProteinMPNN",
+      "organization": "ProteinMPNN developers",
+      "license": "MIT.",
+      "memberships": [
+        {
+          "catalogId": "ml-models",
+          "tags": [
+            "protein-design",
+            "sequence-modeling"
+          ]
+        },
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "structural-biology",
+            "protein-design"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ProteinMPNN — official project",
+          "url": "https://github.com/dauparas/ProteinMPNN",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "pubchem",
+      "name": "PubChem",
+      "description": "A public chemistry resource containing chemical structures, identifiers, properties, and biological information contributed by many data providers.",
+      "website": "https://pubchem.ncbi.nlm.nih.gov/",
+      "organization": "NCBI",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "datasets",
+          "tags": [
+            "chemical-structures",
+            "cheminformatics",
+            "bioactivity"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "PubChem — About",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/docs/about/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "clc-genomics-workbench",
+      "name": "QIAGEN CLC Genomics Workbench",
+      "description": "Provides analysis and visualization tools for next-generation sequencing data, covering genomics, transcriptomics, and epigenomics workflows.",
+      "website": "https://www.qiagen.com/us/products/discovery-and-translational-research/next-generation-sequencing/informatics-and-data/analysis-and-visualization/clc-genomics-workbench",
+      "organization": "QIAGEN",
+      "license": "Commercial product; vendor licensing terms apply.",
+      "memberships": [
+        {
+          "catalogId": "commercial-software",
+          "tags": [
+            "sequence-analysis",
+            "genomics",
+            "transcriptomics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "QIAGEN — CLC Genomics Workbench",
+          "url": "https://www.qiagen.com/us/products/discovery-and-translational-research/next-generation-sequencing/informatics-and-data/analysis-and-visualization/clc-genomics-workbench",
+          "accessedOn": "2026-11-04"
+        },
+        {
+          "title": "CLC Genomics Workbench — introduction",
+          "url": "https://resources.qiagenbioinformatics.com/manuals/clcgenomicsworkbench/current/index.php?manual=Introduction_CLC_Genomics_Workbench.html",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "qupath",
+      "name": "QuPath",
+      "description": "Analyzes biological images, with tools for cell detection, tissue measurements, and whole-slide digital pathology research.",
+      "website": "https://github.com/qupath/qupath",
+      "organization": "QuPath developers",
+      "license": "GPL-3.0.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "microscopy",
+            "image-analysis",
+            "digital-pathology"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "QuPath — official project",
+          "url": "https://github.com/qupath/qupath",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "qx600-ddpcr",
+      "name": "QX600 Droplet Digital PCR System",
+      "description": "Droplet digital PCR system for multiplex nucleic-acid quantification, with applications including mutation and wastewater target detection.",
+      "website": "https://www.bio-rad.com/en-us/life-science/droplet-digital-pcr?ID=M9HE2R15",
+      "organization": "Bio-Rad Laboratories",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "digital-pcr",
+            "genomics",
+            "environmental-monitoring"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "QX600 — Bio-Rad digital PCR applications bulletin",
+          "url": "https://www.bio-rad.com/sites/default/files/2024-06/Bulletin_3600.pdf",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "rdkit",
+      "name": "RDKit",
+      "description": "A cheminformatics toolkit with Python and C++ interfaces for representing and analyzing chemical structures.",
+      "website": "https://github.com/rdkit/rdkit",
+      "organization": "RDKit contributors",
+      "license": "BSD-3-Clause.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "cheminformatics",
+            "drug-discovery",
+            "molecular-analysis"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "RDKit — official project",
+          "url": "https://github.com/rdkit/rdkit",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-recursion",
+      "name": "Recursion",
+      "description": "Uses automated biological experiments and computational methods to discover and develop investigational medicines.",
+      "website": "https://www.recursion.com/",
+      "organization": "Recursion",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "drug-discovery",
+            "artificial-intelligence",
+            "lab-automation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Recursion — official website",
+          "url": "https://www.recursion.com/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "revio",
+      "name": "Revio",
+      "description": "Production-scale instrument that generates PacBio HiFi long reads for genome, transcriptome and methylation analysis.",
+      "website": "https://www.pacb.com/revio/",
+      "organization": "PacBio",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "sequencing",
+            "long-read-sequencing",
+            "epigenetics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Revio long-read sequencing system — PacBio",
+          "url": "https://www.pacb.com/revio/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "rfdiffusion",
+      "name": "RFdiffusion",
+      "description": "Uses diffusion modeling to generate protein structures, with options to condition generation on structural motifs or other design constraints.",
+      "website": "https://github.com/RosettaCommons/RFdiffusion",
+      "organization": "University of Washington Institute for Protein Design",
+      "license": "BSD-3-Clause code and the model weights referenced by the project.",
+      "memberships": [
+        {
+          "catalogId": "ml-models",
+          "tags": [
+            "protein-design",
+            "generative-models",
+            "structure-generation"
+          ]
+        },
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "structural-biology",
+            "protein-design"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "RFdiffusion — official repository",
+          "url": "https://github.com/RosettaCommons/RFdiffusion",
+          "accessedOn": "2026-11-04"
+        },
+        {
+          "title": "RFdiffusion — source and model license",
+          "url": "https://raw.githubusercontent.com/RosettaCommons/RFdiffusion/main/LICENSE",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-sartorius",
+      "name": "Sartorius",
+      "description": "Supplies bioreactors and associated systems for cell cultivation, microbial fermentation and bioprocess development.",
+      "website": "https://www.sartorius.com/",
+      "organization": "Sartorius",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "lab-tools",
+            "bioprocessing",
+            "fermentation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Benchtop bioreactor portfolio — Sartorius",
+          "url": "https://www.sartorius.com/en/products/fermentation-bioreactors/benchtop-bioreactors",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "scanpy",
+      "name": "Scanpy",
+      "description": "Analyzes single-cell gene-expression data with tools for preprocessing, visualization, clustering, trajectories, and differential expression.",
+      "website": "https://github.com/scverse/scanpy",
+      "organization": "scverse",
+      "license": "BSD-3-Clause.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "single-cell",
+            "transcriptomics",
+            "bioinformatics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Scanpy — official project",
+          "url": "https://github.com/scverse/scanpy",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "scgpt",
+      "name": "scGPT",
+      "description": "A foundation model for single-cell data with pretrained checkpoints and workflows for tasks such as cell annotation and reference mapping.",
+      "website": "https://github.com/bowang-lab/scGPT",
+      "organization": "Wang Lab",
+      "license": "MIT source code; pretrained checkpoints are linked separately by the project.",
+      "memberships": [
+        {
+          "catalogId": "ml-models",
+          "tags": [
+            "single-cell",
+            "multiomics",
+            "foundation-models"
+          ]
+        },
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "single-cell",
+            "bioinformatics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "scGPT — official project",
+          "url": "https://github.com/bowang-lab/scGPT",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "scvi-tools",
+      "name": "scvi-tools",
+      "description": "Provides probabilistic models for single-cell, spatial, and multiomics data. Its tools support integration, annotation, and representation learning.",
+      "website": "https://github.com/scverse/scvi-tools",
+      "organization": "scverse",
+      "license": "BSD-3-Clause.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "single-cell",
+            "multiomics",
+            "spatial-biology"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "scvi-tools — official project",
+          "url": "https://github.com/scverse/scvi-tools",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "seahorse-xf-pro",
+      "name": "Seahorse XF Pro",
+      "description": "Live-cell metabolic analysis instrument for examining cellular energy metabolism in microplate assays.",
+      "website": "https://www.agilent.com/cs/library/specifications/public/specification-sheet-seahorse-xf-pro-5994-4264en-agilent.pdf",
+      "organization": "Agilent Technologies",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "cell-analysis",
+            "metabolism",
+            "analytical-instruments"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Seahorse XF Pro — Agilent instrument specification",
+          "url": "https://www.agilent.com/cs/library/specifications/public/specification-sheet-seahorse-xf-pro-5994-4264en-agilent.pdf",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "seqkit",
+      "name": "SeqKit",
+      "description": "A command-line toolkit for FASTA and FASTQ files. It supports sequence filtering, format conversion, statistics, and subsequence extraction.",
+      "website": "https://github.com/shenwei356/seqkit",
+      "organization": "Wei Shen and contributors",
+      "license": "MIT.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "sequence-analysis",
+            "bioinformatics",
+            "quality-control"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "SeqKit — official project",
+          "url": "https://github.com/shenwei356/seqkit",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "seurat",
+      "name": "Seurat",
+      "description": "An R toolkit for single-cell genomics analysis. It also supports multimodal and spatial data workflows.",
+      "website": "https://github.com/satijalab/seurat",
+      "organization": "Satija Lab",
+      "license": "MIT.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "single-cell",
+            "multiomics",
+            "spatial-biology"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Seurat — official project",
+          "url": "https://github.com/satijalab/seurat",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "snakemake",
+      "name": "Snakemake",
+      "description": "A workflow system for reproducible data analysis. Its Python-based workflow language connects analysis steps with their inputs and outputs.",
+      "website": "https://github.com/snakemake/snakemake",
+      "organization": "Snakemake community",
+      "license": "MIT.",
+      "memberships": [
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "workflow-management",
+            "bioinformatics",
+            "reproducibility"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Snakemake — official project",
+          "url": "https://github.com/snakemake/snakemake",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "snapgene",
+      "name": "SnapGene",
+      "description": "Visualizes DNA sequences and supports planning and documenting molecular cloning work. It includes tools for sequence editing and primer design.",
+      "website": "https://www.snapgene.com/",
+      "organization": "SnapGene",
+      "license": "Commercial product; vendor licensing terms apply.",
+      "memberships": [
+        {
+          "catalogId": "commercial-software",
+          "tags": [
+            "molecular-cloning",
+            "sequence-analysis",
+            "primer-design"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "SnapGene — official project",
+          "url": "https://www.snapgene.com/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-solugen",
+      "name": "Solugen",
+      "description": "Uses engineered enzymes and chemical catalysis in manufacturing processes that convert feedstocks into industrial molecules.",
+      "website": "https://solugen.com/",
+      "organization": "Solugen",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "industrial-biotech",
+            "enzymes",
+            "biomanufacturing"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Solugen — official website",
+          "url": "https://solugen.com/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-spiber",
+      "name": "Spiber",
+      "description": "Develops fermentation-derived structural protein materials and offers strain development and fermentation manufacturing services.",
+      "website": "https://spiber.inc/en",
+      "organization": "Spiber",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "industrial-biotech",
+            "biomaterials",
+            "textiles",
+            "precision-fermentation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Spiber launches SPIBER BIOFOUNDRY",
+          "url": "https://spiber.inc/en/news/SPIBER-BIOFOUNDRY-Spiber-BioJapan2026-BrewedProtein",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "stardist",
+      "name": "StarDist",
+      "description": "Detects and segments objects in images using star-convex shape representations. The project includes approaches for two-dimensional and three-dimensional nuclei images.",
+      "website": "https://github.com/stardist/stardist",
+      "organization": "StarDist developers",
+      "license": "BSD-3-Clause source code.",
+      "memberships": [
+        {
+          "catalogId": "ml-models",
+          "tags": [
+            "image-segmentation",
+            "microscopy"
+          ]
+        },
+        {
+          "catalogId": "open-source-software",
+          "tags": [
+            "microscopy",
+            "image-analysis"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "StarDist — official project",
+          "url": "https://github.com/stardist/stardist",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-thermo-fisher-scientific",
+      "name": "Thermo Fisher Scientific",
+      "description": "Supplies scientific instruments including mass spectrometry systems for proteomics and molecular analysis.",
+      "website": "https://www.thermofisher.com/",
+      "organization": "Thermo Fisher Scientific",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "lab-tools",
+            "mass-spectrometry",
+            "proteomics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Orbitrap Astral — Thermo Fisher Scientific",
+          "url": "https://www.thermofisher.com/us/en/home/industrial/mass-spectrometry/liquid-chromatography-mass-spectrometry-lc-ms/lc-ms-systems/orbitrap-lc-ms/orbitrap-astral-mass-spectrometer.html?icid=Default_WB46711",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-twist-bioscience",
+      "name": "Twist Bioscience",
+      "description": "Provides synthetic DNA products including genes, gene fragments and pooled DNA for biological research and engineering.",
+      "website": "https://www.twistbioscience.com/",
+      "organization": "Twist Bioscience",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "lab-tools",
+            "dna-synthesis",
+            "synthetic-biology"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Twist Bioscience — official product catalog",
+          "url": "https://www.twistbioscience.com/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "uniprot",
+      "name": "UniProt",
+      "description": "A protein resource combining sequences with functional information and annotations. It supports searching and comparing proteins across organisms.",
+      "website": "https://www.uniprot.org/",
+      "organization": "UniProt Consortium",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "datasets",
+          "tags": [
+            "protein-sequences",
+            "functional-annotation",
+            "proteins"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "EMBL-EBI — What is UniProt?",
+          "url": "https://www.ebi.ac.uk/training/online/courses/uniprot-exploring-protein-sequence-and-functional-info/what-is-uniprot/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "company-upside-foods",
+      "name": "UPSIDE Foods",
+      "description": "Develops cultivated chicken using animal cells grown in controlled culture vessels.",
+      "website": "https://upsidefoods.com/",
+      "organization": "UPSIDE Foods",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "companies",
+          "tags": [
+            "food-biotech",
+            "cultivated-meat",
+            "cell-culture"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "UPSIDE Foods — official website",
+          "url": "https://upsidefoods.com/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "vega",
+      "name": "Vega",
+      "description": "Benchtop HiFi long-read sequencing system for genomic, transcriptomic and epigenetic research.",
+      "website": "https://www.pacb.com/vega/",
+      "organization": "PacBio",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "sequencing",
+            "long-read-sequencing",
+            "genomics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vega benchtop sequencing system — PacBio",
+          "url": "https://www.pacb.com/vega/",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "visium-cytassist",
+      "name": "Visium CytAssist",
+      "description": "Sample-processing instrument that transfers transcriptomic probes from tissue slides into the Visium spatial profiling workflow.",
+      "website": "https://www.10xgenomics.com/instruments/visium-cytassist",
+      "organization": "10x Genomics",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "spatial-biology",
+            "transcriptomics",
+            "sample-preparation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Visium CytAssist — 10x Genomics",
+          "url": "https://www.10xgenomics.com/instruments/visium-cytassist",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "xenium-analyzer",
+      "name": "Xenium Analyzer",
+      "description": "Instrument for in situ spatial analysis of RNA in cells and tissue sections.",
+      "website": "https://www.10xgenomics.com/platforms/xenium",
+      "organization": "10x Genomics",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "spatial-biology",
+            "transcriptomics",
+            "imaging"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Xenium In Situ platform — 10x Genomics",
+          "url": "https://www.10xgenomics.com/platforms/xenium",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "zeiss-axioscan-7",
+      "name": "ZEISS Axioscan 7",
+      "description": "Automated slide-scanning microscope for brightfield, fluorescence and related imaging workflows.",
+      "website": "https://www.zeiss.com/microscopy/en/products/imaging-systems/axioscan-7.html",
+      "organization": "ZEISS",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "microscopy",
+            "slide-scanning",
+            "spatial-biology"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ZEISS Axioscan 7 — product information",
+          "url": "https://www.zeiss.com/microscopy/en/products/imaging-systems/axioscan-7.html",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "zeiss-lsm-910",
+      "name": "ZEISS LSM 910",
+      "description": "Configurable confocal microscope for multicolor and live-sample imaging, with optional super-resolution and volumetric imaging modules.",
+      "website": "https://www.zeiss.com/microscopy/us/products/light-microscopes/confocal-microscopes/lsm-910.html",
+      "organization": "ZEISS",
+      "license": null,
+      "memberships": [
+        {
+          "catalogId": "instruments",
+          "tags": [
+            "microscopy",
+            "confocal-imaging",
+            "live-cell-imaging"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ZEISS LSM 910 — product information",
+          "url": "https://www.zeiss.com/microscopy/us/products/light-microscopes/confocal-microscopes/lsm-910.html",
+          "accessedOn": "2026-11-04"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "source": "Research Organization Registry (ROR) v2",
+  "terms": "https://ror.org/terms/",
+  "reviewedOn": "2026-12-12",
+  "organizations": [
+    { "ror": "03v76x132", "name": "Yale University" },
+    { "ror": "00za53h95", "name": "Johns Hopkins University" },
+    { "ror": "00f54p054", "name": "Stanford University" },
+    { "ror": "03r0ha626", "name": "University of Utah", "aliases": ["Utah State Higher Education System--University of Utah"] },
+    { "ror": "00b30xv10", "name": "University of Pennsylvania" },
+    { "ror": "0168r3w48", "name": "University of California San Diego", "aliases": ["University of California, San Diego", "University of California-San Diego"] },
+    { "ror": "01an3r305", "name": "University of Pittsburgh", "aliases": ["University of Pittsburgh at Pittsburgh"] },
+    { "ror": "01an7q238", "name": "University of California, Berkeley", "aliases": ["University of California-Berkeley", "University of California Berkeley"] },
+    { "ror": "03efmqc40", "name": "Arizona State University" },
+    { "ror": "01y2jtd41", "name": "University of Wisconsin–Madison", "aliases": ["University of Wisconsin-Madison"] },
+    { "ror": "02y3ad647", "name": "University of Florida" },
+    { "ror": "05dq2gs74", "name": "Vanderbilt University Medical Center" },
+    { "ror": "04p491231", "name": "Pennsylvania State University", "aliases": ["Pennsylvania State Univ University Park"] },
+    { "ror": "05rrcem69", "name": "University of California, Davis", "aliases": ["University of California-Davis", "University of California Davis"] },
+    { "ror": "02ymw8z06", "name": "University of Missouri", "aliases": ["University of Missouri-Columbia"] },
+    { "ror": "05pdc0q70", "name": "Cajal Therapeutics (United States)", "aliases": ["Cajal Therapeutics Inc."] }
+  ]
+}

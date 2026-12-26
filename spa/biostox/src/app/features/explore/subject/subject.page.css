@@ -1,0 +1,84 @@
+/* Most drugs and conditions have no award with their name. */
+section:has(> app-funding.empty) {
+  display: none;
+}
+.names {
+  max-width: 720px;
+  overflow-wrap: anywhere;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin-top: 12px;
+  font-size: 12px;
+}
+.newest li {
+  padding: 9px 0;
+  border-bottom: 1px solid var(--color-line);
+}
+.newest span {
+  display: block;
+  font-size: 11px;
+  color: var(--color-fg-3);
+}
+.newest a {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--color-fg);
+}
+.newest a:hover {
+  text-decoration: underline;
+}
+.label + .label {
+  margin-top: 20px;
+}
+h3 {
+  margin-bottom: 4px;
+  font: 500 14px/1.4 var(--font-display);
+  overflow-wrap: anywhere;
+}
+.label .note {
+  margin-top: 6px;
+}
+.more {
+  margin-top: 12px;
+  font-size: 12px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.expiries li {
+  display: flex;
+  gap: 4px 16px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--color-line);
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--color-fg-2);
+}
+.expiries time {
+  flex: 0 0 120px;
+  font: 500 13px/1.5 var(--font-display);
+  color: var(--color-fg);
+}
+.expiries span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.expiries small {
+  display: block;
+  font-size: 11px;
+  color: var(--color-fg-3);
+}
+.expiries ~ .note {
+  margin-top: 10px;
+}
+@media (max-width: 600px) {
+  .expiries li {
+    flex-direction: column;
+  }
+  .expiries time {
+    flex-basis: auto;
+  }
+}

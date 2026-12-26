@@ -1,0 +1,78 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07907861",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=lung+cancer&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "b5a7383534f3f179e4777c66350a5db08e605000ee20f6e89fb9a798192941c6",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07907861",
+      "briefTitle": "Sacituzumab Tirumotecan Plus Toripalimab for Advanced Penile Cancer After Platinum Chemotherapy"
+    },
+    "status": {
+      "overallStatus": "NOT_YET_RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-30",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Anhui Provincial Hospital",
+      "class": "OTHER_GOV"
+    },
+    "conditions": [
+      "Penile Squamous Cell Carcinoma (PSCC)",
+      "Advanced Penile Cancer",
+      "Metastatic Penile Cancer",
+      "Locally Advanced Penile Cancer"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Sacituzumab Tirumotecan (SKB264)"
+      },
+      {
+        "type": "DRUG",
+        "name": "Toripalimab"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "The First Affiliated Hospital of University of Science and Technology of China (West Campus) (Anhui Provincial Cancer Hospital)",
+        "city": "Hefei",
+        "state": "Anhui",
+        "country": "China",
+        "geoPoint": {
+          "lat": 31.86389,
+          "lon": 117.28083
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07907861, first posted 2026-10-30; sponsor: Anhui Provincial Hospital. Phase 2. Status at capture: not yet recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Hefei, Anhui, China",
+      "latitude": 31.86389,
+      "longitude": 117.28083,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 1 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

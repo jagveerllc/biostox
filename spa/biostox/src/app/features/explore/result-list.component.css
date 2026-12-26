@@ -1,0 +1,89 @@
+:host {
+  display: block;
+}
+.result-list {
+  padding: 0 16px 20px;
+}
+.more {
+  padding: 0 16px 28px;
+}
+/* The title's button covers the whole card. */
+.result-card {
+  position: relative;
+  cursor: pointer;
+}
+.result-open {
+  text-align: left;
+}
+.result-open::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 6px;
+}
+.result-open:focus-visible {
+  outline: 0;
+}
+.result-open:focus-visible::after {
+  outline: 2px solid var(--accent-fg);
+  outline-offset: 4px;
+}
+@media (max-width: 850px) {
+  .result-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 480px) {
+  .result-list {
+    grid-template-columns: 1fr;
+  }
+  .result-card strong {
+    font-size: 17px;
+  }
+}
+.result-card {
+  --kind: var(--color-data-1);
+  border-color: var(--color-line);
+  border-radius: 9px;
+  padding: 16px;
+  gap: 9px;
+  background: var(--color-surface);
+  overflow-wrap: anywhere;
+}
+[data-kind='ClinicalStudy'] {
+  --kind: var(--color-data-2);
+}
+[data-kind='ResearchAward'] {
+  --kind: var(--color-data-3);
+}
+[data-kind='Approval'] {
+  --kind: var(--color-data-4);
+}
+[data-kind='Preprint'] {
+  --kind: var(--color-data-5);
+}
+[data-kind='Filing'] {
+  --kind: var(--color-data-6);
+}
+.result-card:hover {
+  background: var(--color-surface-2);
+  border-color: var(--color-accent-line);
+}
+.result-footer {
+  align-items: center;
+  font-size: 11px;
+}
+.result-footer b {
+  font-weight: 500;
+  color: var(--color-fg-2);
+  padding: 3px 7px;
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--kind) 18%, transparent);
+}
+.result-footer > span {
+  color: var(--accent-fg);
+}
+.result-date {
+  color: var(--color-fg-3);
+  align-items: baseline;
+}

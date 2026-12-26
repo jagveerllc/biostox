@@ -1,0 +1,130 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07587021",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=CRISPR&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "266b15bff034046ccb2086926f373970ce3041ab8d76ef119a6be67022dea365",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07587021",
+      "briefTitle": "Study of YOLT-203 in Children and Adults With Primary Hyperoxaluria Type 1 (PH1)"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-05-14",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-09",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "YolTech Therapeutics Co., Ltd",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Primary Hyperoxaluria Type 1",
+      "PH1"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "GENETIC",
+        "name": "YOLT-203"
+      },
+      {
+        "type": "DRUG",
+        "name": "Placebo"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "University of Alabama at Birmingham (UAB Hospital)",
+        "city": "Birmingham",
+        "state": "Alabama",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 33.52066,
+          "lon": -86.80249
+        }
+      },
+      {
+        "facility": "Childrens Hospital of Colorado",
+        "city": "Aurora",
+        "state": "Colorado",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 39.72943,
+          "lon": -104.83192
+        }
+      },
+      {
+        "facility": "Washington University/Barnes Jewish Hospital",
+        "city": "St Louis",
+        "state": "Missouri",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 38.62727,
+          "lon": -90.19789
+        }
+      },
+      {
+        "facility": "University of Pennsylvania Health System (UPHS) - Penn Medicine",
+        "city": "Philadelphia",
+        "state": "Pennsylvania",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 39.95238,
+          "lon": -75.16362
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07587021, first posted 2026-05-14; sponsor: YolTech Therapeutics Co., Ltd. Phase 2. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Birmingham, Alabama, United States",
+      "latitude": 33.52066,
+      "longitude": -86.80249,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 4 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Aurora, Colorado, United States",
+      "latitude": 39.72943,
+      "longitude": -104.83192,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 4 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "St Louis, Missouri, United States",
+      "latitude": 38.62727,
+      "longitude": -90.19789,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 4 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[2].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Philadelphia, Pennsylvania, United States",
+      "latitude": 39.95238,
+      "longitude": -75.16362,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 4 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[3].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

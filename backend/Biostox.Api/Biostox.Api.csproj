@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Reported by GET /api/config. Release builds pass -p:Version=X.Y.Z (or 0.0.0-main.sha-<sha7>). -->
+    <Version>0.0.0-dev</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Swashbuckle 10.0.1 resolves Microsoft.OpenApi 2.3.0 (GHSA-v5pm-xwqc-g5wc, fixed in 2.7.5). -->
+    <PackageReference Include="Microsoft.OpenApi" Version="2.13.1" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.3.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Biostox.Tests" />
+    <ProjectReference Include="..\Biostox.Application\Biostox.Application.csproj" />
+    <ProjectReference Include="..\Biostox.Infrastructure\Biostox.Infrastructure.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- The MCP server at /mcp (Apache-2.0). Pinned exactly; a newer major is upgraded by hand. -->
+    <PackageReference Include="ModelContextProtocol.AspNetCore" Version="2.4.1" />
+    <!-- Design-time only: lets `dotnet ef` use this project as the startup project. -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.16">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <!-- EF Core Design 10.0.0 pulls System.Security.Cryptography.Pkcs 9.0.0, which has published advisories. -->
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.16" PrivateAssets="all" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Mcp/Research.html" />
+    <EmbeddedResource Include="Mcp/mcp-icon.jpg" LogicalName="mcp-icon.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Biostox.Api.Auth" />
+    <Using Include="Biostox.Application.Workspaces" />
+    <Using Include="Jagveer.Platform.Contracts.Problems" />
+    <Using Include="Jagveer.Platform.Runtime.SignIn" />
+  </ItemGroup>
+</Project>

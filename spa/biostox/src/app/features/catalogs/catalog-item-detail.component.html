@@ -1,0 +1,77 @@
+@let item = entry();
+<section
+  class="item-detail"
+  #detailPanel
+  tabindex="-1"
+  aria-labelledby="item-detail-title"
+  (keydown.escape)="closed.emit()"
+>
+  <div class="detail-heading">
+    <div>
+      <p class="eyebrow">CATALOG ENTRY</p>
+      <h2 id="item-detail-title">{{ item.name }}</h2>
+    </div>
+    <button
+      type="button"
+      class="close-button"
+      (click)="closed.emit()"
+      aria-label="Close item details"
+    >
+      ×
+    </button>
+  </div>
+  @if (item.organization) {
+    <p class="organization">{{ item.organization }}</p>
+  }
+  <p class="detail-description">{{ item.description }}</p>
+  <a
+    class="primary-button website-link"
+    [href]="item.website"
+    target="_blank"
+    [attr.rel]="linkRel(item)"
+    >Visit website <span aria-hidden="true">↗</span></a
+  >
+  @if (item.origin === 'suggestion') {
+    <p class="origin-note">Suggested by a user and approved by a curator.</p>
+  }
+  <div class="detail-columns">
+    <div>
+      <h3>Catalogs & tags</h3>
+      @for (membership of item.memberships; track membership.catalogId) {
+        <div class="membership">
+          <button type="button" (click)="catalogSelected.emit(membership.catalogId)">
+            {{ catalogName(membership.catalogId) }} <span aria-hidden="true">→</span>
+          </button>
+          <div class="tag-list">
+            @for (label of membership.tagLabels; track $index) {
+              <span>{{ label }}</span>
+            }
+          </div>
+        </div>
+      }
+    </div>
+    <div>
+      @if (item.license) {
+        <h3>{{ isModel() ? 'Code & weights license' : 'License & access' }}</h3>
+        <p class="license-note">{{ item.license }}</p>
+      }
+      @if (item.sources.length) {
+        <h3>Primary sources</h3>
+      }
+      <ul class="source-list">
+        @for (source of item.sources; track source.url) {
+          <li>
+            <a [href]="source.url" target="_blank" [attr.rel]="linkRel(item)"
+              >{{ source.title }} <span aria-hidden="true">↗</span></a
+            ><small>Checked {{ source.accessedOn }}</small>
+          </li>
+        }
+      </ul>
+    </div>
+  </div>
+  @if (curator()) {
+    <div class="curator-actions">
+      <button type="button" class="text-button" (click)="hidden.emit()">Hide from Catalogs</button>
+    </div>
+  }
+</section>

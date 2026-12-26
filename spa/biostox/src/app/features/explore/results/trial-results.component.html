@@ -1,0 +1,53 @@
+@for (outcome of outcomes(); track $index) {
+  <div class="outcome" data-testid="trial-outcome">
+    <p class="measure">{{ outcome.measure }}</p>
+    @if (outcome.timeFrame) {
+      <p class="detail">{{ outcome.timeFrame }}</p>
+    }
+    @if (outcome.label) {
+      <p class="detail">{{ outcome.label }}</p>
+    }
+    @for (row of outcome.shown; track $index) {
+      @if (row.title) {
+        <p class="row">{{ row.title }}</p>
+      }
+      <dl>
+        @for (arm of outcome.arms; track $index) {
+          @if (row.values[$index]; as value) {
+            <div>
+              <dt>
+                {{ arm.title }}
+                @if (arm.participants !== undefined) {
+                  <small>{{ arm.participants | regionNumber }} people</small>
+                }
+              </dt>
+              <dd>{{ value }}</dd>
+            </div>
+          }
+        }
+      </dl>
+    }
+    @if (outcome.comparisons.length) {
+      <ul>
+        @for (comparison of outcome.comparisons; track $index) {
+          <li>
+            {{ comparison.arms }}<span>{{ comparison.text }}</span>
+          </li>
+        }
+      </ul>
+    }
+  </div>
+}
+@if (hidden()) {
+  <button type="button" (click)="all.set(true)">
+    Show {{ hidden() }} more {{ hidden() === 1 ? 'row' : 'rows' }}
+  </button>
+}
+@if (missing()) {
+  <p class="detail">
+    NA: the sponsor could not estimate it, for example because too few people had the event.
+  </p>
+}
+@if (elsewhere()) {
+  <p class="detail">The registry has {{ elsewhere() }}.</p>
+}

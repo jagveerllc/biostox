@@ -1,0 +1,108 @@
+<div class="page" data-testid="compare-page">
+  <nav class="crumbs" aria-label="Compare trials">
+    <a [routerLink]="['/w', slug(), 'explore']">← Explore</a>
+  </nav>
+  <header>
+    <p class="eyebrow">Clinical studies</p>
+    <h1>Compare trials</h1>
+    <p class="note">
+      Up to {{ max }} trials side by side, with the results their sponsors posted. Each trial had
+      its own participants, doses, comparison and time frame, so a difference between two trials
+      doesn’t show that one treatment is better.
+    </p>
+  </header>
+
+  @switch (load().status) {
+    @case ('ready') {
+      @if (unknown().length) {
+        <p class="note" role="status">Not a trial in {{ appName }}: {{ unknown().join(', ') }}.</p>
+      }
+      @if (studies().length) {
+        <div class="trials" role="region" aria-label="Trials side by side" tabindex="0">
+          <table>
+            <thead>
+              <tr>
+                <td></td>
+                @for (study of studies(); track study.id) {
+                  <th scope="col">
+                    <a [routerLink]="['/w', slug(), 'd', study.id]">{{ study.title }}</a>
+                    <span>
+                      {{ study.number }}
+                      <a
+                        [routerLink]="[]"
+                        [queryParams]="{ records: study.without || null }"
+                        [attr.aria-label]="'Remove ' + study.number"
+                        >Remove</a
+                      >
+                    </span>
+                  </th>
+                }
+              </tr>
+            </thead>
+            <tbody>
+              @for (row of rows(); track row.key) {
+                <tr>
+                  <th scope="row">{{ row.label }}</th>
+                  @for (value of row.values; track $index) {
+                    <td>{{ value ?? '–' }}</td>
+                  }
+                </tr>
+              }
+              <tr class="results">
+                <th scope="row">Primary outcomes, as posted</th>
+                @for (study of studies(); track study.id) {
+                  <td>
+                    @if (study.results; as results) {
+                      <app-trial-results [results]="results" />
+                    } @else {
+                      <p>{{ study.posted ? 'Posted at the registry' : 'No results posted' }}</p>
+                    }
+                    @if (study.posted && study.registryUrl; as url) {
+                      <a class="source" [href]="url" target="_blank" rel="noopener noreferrer"
+                        >All results at ClinicalTrials.gov ↗</a
+                      >
+                    }
+                  </td>
+                }
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      }
+    }
+    @case ('error') {
+      <app-load-error message="The trials could not be loaded." (retry)="retry()" />
+    }
+    @case ('loading') {
+      <p class="message" role="status">Loading the trials…</p>
+    }
+  }
+
+  @if (!full()) {
+    <form (submit)="add($event)" novalidate>
+      <label for="trial-number">Add a trial by its NCT number</label>
+      <div>
+        <input
+          id="trial-number"
+          type="text"
+          class="input"
+          autocomplete="off"
+          spellcheck="false"
+          maxlength="20"
+          placeholder="NCT01234567"
+          [value]="number()"
+          (input)="number.set($any($event.target).value)"
+          [attr.aria-invalid]="rejected() ? 'true' : null"
+          [attr.aria-describedby]="rejected() ? 'trial-number-error' : null"
+        />
+        <button type="submit" class="btn btn-secondary btn-sm">Add</button>
+      </div>
+      @if (rejected(); as message) {
+        <p id="trial-number-error" class="field-error" role="alert">{{ message }}</p>
+      }
+      <p class="note">
+        Or choose from the trials with posted results on a drug’s or a condition’s page.
+      </p>
+    </form>
+  }
+</div>

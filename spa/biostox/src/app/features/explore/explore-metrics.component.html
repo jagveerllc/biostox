@@ -1,0 +1,116 @@
+<div class="bar">
+  <div role="group" aria-label="Lens metrics" class="modes">
+    <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M3 16h14M5 12V9m5 3V4m5 8V7" /></svg>
+    @for (mode of modes; track mode.id) {
+      <button
+        type="button"
+        [attr.aria-pressed]="m.enabled() && m.metric() === mode.id"
+        (click)="select(mode.id)"
+      >
+        {{ mode.label }}
+      </button>
+    }
+  </div>
+  @if (m.enabled()) {
+    @if (m.metric() === 'funding') {
+      <select
+        aria-label="Funding measure"
+        [value]="m.funding()"
+        (change)="m.funding.set($any($event.target).value)"
+      >
+        <option value="awards">Award count</option>
+        <option value="nih">NIH amounts · USD</option>
+        <option value="nsf">NSF estimates · USD</option>
+      </select>
+    }
+    <button type="button" class="close" (click)="m.enabled.set(false)">Hide metrics</button>
+  } @else {
+    <span class="hint">Choose a metric to replay history</span>
+  }
+</div>
+@if (m.enabled()) {
+  @if (m.frame(); as frame) {
+    <div class="bar time">
+      @if (m.periods().length > 1) {
+        <button type="button" class="action" (click)="play()">
+          <svg aria-hidden="true" viewBox="0 0 16 16">
+            <path [attr.d]="playing() ? 'M4 3h3v10H4zm5 0h3v10H9z' : 'M4 2l10 6-10 6z'" />
+          </svg>
+          {{ playing() ? 'Pause' : 'Play' }}
+        </button>
+        <div class="scrub">
+          @for (bar of bars(); track $index) {
+            <b
+              aria-hidden="true"
+              [class.selected]="$index === m.index()"
+              [style.height.%]="bar"
+            ></b>
+          }
+          <input
+            type="range"
+            min="0"
+            [max]="m.periods().length"
+            [value]="m.index()"
+            aria-label="History period"
+            [attr.aria-valuetext]="m.overview() ? 'Entire window' : dates()"
+            (input)="seek($any($event.target).valueAsNumber)"
+          />
+        </div>
+        <button type="button" [attr.aria-pressed]="m.overview()" (click)="seek(m.periods().length)">
+          Entire window
+        </button>
+      }
+      <span>{{ dates() }}</span>
+    </div>
+    <div class="bar legend">
+      <strong>{{ m.summary()?.label }} {{ m.title() }}</strong>
+      <span>{{ coverage() }}</span>
+      <span class="scale">
+        @if (m.peak() === null) {
+          — No comparable values
+        } @else if (m.metric() === 'growth') {
+          <i class="fall"></i> Fall <i class="rise"></i> Rise
+        } @else {
+          0 <i class="ramp"></i> {{ m.peak() }}
+        }
+      </span>
+      <details>
+        <summary>Coverage</summary>
+        <p>
+          Each record counts once in this lens total and once per linked group. The scale compares
+          groups in the displayed period. Replay groups current records by event date. Timeline bars
+          show record counts. The results list stays on your full filters.
+          @if (m.metric() === 'growth') {
+            Growth is the percentage change in record count. A dash means no comparable period or a
+            zero baseline. An odd-length window excludes its middle day from the comparison.
+          } @else if (m.metric() === 'funding') {
+            NIH reports award amounts. NSF provides estimated totals. A dash means no amounts
+            reported. Zero is a reported value. Awards describe planned research and do not
+            establish outcomes.
+          } @else if (m.metric() === 'companies') {
+            Only linked public issuers count. A record can name several companies.
+          }
+          Source coverage may vary over time. Activity does not measure efficacy.
+        </p>
+      </details>
+    </div>
+    @if (m.series()?.truncated) {
+      <p>
+        Only the {{ m.series()?.full?.values?.length }} busiest groups are shaded. Totals include
+        all matching groups.
+      </p>
+    }
+  } @else if (m.load().status === 'error') {
+    <p role="status">
+      Metrics unavailable. <button type="button" (click)="m.retry.update(increment)">Retry</button>
+    </p>
+  } @else {
+    <p role="status">
+      {{
+        m.load().status === 'ready'
+          ? 'No linked records in this window. Try a wider period.'
+          : 'Loading history…'
+      }}
+    </p>
+  }
+}

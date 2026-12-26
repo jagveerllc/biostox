@@ -1,0 +1,79 @@
+<section aria-labelledby="exclusivity-heading">
+  <h2 id="exclusivity-heading">Approvals, exclusivity and patents</h2>
+  <p>
+    Selected U.S. product records since {{ calendar().since }}. Sources include the
+    <a [href]="calendar().orangeSource" target="_blank" rel="noopener noreferrer"
+      >Orange Book · {{ calendar().orangeDate }} ↗</a
+    >
+    and
+    <a [href]="calendar().purpleSource" target="_blank" rel="noopener noreferrer"
+      >Purple Book · {{ calendar().purpleMonth }} ↗</a
+    >.
+  </p>
+  @if (calendar().items.length) {
+    <div class="controls">
+      <div role="group" aria-label="Calendar period">
+        <button
+          type="button"
+          [attr.aria-pressed]="range() === 'upcoming'"
+          (click)="range.set('upcoming')"
+        >
+          Upcoming
+        </button>
+        <button type="button" [attr.aria-pressed]="range() === 'past'" (click)="range.set('past')">
+          Past
+        </button>
+      </div>
+      <select
+        aria-label="Regulatory milestone"
+        [value]="kind()"
+        (change)="kind.set($any($event.target).value)"
+      >
+        <option value="">All milestones</option>
+        @for (type of kinds(); track type) {
+          <option [value]="type">{{ type }}</option>
+        }
+      </select>
+      <input
+        type="search"
+        aria-label="Search FDA records"
+        placeholder="Name, application or patent"
+        [value]="query()"
+        (input)="query.set($any($event.target).value)"
+      />
+    </div>
+    <p role="status">
+      {{ matches().length | regionNumber }}
+      {{ matches().length === 1 ? 'milestone' : 'milestones' }}
+      {{ range() === 'upcoming' ? 'from' : 'before' }} {{ today }} UTC
+    </p>
+    <!-- The list scrolls on its own, so it takes keyboard focus. -->
+    <ol tabindex="0" aria-label="FDA milestones">
+      @for (event of matches(); track $index) {
+        <li>
+          <time [attr.datetime]="event.date">{{ event.date }}</time>
+          <div>
+            <strong>{{ event.name }}</strong>
+            {{ event.kind }}
+            @if (event.detail) {
+              · {{ short(event.detail) }}
+            }
+            <small
+              >{{ event.application }} · Product {{ event.products.join(', ') }} ·
+              {{ event.applicant }}</small
+            >
+          </div>
+        </li>
+      } @empty {
+        <li>Try the other period or broaden the search.</li>
+      }
+    </ol>
+  } @else {
+    <p>No verified applicant match with dated milestones in this release.</p>
+  }
+  <p>
+    Coverage is partial. Applicant names match verified issuer aliases, including subsidiaries.
+    Patent dates are applicant submissions. Expiry dates do not establish when a competing product
+    can launch.
+  </p>
+</section>

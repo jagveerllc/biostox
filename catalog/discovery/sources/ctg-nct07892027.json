@@ -1,0 +1,102 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07892027",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=brain+cancer&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "eb060982fff12e45c39c4618af1666f87bfeed3374dc969ef8036c3a2ddc186d",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07892027",
+      "briefTitle": "Natalizumab for the Prevention of ICANS in Patients With Recurrent or Refractory Diffuse Large B-Cell Lymphoma or Mantle Cell Lymphoma Receiving CAR T-Cell Therapy"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-23",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "University of Michigan Rogel Cancer Center",
+      "class": "OTHER"
+    },
+    "conditions": [
+      "Recurrent Diffuse Large B-Cell Lymphoma",
+      "Recurrent Mantle Cell Lymphoma",
+      "Refractory Diffuse Large B-Cell Lymphoma",
+      "Refractory Mantle Cell Lymphoma"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "BIOLOGICAL",
+        "name": "Axicabtagene Ciloleucel"
+      },
+      {
+        "type": "PROCEDURE",
+        "name": "Biospecimen Collection"
+      },
+      {
+        "type": "BIOLOGICAL",
+        "name": "Brexucabtagene Autoleucel"
+      },
+      {
+        "type": "PROCEDURE",
+        "name": "Computed Tomography"
+      },
+      {
+        "type": "DRUG",
+        "name": "Cyclophosphamide"
+      },
+      {
+        "type": "DRUG",
+        "name": "Fludarabine"
+      },
+      {
+        "type": "BIOLOGICAL",
+        "name": "Natalizumab"
+      },
+      {
+        "type": "PROCEDURE",
+        "name": "Positron Emission Tomography"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "University of Michigan Rogel Cancer Center",
+        "city": "Ann Arbor",
+        "state": "Michigan",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 42.27756,
+          "lon": -83.74088
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07892027, first posted 2026-10-23; sponsor: University of Michigan Rogel Cancer Center. Phase 2. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Ann Arbor, Michigan, United States",
+      "latitude": 42.27756,
+      "longitude": -83.74088,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 1 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

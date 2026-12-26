@@ -1,0 +1,72 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://reporter.nih.gov/project-details/11500524",
+  "publisher": "NIH RePORTER",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.reporter.nih.gov/v2/projects/search",
+  "apiRequestBody": {
+    "criteria": {
+      "fiscal_years": [
+        2025,
+        2026
+      ],
+      "advanced_text_search": {
+        "operator": "and",
+        "search_field": "projecttitle",
+        "search_text": "protein trafficking"
+      }
+    },
+    "limit": 35,
+    "include_fields": [
+      "ApplId",
+      "FiscalYear",
+      "ProjectNum",
+      "CoreProjectNum",
+      "ProjectTitle",
+      "Organization",
+      "AwardNoticeDate",
+      "ProjectStartDate",
+      "ProjectDetailUrl"
+    ]
+  },
+  "responseSha256": "5d1740d7b79b52952fbeedbd48f2cdb101f56b6eee834213d64a87618358df64",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "appl_id": 11500524,
+    "fiscal_year": 2026,
+    "project_num": "7R35GM152143-03",
+    "core_project_num": "R35GM152143",
+    "project_title": "Membrane Spanning and Subcellular Trafficking Mechanisms of a Viral Capsid Protein- Lessons from a Master Cell Biologist",
+    "project_start_date": "2024-02-01T00:00:00",
+    "award_notice_date": "2026-03-04T00:00:00",
+    "project_detail_url": "https://reporter.nih.gov/project-details/11500524",
+    "organization": {
+      "org_name": "MORGAN STATE UNIVERSITY",
+      "org_city": "BALTIMORE",
+      "org_state": "MD",
+      "org_country": "UNITED STATES"
+    }
+  },
+  "editorialSummary": "NIH RePORTER lists award 7R35GM152143-03 to MORGAN STATE UNIVERSITY, with award notice dated 2026-03-04. This is funded research, not evidence that the project has achieved its aims.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Baltimore, MD, United States",
+      "latitude": 39.300032,
+      "longitude": -76.610476,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Baltimore city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "organization.org_city/org_state; Census 2025 Places GEOID 2404000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "MD",
+      "GEOID": "2404000",
+      "NAME": "Baltimore city",
+      "INTPTLAT": "39.300032",
+      "INTPTLONG": "-76.610476"
+    }
+  ]
+}

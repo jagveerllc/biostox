@@ -1,0 +1,31 @@
+{
+  "captureFormat": "biostox-factual-announcement-extraction-v1",
+  "sourceUrl": "https://assets.illumina.com/company/news-center/press-releases/2024/808df13c-52d9-4012-b1b9-17deac6dcd0a.html",
+  "sourceTitle": "Illumina introduces the MiSeq i100 Series: its simplest, fastest benchtop sequencers",
+  "publisher": "Illumina",
+  "publishedAt": "2024-10-09",
+  "retrievedAt": "2026-11-04T03:35:31Z",
+  "captureNote": "Primary company announcements read through web research. Only factual fields and independently authored summaries retained; no article prose, media or contacts. MycoWorks is the named release issuer on PR Newswire.",
+  "facts": {
+    "instrumentFamily": "MiSeq i100 Series",
+    "instrumentType": "Benchtop next-generation DNA sequencing systems",
+    "announcementDate": "2024-10-09",
+    "announcedShippingWindow": "2025"
+  },
+  "editorialSummary": "Illumina announced the MiSeq i100 family of benchtop next-generation DNA sequencing systems, with global shipment planned for 2025. This record captures the dated instrument announcement, not independent verification of speed, accuracy or present availability.",
+  "associationBasis": [
+    {
+      "structureId": "lab-sequencing",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The release explicitly introduces benchtop instruments for next-generation DNA sequencing.",
+      "locator": "October 9, 2024 release; opening announcement and shipping paragraph"
+    }
+  ],
+  "geography": [],
+  "geographyNote": "Place names in the announcement are retained as facts where supplied; no verified coordinate binding was added.",
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

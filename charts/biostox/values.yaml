@@ -1,0 +1,551 @@
+# Default values for the Biostox chart.
+#
+# Application settings under `config` and `secrets` map to the backend
+# configuration keys documented in docs/configuration.md. Production guidance
+# is in docs/self-hosting.md.
+
+global:
+  # Required: the registry host that holds the Biostox images, e.g.
+  # registry.example.com (there are no public images yet). Set
+  # image.repositoryPrefix to the path there, e.g. team/images.
+  imageRegistry: ""
+  # For private images, grant the cluster access or use e.g. [{name: registry-pull}].
+  imagePullSecrets: []
+
+image:
+  # Images are {global.imageRegistry}/{repositoryPrefix}/biostox-backend and
+  # .../biostox-frontend.
+  repositoryPrefix: ""
+  # Image tag for both images. Defaults to the chart's appVersion.
+  tag: ""
+  pullPolicy: IfNotPresent
+
+nameOverride: ""
+fullnameOverride: ""
+# Used for the fully qualified backend address when the frontend proxies /api.
+clusterDomain: cluster.local
+# Labels added to every resource.
+commonLabels: {}
+
+serviceAccount:
+  # Create a ServiceAccount for the API, worker and migration Job.
+  create: true
+  # Name to use. Defaults to the release's full name when create is true.
+  name: ""
+  # Annotations, e.g. for cloud workload identity.
+  annotations: {}
+
+# Pod and container security contexts for the API, worker, frontend,
+# migration Job and test pod (restricted Pod Security Standard).
+podSecurityContext:
+  runAsNonRoot: true
+  seccompProfile:
+    type: RuntimeDefault
+
+containerSecurityContext:
+  allowPrivilegeEscalation: false
+  readOnlyRootFilesystem: true
+  runAsNonRoot: true
+  capabilities:
+    drop:
+      - ALL
+
+# -----------------------------------------------------------------------------
+# Application configuration
+# -----------------------------------------------------------------------------
+
+config:
+  # --- What every app has (docs/shared-settings.md) ---
+
+  # Where people open the app: https://biostox.example.com. Defaults to the first ingress host or HTTPRoute
+  # hostname, then http://localhost:8080 for port-forwarding.
+  publicUrl: ""
+  # Accounts signs people in and has their workspaces, plans and usage. All but metadataAddress are required.
+  accounts:
+    url: "" # the account center, as people open it: https://account.example.com
+    apiUrl: "" # its service API inside the cluster: http://accounts-api.accounts.svc.cluster.local:8080
+    issuer: "" # who signs people in: https://login.example.com/realms/example
+    metadataAddress: "" # only when pods can't read the issuer's own address
+  # id (a second deployment's name in Accounts), name, description, defaultLocale, supportedLocales, timeZone.
+  instance: {}
+  # logo, favicon, socialImage, accentColor, theme, allowUserTheme, fontFamily, tagline
+  branding: {}
+  # documentation, support, terms, privacy, source, about, contact, home, communityGuidelines
+  links: {}
+  # landingPage, order, hidden, customLinks, showWorkspaceSwitcher, showPoweredBy
+  navigation: {}
+  # Parts of the app to turn off: apiKeys, mcp, connectors, assistant.
+  features: {}
+  forwardedHeaders:
+    # Addresses or ranges of the ingress controller or load balancer, e.g. [10.0.0.0/8]. Empty trusts the pod only.
+    # Google Cloud's external Application Load Balancer needs 35.191.0.0/16, 130.211.0.0/22 and its forwarding
+    # rule's address as a /32, with forwardLimit 2.
+    knownNetworks: []
+    forwardLimit: 1
+  outbound:
+    # Hosts in your own network that people may use as a source.
+    allowedHosts: []
+  # Requests a minute: address, agent, sensitive.
+  rateLimits: {}
+  commerce:
+    # Sells a part of the app on its own: the name of the resource in Accounts' marketplace.
+    resources:
+      assistant: ""
+
+  # --- Biostox's own ---
+
+  # ASPNETCORE_ENVIRONMENT.
+  environment: Production
+
+  # Ask, and what ingestion adds to records when config.ingestion.ai is on, ask an AI model.
+  ai:
+    # none (all of that is off) | gemini | vertex (as the pods' own Google identity) | openai (or any server that speaks its
+    # Chat Completions) | anthropic
+    provider: none
+    # model, thinkingLevel, baseUrl, projectId, location and models, the ones people may choose besides: docs/shared-settings.md
+
+  # Market data for the Markets lens: Finnhub (quotes) and Polygon (daily
+  # closes for the charts; Finnhub's are used without Polygon). The API keys go
+  # in `secrets` (polygon-api-key, finnhub-api-key); without them market data
+  # is off and the Markets lens shows companies without prices. With a key,
+  # the worker caches quotes every 15 minutes while the U.S. market is open and
+  # daily closes once a day; the API only reads that cache. Showing provider
+  # data to other people may need the provider's display licence
+  # (docs/self-hosting.md).
+  #
+  # Only the worker calls the providers. It spaces its requests evenly, at
+  # most requestsPerMinute a minute (0: no pacing). The defaults are the free
+  # plans' limits; installations with the same key share them.
+  marketData:
+    polygon:
+      requestsPerMinute: 5
+    finnhub:
+      requestsPerMinute: 60
+
+  # Markets:Issuers: public issuers to add to the bundled directory, or bundled
+  # identities to replace (same symbol). Verify each identity (symbol,
+  # exchange, legal name) against an authoritative listing first; aliases are
+  # the exact organization names (case and spacing ignored) that link a
+  # development's sponsor, collaborator or awardee to the issuer. Applied by
+  # the process that migrates the database; removing an entry later leaves
+  # the stored issuer. Example:
+  #   issuers:
+  #     - symbol: VRTX
+  #       exchange: Nasdaq
+  #       name: Vertex Pharmaceuticals Incorporated
+  #       identitySourceUrl: https://www.sec.gov/files/company_tickers_exchange.json
+  #       aliases: ["Vertex Pharmaceuticals Incorporated"]
+  markets:
+    issuers: []
+
+  catalogs:
+    # OIDC subjects (sub claims) of the people who review suggested tools and
+    # names, and hide Catalogs entries (docs/catalogs.md).
+    curators: []
+
+  # The tools agents and the assistant share (docs/agents.md).
+  tools:
+    # The most one tool result may hold, structured and text together, in
+    # bytes (65536 to 4194304).
+    maxResultBytes: 131072
+
+  # Ask, the in-app assistant (docs/agents.md#ask-the-in-app-assistant). It needs
+  # ai.provider and a workspace plan with the ai feature; features.assistant: false hides it.
+  assistant:
+    # Questions one person may ask an hour (1 to 10000); then 429.
+    requestsPerHour: 30
+    # Model calls Ask may make per workspace per UTC day; 0 means no cap.
+    maxModelCallsPerWorkspacePerDay: 500
+
+  # Live sources for Explore (docs/sources.md), run by the worker: ClinicalTrials.gov,
+  # NIH RePORTER, NSF Awards, openFDA, bioRxiv, medRxiv, SEC EDGAR (once sec.userAgent is set), the
+  # Federal Register and RSS/Atom feeds. Keyless. A failing source shows in Explore's Sources drawer and never stops startup.
+  ingestion:
+    enabled: true
+    # docs/sources.md says how often each source is asked and how far back it starts.
+    sources:
+      clinicalTrials: { enabled: true }
+      nihReporter: { enabled: true }
+      nsf: { enabled: true }
+      openFda: { enabled: true }
+      bioRxiv: { enabled: true }
+      medRxiv: { enabled: true }
+      # Filings of the listed companies, and the day by which the FDA is to decide on their applications. The SEC
+      # answers 403 to automated clients that don't name themselves, so the source stays off until userAgent names the
+      # operator and a contact email:
+      #   userAgent: "Example Labs admin@example.org"
+      sec:
+        enabled: true
+        userAgent: ""
+      # The FDA's notices of advisory committee meetings, in the Federal Register.
+      fdaMeetings: { enabled: true }
+      # Journal articles of the stored studies. email (optional) is the contact address NCBI asks its clients to send.
+      pubMed:
+        enabled: true
+        email: ""
+      # For Catalogs (docs/catalogs.md).
+      bioTools: { enabled: true }
+    # Feeds by id (lowercase letters, digits, hyphens). Settings for an id
+    # override or extend the defaults, fda-press-releases and nsf-news; set
+    # enabled: false to turn one off. A new feed needs url and publisher:
+    #   example-news:
+    #     url: https://news.example.org/feed.xml
+    #     publisher: Example Agency
+    #     terms: "The publisher's reuse terms, shown in the Sources drawer."
+    feeds: {}
+    # Optional AI enrichment (a summary and extra topic links, each quoting the
+    # record). Needs config.ai.provider; tokens are the installation's cost.
+    # suggestNames: AI also suggests which names mean the same drug or
+    # condition, for config.catalogs.curators to decide (docs/sources.md).
+    ai:
+      enabled: false
+      suggestNames: false
+      maxTokensPerDay: 200000
+
+  # Free-form settings written to /app/config/appsettings.extra.json and
+  # loaded last. Use it for settings that are awkward as environment
+  # variables, such as Logging.
+  extraAppSettings: {}
+
+# Secret values. Keys used from the Secret:
+#   database-password            database password
+#   ai-api-key                   API key for the gemini, anthropic or openai provider
+#   polygon-api-key              Polygon.io API key (market data)
+#   finnhub-api-key              Finnhub API key (market data)
+#   accounts-client-secret       the secret of this app's client in Accounts (required)
+#   signing-secret               App:SigningSecret, 32 characters or more (required)
+secrets:
+  # Use an existing Secret with the keys above. When empty, the chart creates
+  # a Secret from the values below.
+  existingSecret: ""
+  # Bundled PostgreSQL: generated on first install and kept on upgrades when
+  # empty. External database: required unless set another way.
+  databasePassword: ""
+  aiApiKey: ""
+  polygonApiKey: ""
+  finnhubApiKey: ""
+  # Required.
+  accountsClientSecret: ""
+  # Required: a random text of 32 characters or more (openssl rand -hex 32). It encrypts the addresses that briefings
+  # are posted to.
+  signingSecret: ""
+  # To replace it, move the value from before here, and keep it for as long as anything made with it is in use. With
+  # existingSecret, use the keys previous-signing-secret-0 to -2.
+  previousSigningSecrets: []
+
+# -----------------------------------------------------------------------------
+# Database
+# -----------------------------------------------------------------------------
+
+database:
+  # How schema migrations run:
+  #   auto     startup with the bundled PostgreSQL, job otherwise
+  #   job      a pre-install/pre-upgrade hook Job (external database only)
+  #   startup  API pods migrate when they start
+  #   skip     you run migrations yourself
+  migrate: auto
+  migrationJob:
+    # The Job's ServiceAccount, which has none of serviceAccount.annotations: the Job needs the database alone.
+    serviceAccount:
+      # Defaults to <fullname>-migrate, which the chart creates, or to serviceAccount.name with serviceAccount.create=false.
+      name: ""
+    backoffLimit: 2
+    activeDeadlineSeconds: 900
+    annotations: {}
+    podAnnotations: {}
+    resources: {}
+    # e.g. a database proxy as a native sidecar (restartPolicy: Always).
+    initContainers: []
+    extraVolumes: []
+    extraVolumeMounts: []
+    nodeSelector: {}
+    tolerations: []
+    affinity: {}
+
+# Bundled single-instance PostgreSQL, for evaluation and small installs. Use
+# an external, backed-up database for production (externalDatabase).
+postgresql:
+  enabled: true
+  image: docker.io/library/postgres:17-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
+  imagePullPolicy: IfNotPresent
+  database: biostox
+  username: biostox
+  resources:
+    requests:
+      cpu: 50m
+      memory: 128Mi
+    limits:
+      memory: 512Mi
+  persistence:
+    # Without persistence the data lives in an emptyDir and is lost when the
+    # pod is rescheduled.
+    enabled: true
+    size: 8Gi
+    # Empty uses the cluster's default StorageClass.
+    storageClass: ""
+    accessModes:
+      - ReadWriteOnce
+    # Use an existing PersistentVolumeClaim instead of creating one.
+    existingClaim: ""
+    annotations: {}
+  podAnnotations: {}
+  nodeSelector: {}
+  tolerations: []
+  affinity: {}
+
+# Used when postgresql.enabled is false.
+externalDatabase:
+  host: ""
+  port: 5432
+  name: biostox
+  username: biostox
+  # Npgsql SSL mode: Disable | Allow | Prefer | Require | VerifyCA | VerifyFull
+  sslMode: Require
+  # Read the password from this Secret instead of `secrets`.
+  existingSecret: ""
+  passwordKey: database-password
+  # Most connections each backend pod opens per database (Database:MaxPoolSize).
+  # Empty keeps Npgsql's default of 100. Set it low for a small managed
+  # database: every API and worker replica has its own pool.
+  maxPoolSize: null
+
+# -----------------------------------------------------------------------------
+# Workloads
+# -----------------------------------------------------------------------------
+
+# HTTP API.
+backend:
+  image:
+    # Full repository override, e.g. registry.example.com/biostox-backend.
+    repository: ""
+    # Overrides image.tag for this component.
+    tag: ""
+    digest: "" # sha256:<64 lowercase hex characters> takes precedence over tags.
+  replicaCount: 1
+  resources:
+    requests:
+      cpu: 100m
+      memory: 256Mi
+    limits:
+      memory: 1Gi
+  podAnnotations: {}
+  podLabels: {}
+  nodeSelector: {}
+  tolerations: []
+  affinity: {}
+  topologySpreadConstraints: []
+  priorityClassName: ""
+  # Shutdown: a stopping pod keeps serving for shutdownDelaySeconds (a preStop sleep, on Kubernetes 1.30
+  # and later) while the load balancer or ingress stops sending it requests, then gets SIGTERM; without
+  # the wait, a rolling update drops the requests that still reach it. terminationGracePeriodSeconds
+  # covers the wait and the shutdown after it (in-flight requests finish within 30 s). 0 turns the wait off.
+  shutdownDelaySeconds: 60
+  terminationGracePeriodSeconds: 90
+  # Rollouts: a new pod counts as available only once it has been ready this long, so the load balancer is
+  # sending it requests before an old pod stops (a zone the Service had no pods in can take ~30 s to join).
+  minReadySeconds: 30
+  # Extra environment variables, e.g. Logging__LogLevel__Default.
+  extraEnv: []
+  extraEnvFrom: []
+  extraVolumes: []
+  extraVolumeMounts: []
+  # Sidecars, e.g. a database proxy.
+  extraContainers: []
+  initContainers: []
+  service:
+    type: ClusterIP
+    port: 8080
+    annotations: {}
+  startupProbe:
+    httpGet:
+      path: /health/live
+      port: http
+    periodSeconds: 5
+    timeoutSeconds: 3
+    # Allows up to 5 minutes for startup, including migrations.
+    failureThreshold: 60
+  livenessProbe:
+    httpGet:
+      path: /health/live
+      port: http
+    periodSeconds: 10
+    timeoutSeconds: 5
+    failureThreshold: 3
+  readinessProbe:
+    httpGet:
+      path: /health/ready
+      port: http
+    periodSeconds: 10
+    timeoutSeconds: 5
+    failureThreshold: 3
+
+# Background worker: runs ingestion (config.ingestion). Keep one replica: it
+# is the one scheduler. Same image as the API, started with App__Role=worker.
+# When the API migrates on startup, the worker waits for it to be ready first.
+worker:
+  enabled: true
+  replicaCount: 1
+  # Recreate stops the old worker before the new one starts, so a rollout never runs two at once.
+  # Set to null for the Kubernetes default (RollingUpdate).
+  strategy:
+    type: Recreate
+  resources:
+    requests:
+      cpu: 100m
+      memory: 256Mi
+    limits:
+      memory: 1Gi
+  podAnnotations: {}
+  podLabels: {}
+  nodeSelector: {}
+  tolerations: []
+  affinity: {}
+  topologySpreadConstraints: []
+  priorityClassName: ""
+  extraEnv: []
+  extraEnvFrom: []
+  extraVolumes: []
+  extraVolumeMounts: []
+  extraContainers: []
+  initContainers: []
+  startupProbe:
+    httpGet:
+      path: /health/live
+      port: http
+    periodSeconds: 5
+    timeoutSeconds: 3
+    failureThreshold: 60
+  livenessProbe:
+    httpGet:
+      path: /health/live
+      port: http
+    periodSeconds: 10
+    timeoutSeconds: 5
+    failureThreshold: 3
+  readinessProbe:
+    httpGet:
+      path: /health/ready
+      port: http
+    periodSeconds: 10
+    timeoutSeconds: 5
+    failureThreshold: 3
+
+# Web app (nginx serving the SPA).
+frontend:
+  image:
+    repository: ""
+    tag: ""
+    digest: "" # sha256:<64 lowercase hex characters> takes precedence over tags.
+  replicaCount: 1
+  resources:
+    requests:
+      cpu: 10m
+      memory: 32Mi
+    limits:
+      memory: 128Mi
+  # Backend URL nginx proxies /api/, /mcp, /.well-known/oauth-protected-resource
+  # and /health/ to. When empty, the chart
+  # points it at the backend Service if neither ingress nor httpRoute is
+  # enabled (so `kubectl port-forward` to the frontend works), and disables
+  # the proxy otherwise, because the Ingress/HTTPRoute routes those paths.
+  apiUpstream: ""
+  # Extra Content-Security-Policy sources, added to that of
+  # config.accounts.issuer, where people sign in.
+  csp:
+    connectSrc: []
+    frameSrc: []
+    scriptSrc: []
+  podAnnotations: {}
+  podLabels: {}
+  nodeSelector: {}
+  tolerations: []
+  affinity: {}
+  topologySpreadConstraints: []
+  priorityClassName: ""
+  # Shutdown: a stopping pod keeps serving for shutdownDelaySeconds (a preStop sleep, on Kubernetes 1.30
+  # and later) while the load balancer or ingress stops sending it requests, then gets SIGTERM; without
+  # the wait, a rolling update drops the requests that still reach it. terminationGracePeriodSeconds
+  # covers the wait and nginx finishing its requests. 0 turns the wait off.
+  shutdownDelaySeconds: 60
+  terminationGracePeriodSeconds: 70
+  # Rollouts: a new pod counts as available only once it has been ready this long, so the load balancer is
+  # sending it requests before an old pod stops (a zone the Service had no pods in can take ~30 s to join).
+  minReadySeconds: 30
+  extraEnv: []
+  extraVolumes: []
+  extraVolumeMounts: []
+  extraContainers: []
+  service:
+    type: ClusterIP
+    port: 8080
+    annotations: {}
+  livenessProbe:
+    httpGet:
+      path: /health
+      port: http
+    periodSeconds: 10
+    timeoutSeconds: 3
+    failureThreshold: 3
+  readinessProbe:
+    httpGet:
+      path: /health
+      port: http
+    periodSeconds: 5
+    timeoutSeconds: 3
+    failureThreshold: 3
+
+# -----------------------------------------------------------------------------
+# Traffic
+# -----------------------------------------------------------------------------
+
+# Routes /api to the backend and everything else to the frontend. /health
+# stays internal (probes reach the pods directly).
+ingress:
+  enabled: false
+  className: ""
+  # e.g. cert-manager.io/cluster-issuer. Biostox needs no special proxy
+  # settings: requests are small JSON.
+  annotations: {}
+  # Host names, e.g. [biostox.example.com]. Empty matches any host.
+  hosts: []
+  # e.g. [{secretName: biostox-tls, hosts: [biostox.example.com]}]
+  tls: []
+
+# Gateway API HTTPRoute with the same routing as the Ingress.
+httpRoute:
+  enabled: false
+  annotations: {}
+  # e.g. [{name: my-gateway, namespace: gateway-system}]
+  parentRefs: []
+  hostnames: []
+
+networkPolicy:
+  enabled: false
+  # Peers allowed to reach the API and frontend, e.g. the ingress controller
+  # namespace. Empty allows all sources.
+  ingressFrom: []
+  # Let the API and worker reach the internet (AI providers, OIDC discovery,
+  # market data providers and ingestion sources). 169.254.169.254 (cloud metadata)
+  # is excluded; add it to extraEgress if workload identity needs it.
+  allowExternalEgress: true
+  # Extra egress rules for the API and worker (e.g. an in-cluster database or
+  # identity provider).
+  extraEgress: []
+
+podDisruptionBudget:
+  enabled: false
+  # Set one of maxUnavailable or minAvailable.
+  maxUnavailable: 1
+  minAvailable: null
+
+# -----------------------------------------------------------------------------
+# Misc
+# -----------------------------------------------------------------------------
+
+tests:
+  # Image for `helm test`.
+  image: docker.io/curlimages/curl:8.24.0@sha256:7e4453d5b75226300a567e6b7b865d8c0da503d1550bbf5cd57849d69c8d9d4c
+
+# Extra manifests rendered with the release (templated with tpl), e.g. an
+# ExternalSecret or a cloud-specific backend policy.
+extraObjects: []

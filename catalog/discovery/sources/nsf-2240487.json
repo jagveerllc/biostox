@@ -1,0 +1,59 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2240487",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=%22soil+microbiome%22&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "759fe3c798f51450dda1b86d135af695e6a499dc024a34d6de1e7b415b70fe1a",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2240487",
+    "title": "SBIR Phase II:  A scalable platform to produce nematode pheromones for crop protection",
+    "date": "06/26/2023",
+    "startDate": "07/01/2023",
+    "awardeeName": "Pheronym, Inc.",
+    "awardeeCity": "WOODLAND",
+    "awardeeStateCode": "CA",
+    "awardeeCountryCode": "US",
+    "perfCity": "WOODLAND",
+    "perfStateCode": "CA",
+    "perfCountryCode": "US",
+    "program": "SBIR Phase IIB, AGRICULTURAL BIOTECHNOLOGY, REU SUPP-Res Exp for Ugrd Supp",
+    "fundProgramName": "SBIR Phase II"
+  },
+  "editorialSummary": "NSF award 2240487, recorded 2023-06-26, supports Pheronym, Inc.. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "agriculture",
+      "context": "Named research topic in an NSF funding record; not evidence of completed results, measured benefits or deployment at the illustrated landscape.",
+      "explanation": "The retained source title explicitly identifies nematode pheromones for crop protection.",
+      "locator": "NSF Awards API: title",
+      "role": "Reviewed application topic"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Woodland, CA, United States",
+      "latitude": 38.67137,
+      "longitude": -121.749025,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Woodland city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 0686328, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "CA",
+      "GEOID": "0686328",
+      "NAME": "Woodland city",
+      "INTPTLAT": "38.67137",
+      "INTPTLONG": "-121.749025"
+    }
+  ],
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

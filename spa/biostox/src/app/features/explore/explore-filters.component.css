@@ -1,0 +1,123 @@
+:host {
+  display: block;
+}
+.query-bar,
+.domain-filters {
+  padding: 10px 2vw;
+  border-bottom: 1px solid var(--color-line);
+}
+.query-bar,
+.query-bar > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  font-size: 12px;
+}
+.query-bar {
+  overflow-wrap: anywhere;
+}
+.query-bar button {
+  color: var(--color-fg-2);
+}
+.query-bar button:hover {
+  color: var(--accent-fg);
+}
+.query-bar .breadcrumbs {
+  min-width: 0;
+  gap: 5px 8px;
+}
+.context {
+  color: var(--color-fg-2);
+}
+.breadcrumbs .crumb,
+.breadcrumbs .remove {
+  border-radius: 6px;
+  background: var(--color-surface-2);
+  color: var(--color-fg);
+  font-size: 11px;
+  padding: 4px 8px;
+  min-height: 26px;
+  min-width: 26px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.breadcrumbs .remove {
+  font-size: 15px;
+  padding: 0;
+}
+.query-bar .time-window {
+  gap: 0;
+  padding: 2px;
+  background: var(--color-canvas);
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+}
+.time-window button,
+.filter-toggle {
+  padding: 5px 10px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+.filter-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  padding-block: 7px;
+  border: 1px solid var(--color-line-strong);
+}
+.filter-toggle span {
+  color: var(--accent-fg);
+}
+.time-window button[aria-pressed='true'],
+.filter-toggle[aria-expanded='true'] {
+  background: var(--color-accent-soft);
+  color: var(--accent-fg);
+}
+.domain-filters app-follow-button {
+  margin-left: -4px;
+}
+@media (max-width: 850px) {
+  :host(:not([data-panel='filters'])) :is(.time-window, .context),
+  :host(:not([data-panel='tools'])) app-explore-view-actions:not(:has(app-save-view-dialog)),
+  .filter-toggle,
+  .breadcrumbs > span[aria-hidden],
+  .query-bar:not(.active-filters) .breadcrumbs {
+    display: none;
+  }
+  .query-bar {
+    padding: 0 12px;
+    border: 0;
+    gap: 0 12px;
+  }
+  .query-bar > div,
+  .query-bar > app-explore-view-actions {
+    margin: 8px 0;
+    font-size: 13px;
+  }
+  .query-bar .time-window {
+    flex: 1 0 100%;
+  }
+  .time-window button {
+    flex: 1;
+    min-height: 40px;
+  }
+  .breadcrumbs .remove,
+  .breadcrumbs .crumb {
+    min-height: 36px;
+    min-width: 36px;
+    font-size: 13px;
+  }
+  .filter-heading {
+    padding: 12px 12px 0;
+    font-size: 14px;
+  }
+  .domain-filters {
+    padding: 10px 12px;
+  }
+  .domain-filters button {
+    min-height: 40px;
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,1389 @@
+{
+  "source": "Bio.Dev tool directory seed data",
+  "recordedOn": "2026-10-03",
+  "inputHashes": {
+    "categories.ts": "7919d5d715c967d5bd812a6f5f0adc3a21cbe010e4966a9499e64d75ea79cfa5",
+    "tools-ai.ts": "41107fb1f7a81e09505924adef2b0098d3f09c1b891b094010521a774a4d001a",
+    "tools-omics.ts": "c8837a7e6c4fd54e292a78f3b4e1753c04a6106e909faddd8d14e18d876f7a55",
+    "tools-imaging-workflows.ts": "8435a7666d18837c1b7bf557b04d309aee6abf7e6af72900540f8ac0fe7974a4",
+    "tools-libraries-structural.ts": "de49a07d85a2fa4a73475d09ecbda3ff487888d5991148132dc7762473cc6aa9",
+    "tools-chem-lab.ts": "2677a75683e9f46f71f83d82cda65d20bab6bff17c7fd912d34cdb4ed477eb2d",
+    "tools-data-molbio.ts": "8d703e48cf42211bb30a70a9c2e9aea4a2abffc0a661f56cd9125f329a59e764"
+  },
+  "categories": [
+    {
+      "slug": "ai-models",
+      "title": "AI Models",
+      "description": "Structure prediction, protein design and biological foundation models — from AlphaFold-class co-folding to DNA and protein language models."
+    },
+    {
+      "slug": "genomics",
+      "title": "Genomics & Sequencing",
+      "description": "Alignment, variant calling, quantification and sequence search for short- and long-read data."
+    },
+    {
+      "slug": "single-cell",
+      "title": "Single-Cell & Spatial",
+      "description": "Analysis frameworks, probabilistic models and atlases for single-cell and spatial omics."
+    },
+    {
+      "slug": "imaging",
+      "title": "Bioimage Analysis",
+      "description": "Segmentation, visualization and quantitative analysis of microscopy images at any scale."
+    },
+    {
+      "slug": "workflows",
+      "title": "Workflow Orchestration",
+      "description": "Reproducible, portable pipelines that scale from a laptop to HPC clusters and the cloud."
+    },
+    {
+      "slug": "libraries",
+      "title": "Libraries & SDKs",
+      "description": "Battle-tested programming libraries for parsing, manipulating and analysing biological data."
+    },
+    {
+      "slug": "structural-biology",
+      "title": "Structural Biology",
+      "description": "Visualize, search, compare and simulate macromolecular structures — experimental or predicted."
+    },
+    {
+      "slug": "cheminformatics",
+      "title": "Cheminformatics & Drug Discovery",
+      "description": "Small-molecule toolkits, docking, binding affinity and molecular simulation for drug discovery."
+    },
+    {
+      "slug": "lims-eln",
+      "title": "LIMS & ELN",
+      "description": "Laboratory information management and electronic lab notebooks to track samples, protocols and results."
+    },
+    {
+      "slug": "lab-automation",
+      "title": "Lab Automation",
+      "description": "Program liquid handlers and robots in code, or run experiments remotely in cloud labs."
+    },
+    {
+      "slug": "databases",
+      "title": "Public Databases",
+      "description": "Open knowledgebases for sequences, structures, expression and chemistry — the training data of modern biology."
+    },
+    {
+      "slug": "molecular-biology",
+      "title": "Molecular Biology & Editing",
+      "description": "Design primers, plasmids and CRISPR guides, and source reagents for the bench."
+    }
+  ],
+  "tools": [
+    {
+      "slug": "alphafold3",
+      "title": "AlphaFold 3",
+      "categories": [
+        "ai-models",
+        "structural-biology"
+      ],
+      "description": "AlphaFold 3 predicts the joint 3D structure of complexes containing proteins, DNA, RNA, ions and ligands using a diffusion-based architecture.",
+      "pricing": "academic",
+      "license": "Model weights: non-commercial; code: Apache-2.0 (CC-BY-4.0 outputs)",
+      "interfaces": [
+        "web",
+        "weights",
+        "cli"
+      ],
+      "maintainer": "Google DeepMind & Isomorphic Labs",
+      "links": {
+        "websiteUrl": "https://alphafoldserver.com/",
+        "githubUrl": "https://github.com/google-deepmind/alphafold3",
+        "docsUrl": "https://github.com/google-deepmind/alphafold3/blob/main/docs/",
+        "publicationUrl": "https://www.nature.com/articles/s41586-024-07487-w"
+      }
+    },
+    {
+      "slug": "boltz",
+      "title": "Boltz-2",
+      "categories": [
+        "ai-models",
+        "cheminformatics"
+      ],
+      "description": "Boltz is a family of fully open biomolecular interaction models. Boltz-2 adds binding-affinity prediction to AlphaFold3-class structure prediction.",
+      "pricing": "open-source",
+      "license": "MIT",
+      "interfaces": [
+        "python",
+        "cli",
+        "weights"
+      ],
+      "maintainer": "MIT Jameel Clinic & Recursion",
+      "links": {
+        "websiteUrl": "https://boltz.bio/",
+        "githubUrl": "https://github.com/jwohlwend/boltz",
+        "docsUrl": "https://github.com/jwohlwend/boltz/blob/main/docs/prediction.md",
+        "pypiUrl": "https://pypi.org/project/boltz/",
+        "publicationUrl": "https://www.biorxiv.org/content/10.1101/2025.06.14.659707v1"
+      }
+    },
+    {
+      "slug": "protenix",
+      "title": "Protenix",
+      "categories": [
+        "ai-models",
+        "structural-biology"
+      ],
+      "description": "Protenix is an open-source, trainable reproduction of AlphaFold 3 with support for MSA, templates and RNA, plus inference-time scaling.",
+      "pricing": "open-source",
+      "license": "Apache-2.0",
+      "interfaces": [
+        "python",
+        "cli",
+        "weights"
+      ],
+      "maintainer": "ByteDance AML",
+      "links": {
+        "githubUrl": "https://github.com/bytedance/Protenix",
+        "docsUrl": "https://github.com/bytedance/Protenix/blob/main/docs/",
+        "pypiUrl": "https://pypi.org/project/protenix/",
+        "publicationUrl": "https://github.com/bytedance/Protenix/releases/tag/v2.0.0"
+      }
+    },
+    {
+      "slug": "openfold3",
+      "title": "OpenFold3",
+      "categories": [
+        "ai-models",
+        "structural-biology"
+      ],
+      "description": "OpenFold3 is an open-source structure prediction model aiming to be a faithful, trainable reproduction of AlphaFold 3 with long-term community maintenance.",
+      "pricing": "open-source",
+      "license": "Apache-2.0",
+      "interfaces": [
+        "python",
+        "cli",
+        "weights"
+      ],
+      "maintainer": "AlQuraishi Lab & the OpenFold Consortium",
+      "links": {
+        "websiteUrl": "https://openfold.io/",
+        "githubUrl": "https://github.com/aqlaboratory/openfold-3",
+        "docsUrl": "https://openfold-3.readthedocs.io/"
+      }
+    },
+    {
+      "slug": "esm",
+      "title": "ESM3 & ESM C",
+      "categories": [
+        "ai-models",
+        "libraries"
+      ],
+      "description": "The ESM family provides protein language models for embeddings, variant effect prediction, structure and generative design.",
+      "pricing": "open-source",
+      "license": "ESM C: MIT (open weights); ESM3: tiered",
+      "interfaces": [
+        "python",
+        "api",
+        "weights"
+      ],
+      "maintainer": "EvolutionaryScale / BioHub",
+      "links": {
+        "websiteUrl": "https://www.evolutionaryscale.ai/",
+        "githubUrl": "https://github.com/evolutionaryscale/esm",
+        "pypiUrl": "https://pypi.org/project/esm/",
+        "publicationUrl": "https://www.evolutionaryscale.ai/blog/esm-cambrian"
+      }
+    },
+    {
+      "slug": "evo2",
+      "title": "Evo 2",
+      "categories": [
+        "ai-models",
+        "genomics"
+      ],
+      "description": "Evo 2 is a biological foundation model that learns from DNA across bacteria, archaea, eukaryotes and phage to predict variant effects and generate genomic sequences.",
+      "pricing": "open-source",
+      "license": "Apache-2.0",
+      "interfaces": [
+        "python",
+        "weights",
+        "api"
+      ],
+      "maintainer": "Arc Institute & NVIDIA",
+      "links": {
+        "websiteUrl": "https://arcinstitute.org/tools/evo",
+        "githubUrl": "https://github.com/ArcInstitute/evo2",
+        "publicationUrl": "https://www.nature.com/articles/s41586-026-10176-5"
+      }
+    },
+    {
+      "slug": "rfdiffusion",
+      "title": "RFdiffusion",
+      "categories": [
+        "ai-models",
+        "structural-biology"
+      ],
+      "description": "RFdiffusion uses denoising diffusion over protein backbones to design binders, symmetric assemblies, scaffolds and enzymes.",
+      "pricing": "open-source",
+      "license": "BSD-3-Clause (RFdiffusion); Rosetta components non-commercial",
+      "interfaces": [
+        "python",
+        "cli",
+        "weights"
+      ],
+      "maintainer": "Baker Lab, University of Washington",
+      "links": {
+        "githubUrl": "https://github.com/RosettaCommons/RFdiffusion",
+        "docsUrl": "https://rosettacommons.github.io/RFdiffusion2/",
+        "publicationUrl": "https://www.nature.com/articles/s41586-023-06415-8"
+      }
+    },
+    {
+      "slug": "proteinmpnn",
+      "title": "ProteinMPNN",
+      "categories": [
+        "ai-models",
+        "structural-biology"
+      ],
+      "description": "ProteinMPNN is a message-passing neural network that designs amino-acid sequences likely to fold into a given backbone.",
+      "pricing": "open-source",
+      "license": "MIT",
+      "interfaces": [
+        "python",
+        "cli",
+        "weights"
+      ],
+      "maintainer": "Baker Lab, University of Washington",
+      "links": {
+        "githubUrl": "https://github.com/dauparas/ProteinMPNN",
+        "publicationUrl": "https://www.science.org/doi/10.1126/science.add2187"
+      }
+    },
+    {
+      "slug": "bindcraft",
+      "title": "BindCraft",
+      "categories": [
+        "ai-models",
+        "structural-biology"
+      ],
+      "description": "BindCraft is an automated pipeline that designs functional protein binders with experimental success rates of 10–100%.",
+      "pricing": "open-source",
+      "license": "MIT (uses PyRosetta — non-commercial)",
+      "interfaces": [
+        "python",
+        "cli"
+      ],
+      "maintainer": "Pacesa et al. (open source)",
+      "links": {
+        "githubUrl": "https://github.com/martinpacesa/BindCraft",
+        "publicationUrl": "https://www.nature.com/articles/s41586-025-09429-6"
+      }
+    },
+    {
+      "slug": "boltzgen",
+      "title": "BoltzGen",
+      "categories": [
+        "ai-models",
+        "structural-biology"
+      ],
+      "description": "BoltzGen is an open generative model for designing binders — proteins, peptides, antibodies, nanobodies — against diverse targets.",
+      "pricing": "open-source",
+      "license": "MIT",
+      "interfaces": [
+        "python",
+        "cli",
+        "weights"
+      ],
+      "maintainer": "Boltz team (MIT) & collaborators",
+      "links": {
+        "websiteUrl": "https://boltz.bio/boltzgen",
+        "githubUrl": "https://github.com/hannesstark/boltzgen",
+        "publicationUrl": "https://www.biorxiv.org/content/10.1101/2025.11.20.689494v1"
+      }
+    },
+    {
+      "slug": "samtools",
+      "title": "SAMtools",
+      "categories": [
+        "genomics",
+        "libraries"
+      ],
+      "description": "SAMtools reads, writes, sorts, indexes and manipulates high-throughput sequencing alignments in SAM, BAM and CRAM formats.",
+      "pricing": "open-source",
+      "license": "MIT",
+      "interfaces": [
+        "cli"
+      ],
+      "maintainer": "Genome Research Ltd. & community",
+      "links": {
+        "websiteUrl": "https://www.htslib.org/",
+        "githubUrl": "https://github.com/samtools/samtools",
+        "docsUrl": "https://www.htslib.org/doc/samtools.html",
+        "publicationUrl": "https://doi.org/10.1093/gigascience/giab008"
+      }
+    },
+    {
+      "slug": "bcftools",
+      "title": "BCFtools",
+      "categories": [
+        "genomics",
+        "libraries"
+      ],
+      "description": "BCFtools provides variant calling and a rich set of operations for filtering, merging and annotating VCF/BCF files.",
+      "pricing": "open-source",
+      "license": "MIT",
+      "interfaces": [
+        "cli"
+      ],
+      "maintainer": "Genome Research Ltd. & community",
+      "links": {
+        "websiteUrl": "https://samtools.github.io/bcftools/",
+        "githubUrl": "https://github.com/samtools/bcftools",
+        "docsUrl": "https://samtools.github.io/bcftools/bcftools.html",
+        "publicationUrl": "https://doi.org/10.1093/gigascience/giab008"
+      }
+    },
+    {
+      "slug": "minimap2",
+      "title": "minimap2",
+      "categories": [
+        "genomics"
+      ],
+      "description": "minimap2 aligns long noisy reads (PacBio, Nanopore), assemblies and short reads against reference sequences.",
+      "pricing": "open-source",
+      "license": "MIT",
+      "interfaces": [
+        "cli",
+        "python"
+      ],
+      "maintainer": "Heng Li",
+      "links": {
+        "githubUrl": "https://github.com/lh3/minimap2",
+        "docsUrl": "https://lh3.github.io/minimap2/minimap2.html",
+        "pypiUrl": "https://pypi.org/project/mappy/",
+        "publicationUrl": "https://doi.org/10.1093/bioinformatics/bty191"
+      }
+    },
+    {
+      "slug": "bwa-mem2",
+      "title": "BWA-MEM2",
+      "categories": [
+        "genomics"
+      ],
+      "description": "BWA-MEM2 is a faster, drop-in reimplementation of the widely used BWA-MEM short-read aligner.",
+      "pricing": "open-source",
+      "license": "MIT",
+      "interfaces": [
+        "cli"
+      ],
+      "maintainer": "Vasimuddin et al. / Intel",
+      "links": {
+        "githubUrl": "https://github.com/bwa-mem2/bwa-mem2"
+      }
+    },
+    {
+      "slug": "gatk",
+      "title": "GATK",
+      "categories": [
+        "genomics"
+      ],
+      "description": "The Genome Analysis Toolkit provides best-practice workflows for germline and somatic variant discovery.",
+      "pricing": "open-source",
+      "license": "Apache-2.0 / BSD",
+      "interfaces": [
+        "cli"
+      ],
+      "maintainer": "Broad Institute",
+      "links": {
+        "websiteUrl": "https://gatk.broadinstitute.org/",
+        "githubUrl": "https://github.com/broadinstitute/gatk",
+        "docsUrl": "https://gatk.broadinstitute.org/hc/en-us",
+        "dockerUrl": "https://hub.docker.com/r/broadinstitute/gatk",
+        "publicationUrl": "https://doi.org/10.1101/gr.107524.110"
+      }
+    },
+    {
+      "slug": "salmon",
+      "title": "Salmon",
+      "categories": [
+        "genomics"
+      ],
+      "description": "Salmon performs rapid, bias-corrected transcript-level quantification using selective alignment.",
+      "pricing": "open-source",
+      "license": "GPL-3.0",
+      "interfaces": [
+        "cli"
+      ],
+      "maintainer": "COMBINE-lab",
+      "links": {
+        "websiteUrl": "https://combine-lab.github.io/salmon/",
+        "githubUrl": "https://github.com/COMBINE-lab/salmon",
+        "docsUrl": "https://salmon.readthedocs.io/",
+        "publicationUrl": "https://www.nature.com/articles/nmeth.4197"
+      }
+    },
+    {
+      "slug": "scanpy",
+      "title": "Scanpy",
+      "categories": [
+        "single-cell"
+      ],
+      "description": "Scanpy is the core Python toolkit for single-cell RNA-seq: preprocessing, clustering, trajectories and visualization.",
+      "pricing": "open-source",
+      "license": "BSD-3-Clause",
+      "interfaces": [
+        "python"
+      ],
+      "maintainer": "scverse",
+      "links": {
+        "websiteUrl": "https://scanpy.readthedocs.io/",
+        "githubUrl": "https://github.com/scverse/scanpy",
+        "pypiUrl": "https://pypi.org/project/scanpy/",
+        "publicationUrl": "https://doi.org/10.1186/s13059-017-1382-0"
+      }
+    },
+    {
+      "slug": "seurat",
+      "title": "Seurat",
+      "categories": [
+        "single-cell"
+      ],
+      "description": "Seurat is a comprehensive R package for QC, analysis and exploration of single-cell and spatial data.",
+      "pricing": "open-source",
+      "license": "MIT",
+      "interfaces": [
+        "r"
+      ],
+      "maintainer": "Satija Lab, NYGC",
+      "links": {
+        "websiteUrl": "https://satijalab.org/seurat/",
+        "githubUrl": "https://github.com/satijalab/seurat",
+        "publicationUrl": "https://www.nature.com/articles/s41587-023-01767-y"
+      }
+    },
+    {
+      "slug": "scvi-tools",
+      "title": "scvi-tools",
+      "categories": [
+        "single-cell",
+        "ai-models"
+      ],
+      "description": "scvi-tools provides probabilistic models (scVI, totalVI, scANVI and more) for integration, label transfer and differential expression.",
+      "pricing": "open-source",
+      "license": "BSD-3-Clause",
+      "interfaces": [
+        "python"
+      ],
+      "maintainer": "Yosef Lab / scverse",
+      "links": {
+        "websiteUrl": "https://scvi-tools.org/",
+        "githubUrl": "https://github.com/scverse/scvi-tools",
+        "pypiUrl": "https://pypi.org/project/scvi-tools/",
+        "publicationUrl": "https://www.nature.com/articles/s41592-018-0229-2"
+      }
+    },
+    {
+      "slug": "anndata",
+      "title": "AnnData",
+      "categories": [
+        "single-cell",
+        "libraries"
+      ],
+      "description": "AnnData is the on-disk and in-memory data structure underpinning the Python single-cell ecosystem.",
+      "pricing": "open-source",
+      "license": "BSD-3-Clause",
+      "interfaces": [
+        "python"
+      ],
+      "maintainer": "scverse",
+      "links": {
+        "websiteUrl": "https://anndata.readthedocs.io/",
+        "githubUrl": "https://github.com/scverse/anndata",
+        "pypiUrl": "https://pypi.org/project/anndata/"
+      }
+    },
+    {
+      "slug": "squidpy",
+      "title": "Squidpy",
+      "categories": [
+        "single-cell",
+        "imaging"
+      ],
+      "description": "Squidpy extends the scverse stack with tools for spatial neighborhood, image and spatial-statistics analysis.",
+      "pricing": "open-source",
+      "license": "BSD-3-Clause",
+      "interfaces": [
+        "python"
+      ],
+      "maintainer": "scverse / Theis Lab",
+      "links": {
+        "websiteUrl": "https://squidpy.readthedocs.io/",
+        "githubUrl": "https://github.com/scverse/squidpy",
+        "pypiUrl": "https://pypi.org/project/squidpy/",
+        "publicationUrl": "https://www.nature.com/articles/s41592-021-01358-2"
+      }
+    },
+    {
+      "slug": "arc-state",
+      "title": "Arc State",
+      "categories": [
+        "single-cell",
+        "ai-models"
+      ],
+      "description": "State is a multi-scale transformer that predicts how cell populations respond to drugs, cytokines and genetic perturbations.",
+      "pricing": "academic",
+      "license": "Non-commercial",
+      "interfaces": [
+        "python",
+        "weights"
+      ],
+      "maintainer": "Arc Institute",
+      "links": {
+        "websiteUrl": "https://arcinstitute.org/tools/state",
+        "githubUrl": "https://github.com/ArcInstitute/state",
+        "publicationUrl": "https://www.cell.com/cell/fulltext/S0092-8674(26)00931-1"
+      }
+    },
+    {
+      "slug": "cellpose",
+      "title": "Cellpose",
+      "categories": [
+        "imaging",
+        "ai-models"
+      ],
+      "description": "Cellpose segments cells and nuclei in microscopy images with superhuman generalization, in 2D and 3D, via a GUI, CLI or Python API.",
+      "pricing": "open-source",
+      "license": "BSD-3-Clause",
+      "interfaces": [
+        "python",
+        "cli",
+        "desktop"
+      ],
+      "maintainer": "Stringer & Pachitariu, HHMI Janelia",
+      "links": {
+        "websiteUrl": "https://www.cellpose.org/",
+        "githubUrl": "https://github.com/MouseLand/cellpose",
+        "docsUrl": "https://cellpose.readthedocs.io/",
+        "pypiUrl": "https://pypi.org/project/cellpose/",
+        "publicationUrl": "https://www.nature.com/articles/s41592-020-01018-x"
+      }
+    },
+    {
+      "slug": "napari",
+      "title": "napari",
+      "categories": [
+        "imaging"
+      ],
+      "description": "napari is a multi-dimensional image viewer for browsing, annotating and analyzing large microscopy datasets, with a rich plugin ecosystem.",
+      "pricing": "open-source",
+      "license": "BSD-3-Clause",
+      "interfaces": [
+        "python",
+        "desktop"
+      ],
+      "maintainer": "napari community",
+      "links": {
+        "websiteUrl": "https://napari.org/",
+        "githubUrl": "https://github.com/napari/napari",
+        "pypiUrl": "https://pypi.org/project/napari/"
+      }
+    },
+    {
+      "slug": "fiji",
+      "title": "Fiji / ImageJ",
+      "categories": [
+        "imaging"
+      ],
+      "description": "Fiji is a batteries-included distribution of ImageJ for scientific image analysis, with extensive plugins and macro scripting.",
+      "pricing": "open-source",
+      "license": "GPL / BSD",
+      "interfaces": [
+        "desktop"
+      ],
+      "maintainer": "ImageJ / Fiji community",
+      "links": {
+        "websiteUrl": "https://fiji.sc/",
+        "githubUrl": "https://github.com/fiji/fiji",
+        "docsUrl": "https://imagej.net/software/fiji/",
+        "publicationUrl": "https://www.nature.com/articles/nmeth.2019"
+      }
+    },
+    {
+      "slug": "qupath",
+      "title": "QuPath",
+      "categories": [
+        "imaging"
+      ],
+      "description": "QuPath is a powerful application for bioimage analysis, specializing in whole-slide images and digital pathology.",
+      "pricing": "open-source",
+      "license": "GPL-3.0",
+      "interfaces": [
+        "desktop"
+      ],
+      "maintainer": "University of Edinburgh & community",
+      "links": {
+        "websiteUrl": "https://qupath.github.io/",
+        "githubUrl": "https://github.com/qupath/qupath",
+        "docsUrl": "https://qupath.readthedocs.io/",
+        "publicationUrl": "https://www.nature.com/articles/s41598-017-17204-5"
+      }
+    },
+    {
+      "slug": "stardist",
+      "title": "StarDist",
+      "categories": [
+        "imaging",
+        "ai-models"
+      ],
+      "description": "StarDist detects cell nuclei using star-convex polygons, excelling in crowded 2D and 3D images.",
+      "pricing": "open-source",
+      "license": "BSD-3-Clause",
+      "interfaces": [
+        "python",
+        "desktop"
+      ],
+      "maintainer": "Weigert & Schmidt",
+      "links": {
+        "githubUrl": "https://github.com/stardist/stardist",
+        "pypiUrl": "https://pypi.org/project/stardist/",
+        "publicationUrl": "https://arxiv.org/abs/1806.03535"
+      }
+    },
+    {
+      "slug": "nextflow",
+      "title": "Nextflow",
+      "categories": [
+        "workflows"
+      ],
+      "description": "Nextflow is a data-driven workflow framework for scalable, portable and reproducible computational pipelines.",
+      "pricing": "open-source",
+      "license": "Apache-2.0",
+      "interfaces": [
+        "cli",
+        "cloud"
+      ],
+      "maintainer": "Seqera",
+      "links": {
+        "websiteUrl": "https://www.nextflow.io/",
+        "githubUrl": "https://github.com/nextflow-io/nextflow",
+        "docsUrl": "https://www.nextflow.io/docs/latest/",
+        "publicationUrl": "https://www.nature.com/articles/nbt.3820"
+      }
+    },
+    {
+      "slug": "nf-core",
+      "title": "nf-core",
+      "categories": [
+        "workflows"
+      ],
+      "description": "nf-core is a curated set of analysis pipelines and tooling built with Nextflow, following strict community standards.",
+      "pricing": "open-source",
+      "license": "MIT",
+      "interfaces": [
+        "cli"
+      ],
+      "maintainer": "nf-core community",
+      "links": {
+        "websiteUrl": "https://nf-co.re/",
+        "githubUrl": "https://github.com/nf-core",
+        "docsUrl": "https://nf-co.re/docs",
+        "pypiUrl": "https://pypi.org/project/nf-core/",
+        "publicationUrl": "https://www.nature.com/articles/s41587-020-0439-x"
+      }
+    },
+    {
+      "slug": "snakemake",
+      "title": "Snakemake",
+      "categories": [
+        "workflows"
+      ],
+      "description": "Snakemake defines workflows as rules with input/output files, scaling from a workstation to clusters and the cloud.",
+      "pricing": "open-source",
+      "license": "MIT",
+      "interfaces": [
+        "cli"
+      ],
+      "maintainer": "Köster Lab",
+      "links": {
+        "websiteUrl": "https://snakemake.github.io/",
+        "githubUrl": "https://github.com/snakemake/snakemake",
+        "docsUrl": "https://snakemake.readthedocs.io/",
+        "pypiUrl": "https://pypi.org/project/snakemake/",
+        "publicationUrl": "https://doi.org/10.12688/f1000research.29032.2"
+      }
+    },
+    {
+      "slug": "cromwell",
+      "title": "Cromwell & WDL",
+      "categories": [
+        "workflows"
+      ],
+      "description": "Cromwell executes workflows written in WDL across local, HPC and cloud backends; widely used with GATK Best Practices.",
+      "pricing": "open-source",
+      "license": "BSD-3-Clause",
+      "interfaces": [
+        "cli",
+        "cloud"
+      ],
+      "maintainer": "Broad Institute",
+      "links": {
+        "websiteUrl": "https://cromwell.readthedocs.io/",
+        "githubUrl": "https://github.com/broadinstitute/cromwell",
+        "docsUrl": "https://openwdl.org/"
+      }
+    },
+    {
+      "slug": "galaxy",
+      "title": "Galaxy",
+      "categories": [
+        "workflows"
+      ],
+      "description": "Galaxy is a web platform that makes computational biology accessible without programming, with reproducible, shareable workflows.",
+      "pricing": "open-source",
+      "license": "MIT",
+      "interfaces": [
+        "web",
+        "cloud"
+      ],
+      "maintainer": "Galaxy Project",
+      "links": {
+        "websiteUrl": "https://galaxyproject.org/",
+        "githubUrl": "https://github.com/galaxyproject/galaxy",
+        "docsUrl": "https://docs.galaxyproject.org/"
+      }
+    },
+    {
+      "slug": "biopython",
+      "title": "Biopython",
+      "categories": [
+        "libraries"
+      ],
+      "description": "Biopython provides tools for sequence I/O, alignments, structures, phylogenetics and access to online databases.",
+      "pricing": "open-source",
+      "license": "Biopython License (BSD-like)",
+      "interfaces": [
+        "python"
+      ],
+      "maintainer": "Open Bioinformatics Foundation",
+      "links": {
+        "websiteUrl": "https://biopython.org/",
+        "githubUrl": "https://github.com/biopython/biopython",
+        "pypiUrl": "https://pypi.org/project/biopython/",
+        "publicationUrl": "https://doi.org/10.1093/bioinformatics/btp163"
+      }
+    },
+    {
+      "slug": "bioconductor",
+      "title": "Bioconductor",
+      "categories": [
+        "libraries",
+        "genomics"
+      ],
+      "description": "Bioconductor is a curated repository of R/Bioconductor packages for high-throughput genomic analysis.",
+      "pricing": "open-source",
+      "license": "Artistic-2.0 (varies by package)",
+      "interfaces": [
+        "r"
+      ],
+      "maintainer": "Bioconductor Core Team",
+      "links": {
+        "websiteUrl": "https://bioconductor.org/",
+        "githubUrl": "https://github.com/Bioconductor",
+        "publicationUrl": "https://www.nature.com/articles/nmeth.3252"
+      }
+    },
+    {
+      "slug": "pysam",
+      "title": "pysam",
+      "categories": [
+        "libraries",
+        "genomics"
+      ],
+      "description": "pysam is a thin Python wrapper around HTSlib/SAMtools/BCFtools for reading and writing alignment and variant files.",
+      "pricing": "open-source",
+      "license": "MIT",
+      "interfaces": [
+        "python"
+      ],
+      "maintainer": "pysam developers",
+      "links": {
+        "githubUrl": "https://github.com/pysam-developers/pysam",
+        "docsUrl": "https://pysam.readthedocs.io/",
+        "pypiUrl": "https://pypi.org/project/pysam/"
+      }
+    },
+    {
+      "slug": "biotite",
+      "title": "Biotite",
+      "categories": [
+        "libraries",
+        "structural-biology"
+      ],
+      "description": "Biotite handles sequence and structural data with NumPy-backed arrays, offering speed and a clean API.",
+      "pricing": "open-source",
+      "license": "BSD-3-Clause",
+      "interfaces": [
+        "python"
+      ],
+      "maintainer": "Biotite developers",
+      "links": {
+        "websiteUrl": "https://www.biotite-python.org/",
+        "githubUrl": "https://github.com/biotite-dev/biotite",
+        "pypiUrl": "https://pypi.org/project/biotite/",
+        "publicationUrl": "https://doi.org/10.1186/s12859-018-2367-z"
+      }
+    },
+    {
+      "slug": "bioconda",
+      "title": "Bioconda",
+      "categories": [
+        "libraries"
+      ],
+      "description": "Bioconda is a distribution of bioinformatics software managed via the conda package manager.",
+      "pricing": "open-source",
+      "license": "MIT (recipes)",
+      "interfaces": [
+        "cli"
+      ],
+      "maintainer": "Bioconda community",
+      "links": {
+        "websiteUrl": "https://bioconda.github.io/",
+        "githubUrl": "https://github.com/bioconda/bioconda-recipes",
+        "publicationUrl": "https://www.nature.com/articles/s41592-018-0046-7"
+      }
+    },
+    {
+      "slug": "scikit-bio",
+      "title": "scikit-bio",
+      "categories": [
+        "libraries"
+      ],
+      "description": "scikit-bio provides data structures, algorithms and educational resources for bioinformatics, with a focus on ecology and sequences.",
+      "pricing": "open-source",
+      "license": "BSD-3-Clause",
+      "interfaces": [
+        "python"
+      ],
+      "maintainer": "scikit-bio developers",
+      "links": {
+        "websiteUrl": "https://scikit.bio/",
+        "githubUrl": "https://github.com/scikit-bio/scikit-bio",
+        "pypiUrl": "https://pypi.org/project/scikit-bio/"
+      }
+    },
+    {
+      "slug": "pymol",
+      "title": "PyMOL",
+      "categories": [
+        "structural-biology"
+      ],
+      "description": "PyMOL renders publication-quality molecular graphics and is fully scriptable in Python.",
+      "pricing": "freemium",
+      "license": "Open-source core; commercial incentive builds",
+      "interfaces": [
+        "desktop",
+        "python"
+      ],
+      "maintainer": "Schrödinger",
+      "links": {
+        "websiteUrl": "https://pymol.org/",
+        "githubUrl": "https://github.com/schrodinger/pymol-open-source"
+      }
+    },
+    {
+      "slug": "chimerax",
+      "title": "UCSF ChimeraX",
+      "categories": [
+        "structural-biology"
+      ],
+      "description": "ChimeraX visualizes molecular structures, density maps and large assemblies, with strong support for cryo-EM and AlphaFold models.",
+      "pricing": "academic",
+      "license": "Free for academic/non-profit; commercial license required",
+      "interfaces": [
+        "desktop",
+        "python"
+      ],
+      "maintainer": "UCSF RBVI",
+      "links": {
+        "websiteUrl": "https://www.cgl.ucsf.edu/chimerax/",
+        "docsUrl": "https://www.cgl.ucsf.edu/chimerax/docs/user/",
+        "publicationUrl": "https://doi.org/10.1002/pro.4792"
+      }
+    },
+    {
+      "slug": "foldseek",
+      "title": "Foldseek",
+      "categories": [
+        "structural-biology",
+        "genomics"
+      ],
+      "description": "Foldseek enables fast and sensitive structural similarity search across millions of protein structures.",
+      "pricing": "open-source",
+      "license": "GPL-3.0",
+      "interfaces": [
+        "cli",
+        "web"
+      ],
+      "maintainer": "Steinegger Lab",
+      "links": {
+        "websiteUrl": "https://search.foldseek.com/",
+        "githubUrl": "https://github.com/steineggerlab/foldseek",
+        "publicationUrl": "https://www.nature.com/articles/s41587-023-01773-0"
+      }
+    },
+    {
+      "slug": "gromacs",
+      "title": "GROMACS",
+      "categories": [
+        "structural-biology",
+        "cheminformatics"
+      ],
+      "description": "GROMACS is a fast, GPU-accelerated engine for molecular dynamics of proteins, lipids and nucleic acids.",
+      "pricing": "open-source",
+      "license": "LGPL-2.1",
+      "interfaces": [
+        "cli"
+      ],
+      "maintainer": "GROMACS development team",
+      "links": {
+        "websiteUrl": "https://www.gromacs.org/",
+        "docsUrl": "https://manual.gromacs.org/",
+        "publicationUrl": "https://doi.org/10.1016/j.softx.2015.06.001"
+      }
+    },
+    {
+      "slug": "openmm",
+      "title": "OpenMM",
+      "categories": [
+        "structural-biology",
+        "cheminformatics"
+      ],
+      "description": "OpenMM is a GPU-accelerated molecular dynamics library with a flexible Python API, popular for ML-driven simulation.",
+      "pricing": "open-source",
+      "license": "MIT / LGPL",
+      "interfaces": [
+        "python",
+        "cli"
+      ],
+      "maintainer": "OpenMM consortium",
+      "links": {
+        "websiteUrl": "https://openmm.org/",
+        "githubUrl": "https://github.com/openmm/openmm",
+        "docsUrl": "http://docs.openmm.org/",
+        "publicationUrl": "https://doi.org/10.1371/journal.pcbi.1005659"
+      }
+    },
+    {
+      "slug": "rdkit",
+      "title": "RDKit",
+      "categories": [
+        "cheminformatics",
+        "libraries"
+      ],
+      "description": "RDKit provides molecular representations, descriptors, fingerprints, substructure search and 2D/3D operations for cheminformatics.",
+      "pricing": "open-source",
+      "license": "BSD-3-Clause",
+      "interfaces": [
+        "python",
+        "cli"
+      ],
+      "maintainer": "RDKit community",
+      "links": {
+        "websiteUrl": "https://www.rdkit.org/",
+        "githubUrl": "https://github.com/rdkit/rdkit",
+        "docsUrl": "https://www.rdkit.org/docs/",
+        "pypiUrl": "https://pypi.org/project/rdkit/"
+      }
+    },
+    {
+      "slug": "openbabel",
+      "title": "Open Babel",
+      "categories": [
+        "cheminformatics",
+        "libraries"
+      ],
+      "description": "Open Babel reads, writes and converts between 100+ chemical file formats and computes basic molecular properties.",
+      "pricing": "open-source",
+      "license": "GPL-2.0",
+      "interfaces": [
+        "cli",
+        "python"
+      ],
+      "maintainer": "Open Babel community",
+      "links": {
+        "websiteUrl": "https://openbabel.org/",
+        "githubUrl": "https://github.com/openbabel/openbabel",
+        "publicationUrl": "https://doi.org/10.1186/1758-2946-3-33"
+      }
+    },
+    {
+      "slug": "autodock-vina",
+      "title": "AutoDock Vina",
+      "categories": [
+        "cheminformatics"
+      ],
+      "description": "AutoDock Vina predicts how small molecules bind to a protein target, with a Python API for virtual screening.",
+      "pricing": "open-source",
+      "license": "Apache-2.0",
+      "interfaces": [
+        "cli",
+        "python"
+      ],
+      "maintainer": "Forli Lab, Scripps Research",
+      "links": {
+        "websiteUrl": "https://vina.scripps.edu/",
+        "githubUrl": "https://github.com/ccsb-scripps/AutoDock-Vina",
+        "docsUrl": "https://autodock-vina.readthedocs.io/",
+        "publicationUrl": "https://doi.org/10.1021/acs.jcim.1c00203"
+      }
+    },
+    {
+      "slug": "deepchem",
+      "title": "DeepChem",
+      "categories": [
+        "cheminformatics",
+        "ai-models"
+      ],
+      "description": "DeepChem provides datasets, featurizers and models for molecular machine learning, drug discovery and materials science.",
+      "pricing": "open-source",
+      "license": "MIT",
+      "interfaces": [
+        "python"
+      ],
+      "maintainer": "DeepChem community",
+      "links": {
+        "websiteUrl": "https://deepchem.io/",
+        "githubUrl": "https://github.com/deepchem/deepchem",
+        "pypiUrl": "https://pypi.org/project/deepchem/"
+      }
+    },
+    {
+      "slug": "datamol",
+      "title": "Datamol",
+      "categories": [
+        "cheminformatics",
+        "libraries"
+      ],
+      "description": "Datamol wraps RDKit in an intuitive, pandas-friendly API for everyday molecular data science.",
+      "pricing": "open-source",
+      "license": "Apache-2.0",
+      "interfaces": [
+        "python"
+      ],
+      "maintainer": "Valence Labs",
+      "links": {
+        "websiteUrl": "https://datamol.io/",
+        "githubUrl": "https://github.com/datamol-io/datamol",
+        "pypiUrl": "https://pypi.org/project/datamol/"
+      }
+    },
+    {
+      "slug": "benchling",
+      "title": "Benchling",
+      "categories": [
+        "lims-eln",
+        "molecular-biology"
+      ],
+      "description": "Benchling unifies an electronic lab notebook, molecular biology suite, registry and LIMS in one cloud platform.",
+      "pricing": "commercial",
+      "license": "Proprietary (free academic tier)",
+      "interfaces": [
+        "web",
+        "api"
+      ],
+      "maintainer": "Benchling",
+      "links": {
+        "websiteUrl": "https://www.benchling.com/",
+        "docsUrl": "https://docs.benchling.com/"
+      }
+    },
+    {
+      "slug": "elabftw",
+      "title": "eLabFTW",
+      "categories": [
+        "lims-eln"
+      ],
+      "description": "eLabFTW is a free, self-hostable electronic lab notebook with sample tracking and a REST API.",
+      "pricing": "open-source",
+      "license": "AGPL-3.0",
+      "interfaces": [
+        "web",
+        "api"
+      ],
+      "maintainer": "Deltablot",
+      "links": {
+        "websiteUrl": "https://www.elabftw.net/",
+        "githubUrl": "https://github.com/elabftw/elabftw",
+        "docsUrl": "https://doc.elabftw.net/",
+        "publicationUrl": "https://doi.org/10.5334/jors.146"
+      }
+    },
+    {
+      "slug": "openbis",
+      "title": "openBIS",
+      "categories": [
+        "lims-eln"
+      ],
+      "description": "openBIS is a self-hostable platform combining an ELN and LIMS for FAIR research-data management.",
+      "pricing": "open-source",
+      "license": "Apache-2.0",
+      "interfaces": [
+        "web",
+        "api"
+      ],
+      "maintainer": "ETH Zürich (SIS)",
+      "links": {
+        "websiteUrl": "https://openbis.ch/",
+        "docsUrl": "https://openbis.readthedocs.io/"
+      }
+    },
+    {
+      "slug": "opentrons",
+      "title": "Opentrons",
+      "categories": [
+        "lab-automation"
+      ],
+      "description": "Opentrons builds accessible liquid-handling robots (OT-2, Flex) with an open Python Protocol API.",
+      "pricing": "commercial",
+      "license": "Hardware (Apache-2.0 software)",
+      "interfaces": [
+        "python",
+        "hardware",
+        "api"
+      ],
+      "maintainer": "Opentrons Labworks",
+      "links": {
+        "websiteUrl": "https://opentrons.com/",
+        "githubUrl": "https://github.com/Opentrons/opentrons",
+        "docsUrl": "https://docs.opentrons.com/"
+      }
+    },
+    {
+      "slug": "pylabrobot",
+      "title": "PyLabRobot",
+      "categories": [
+        "lab-automation",
+        "libraries"
+      ],
+      "description": "PyLabRobot is a hardware-agnostic Python framework to control liquid handlers, plate readers and other lab devices.",
+      "pricing": "open-source",
+      "license": "MIT",
+      "interfaces": [
+        "python",
+        "hardware"
+      ],
+      "maintainer": "PyLabRobot community",
+      "links": {
+        "websiteUrl": "https://pylabrobot.org/",
+        "githubUrl": "https://github.com/PyLabRobot/pylabrobot",
+        "pypiUrl": "https://pypi.org/project/PyLabRobot/",
+        "publicationUrl": "https://doi.org/10.1016/j.device.2023.100111"
+      }
+    },
+    {
+      "slug": "uniprot",
+      "title": "UniProt",
+      "categories": [
+        "databases"
+      ],
+      "description": "UniProt is the central hub for protein sequence and functional annotation, including Swiss-Prot and TrEMBL.",
+      "pricing": "free",
+      "license": "CC-BY-4.0",
+      "interfaces": [
+        "web",
+        "api",
+        "dataset"
+      ],
+      "maintainer": "UniProt Consortium (EMBL-EBI, SIB, PIR)",
+      "links": {
+        "websiteUrl": "https://www.uniprot.org/",
+        "docsUrl": "https://www.uniprot.org/help/api",
+        "publicationUrl": "https://doi.org/10.1093/nar/gkac1052"
+      }
+    },
+    {
+      "slug": "rcsb-pdb",
+      "title": "RCSB Protein Data Bank",
+      "categories": [
+        "databases",
+        "structural-biology"
+      ],
+      "description": "The PDB archives experimentally determined 3D structures of proteins, nucleic acids and complexes.",
+      "pricing": "free",
+      "license": "CC0 (public domain)",
+      "interfaces": [
+        "web",
+        "api",
+        "dataset"
+      ],
+      "maintainer": "RCSB / wwPDB",
+      "links": {
+        "websiteUrl": "https://www.rcsb.org/",
+        "docsUrl": "https://data.rcsb.org/",
+        "publicationUrl": "https://doi.org/10.1093/nar/28.1.235"
+      }
+    },
+    {
+      "slug": "alphafold-db",
+      "title": "AlphaFold Protein Structure DB",
+      "categories": [
+        "databases",
+        "structural-biology"
+      ],
+      "description": "A freely available database of AlphaFold-predicted structures covering most of UniProt.",
+      "pricing": "free",
+      "license": "CC-BY-4.0",
+      "interfaces": [
+        "web",
+        "api",
+        "dataset"
+      ],
+      "maintainer": "EMBL-EBI & Google DeepMind",
+      "links": {
+        "websiteUrl": "https://alphafold.ebi.ac.uk/",
+        "docsUrl": "https://alphafold.ebi.ac.uk/api-docs",
+        "publicationUrl": "https://doi.org/10.1093/nar/gkad1011"
+      }
+    },
+    {
+      "slug": "ensembl",
+      "title": "Ensembl",
+      "categories": [
+        "databases",
+        "genomics"
+      ],
+      "description": "Ensembl provides genome assemblies, gene annotation, variation and comparative genomics across thousands of species.",
+      "pricing": "free",
+      "license": "Apache-2.0 / open data",
+      "interfaces": [
+        "web",
+        "api",
+        "dataset"
+      ],
+      "maintainer": "EMBL-EBI",
+      "links": {
+        "websiteUrl": "https://www.ensembl.org/",
+        "docsUrl": "https://rest.ensembl.org/",
+        "publicationUrl": "https://doi.org/10.1093/nar/gkad1049"
+      }
+    },
+    {
+      "slug": "ncbi-datasets",
+      "title": "NCBI Datasets",
+      "categories": [
+        "databases",
+        "genomics"
+      ],
+      "description": "NCBI Datasets provides a modern CLI and API for downloading genomes, genes and sequence data from NCBI.",
+      "pricing": "free",
+      "license": "Public domain (US Gov)",
+      "interfaces": [
+        "web",
+        "api",
+        "cli",
+        "dataset"
+      ],
+      "maintainer": "NCBI / NLM",
+      "links": {
+        "websiteUrl": "https://www.ncbi.nlm.nih.gov/datasets/",
+        "docsUrl": "https://www.ncbi.nlm.nih.gov/datasets/docs/v2/"
+      }
+    },
+    {
+      "slug": "cellxgene-census",
+      "title": "CZ CELLxGENE Census",
+      "categories": [
+        "databases",
+        "single-cell"
+      ],
+      "description": "CELLxGENE Census offers standardized, queryable access to a vast corpus of harmonized single-cell data.",
+      "pricing": "free",
+      "license": "MIT / open data",
+      "interfaces": [
+        "web",
+        "api",
+        "python",
+        "dataset"
+      ],
+      "maintainer": "Chan Zuckerberg Initiative",
+      "links": {
+        "websiteUrl": "https://cellxgene.cziscience.com/",
+        "githubUrl": "https://github.com/chanzuckerberg/cellxgene-census",
+        "docsUrl": "https://chanzuckerberg.github.io/cellxgene-census/"
+      }
+    },
+    {
+      "slug": "primer3",
+      "title": "Primer3",
+      "categories": [
+        "molecular-biology"
+      ],
+      "description": "Primer3 designs PCR primers and probes with fine-grained control over thermodynamics and specificity.",
+      "pricing": "open-source",
+      "license": "GPL-2.0",
+      "interfaces": [
+        "cli",
+        "web",
+        "python"
+      ],
+      "maintainer": "Untergasser et al.",
+      "links": {
+        "websiteUrl": "https://primer3.org/",
+        "githubUrl": "https://github.com/primer3-org/primer3",
+        "pypiUrl": "https://pypi.org/project/primer3-py/",
+        "publicationUrl": "https://doi.org/10.1093/nar/gks596"
+      }
+    },
+    {
+      "slug": "snapgene",
+      "title": "SnapGene",
+      "categories": [
+        "molecular-biology"
+      ],
+      "description": "SnapGene makes cloning design and plasmid annotation visual, with a free viewer for sharing constructs.",
+      "pricing": "commercial",
+      "license": "Proprietary (free viewer)",
+      "interfaces": [
+        "desktop"
+      ],
+      "maintainer": "Dotmatics",
+      "links": {
+        "websiteUrl": "https://www.snapgene.com/"
+      }
+    },
+    {
+      "slug": "chopchop",
+      "title": "CHOPCHOP",
+      "categories": [
+        "molecular-biology",
+        "ai-models"
+      ],
+      "description": "CHOPCHOP designs CRISPR–Cas9/Cas12 guide RNAs with on-target scoring and off-target prediction.",
+      "pricing": "free",
+      "license": "Free web tool / open source",
+      "interfaces": [
+        "web",
+        "cli"
+      ],
+      "maintainer": "Valen Lab, University of Bergen",
+      "links": {
+        "websiteUrl": "https://chopchop.cbu.uib.no/",
+        "githubUrl": "https://bitbucket.org/valenlab/chopchop",
+        "publicationUrl": "https://doi.org/10.1093/nar/gkz365"
+      }
+    },
+    {
+      "slug": "addgene",
+      "title": "Addgene",
+      "categories": [
+        "molecular-biology",
+        "databases"
+      ],
+      "description": "Addgene is a global nonprofit that archives and distributes plasmids, with open sequence data and resources.",
+      "pricing": "free",
+      "license": "Open data (materials at cost)",
+      "interfaces": [
+        "web",
+        "dataset"
+      ],
+      "maintainer": "Addgene",
+      "links": {
+        "websiteUrl": "https://www.addgene.org/"
+      }
+    }
+  ]
+}

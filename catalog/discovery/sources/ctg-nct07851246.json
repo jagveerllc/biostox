@@ -1,0 +1,331 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07851246",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=RNA&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BLeadSponsorClass%5DINDUSTRY",
+  "apiRequestBody": null,
+  "responseSha256": "941b38bb40ad22a2735524a3e5eec3a8335f35ce5085d891208276eb4312323d",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07851246",
+      "briefTitle": "A Study to Evaluate the Immune Response and Safety of a Vaccine Against Influenza in Adults 18-64 Years of Age"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-09",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "GlaxoSmithKline",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Influenza, Human"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "BIOLOGICAL",
+        "name": "mRNA Seasonal Flu vaccine"
+      },
+      {
+        "type": "BIOLOGICAL",
+        "name": "Comparator 1"
+      },
+      {
+        "type": "BIOLOGICAL",
+        "name": "Comparator 2"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "GSK Investigational Site",
+        "city": "Glendale",
+        "state": "Arizona",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 33.53865,
+          "lon": -112.18599
+        }
+      },
+      {
+        "facility": "GSK Investigational Site",
+        "city": "Tucson",
+        "state": "Arizona",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 32.22174,
+          "lon": -110.92648
+        }
+      },
+      {
+        "facility": "GSK Investigational Site",
+        "city": "San Diego",
+        "state": "California",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 32.71571,
+          "lon": -117.16472
+        }
+      },
+      {
+        "facility": "GSK Investigational Site",
+        "city": "Miami",
+        "state": "Florida",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 25.77427,
+          "lon": -80.19366
+        }
+      },
+      {
+        "facility": "GSK Investigational Site",
+        "city": "Miami Lakes",
+        "state": "Florida",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 25.90871,
+          "lon": -80.30866
+        }
+      },
+      {
+        "facility": "GSK Investigational Site",
+        "city": "Meridian",
+        "state": "Idaho",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 43.61211,
+          "lon": -116.39151
+        }
+      },
+      {
+        "facility": "GSK Investigational Site",
+        "city": "Valparaiso",
+        "state": "Indiana",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 41.47309,
+          "lon": -87.06114
+        }
+      },
+      {
+        "facility": "GSK Investigational Site",
+        "city": "Lenexa",
+        "state": "Kansas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 38.95362,
+          "lon": -94.73357
+        }
+      },
+      {
+        "facility": "GSK Investigational Site",
+        "city": "Hartsdale",
+        "state": "New York",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 41.01899,
+          "lon": -73.79819
+        }
+      },
+      {
+        "facility": "GSK Investigational Site",
+        "city": "Spartanburg",
+        "state": "South Carolina",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 34.94957,
+          "lon": -81.93205
+        }
+      },
+      {
+        "facility": "GSK Investigational Site",
+        "city": "DeSoto",
+        "state": "Texas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 32.58986,
+          "lon": -96.85695
+        }
+      },
+      {
+        "facility": "GSK Investigational Site",
+        "city": "Fort Worth",
+        "state": "Texas",
+        "country": "United States",
+        "geoPoint": {
+          "lat": 32.72541,
+          "lon": -97.32085
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07851246, first posted 2026-10-01; sponsor: GlaxoSmithKline. Phase 3. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Glendale, Arizona, United States",
+      "latitude": 33.53865,
+      "longitude": -112.18599,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Tucson, Arizona, United States",
+      "latitude": 32.22174,
+      "longitude": -110.92648,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[1].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "San Diego, California, United States",
+      "latitude": 32.71571,
+      "longitude": -117.16472,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[2].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Miami, Florida, United States",
+      "latitude": 25.77427,
+      "longitude": -80.19366,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[3].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Miami Lakes, Florida, United States",
+      "latitude": 25.90871,
+      "longitude": -80.30866,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[4].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Meridian, Idaho, United States",
+      "latitude": 43.61211,
+      "longitude": -116.39151,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[5].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Valparaiso, Indiana, United States",
+      "latitude": 41.47309,
+      "longitude": -87.06114,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[6].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Lenexa, Kansas, United States",
+      "latitude": 38.95362,
+      "longitude": -94.73357,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[7].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Hartsdale, New York, United States",
+      "latitude": 41.01899,
+      "longitude": -73.79819,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[8].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Spartanburg, South Carolina, United States",
+      "latitude": 34.94957,
+      "longitude": -81.93205,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[9].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "DeSoto, Texas, United States",
+      "latitude": 32.58986,
+      "longitude": -96.85695,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[10].{city,state,country,geoPoint}"
+    },
+    {
+      "label": "Fort Worth, Texas, United States",
+      "latitude": 32.72541,
+      "longitude": -97.32085,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 12 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[11].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": [],
+  "publicCompanies": [
+    {
+      "symbol": "GSK",
+      "exchange": "NYSE",
+      "name": "GSK plc",
+      "role": "Lead sponsor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07851246",
+      "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = GlaxoSmithKline; retained snapshot facts.sponsor.name"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "GSK",
+      "exchange": "NYSE",
+      "name": "GSK plc",
+      "cik": "0001131399",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.gsk.com/media/h34dowc2/2023-annual-report-on-form-20-f.pdf",
+      "identityLocator": "About GSK; legal company name changed from GlaxoSmithKline plc to GSK plc in May 2022",
+      "identityNote": "The registry retains the GlaxoSmithKline sponsor label. The company renamed GSK plc; the GSK ticker identifies the current listed issuer.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = GSK",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "GSK plc"
+      },
+      "aliasEvidence": [
+        {
+          "aliases": [
+            "GlaxoSmithKline"
+          ],
+          "relationship": "Renamed issuer",
+          "sourceUrl": "https://www.gsk.com/media/h34dowc2/2023-annual-report-on-form-20-f.pdf",
+          "locator": "About GSK; legal company name changed from GlaxoSmithKline plc to GSK plc in May 2022",
+          "note": "The registry retains the GlaxoSmithKline sponsor label. The company renamed GSK plc; the GSK ticker identifies the current listed issuer."
+        }
+      ],
+      "itemEvidence": {
+        "itemId": "ctg-nct07851246",
+        "role": "Lead sponsor",
+        "sourceUrl": "https://clinicaltrials.gov/study/NCT07851246",
+        "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = GlaxoSmithKline; retained snapshot facts.sponsor.name",
+        "sourceOrganization": "GlaxoSmithKline",
+        "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

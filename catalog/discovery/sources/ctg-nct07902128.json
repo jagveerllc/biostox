@@ -1,0 +1,71 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://clinicaltrials.gov/study/NCT07902128",
+  "publisher": "ClinicalTrials.gov",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://clinicaltrials.gov/api/v2/studies?query.term=liver+disease&pageSize=25&format=json&sort=StudyFirstPostDate%3Adesc&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+  "apiRequestBody": null,
+  "responseSha256": "d583be1ca3fd3f6fc9ba511c9bb0b8f7f574c794a64fc645d2faaa1f4b02cc03",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "identification": {
+      "nctId": "NCT07902128",
+      "briefTitle": "A Single-Center Phase 1 Study of ceAF for Knee Osteoarthritis (KOA)"
+    },
+    "status": {
+      "overallStatus": "RECRUITING",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-28",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-28",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsor": {
+      "name": "Anhui HygeianCells BioMedical Co., Ltd.",
+      "class": "INDUSTRY"
+    },
+    "conditions": [
+      "Knee Arthritis, Osteoarthritis"
+    ],
+    "design": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ]
+    },
+    "interventions": [
+      {
+        "type": "BIOLOGICAL",
+        "name": "Animal early embryo extract"
+      }
+    ],
+    "locations": [
+      {
+        "facility": "Huangshan People's Hospital",
+        "city": "Huangshan City",
+        "state": "Anhui",
+        "country": "China",
+        "geoPoint": {
+          "lat": 29.71139,
+          "lon": 118.3125
+        }
+      }
+    ]
+  },
+  "editorialSummary": "Registry record NCT07902128, first posted 2026-10-28; sponsor: Anhui HygeianCells BioMedical Co., Ltd.. Phase 1. Status at capture: recruiting. Registration is not evidence of efficacy, approval, or current availability.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Huangshan City, Anhui, China",
+      "latitude": 29.71139,
+      "longitude": 118.3125,
+      "role": "Study location",
+      "context": "Registry-reported study location. Coordinates come from ClinicalTrials.gov geoPoint and may represent a locality; they are not independently surveyed facility positions. 1 location records in the captured study; duplicate coordinates are grouped.",
+      "locator": "protocolSection.contactsLocationsModule.locations[0].{city,state,country,geoPoint}"
+    }
+  ],
+  "geographySources": []
+}

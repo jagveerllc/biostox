@@ -1,0 +1,127 @@
+{
+  "captureFormat": "biostox-bounded-source-extraction-v1",
+  "captureKind": "BoundedExtraction",
+  "sourceUrl": "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-ohtuvayre",
+  "sourceTitle": "Drug Trials Snapshots: OHTUVAYRE",
+  "publisher": "U.S. Food and Drug Administration",
+  "publishedAt": "2026-04-29",
+  "retrievedAt": "2026-11-02",
+  "license": "FDA government-authored web text is public domain unless otherwise marked. Only bounded excerpts, bibliographic facts and editorial summaries retained; no third-party media.",
+  "captureNote": "This file retains selected passages and a curator-authored extraction. It is not a complete page capture. Its SHA-256 identifies these exact retained bytes only.",
+  "editorialSummary": "FDA’s trial snapshot records the original approval of ensifentrine for maintenance treatment of COPD in adults. The snapshot describes inhaled administration and pulmonary-function endpoints.",
+  "selectedPassages": [
+    {
+      "locator": "Original Approval Date; What is the drug for?; How were the trials designed?",
+      "text": "OHTUVAYRE improved pulmonary function in adults with moderate to severe COPD compared to placebo."
+    }
+  ],
+  "associationBasis": [
+    {
+      "structureId": "lungs",
+      "role": "Indication",
+      "context": "Human adults; chronic obstructive pulmonary disease",
+      "explanation": "FDA describes COPD maintenance treatment and trials measuring pulmonary function. This is a respiratory indication association.",
+      "locator": "What is the drug for? and How were the trials designed?"
+    }
+  ],
+  "supplementalSources": [
+    {
+      "kind": "ReviewedApplicantGeography",
+      "itemId": "fda-ohtuvayre-approval-2024",
+      "city": "Raleigh",
+      "state": "NC",
+      "organization": "Verona Pharma, Inc.",
+      "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/217389Orig1s000ltr.pdf",
+      "locator": "PDF page 1, applicant address block",
+      "role": "Regulatory applicant location",
+      "reviewedOn": "2026-11-03",
+      "retention": "Bibliographic and geographic facts only; no PDF body text, personal addressee or street address retained.",
+      "context": "FDA correspondence identifies Verona Pharma, Inc. in Raleigh, NC. This is the applicant mailing locality, not an inferred trial or manufacturing site.",
+      "coordinateSource": {
+        "USPS": "NC",
+        "GEOID": "3755000",
+        "NAME": "Raleigh city",
+        "INTPTLAT": "35.831868",
+        "INTPTLONG": "-78.641042",
+        "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+        "archiveSha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29"
+      }
+    }
+  ],
+  "geography": [
+    {
+      "label": "Raleigh, NC, United States",
+      "latitude": 35.831868,
+      "longitude": -78.641042,
+      "role": "Regulatory applicant location",
+      "context": "FDA correspondence identifies Verona Pharma, Inc. in Raleigh, NC. This is the applicant mailing locality, not an inferred trial or manufacturing site. Coordinate is the Census 2025 representative point for Raleigh city, not a facility position.",
+      "locator": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/217389Orig1s000ltr.pdf; PDF page 1, applicant address block; Census GEOID 3755000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "notes": [
+    "FDA source HTML article:published_time is 2026-04-29; displayed content date is 2025-01-30. These page dates are distinct from the explicitly stated original approval date, 2024-06-26."
+  ],
+  "geographyReviewNote": "FDA applicant locality verified from the cited original correspondence. Place/township coordinates are representative points from the cited Census gazetteer. No street address, personal addressee or copied PDF prose is retained.",
+  "publicCompanies": [
+    {
+      "symbol": "MRK",
+      "exchange": "NYSE",
+      "name": "Merck & Co., Inc.",
+      "role": "Current parent after acquisition",
+      "sourceUrl": "https://www.merck.com/news/merck-completes-acquisition-of-verona-pharma/",
+      "locator": "October 7, 2025 release, opening paragraph and Ohtuvayre paragraph"
+    }
+  ],
+  "publicCompanyEvidence": [
+    {
+      "symbol": "MRK",
+      "exchange": "NYSE",
+      "name": "Merck & Co., Inc.",
+      "cik": "0000310158",
+      "reviewedAt": "2026-11-03T07:40:22Z",
+      "identitySourceUrl": "https://www.merck.com/news/merck-completes-acquisition-of-verona-pharma/",
+      "identityLocator": "October 7, 2025 completion announcement, opening paragraph and Ohtuvayre context",
+      "identityNote": "Merck completed its acquisition of Verona Pharma on October 7, 2025. Verona became wholly owned and its VRNA ADSs ceased listing; MRK is a current-parent connection, not the original 2024 applicant identity.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = MRK",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "Merck & Co., Inc."
+      },
+      "aliasEvidence": [
+        {
+          "aliases": [
+            "Merck Sharp & Dohme LLC"
+          ],
+          "relationship": "Parent of sponsor",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+          "locator": "2025 Form 10-K, Liquidity and Capital Resources: subsidiary Merck Sharp & Dohme Corp., now Merck Sharp & Dohme LLC",
+          "note": "Merck Sharp & Dohme LLC belongs to Merck & Co., Inc. This is the US-listed MRK group, not Merck KGaA or its EMD Serono subsidiaries."
+        },
+        {
+          "aliases": [
+            "Verona Pharma plc"
+          ],
+          "relationship": "Current parent after acquisition",
+          "sourceUrl": "https://www.merck.com/news/merck-completes-acquisition-of-verona-pharma/",
+          "locator": "October 7, 2025 completion announcement, opening paragraph and Ohtuvayre context",
+          "note": "Merck completed its acquisition of Verona Pharma on October 7, 2025. Verona became wholly owned and its VRNA ADSs ceased listing; MRK is a current-parent connection, not the original 2024 applicant identity."
+        }
+      ],
+      "itemEvidence": {
+        "itemId": "fda-ohtuvayre-approval-2024",
+        "role": "Current parent after acquisition",
+        "sourceUrl": "https://www.merck.com/news/merck-completes-acquisition-of-verona-pharma/",
+        "locator": "October 7, 2025 release, opening paragraph and Ohtuvayre paragraph",
+        "note": "Merck acquired Verona after the 2024 Ohtuvayre approval. This connection is current parentage, effective October 7, 2025; it does not rewrite the historical applicant."
+      }
+    }
+  ],
+  "publicCompanyIdentityReview": {
+    "path": "catalog/research/market-identities.json",
+    "sha256": "29c3b9a711b5d02fba9c9ff09a135f3090c845523b8dd4835fe0b951bd5d13e0",
+    "reviewedAt": "2026-11-03T07:40:22Z",
+    "scope": "Explicit reviewed item relations; exact clinical lead sponsor aliases only. No general entity resolution or price information."
+  }
+}

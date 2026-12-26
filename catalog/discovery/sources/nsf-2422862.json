@@ -1,0 +1,66 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2422862",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=biofuel&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "60c3d2b1d40118d430297f8ad748ff5477c2ac30156ad0921b3154d07063cdc5",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2422862",
+    "title": "CMMI-EPSRC: Sustainable Bioplastics Prepared by Ultrasonic Treatment with Low CO2 Footprint",
+    "date": "08/14/2024",
+    "startDate": "09/01/2024",
+    "awardeeName": "University of Georgia Research Foundation Inc",
+    "awardeeCity": "ATHENS",
+    "awardeeStateCode": "GA",
+    "awardeeCountryCode": "US",
+    "perfCity": "ATHENS",
+    "perfStateCode": "GA",
+    "perfCountryCode": "US",
+    "program": "International Partnerships, POLYMER & COMPOSITES PROCESSES, POLYMERS, UNITED KINGDOM, Materials Engineering",
+    "fundProgramName": "NSF/ENG-UKRI EPSRC Opportunity"
+  },
+  "editorialSummary": "NSF award 2422862, recorded 2024-08-14, supports University of Georgia Research Foundation Inc. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "products",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Bioplastics”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    },
+    {
+      "structureId": "industry-materials",
+      "context": "Named research topic or intended application in the retained source; not a completed outcome, product endorsement or demonstration of consumer availability.",
+      "explanation": "The retained source explicitly identifies this application or research topic. Its funding, study or regulatory status remains as stated in the original evidence.",
+      "locator": "NSF Awards API: title",
+      "role": "Reviewed application topic"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Athens, GA, United States",
+      "latitude": 33.949597,
+      "longitude": -83.370088,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Athens-Clarke County unified government (balance), matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 1303440, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "GA",
+      "GEOID": "1303440",
+      "NAME": "Athens-Clarke County unified government (balance)",
+      "INTPTLAT": "33.949597",
+      "INTPTLONG": "-83.370088"
+    }
+  ],
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

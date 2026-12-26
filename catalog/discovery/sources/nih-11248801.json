@@ -1,0 +1,80 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://reporter.nih.gov/project-details/11248801",
+  "publisher": "NIH RePORTER",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.reporter.nih.gov/v2/projects/search",
+  "apiRequestBody": {
+    "criteria": {
+      "fiscal_years": [
+        2025,
+        2026
+      ],
+      "advanced_text_search": {
+        "operator": "and",
+        "search_field": "projecttitle",
+        "search_text": "mitochondria"
+      }
+    },
+    "limit": 35,
+    "include_fields": [
+      "ApplId",
+      "FiscalYear",
+      "ProjectNum",
+      "CoreProjectNum",
+      "ProjectTitle",
+      "Organization",
+      "AwardNoticeDate",
+      "ProjectStartDate",
+      "ProjectDetailUrl"
+    ]
+  },
+  "responseSha256": "40ee4dbf3304721ebf798d955d031b1c2330d75ea2fe6f71a85c33efd41fc9d6",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "appl_id": 11248801,
+    "fiscal_year": 2026,
+    "project_num": "5R35GM144103-05",
+    "core_project_num": "R35GM144103",
+    "project_title": "Structure, Turnover and Safeguard of Mitochondria",
+    "project_start_date": "2022-01-01T00:00:00",
+    "award_notice_date": "2025-12-23T00:00:00",
+    "project_detail_url": "https://reporter.nih.gov/project-details/11248801",
+    "organization": {
+      "org_name": "JOHNS HOPKINS UNIVERSITY",
+      "org_city": "BALTIMORE",
+      "org_state": "MD",
+      "org_country": "UNITED STATES"
+    }
+  },
+  "editorialSummary": "NIH RePORTER lists award 5R35GM144103-05 to JOHNS HOPKINS UNIVERSITY, with award notice dated 2025-12-23. This is funded research, not evidence that the project has achieved its aims.",
+  "associationBasis": [
+    {
+      "structureId": "cell-energy",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Mitochondria”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "RePORTER Project API: project_title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Baltimore, MD, United States",
+      "latitude": 39.300032,
+      "longitude": -76.610476,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Baltimore city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "organization.org_city/org_state; Census 2025 Places GEOID 2404000, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "MD",
+      "GEOID": "2404000",
+      "NAME": "Baltimore city",
+      "INTPTLAT": "39.300032",
+      "INTPTLONG": "-76.610476"
+    }
+  ]
+}

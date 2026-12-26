@@ -1,0 +1,55 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2413656",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=biosensor&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "d8e675040ae8ad0ea42f5500026b056fde7bda47467dc16af1f939cd69d614a6",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2413656",
+    "title": "In vitro Biomanufacturing on a Chip (iBOC): Leveraging Nanophotonic Sensors for Rapid Prototyping of Bioproduction Pathway",
+    "date": "05/28/2025",
+    "startDate": "06/01/2025",
+    "awardeeName": "Iowa State University",
+    "awardeeCity": "AMES",
+    "awardeeStateCode": "IA",
+    "awardeeCountryCode": "US",
+    "perfCity": "AMES",
+    "perfStateCode": "IA",
+    "perfCountryCode": "US",
+    "program": "Bioelectronics, Sensor Technology, Nanoscale Devices and Systems, EXP PROG TO STIM COMP RES",
+    "fundProgramName": "CSCS: Circuits and Systems for"
+  },
+  "editorialSummary": "NSF award 2413656, recorded 2025-05-28, supports Iowa State University. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [
+    {
+      "structureId": "products",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Biomanufacturing”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "NSF Awards API: title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Ames, IA, United States",
+      "latitude": 42.026327,
+      "longitude": -93.621264,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Ames city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 1901855, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "IA",
+      "GEOID": "1901855",
+      "NAME": "Ames city",
+      "INTPTLAT": "42.026327",
+      "INTPTLONG": "-93.621264"
+    }
+  ]
+}

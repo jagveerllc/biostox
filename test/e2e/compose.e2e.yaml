@@ -1,0 +1,148 @@
+# The app with stand-ins for everything outside it, for tests only (README.md). On top of compose.yaml:
+#   - accounts: the shared packages' stand-in for Accounts. It comes with the web app's packages, so run `npm ci` in
+#     spa/biostox first;
+#   - stub-sources (test/stub-sources): every live source and the two default feeds, plus one feed that always answers
+#     503, so the stack has a failing source. SEC EDGAR and PubMed have host names of their own (the worker spaces
+#     requests per host, so the SEC sweep over every company with a CIK doesn't slow the others);
+#   - stub-markets: Finnhub and Polygon, without pacing;
+#   - stub-model (test/stub-model): the model e2e-biostox, and e2e-biostox-large ("E2E Large", 2x usage) for Ask's menu;
+#   - cora, who is a catalog curator;
+#   - images of its own (E2E_IMAGE_PREFIX), so that a test stack never overwrites the ones of another stack.
+#
+#   docker compose -p biostox-e2e -f compose.yaml -f test/e2e/compose.e2e.yaml up -d --build --wait
+
+x-e2e-environment: &e2e-environment
+  App__SigningSecret: test-only-0123456789abcdef0123456789
+  Accounts__Url: http://localhost:${ACCOUNTS_PORT:-18142}
+  Accounts__ApiUrl: http://accounts:8080
+  Accounts__Issuer: http://localhost:${ACCOUNTS_PORT:-18142}
+  Accounts__MetadataAddress: http://accounts:8080/.well-known/openid-configuration
+  Accounts__ClientSecret: test-only
+  Outbound__AllowedHosts__0: stub-sources
+  Outbound__AllowedHosts__1: stub-sec
+  Outbound__AllowedHosts__2: stub-pubmed
+  Finnhub__ApiKey: e2e-stub-key
+  Finnhub__BaseUrl: http://stub-markets:8080/finnhub
+  Finnhub__RequestsPerMinute: "0"
+  Polygon__ApiKey: e2e-stub-key
+  Polygon__BaseUrl: http://stub-markets:8080/polygon
+  Polygon__RequestsPerMinute: "0"
+  Ai__Provider: openai
+  Ai__BaseUrl: http://stub-model:8080/v1
+  Ai__Model: e2e-biostox
+  Ai__Models__0__Id: e2e-biostox-large
+  Ai__Models__0__Name: E2E Large
+  Ai__Models__0__UsageMultiplier: "2"
+  Ingestion__Ai__SuggestNames: "true"
+  Ingestion__Sources__ClinicalTrials__BaseUrl: http://stub-sources:8080/ctgov
+  Ingestion__Sources__NihReporter__BaseUrl: http://stub-sources:8080/nih
+  Ingestion__Sources__Nsf__BaseUrl: http://stub-sources:8080/nsf
+  Ingestion__Sources__OpenFda__BaseUrl: http://stub-sources:8080/openfda
+  Ingestion__Sources__BioRxiv__BaseUrl: http://stub-sources:8080/biorxiv
+  Ingestion__Sources__MedRxiv__BaseUrl: http://stub-sources:8080/biorxiv
+  Ingestion__Sources__Sec__BaseUrl: http://stub-sec:8080/sec
+  Ingestion__Sources__Sec__SearchUrl: http://stub-sources:8080/sec/search-index
+  Ingestion__Sources__Sec__ArchiveUrl: http://stub-sources:8080/sec/archive
+  Ingestion__Sources__Sec__UserAgent: Biostox e2e stack e2e@example.org
+  Ingestion__Sources__FdaMeetings__BaseUrl: http://stub-sources:8080/federal-register
+  Ingestion__Sources__PubMed__BaseUrl: http://stub-pubmed:8080/pubmed
+  Ingestion__Sources__PubMed__Email: e2e@example.org
+  Ingestion__Sources__BioTools__BaseUrl: http://stub-sources:8080/biotools
+  Ingestion__Feeds__fda-press-releases__Url: http://stub-sources:8080/feeds/fda-press-releases.xml
+  Ingestion__Feeds__nsf-news__Url: http://stub-sources:8080/feeds/nsf-news.xml
+  Ingestion__Feeds__e2e-unavailable__Url: http://stub-sources:8080/feeds/unavailable.xml
+  Ingestion__Feeds__e2e-unavailable__Publisher: Stub sources (e2e)
+  Ingestion__Feeds__e2e-unavailable__Label: Unavailable feed (e2e)
+  Catalogs__Curators__0: sub-cora
+
+# A stand-in answers inside the stack, and on loopback for the tests.
+x-stand-in: &stand-in
+  image: node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400
+  restart: unless-stopped
+
+services:
+  accounts:
+    <<: *stand-in
+    command: ["node", "/accounts/server.mjs"]
+    environment:
+      APP: biostox
+      PUBLIC_URL: http://localhost:${ACCOUNTS_PORT:-18142}
+      FEATURES: agents,ai
+      LIMITS: '{"members": null}'
+    volumes:
+      - ./spa/biostox/node_modules/@jagveer/platform/test-accounts:/accounts:ro
+    ports:
+      - "127.0.0.1:${ACCOUNTS_PORT:-18142}:8080"
+    healthcheck: &healthcheck
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/test/health"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  stub-markets:
+    <<: *stand-in
+    command: ["node", "/stub/stub-markets.mjs"]
+    volumes:
+      - ./test/e2e/stub-markets.mjs:/stub/stub-markets.mjs:ro
+    ports:
+      - "127.0.0.1:${STUB_MARKETS_PORT:-18144}:8080"
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/_calls"]
+
+  stub-sources:
+    <<: *stand-in
+    command: ["node", "/stub/server.mjs"]
+    environment:
+      STUB_HOST: 0.0.0.0
+      RECORDED_DIR: /recorded
+      FIXTURES_DIR: /stub/fixtures
+    volumes:
+      - ./test/stub-sources:/stub:ro
+      - ./backend/Biostox.Tests/Ingestion/Recorded:/recorded:ro
+    networks:
+      default:
+        aliases: [stub-sec, stub-pubmed]
+    ports:
+      - "127.0.0.1:${STUB_SOURCES_PORT:-18146}:8080"
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/health"]
+
+  stub-model:
+    <<: *stand-in
+    command: ["node", "/stub/server.mjs"]
+    environment:
+      STUB_HOST: 0.0.0.0
+    volumes:
+      - ./test/stub-model/server.mjs:/stub/server.mjs:ro
+    ports:
+      - "127.0.0.1:${STUB_MODEL_PORT:-18145}:8080"
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/health"]
+
+  backend:
+    image: ${E2E_IMAGE_PREFIX:-biostox-e2e}-backend:local
+    environment:
+      <<: *e2e-environment
+    depends_on:
+      accounts:
+        condition: service_healthy
+      stub-model:
+        condition: service_healthy
+
+  worker:
+    image: ${E2E_IMAGE_PREFIX:-biostox-e2e}-backend:local
+    environment:
+      <<: *e2e-environment
+    depends_on:
+      stub-markets:
+        condition: service_healthy
+      stub-sources:
+        condition: service_healthy
+
+  frontend:
+    image: ${E2E_IMAGE_PREFIX:-biostox-e2e}-frontend:local
+    environment:
+      CSP_CONNECT_SRC: http://localhost:${ACCOUNTS_PORT:-18142}

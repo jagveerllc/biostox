@@ -1,0 +1,135 @@
+:host {
+  display: block;
+  font-size: 12px;
+  color: var(--color-fg-2);
+  line-height: 1.6;
+}
+h3 {
+  font: 500 20px var(--font-display);
+  color: var(--color-fg);
+}
+p {
+  margin: 7px 0 14px;
+  color: var(--color-fg-3);
+}
+.selectors,
+.legend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+select,
+button {
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: 6px;
+  color: var(--color-fg);
+  padding: 8px;
+  cursor: pointer;
+  max-width: 138px;
+}
+button {
+  margin-left: 2px;
+  padding: 6px 10px;
+  font-size: 16px;
+}
+.columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 186px), 1fr));
+  gap: 10px;
+}
+article,
+figure {
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid var(--color-line);
+  background: var(--color-surface);
+  overflow-wrap: anywhere;
+}
+article {
+  border-top: 2px solid var(--peer);
+}
+a {
+  color: var(--accent-fg);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+article > a {
+  font: 500 17px var(--font-display);
+  text-decoration: none;
+  color: var(--color-fg);
+}
+h4 {
+  font: 500 14px var(--font-display);
+  color: var(--color-fg);
+  margin-top: 5px;
+}
+h5 {
+  border-top: 1px solid var(--color-line);
+  margin: 14px 0 8px;
+  padding-top: 10px;
+  color: var(--color-fg);
+  font-size: 13px;
+}
+.phase {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  font: 11px var(--font-mono);
+  margin: 8px 0;
+}
+.phase i {
+  display: block;
+  flex: 1;
+  height: 6px;
+  background: var(--color-surface-3);
+}
+.phase b {
+  display: block;
+  height: 100%;
+  background: var(--peer);
+}
+.fact {
+  margin-top: 12px;
+  font-size: 11px;
+}
+.fact strong {
+  display: block;
+  font: 500 16px var(--font-display);
+  color: var(--color-fg);
+  margin: 3px 0;
+}
+figure {
+  margin-bottom: 16px;
+}
+.plot {
+  display: flex;
+  gap: 4px;
+  margin-top: 10px;
+}
+svg {
+  min-width: 0;
+  flex: 1;
+}
+.scale {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font: 11px var(--font-mono);
+}
+.legend {
+  font: 11px var(--font-mono);
+  margin-bottom: 0;
+  gap: 12px;
+}
+.legend span::before {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 3px;
+  margin-right: 6px;
+  vertical-align: middle;
+  background: var(--peer);
+}

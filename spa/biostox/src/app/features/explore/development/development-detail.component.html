@@ -1,0 +1,466 @@
+<p class="eyebrow">
+  <span
+    >{{ kindLabel(item().kind) }} /
+    <time [attr.datetime]="item().date" [title]="fullDate(item().date)">{{
+      day(item().date)
+    }}</time></span
+  ><span class="publisher">{{ item().publisher }}</span>
+</p>
+@if (mode() === 'page') {
+  <h1>{{ item().title }}</h1>
+} @else {
+  <h2>{{ item().title }}</h2>
+}
+<p class="record-actions">
+  <app-follow-button #watch kind="development" [targetId]="item().id" [label]="item().title" />
+  @if (
+    item().kind === 'ClinicalStudy' ||
+    item().kind === 'ResearchAward' ||
+    item().kind === 'FdaDate' ||
+    item().kind === 'Preprint'
+  ) {
+    <span role="status">{{
+      watch.following()
+        ? 'Updates to status, dates and results will appear in New.'
+        : 'Watch this record for changes to its status, dates and results in New.'
+    }}</span>
+  }
+</p>
+@for (program of item().programs ?? []; track program.id) {
+  <app-program-link [program]="program" [slug]="slug()" />
+}
+@if (domains().length) {
+  <p class="domains">{{ domains().join(' · ') }}</p>
+}
+<p class="summary">{{ withoutCaveats(item().summary) }}</p>
+<p class="absence" data-testid="record-note">{{ item().qualifier }}</p>
+@if (item().enrichment; as enrichment) {
+  <p class="absence">
+    AI-enriched summary and topic tags ({{ enrichment.model }}). Check the linked source for the
+    original report.
+  </p>
+}
+@if (sourceUrl(); as url) {
+  <a class="source-link" [href]="url" target="_blank" rel="noopener noreferrer"
+    >Read the original source ↗</a
+  >
+}
+
+@if (openAlexSearch(); as search) {
+  <p class="note">
+    <a class="minor" [href]="search" target="_blank" rel="noopener noreferrer"
+      >Search OpenAlex by record ID</a
+    >
+  </p>
+}
+@if (label(); as label) {
+  <section aria-labelledby="label-heading" data-testid="record-label">
+    <p class="section-heading" role="heading" [attr.aria-level]="sectionLevel()" id="label-heading">
+      What the label says it is for
+    </p>
+    <app-indications [lines]="label.lines" />
+    <p class="note">
+      The drug’s current label{{ label.date ? ', of ' + shortDate(label.date) : '' }}. It may cover
+      more than this approval did.
+      @if (label.url; as url) {
+        <a class="minor" [href]="url" target="_blank" rel="noopener noreferrer"
+          >Label at DailyMed ↗</a
+        >
+      }
+    </p>
+  </section>
+}
+@if (results(); as posted) {
+  <section aria-labelledby="results-heading" data-testid="record-results">
+    <p
+      class="section-heading"
+      role="heading"
+      [attr.aria-level]="sectionLevel()"
+      id="results-heading"
+    >
+      Results the sponsor posted
+    </p>
+    <app-trial-results [results]="posted.results" />
+    <p class="note">
+      The sponsor’s own numbers for the primary outcomes{{
+        posted.date ? ', first posted ' + shortDate(posted.date) : ''
+      }}.
+      @if (posted.url; as url) {
+        <a class="minor" [href]="url" target="_blank" rel="noopener noreferrer"
+          >Other outcomes and side effects at ClinicalTrials.gov ↗</a
+        >
+      }
+    </p>
+    <p class="note">
+      <a
+        class="minor"
+        [routerLink]="['/w', slug(), 'compare']"
+        [queryParams]="{ records: item().id }"
+        >Compare with other trials →</a
+      >
+    </p>
+  </section>
+}
+@if (facts().length) {
+  <section class="facts" aria-labelledby="facts-heading">
+    <p class="section-heading" role="heading" [attr.aria-level]="sectionLevel()" id="facts-heading">
+      Record facts
+    </p>
+    <dl>
+      @for (fact of facts(); track fact.key) {
+        <div>
+          <dt>{{ fact.label }}</dt>
+          <dd>{{ fact.value }}</dd>
+        </div>
+      }
+    </dl>
+  </section>
+}
+
+@if (history().length) {
+  <section class="history" aria-labelledby="history-heading" data-testid="record-history">
+    <p
+      class="section-heading"
+      role="heading"
+      [attr.aria-level]="sectionLevel()"
+      id="history-heading"
+    >
+      History
+    </p>
+    <ol>
+      @for (change of history(); track $index) {
+        <li>
+          <time [attr.datetime]="change.at">{{ change.day }}</time>&ngsp;<span
+            ><strong>{{ change.label }}</strong>
+            @if (change.before !== null) {
+              {{ change.before }} →
+            }
+            {{ change.after }}</span
+          >
+        </li>
+      }
+    </ol>
+  </section>
+}
+
+@if (publications().length) {
+  <section
+    class="publications"
+    aria-labelledby="publications-heading"
+    data-testid="record-publications"
+  >
+    <p
+      class="section-heading"
+      role="heading"
+      [attr.aria-level]="sectionLevel()"
+      id="publications-heading"
+    >
+      Results published
+    </p>
+    <ul>
+      @for (article of publications(); track article.pmid) {
+        <li>
+          <a class="source-link" [href]="article.url" target="_blank" rel="noopener noreferrer"
+            >{{ article.title }} ↗</a
+          >
+          <small>{{ article.meta }}</small>
+        </li>
+      }
+    </ul>
+    <p class="absence">
+      Journal articles PubMed indexes under this study’s NCT number, newest first. Courtesy of the
+      U.S. National Library of Medicine.
+    </p>
+  </section>
+}
+
+<section class="why-match" aria-labelledby="why-heading">
+  <p class="section-heading" role="heading" [attr.aria-level]="sectionLevel()" id="why-heading">
+    Why it appears
+  </p>
+  @for (relation of subjectRelations(); track relation.relation) {
+    <p class="relation">
+      Names <strong>{{ relation.label }}</strong> · {{ relation.relation }}
+    </p>
+  }
+  @for (group of groups(); track group.lens) {
+    <div class="lens-group" [class.current]="group.lens === lens()">
+      <p class="lens-name">{{ group.label }}</p>
+      @for (a of group.associations; track a.structureId + a.basis) {
+        <div class="association" [class.focused]="a.structureId === focusedStructureId()">
+          @if (mode() === 'page') {
+            <a
+              class="structure"
+              [routerLink]="['/w', slug(), 'explore']"
+              [queryParams]="{ lens: lensParam(a.lens), structure: a.structureId }"
+              >{{ a.structureLabel }} →</a
+            >
+          } @else {
+            <button type="button" class="structure" (click)="associationSelected.emit(a)">
+              {{ a.structureLabel }} →
+            </button>
+          }
+          <app-follow-button
+            kind="structure"
+            [targetId]="a.structureId"
+            [label]="a.structureLabel"
+            compact
+          />
+          <span class="basis">{{ basisLabel(a.basis) }}</span>
+          @if (a.matchedText) {
+            <p class="matched">
+              Matched <mark>{{ a.matchedText }}</mark>
+            </p>
+          }
+          @if (withoutCaveats(a.explanation); as explanation) {
+            <p>{{ explanation }}</p>
+          }
+          <small>{{ a.role }} · {{ a.context }}</small>
+        </div>
+      }
+    </div>
+  } @empty {
+    @if (!subjectRelations().length) {
+      <p class="absence">
+        No body, cell or system structure is associated with this record. It still appears in the
+        {{ otherViews() }}.
+      </p>
+    }
+  }
+  @if (groups().length) {
+    <p class="note">
+      Topic matches index a subject the source names. They don’t establish a biological mechanism or
+      a measured location.
+    </p>
+  }
+</section>
+
+@if (item().subjects.length) {
+  <section aria-labelledby="subjects-heading">
+    <p
+      class="section-heading"
+      role="heading"
+      [attr.aria-level]="sectionLevel()"
+      id="subjects-heading"
+    >
+      Subjects
+    </p>
+    <ul class="chips">
+      @for (s of item().subjects; track s.id + s.relation + s.label) {
+        <li>
+          @if (mode() === 'page') {
+            <a [routerLink]="['/w', slug(), 's', s.id]"
+              >{{ s.label }}<small>{{ s.means ? s.means + ' · ' : '' }}{{ s.relation }}</small></a
+            >
+          } @else {
+            <button
+              type="button"
+              [attr.aria-pressed]="s.id === subjectId()"
+              (click)="subjectSelected.emit(s.id)"
+            >
+              {{ s.label }}<small>{{ s.means ? s.means + ' · ' : '' }}{{ s.relation }}</small>
+            </button>
+          }
+          <app-follow-button
+            kind="subject"
+            [targetId]="s.id"
+            [label]="s.means ?? s.label"
+            compact
+          />
+        </li>
+      }
+    </ul>
+    @for (s of item().subjects; track s.id + s.relation + s.label) {
+      @if (s.identity; as identity) {
+        <p class="note">{{ s.label }} · <app-organization-link [identity]="identity" /></p>
+      }
+    }
+  </section>
+}
+
+<section aria-labelledby="places-heading">
+  <p class="section-heading" role="heading" [attr.aria-level]="sectionLevel()" id="places-heading">
+    Places
+  </p>
+  @if (item().places.length) {
+    <app-place-map [places]="item().places" />
+    <ul class="places">
+      @for (p of item().places; track p.key + p.role) {
+        <li>
+          @if (mode() === 'page') {
+            <a
+              [routerLink]="['/w', slug(), 'explore']"
+              [queryParams]="{ lens: 'globe', place: p.key }"
+              >{{ p.label }}</a
+            >
+          } @else {
+            <button type="button" (click)="placeSelected.emit(p.key)">{{ p.label }}</button>
+          }
+          <small>{{ p.role }}{{ p.precision === 'exact' ? '' : ' · city centre' }}</small>
+        </li>
+      }
+    </ul>
+    @for (note of placeNotes(); track note) {
+      <p class="absence">{{ note }}</p>
+    }
+  } @else {
+    <p class="absence">The source supplies no location for this record.</p>
+  }
+</section>
+
+@if (companies().length) {
+  <section aria-labelledby="companies-heading">
+    <p
+      class="section-heading"
+      role="heading"
+      [attr.aria-level]="sectionLevel()"
+      id="companies-heading"
+    >
+      Public companies
+    </p>
+    <ul class="companies">
+      @for (c of companies(); track c.symbol) {
+        <li>
+          @if (mode() === 'page') {
+            <a [routerLink]="['/w', slug(), 'c', c.symbol]">{{ c.symbol }} · {{ c.name }}</a>
+          } @else {
+            <button type="button" (click)="companySelected.emit(c.symbol)">
+              {{ c.symbol }} · {{ c.name }}
+            </button>
+          }
+          <app-follow-button
+            kind="company"
+            [targetId]="c.symbol"
+            [label]="c.symbol + ' · ' + c.name"
+            compact
+          />
+          <small>{{ c.exchange }} · {{ c.role }}</small>
+          @if (c.url; as url) {
+            <a class="minor" [href]="url" target="_blank" rel="noopener noreferrer"
+              >Company association source ↗</a
+            >
+          }
+        </li>
+      }
+    </ul>
+  </section>
+}
+
+@if (evidenceText(); as text) {
+  <section class="source-evidence" aria-labelledby="evidence-heading">
+    <p
+      class="section-heading"
+      role="heading"
+      [attr.aria-level]="sectionLevel()"
+      id="evidence-heading"
+    >
+      Source evidence
+    </p>
+    <p class="evidence-kind">{{ sourceKind(item().evidence.kind) }}</p>
+    <p>{{ text }}</p>
+  </section>
+}
+
+@if (item().related.length) {
+  <section aria-labelledby="related-heading">
+    <p
+      class="section-heading"
+      role="heading"
+      [attr.aria-level]="sectionLevel()"
+      id="related-heading"
+    >
+      Related developments
+    </p>
+    <p class="note">Records naming the most of the same subjects.</p>
+    <ul class="related">
+      @for (r of item().related; track r.id) {
+        <li>
+          @if (mode() === 'page') {
+            <a [routerLink]="['/w', slug(), 'd', r.id]"
+              ><span>{{ shortDate(r.date) }} · {{ kindLabel(r.kind) }}</span
+              ><strong>{{ r.title }}</strong></a
+            >
+          } @else {
+            <button type="button" (click)="relatedSelected.emit(r.id)">
+              <span>{{ shortDate(r.date) }} · {{ kindLabel(r.kind) }}</span
+              ><strong>{{ r.title }}</strong>
+            </button>
+          }
+        </li>
+      }
+    </ul>
+  </section>
+}
+
+<details class="provenance" data-testid="source-details">
+  <summary>Source details</summary>
+  <dl>
+    <div>
+      <dt>Publisher</dt>
+      <dd>{{ item().publisher }}</dd>
+    </div>
+    @for (fact of sourceFacts(); track fact.key) {
+      <div>
+        <dt>{{ fact.label }}</dt>
+        <dd>{{ fact.value }}</dd>
+      </div>
+    }
+    <div>
+      <dt>Evidence</dt>
+      <dd>{{ sourceKind(item().evidence.kind) }}</dd>
+    </div>
+    @if (locators().length) {
+      <div>
+        <dt>{{ locators().length === 1 ? 'Field in the source' : 'Fields in the source' }}</dt>
+        <dd>
+          <ul class="locators">
+            @for (locator of locators(); track $index) {
+              <li>
+                <code>{{ locator }}</code>
+              </li>
+            }
+          </ul>
+        </dd>
+      </div>
+    }
+    <div>
+      <dt>First seen</dt>
+      <dd>
+        <time [attr.datetime]="item().firstSeenAt" [title]="fullDate(item().firstSeenAt)">{{
+          day(item().firstSeenAt)
+        }}</time>
+      </dd>
+    </div>
+    <div>
+      <dt>Last changed</dt>
+      <dd>
+        <time [attr.datetime]="item().changedAt" [title]="fullDate(item().changedAt)">{{
+          day(item().changedAt)
+        }}</time>
+      </dd>
+    </div>
+    @if (item().enrichment; as enrichment) {
+      <div>
+        <dt>AI enrichment</dt>
+        <dd>
+          {{ enrichment.model }} ({{ enrichment.provider }}), prompt {{ enrichment.promptVersion }},
+          <time
+            [attr.datetime]="enrichment.processedAt"
+            [title]="fullDate(enrichment.processedAt)"
+            >{{ day(enrichment.processedAt) }}</time
+          >
+        </dd>
+      </div>
+    }
+    <div>
+      <dt>Terms</dt>
+      <dd>{{ item().license }}</dd>
+    </div>
+    <div>
+      <dt>Record</dt>
+      <dd>
+        <code>{{ item().id }}</code>
+      </dd>
+    </div>
+  </dl>
+</details>

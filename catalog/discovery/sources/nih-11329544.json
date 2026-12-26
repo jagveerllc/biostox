@@ -1,0 +1,80 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://reporter.nih.gov/project-details/11329544",
+  "publisher": "NIH RePORTER",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.reporter.nih.gov/v2/projects/search",
+  "apiRequestBody": {
+    "criteria": {
+      "fiscal_years": [
+        2025,
+        2026
+      ],
+      "advanced_text_search": {
+        "operator": "and",
+        "search_field": "projecttitle",
+        "search_text": "protein trafficking"
+      }
+    },
+    "limit": 35,
+    "include_fields": [
+      "ApplId",
+      "FiscalYear",
+      "ProjectNum",
+      "CoreProjectNum",
+      "ProjectTitle",
+      "Organization",
+      "AwardNoticeDate",
+      "ProjectStartDate",
+      "ProjectDetailUrl"
+    ]
+  },
+  "responseSha256": "5d1740d7b79b52952fbeedbd48f2cdb101f56b6eee834213d64a87618358df64",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "appl_id": 11329544,
+    "fiscal_year": 2026,
+    "project_num": "5R01AI179950-03",
+    "core_project_num": "R01AI179950",
+    "project_title": "Protein glycosylation and trafficking in Plasmodium falciparum",
+    "project_start_date": "2024-06-06T00:00:00",
+    "award_notice_date": "2026-05-05T00:00:00",
+    "project_detail_url": "https://reporter.nih.gov/project-details/11329544",
+    "organization": {
+      "org_name": "UNIVERSITY OF GEORGIA",
+      "org_city": "ATHENS",
+      "org_state": "GA",
+      "org_country": "UNITED STATES"
+    }
+  },
+  "editorialSummary": "NIH RePORTER lists award 5R01AI179950-03 to UNIVERSITY OF GEORGIA, with award notice dated 2026-05-05. This is funded research, not evidence that the project has achieved its aims.",
+  "associationBasis": [
+    {
+      "structureId": "cell-trafficking",
+      "role": "Research topic",
+      "context": "Topic named in the source title; species, mechanism and subcellular localization are not inferred. Funded research scope, not a completed result.",
+      "explanation": "The source title explicitly names “Protein glycosylation”. This connection is a research-topic index, not proof of a biological mechanism or measured location.",
+      "locator": "RePORTER Project API: project_title"
+    }
+  ],
+  "geography": [
+    {
+      "label": "Athens, GA, United States",
+      "latitude": 33.949597,
+      "longitude": -83.370088,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Athens-Clarke County unified government (balance), matched by city/state or a reviewed administrative-name alias.",
+      "locator": "organization.org_city/org_state; Census 2025 Places GEOID 1303440, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "GA",
+      "GEOID": "1303440",
+      "NAME": "Athens-Clarke County unified government (balance)",
+      "INTPTLAT": "33.949597",
+      "INTPTLONG": "-83.370088"
+    }
+  ]
+}

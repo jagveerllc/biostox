@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-public-metadata-extraction-v1",
+  "sourceUrl": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2627835",
+  "publisher": "U.S. National Science Foundation",
+  "retrievedAt": "2026-11-03T07:29:38.692451+00:00",
+  "apiRequest": "https://api.nsf.gov/services/v1/awards.json?keyword=biosensor&rpp=25&offset=1&sortKey=startDate",
+  "apiRequestBody": null,
+  "responseSha256": "d8e675040ae8ad0ea42f5500026b056fde7bda47467dc16af1f939cd69d614a6",
+  "captureNote": "Allowlisted factual fields from the retrieved official API response. Response hash identifies the received API bytes; the source.contentHash identifies only this retained extraction. Topic associations are deterministic exact-title indexing, not manual scientific adjudication.",
+  "facts": {
+    "id": "2627835",
+    "title": "I-Corps: Translation Potential of a Paper Sensor Platform for the Rapid Detection of Cancer and Viral Biomarkers",
+    "date": "07/17/2026",
+    "startDate": "08/01/2026",
+    "awardeeName": "SUNY at Binghamton",
+    "awardeeCity": "BINGHAMTON",
+    "awardeeStateCode": "NY",
+    "awardeeCountryCode": "US",
+    "perfCity": "BINGHAMTON",
+    "perfStateCode": "NY",
+    "perfCountryCode": "US",
+    "program": "INSTRUMENTATION & DIAGNOSTICS, EXP PROG TO STIM COMP RES",
+    "fundProgramName": "I-Corps"
+  },
+  "editorialSummary": "NSF award 2627835, recorded 2026-07-17, supports SUNY at Binghamton. The award title identifies the research topic below; this funding record does not establish completed results.",
+  "associationBasis": [],
+  "geography": [
+    {
+      "label": "Binghamton, NY, United States",
+      "latitude": 42.101331,
+      "longitude": -75.909369,
+      "role": "Awardee organization city",
+      "context": "City of the funded organization as reported by the award source; not the research performance site or a facility address. Coordinate is the U.S. Census 2025 representative point for Binghamton city, matched by city/state or a reviewed administrative-name alias.",
+      "locator": "awardeeCity/awardeeStateCode; Census 2025 Places GEOID 3606607, INTPTLAT/INTPTLONG"
+    }
+  ],
+  "geographySources": [
+    {
+      "sourceUrl": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+      "USPS": "NY",
+      "GEOID": "3606607",
+      "NAME": "Binghamton city",
+      "INTPTLAT": "42.101331",
+      "INTPTLONG": "-75.909369"
+    }
+  ]
+}

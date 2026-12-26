@@ -1,0 +1,47 @@
+{
+  "captureFormat": "biostox-factual-announcement-extraction-v1",
+  "sourceUrl": "https://www.prnewswire.com/news-releases/reishi-enters-a-new-era-of-interior-design-with-its-first-industrial-collaboration-with-ligne-roset-302420711.html",
+  "sourceTitle": "Reishi™ Enters a New Era of Interior Design with Its First Industrial Collaboration with Ligne Roset",
+  "publisher": "MycoWorks via PR Newswire",
+  "publishedAt": "2025-04-04",
+  "retrievedAt": "2026-11-04T03:25:00Z",
+  "captureNote": "Primary company announcements read through web research. Only factual fields and independently authored summaries retained; no article prose, media or contacts. MycoWorks is the named release issuer on PR Newswire.",
+  "facts": {
+    "reportedProduct": "Kobold sofa by Ligne Roset",
+    "material": "Reishi, made from mycelium using the Fine Mycelium platform",
+    "designEventDate": "2025-04-03",
+    "publicationDate": "2025-04-04",
+    "reportedEventPlace": "Palais de Tokyo, Paris",
+    "availabilityClaim": "MycoWorks stated inclusion in the Ligne Roset 2025 catalog."
+  },
+  "editorialSummary": "In an April 4 announcement, MycoWorks reported use of its mycelium-derived Reishi material in Ligne Roset’s Kobold sofa, unveiled the previous day. The record captures a furnishing application without treating supplier claims about durability, scale or sustainability as independently verified.",
+  "associationBasis": [
+    {
+      "structureId": "consumer-living",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The announcement explicitly identifies a sofa and home furnishing application.",
+      "locator": "MycoWorks-issued release; opening paragraph, product catalog paragraph and About Reishi"
+    },
+    {
+      "structureId": "industry-materials",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The source identifies mycelium-derived Reishi as the furnishing material.",
+      "locator": "MycoWorks-issued release; opening paragraph, product catalog paragraph and About Reishi"
+    },
+    {
+      "structureId": "products",
+      "role": "Supplier-reported application",
+      "context": "Dated company announcement; application and process are source-reported. No independent performance or current availability finding is implied.",
+      "explanation": "The reported output is a mycelium-based material used in a sofa.",
+      "locator": "MycoWorks-issued release; opening paragraph, product catalog paragraph and About Reishi"
+    }
+  ],
+  "geography": [],
+  "geographyNote": "Place names in the announcement are retained as facts where supplied; no verified coordinate binding was added.",
+  "applicationReview": {
+    "path": "catalog/discovery/research/industry-consumer-facts.json",
+    "sha256": "82524d37c9820a8d4057b3da73bbc1eaf97ea66ca9fa7a8c1628a280c0c32c1d"
+  }
+}

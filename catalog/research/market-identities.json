@@ -1,0 +1,1180 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-11-03T07:40:22Z",
+  "scope": "Research handoff: reviewed public issuer identities and exact sponsor aliases for the bounded discovery corpus. No price data, investment advice, live market status guarantee or automatic entity resolution. Original company names, item dates, source geography and roles remain unchanged.",
+  "matchingRule": "Exact case-sensitive equality against aliases, only for source Organization subjects with relation Lead sponsor. Original 15 developments require explicit itemEvidence entries. Never match intervention names or partial strings.",
+  "retentionNote": "Selected factual identifiers, URLs, relationships and original short editorial notes only; no issuer article payload, full filing, contact data, logo or price data retained. This research artifact does not modify runtime source-policy grants.",
+  "listingSource": {
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "retrievedAt": "2026-11-03T07:38:15.131908Z",
+    "sha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+    "fields": [
+      "cik",
+      "name",
+      "ticker",
+      "exchange"
+    ],
+    "retainedRows": 28,
+    "note": "Source hash identifies the fetched SEC file. Only the selected factual rows are represented here; the full SEC payload is not packaged."
+  },
+  "issuers": [
+    {
+      "symbol": "ABBV",
+      "exchange": "NYSE",
+      "name": "AbbVie Inc.",
+      "cik": "0001551152",
+      "aliases": [
+        "AbbVie"
+      ],
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = ABBV; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = ABBV",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "AbbVie Inc."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07896434",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07896434",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = AbbVie; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "AbbVie",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07904754",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07904754",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = AbbVie; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "AbbVie",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        }
+      ]
+    },
+    {
+      "symbol": "AMGN",
+      "exchange": "Nasdaq",
+      "name": "Amgen Inc.",
+      "cik": "0000318154",
+      "aliases": [
+        "Amgen"
+      ],
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = AMGN; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = AMGN",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "AMGEN INC"
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07908641",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07908641",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Amgen; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Amgen",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        }
+      ]
+    },
+    {
+      "symbol": "AZN",
+      "exchange": "NYSE",
+      "name": "AstraZeneca PLC",
+      "cik": "0000901832",
+      "aliases": [
+        "AstraZeneca"
+      ],
+      "identitySourceUrl": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-begins-trading-on-NYSE.html",
+      "identityLocator": "February 2, 2026 announcement, opening and Notes/AstraZeneca paragraphs",
+      "identityNote": "AstraZeneca ordinary shares began NYSE trading as AZN on February 2, 2026. Its prior Nasdaq ADS listing ended January 30, 2026; the old ADR structure must not be presented as current.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = AZN",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "ASTRAZENECA PLC"
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07877818",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07877818",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = AstraZeneca; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "AstraZeneca",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07911553",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07911553",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = AstraZeneca; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "AstraZeneca",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        }
+      ]
+    },
+    {
+      "symbol": "BIIB",
+      "exchange": "Nasdaq",
+      "name": "Biogen Inc.",
+      "cik": "0000875045",
+      "aliases": [
+        "Biogen Inc."
+      ],
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = BIIB; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = BIIB",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "BIOGEN INC."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "fda-leqembi-traditional-approval-2023",
+          "role": "Co-commercialization partner",
+          "sourceUrl": "https://investors.biogen.com/news-releases/news-release-details/fda-grants-traditional-approval-leqembir-lecanemab-irmb",
+          "locator": "July 6, 2023 release; opening paragraph and About the Collaboration between Eisai and Biogen",
+          "note": "Eisai leads development and regulatory submissions; Biogen co-commercializes/co-promotes. BIIB is a partner connection, not a replacement for Eisai as approval recipient."
+        },
+        {
+          "itemId": "fda-qalsody-approval-2023",
+          "role": "Application sponsor",
+          "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/215887Orig1s000RiskR.pdf",
+          "locator": "Page 1, Name of Applicant: Biogen Inc.",
+          "note": "FDA’s review identifies Biogen Inc. as the Qalsody applicant."
+        }
+      ]
+    },
+    {
+      "symbol": "BMY",
+      "exchange": "NYSE",
+      "name": "Bristol Myers Squibb Company",
+      "cik": "0000014272",
+      "aliases": [
+        "MyoKardia",
+        "MyoKardia, Inc."
+      ],
+      "identitySourceUrl": "https://news.bms.com/news/corporate-financial/2020/Bristol-Myers-Squibb-Completes-Acquisition-of-MyoKardia-Strengthening-Companys-Leading-Cardiovascular-Franchise/default.aspx",
+      "identityLocator": "November 17, 2020 completion announcement; acquisition and mavacamten paragraphs",
+      "identityNote": "Bristol Myers Squibb completed the MyoKardia acquisition in 2020. MyoKardia is not treated as a current separately listed company.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = BMY",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "BRISTOL MYERS SQUIBB CO"
+      },
+      "aliasEvidence": [
+        {
+          "aliases": [
+            "MyoKardia",
+            "MyoKardia, Inc."
+          ],
+          "relationship": "Acquired subsidiary",
+          "sourceUrl": "https://news.bms.com/news/corporate-financial/2020/Bristol-Myers-Squibb-Completes-Acquisition-of-MyoKardia-Strengthening-Companys-Leading-Cardiovascular-Franchise/default.aspx",
+          "locator": "November 17, 2020 completion announcement; acquisition and mavacamten paragraphs",
+          "note": "Bristol Myers Squibb completed the MyoKardia acquisition in 2020. MyoKardia is not treated as a current separately listed company."
+        }
+      ],
+      "itemEvidence": [
+        {
+          "itemId": "fda-camzyos-approval-2022",
+          "role": "Product developer / parent of historical applicant",
+          "sourceUrl": "https://news.bms.com/news/corporate-financial/2022/U.S.-Food-and-Drug-Administration-Approves-Camzyos-mavacamten-for-the-Treatment-of-Adults-With-Symptomatic-New-York-Heart-Association-Class-II-III-ObstructiveHypertrophic-Cardiomyopathy-HCM-to-Improve-Functional-Capacity-and-Symptoms/default.aspx",
+          "locator": "April 28, 2022 release, opening paragraph identifying Bristol Myers Squibb (NYSE: BMY)",
+          "note": "BMS announced the Camzyos approval after acquiring MyoKardia in 2020. The original FDA applicant identity is retained independently."
+        }
+      ]
+    },
+    {
+      "symbol": "CRSP",
+      "exchange": "Nasdaq",
+      "name": "CRISPR Therapeutics AG",
+      "cik": "0001674416",
+      "aliases": [
+        "CRISPR Therapeutics",
+        "CRISPR Therapeutics AG"
+      ],
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = CRSP; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = CRSP",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "CRISPR Therapeutics AG"
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct06925542",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT06925542",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = CRISPR Therapeutics; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "CRISPR Therapeutics",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07491172",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07491172",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = CRISPR Therapeutics AG; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "CRISPR Therapeutics AG",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07549698",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07549698",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = CRISPR Therapeutics AG; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "CRISPR Therapeutics AG",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07758634",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07758634",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = CRISPR Therapeutics AG; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "CRISPR Therapeutics AG",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07804004",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07804004",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = CRISPR Therapeutics; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "CRISPR Therapeutics",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07850076",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07850076",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = CRISPR Therapeutics; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "CRISPR Therapeutics",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "fda-casgevy-approval-2023",
+          "role": "Development and commercialization partner",
+          "sourceUrl": "https://investors.vrtx.com/news-releases/news-release-details/vertex-and-crispr-therapeutics-announce-us-fda-approval",
+          "locator": "December 8, 2023 joint announcement; opening paragraph and About the Vertex and CRISPR Therapeutics Collaboration",
+          "note": "CRISPR Therapeutics is a named collaboration partner. This is a partnership relation, not an assertion that CRISPR is a Vertex subsidiary."
+        }
+      ]
+    },
+    {
+      "symbol": "CTMX",
+      "exchange": "Nasdaq",
+      "name": "CytomX Therapeutics, Inc.",
+      "cik": "0001501989",
+      "aliases": [
+        "CytomX Therapeutics"
+      ],
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = CTMX; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = CTMX",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "CytomX Therapeutics, Inc."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07900165",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07900165",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = CytomX Therapeutics; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "CytomX Therapeutics",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        }
+      ]
+    },
+    {
+      "symbol": "EDIT",
+      "exchange": "Nasdaq",
+      "name": "Editas Medicine, Inc.",
+      "cik": "0001650664",
+      "aliases": [
+        "Editas Medicine, Inc."
+      ],
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = EDIT; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = EDIT",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "Editas Medicine, Inc."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07894887",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07894887",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Editas Medicine, Inc.; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Editas Medicine, Inc.",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        }
+      ]
+    },
+    {
+      "symbol": "ENTA",
+      "exchange": "Nasdaq",
+      "name": "Enanta Pharmaceuticals, Inc.",
+      "cik": "0001177648",
+      "aliases": [
+        "Enanta Pharmaceuticals, Inc"
+      ],
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = ENTA; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = ENTA",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "ENANTA PHARMACEUTICALS INC"
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07908381",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07908381",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Enanta Pharmaceuticals, Inc; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Enanta Pharmaceuticals, Inc",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        }
+      ]
+    },
+    {
+      "symbol": "FDMT",
+      "exchange": "Nasdaq",
+      "name": "4D Molecular Therapeutics, Inc.",
+      "cik": "0001650648",
+      "aliases": [
+        "4D Molecular Therapeutics"
+      ],
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = FDMT; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = FDMT",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "4D Molecular Therapeutics, Inc."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07867080",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07867080",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = 4D Molecular Therapeutics; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "4D Molecular Therapeutics",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        }
+      ]
+    },
+    {
+      "symbol": "GILD",
+      "exchange": "Nasdaq",
+      "name": "Gilead Sciences, Inc.",
+      "cik": "0000882095",
+      "aliases": [
+        "Gilead Sciences",
+        "Kite, A Gilead Company"
+      ],
+      "identitySourceUrl": "https://www.gilead.com/news/news-details/2017/gilead-sciences-completes-acquisition-of-kite-pharma-inc",
+      "identityLocator": "October 3, 2017 completion announcement; paragraph stating Kite became a wholly-owned subsidiary",
+      "identityNote": "The registry label Kite, A Gilead Company refers to the acquired Kite business. GILD is the listed parent; preserve Kite as the named study sponsor.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = GILD",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "GILEAD SCIENCES, INC."
+      },
+      "aliasEvidence": [
+        {
+          "aliases": [
+            "Kite, A Gilead Company"
+          ],
+          "relationship": "Parent of sponsor",
+          "sourceUrl": "https://www.gilead.com/news/news-details/2017/gilead-sciences-completes-acquisition-of-kite-pharma-inc",
+          "locator": "October 3, 2017 completion announcement; paragraph stating Kite became a wholly-owned subsidiary",
+          "note": "The registry label Kite, A Gilead Company refers to the acquired Kite business. GILD is the listed parent; preserve Kite as the named study sponsor."
+        }
+      ],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07841990",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07841990",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Gilead Sciences; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Gilead Sciences",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07903506",
+          "role": "Parent of lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07903506",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Kite, A Gilead Company; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Kite, A Gilead Company",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07908446",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07908446",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Gilead Sciences; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Gilead Sciences",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        }
+      ]
+    },
+    {
+      "symbol": "GSK",
+      "exchange": "NYSE",
+      "name": "GSK plc",
+      "cik": "0001131399",
+      "aliases": [
+        "GlaxoSmithKline"
+      ],
+      "identitySourceUrl": "https://www.gsk.com/media/h34dowc2/2023-annual-report-on-form-20-f.pdf",
+      "identityLocator": "About GSK; legal company name changed from GlaxoSmithKline plc to GSK plc in May 2022",
+      "identityNote": "The registry retains the GlaxoSmithKline sponsor label. The company renamed GSK plc; the GSK ticker identifies the current listed issuer.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = GSK",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "GSK plc"
+      },
+      "aliasEvidence": [
+        {
+          "aliases": [
+            "GlaxoSmithKline"
+          ],
+          "relationship": "Renamed issuer",
+          "sourceUrl": "https://www.gsk.com/media/h34dowc2/2023-annual-report-on-form-20-f.pdf",
+          "locator": "About GSK; legal company name changed from GlaxoSmithKline plc to GSK plc in May 2022",
+          "note": "The registry retains the GlaxoSmithKline sponsor label. The company renamed GSK plc; the GSK ticker identifies the current listed issuer."
+        }
+      ],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07851246",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07851246",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = GlaxoSmithKline; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "GlaxoSmithKline",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07905157",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07905157",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = GlaxoSmithKline; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "GlaxoSmithKline",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07908459",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07908459",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = GlaxoSmithKline; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "GlaxoSmithKline",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        }
+      ]
+    },
+    {
+      "symbol": "IVVD",
+      "exchange": "Nasdaq",
+      "name": "Invivyd, Inc.",
+      "cik": "0001832038",
+      "aliases": [
+        "Invivyd, Inc."
+      ],
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = IVVD; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = IVVD",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "Invivyd, Inc."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07899346",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07899346",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Invivyd, Inc.; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Invivyd, Inc.",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        }
+      ]
+    },
+    {
+      "symbol": "JNJ",
+      "exchange": "NYSE",
+      "name": "Johnson & Johnson",
+      "cik": "0000200406",
+      "aliases": [
+        "Janssen Research & Development, LLC"
+      ],
+      "identitySourceUrl": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000038/ex21-subsidiariesxform10xk.htm",
+      "identityLocator": "Exhibit 21, U.S. subsidiaries; Janssen Research & Development, LLC row",
+      "identityNote": "Janssen Research & Development, LLC is a Johnson & Johnson subsidiary. The original trial sponsor remains Janssen; JNJ is the listed parent.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = JNJ",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "JOHNSON & JOHNSON"
+      },
+      "aliasEvidence": [
+        {
+          "aliases": [
+            "Janssen Research & Development, LLC"
+          ],
+          "relationship": "Parent of sponsor",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000038/ex21-subsidiariesxform10xk.htm",
+          "locator": "Exhibit 21, U.S. subsidiaries; Janssen Research & Development, LLC row",
+          "note": "Janssen Research & Development, LLC is a Johnson & Johnson subsidiary. The original trial sponsor remains Janssen; JNJ is the listed parent."
+        }
+      ],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07903272",
+          "role": "Parent of lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07903272",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Janssen Research & Development, LLC; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Janssen Research & Development, LLC",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        }
+      ]
+    },
+    {
+      "symbol": "KRYS",
+      "exchange": "Nasdaq",
+      "name": "Krystal Biotech, Inc.",
+      "cik": "0001711279",
+      "aliases": [
+        "Krystal Biotech, Inc."
+      ],
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = KRYS; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = KRYS",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "Krystal Biotech, Inc."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "fda-vyjuvek-approval-2023",
+          "role": "Manufacturer",
+          "sourceUrl": "https://www.fda.gov/vaccines-blood-biologics/vyjuvek",
+          "locator": "Product identification block, Manufacturer: Krystal Biotech, Inc.",
+          "note": "The FDA product record identifies Krystal as manufacturer. The record includes the May 19, 2023 approval history."
+        }
+      ]
+    },
+    {
+      "symbol": "LLY",
+      "exchange": "NYSE",
+      "name": "Eli Lilly and Company",
+      "cik": "0000059478",
+      "aliases": [
+        "Eli Lilly and Company"
+      ],
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = LLY; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = LLY",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "ELI LILLY & Co"
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07867340",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07867340",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Eli Lilly and Company; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Eli Lilly and Company",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "fda-kisunla-approval-2024",
+          "role": "Product developer",
+          "sourceUrl": "https://lilly.gcs-web.com/node/51026",
+          "locator": "July 2, 2024 release, opening paragraph identifying Eli Lilly and Company (NYSE: LLY)",
+          "note": "Issuer announcement identifies Kisunla as Lilly’s treatment; no clinical performance or investment claim is added."
+        }
+      ]
+    },
+    {
+      "symbol": "MDGL",
+      "exchange": "Nasdaq",
+      "name": "Madrigal Pharmaceuticals, Inc.",
+      "cik": "0001157601",
+      "aliases": [
+        "Madrigal Pharmaceuticals"
+      ],
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = MDGL; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = MDGL",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "MADRIGAL PHARMACEUTICALS, INC."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "fda-rezdiffra-approval-2024",
+          "role": "Approval recipient",
+          "sourceUrl": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-patients-liver-scarring-due-fatty-liver-disease",
+          "locator": "Final approval-recipient sentence before Related Information",
+          "note": "FDA identifies Madrigal Pharmaceuticals as the recipient of the Rezdiffra approval."
+        }
+      ]
+    },
+    {
+      "symbol": "MRK",
+      "exchange": "NYSE",
+      "name": "Merck & Co., Inc.",
+      "cik": "0000310158",
+      "aliases": [
+        "Merck Sharp & Dohme LLC",
+        "Verona Pharma plc"
+      ],
+      "identitySourceUrl": "https://www.merck.com/news/merck-completes-acquisition-of-verona-pharma/",
+      "identityLocator": "October 7, 2025 completion announcement, opening paragraph and Ohtuvayre context",
+      "identityNote": "Merck completed its acquisition of Verona Pharma on October 7, 2025. Verona became wholly owned and its VRNA ADSs ceased listing; MRK is a current-parent connection, not the original 2024 applicant identity.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = MRK",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "Merck & Co., Inc."
+      },
+      "aliasEvidence": [
+        {
+          "aliases": [
+            "Merck Sharp & Dohme LLC"
+          ],
+          "relationship": "Parent of sponsor",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+          "locator": "2025 Form 10-K, Liquidity and Capital Resources: subsidiary Merck Sharp & Dohme Corp., now Merck Sharp & Dohme LLC",
+          "note": "Merck Sharp & Dohme LLC belongs to Merck & Co., Inc. This is the US-listed MRK group, not Merck KGaA or its EMD Serono subsidiaries."
+        },
+        {
+          "aliases": [
+            "Verona Pharma plc"
+          ],
+          "relationship": "Current parent after acquisition",
+          "sourceUrl": "https://www.merck.com/news/merck-completes-acquisition-of-verona-pharma/",
+          "locator": "October 7, 2025 completion announcement, opening paragraph and Ohtuvayre context",
+          "note": "Merck completed its acquisition of Verona Pharma on October 7, 2025. Verona became wholly owned and its VRNA ADSs ceased listing; MRK is a current-parent connection, not the original 2024 applicant identity."
+        }
+      ],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07862569",
+          "role": "Parent of lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07862569",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Merck Sharp & Dohme LLC; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Merck Sharp & Dohme LLC",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07908524",
+          "role": "Parent of lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07908524",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Merck Sharp & Dohme LLC; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Merck Sharp & Dohme LLC",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07908537",
+          "role": "Parent of lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07908537",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Merck Sharp & Dohme LLC; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Merck Sharp & Dohme LLC",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "fda-ohtuvayre-approval-2024",
+          "role": "Current parent after acquisition",
+          "sourceUrl": "https://www.merck.com/news/merck-completes-acquisition-of-verona-pharma/",
+          "locator": "October 7, 2025 release, opening paragraph and Ohtuvayre paragraph",
+          "note": "Merck acquired Verona after the 2024 Ohtuvayre approval. This connection is current parentage, effective October 7, 2025; it does not rewrite the historical applicant."
+        }
+      ]
+    },
+    {
+      "symbol": "MRNA",
+      "exchange": "Nasdaq",
+      "name": "Moderna, Inc.",
+      "cik": "0001682852",
+      "aliases": [
+        "ModernaTX, Inc."
+      ],
+      "identitySourceUrl": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/exhibit211subsidiaries1231.htm",
+      "identityLocator": "Exhibit 21.1, subsidiaries as of December 31, 2025; ModernaTX, Inc. row",
+      "identityNote": "ModernaTX, Inc. is listed among Moderna, Inc. subsidiaries. MRNA identifies the listed parent, not a separate ModernaTX share.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = MRNA",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "Moderna, Inc."
+      },
+      "aliasEvidence": [
+        {
+          "aliases": [
+            "ModernaTX, Inc."
+          ],
+          "relationship": "Parent of sponsor",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/exhibit211subsidiaries1231.htm",
+          "locator": "Exhibit 21.1, subsidiaries as of December 31, 2025; ModernaTX, Inc. row",
+          "note": "ModernaTX, Inc. is listed among Moderna, Inc. subsidiaries. MRNA identifies the listed parent, not a separate ModernaTX share."
+        }
+      ],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07863635",
+          "role": "Parent of lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07863635",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = ModernaTX, Inc.; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "ModernaTX, Inc.",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07870330",
+          "role": "Parent of lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07870330",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = ModernaTX, Inc.; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "ModernaTX, Inc.",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07884175",
+          "role": "Parent of lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07884175",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = ModernaTX, Inc.; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "ModernaTX, Inc.",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        }
+      ]
+    },
+    {
+      "symbol": "NVS",
+      "exchange": "NYSE",
+      "name": "Novartis AG",
+      "cik": "0001114448",
+      "aliases": [
+        "Novartis Pharmaceuticals",
+        "Novartis Pharmaceuticals Corporation"
+      ],
+      "identitySourceUrl": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/R39.htm",
+      "identityLocator": "2025 Form 20-F, Note 31, United States row: Novartis Pharmaceuticals Corporation, 100% equity interest",
+      "identityNote": "Novartis Pharmaceuticals is the registry sponsor label. The legal subsidiary Novartis Pharmaceuticals Corporation is controlled by Novartis AG; this maps the sponsor group to NVS, not a separate listing.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = NVS",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "NOVARTIS AG"
+      },
+      "aliasEvidence": [
+        {
+          "aliases": [
+            "Novartis Pharmaceuticals",
+            "Novartis Pharmaceuticals Corporation"
+          ],
+          "relationship": "Controlled subsidiary",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/R39.htm",
+          "locator": "2025 Form 20-F, Note 31, United States row: Novartis Pharmaceuticals Corporation, 100% equity interest",
+          "note": "Novartis Pharmaceuticals is the registry sponsor label. The legal subsidiary Novartis Pharmaceuticals Corporation is controlled by Novartis AG; this maps the sponsor group to NVS, not a separate listing."
+        }
+      ],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07908667",
+          "role": "Parent of lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07908667",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Novartis Pharmaceuticals; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Novartis Pharmaceuticals",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "fda-fabhalta-c3g-approval-2025",
+          "role": "Product developer",
+          "sourceUrl": "https://www.novartis.com/news/media-releases/novartis-receives-third-fda-approval-oral-fabhalta-iptacopan-first-and-only-treatment-approved-c3-glomerulopathy-c3g",
+          "locator": "Opening approval paragraph and Transforming care in kidney disease: discovered by Novartis",
+          "note": "Novartis identifies Fabhalta as its product; this supplements the FDA announcement with the issuer connection."
+        }
+      ]
+    },
+    {
+      "symbol": "ONC",
+      "exchange": "Nasdaq",
+      "name": "BeOne Medicines Ltd.",
+      "cik": "0001651308",
+      "aliases": [
+        "BeOne Medicines"
+      ],
+      "identitySourceUrl": "https://ir.beonemedicines.com/news/beone-medicines-announces-us-fda-approval-for-tevimbra-based-regimen-for-first-line-her2-gea/007db6bf-fbd5-4c18-bdb1-eddce2a093bc",
+      "identityLocator": "August 25, 2026 release, opening paragraph identifying BeOne Medicines Ltd. and Nasdaq ONC",
+      "identityNote": "Use current ONC, not the former BeiGene BGNE ticker. The exact registry sponsor is BeOne Medicines.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = ONC",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "BeOne Medicines Ltd."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07904845",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07904845",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = BeOne Medicines; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "BeOne Medicines",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        }
+      ]
+    },
+    {
+      "symbol": "PFE",
+      "exchange": "NYSE",
+      "name": "Pfizer Inc.",
+      "cik": "0000078003",
+      "aliases": [
+        "Pfizer"
+      ],
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = PFE; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = PFE",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "PFIZER INC"
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07881835",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07881835",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Pfizer; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Pfizer",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07897721",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07897721",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Pfizer; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Pfizer",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07903415",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07903415",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Pfizer; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Pfizer",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        }
+      ]
+    },
+    {
+      "symbol": "PRME",
+      "exchange": "Nasdaq",
+      "name": "Prime Medicine, Inc.",
+      "cik": "0001894562",
+      "aliases": [
+        "Prime Medicine, Inc."
+      ],
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = PRME; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = PRME",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "Prime Medicine, Inc."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07887347",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07887347",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Prime Medicine, Inc.; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Prime Medicine, Inc.",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        }
+      ]
+    },
+    {
+      "symbol": "REGN",
+      "exchange": "Nasdaq",
+      "name": "Regeneron Pharmaceuticals, Inc.",
+      "cik": "0000872589",
+      "aliases": [
+        "Regeneron Pharmaceuticals"
+      ],
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = REGN; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = REGN",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "REGENERON PHARMACEUTICALS, INC."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07861152",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07861152",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Regeneron Pharmaceuticals; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Regeneron Pharmaceuticals",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07876492",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07876492",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Regeneron Pharmaceuticals; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Regeneron Pharmaceuticals",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07887750",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07887750",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Regeneron Pharmaceuticals; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Regeneron Pharmaceuticals",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07901725",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07901725",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Regeneron Pharmaceuticals; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Regeneron Pharmaceuticals",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        }
+      ]
+    },
+    {
+      "symbol": "SMMT",
+      "exchange": "Nasdaq",
+      "name": "Summit Therapeutics Inc.",
+      "cik": "0001599298",
+      "aliases": [
+        "Summit Therapeutics"
+      ],
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = SMMT; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = SMMT",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "Summit Therapeutics Inc."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07877194",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07877194",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Summit Therapeutics; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Summit Therapeutics",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        }
+      ]
+    },
+    {
+      "symbol": "SNY",
+      "exchange": "Nasdaq",
+      "name": "Sanofi",
+      "cik": "0001121404",
+      "aliases": [
+        "Sanofi"
+      ],
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = SNY; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = SNY",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "Sanofi"
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07861542",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07861542",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Sanofi; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Sanofi",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        },
+        {
+          "itemId": "ctg-nct07890454",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07890454",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Sanofi; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Sanofi",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        }
+      ]
+    },
+    {
+      "symbol": "TNGX",
+      "exchange": "Nasdaq",
+      "name": "Tango Therapeutics, Inc.",
+      "cik": "0001819133",
+      "aliases": [
+        "Tango Therapeutics, Inc."
+      ],
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = TNGX; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = TNGX",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "Tango Therapeutics, Inc."
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "ctg-nct07897734",
+          "role": "Lead sponsor",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07897734",
+          "locator": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name = Tango Therapeutics, Inc.; retained snapshot facts.sponsor.name",
+          "sourceOrganization": "Tango Therapeutics, Inc.",
+          "note": "Registry sponsorship connects this item to the issuer. It is not evidence of an approval, successful outcome, investment return or ownership of every intervention."
+        }
+      ]
+    },
+    {
+      "symbol": "VRTX",
+      "exchange": "Nasdaq",
+      "name": "Vertex Pharmaceuticals Incorporated",
+      "cik": "0000875320",
+      "aliases": [
+        "Vertex Pharmaceuticals",
+        "Vertex Pharmaceuticals Incorporated"
+      ],
+      "identitySourceUrl": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "identityLocator": "data row where ticker = VRTX; fields cik, name, ticker, exchange",
+      "identityNote": "Reviewed company-name equivalence; match only the exact allowlisted sponsor string. No substring or product-name matching.",
+      "listingSource": {
+        "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+        "locator": "data row where ticker = VRTX",
+        "retrievedAt": "2026-11-03T07:38:15.131908Z",
+        "sourceSha256": "f4a4b46839d1a38065d14ed64c8544a6be245bfd2d855e1bb301addceb4488d8",
+        "secName": "VERTEX PHARMACEUTICALS INC / MA"
+      },
+      "aliasEvidence": [],
+      "itemEvidence": [
+        {
+          "itemId": "fda-casgevy-approval-2023",
+          "role": "Development and commercialization partner",
+          "sourceUrl": "https://investors.vrtx.com/news-releases/news-release-details/vertex-and-crispr-therapeutics-announce-us-fda-approval",
+          "locator": "December 8, 2023 joint announcement; opening paragraph and About the Vertex and CRISPR Therapeutics Collaboration",
+          "note": "The joint approval announcement identifies both listed companies. Vertex leads global development, manufacturing and commercialization under the collaboration."
+        },
+        {
+          "itemId": "fda-trikafta-original-approval-2019",
+          "role": "Approval recipient",
+          "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2019/212273Orig1s000ltr.pdf",
+          "locator": "Page 1, addressee Vertex Pharmaceuticals and NDA approval text",
+          "note": "The original FDA approval letter names Vertex Pharmaceuticals as the applicant."
+        }
+      ]
+    }
+  ],
+  "unmappedExamples": [
+    {
+      "organization": "Servier",
+      "reason": "No reviewed current US exchange listing; do not assign a ticker based on the Voranigo product."
+    },
+    {
+      "organization": "CellTrans",
+      "reason": "No reviewed current US exchange listing; Lantidra stays without a public-company mapping."
+    },
+    {
+      "organization": "UPSIDE Foods",
+      "reason": "No reviewed current US exchange listing."
+    },
+    {
+      "organization": "EMD Serono Research & Development Institute, Inc.",
+      "reason": "Do not map to MRK. This is a distinct Merck KGaA group; no reviewed US-exchange mapping included."
+    },
+    {
+      "organization": "Precigen, Inc",
+      "reason": "PRGN absent from the current fetched SEC exchange table; current listing identity unresolved, so omitted."
+    },
+    {
+      "organization": "AVEO Pharmaceuticals, Inc.",
+      "reason": "Acquired company; current-parent and US-listing mapping not reviewed for this handoff."
+    }
+  ]
+}
