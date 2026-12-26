@@ -116,7 +116,13 @@ config:
   # Only the worker calls the providers. It spaces its requests evenly, at
   # most requestsPerMinute a minute (0: no pacing). The defaults are the free
   # plans' limits; installations with the same key share them.
+  #
+  # iex.enabled needs no key: daily prices, a day old, from the files that the
+  # IEX exchange gives away and lets you show to anyone. The worker downloads 4 to
+  # 10 GB each trading day. Unused while Polygon has a key.
   marketData:
+    iex:
+      enabled: false
     polygon:
       requestsPerMinute: 5
     finnhub:

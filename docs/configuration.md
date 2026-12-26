@@ -184,29 +184,58 @@ Small local models write noticeably weaker answers than hosted ones.
 
 ## Market data
 
-The Markets lens shows the public companies linked to developments. With a
-market data key it also shows each company's price, change and a chart of
-daily closes. Two providers serve it, called only by the worker (never by the
-API or the browser):
+The Markets lens shows the public companies linked to developments. With market
+data it also shows each company's price and a chart of daily closes. There are
+three providers, called only by the worker (never by the API or the browser).
+What people see depends on which you use, and so does who may see it:
 
-| Provider | Used for | Free tier |
+| Provider | What Biostox shows | Who may see it |
 |---|---|---|
-| [Finnhub](https://finnhub.io) | Quotes (price and change since the previous close). Daily closes too when Polygon isn't configured, if the plan includes them | Yes, 60 requests per minute |
-| [Polygon](https://polygon.io) | Daily closes for the charts | Yes, 5 requests per minute, end-of-day data |
+| [IEX](https://www.iex.io/legal/hist-data-terms), free and without a key | A daily price, one day old, and a chart that grows from the day you turn it on. With the [SEC source](#ingestion) on, the chart starts with older closing prices from the SEC | Anyone. Biostox shows the credit that IEX asks for |
+| [Finnhub](https://finnhub.io), with a key | The current price and the change since the previous close. Charts too, if the plan includes daily candles | Only you, on a [personal plan](https://finnhub.io/terms-of-service), the free one included. Others need Finnhub's written approval |
+| [Polygon](https://polygon.io), now called Massive, with a key | Six months of daily closes. Without Finnhub, the last close is the price | Only you, on an [individual plan](https://massive.com/legal/market-data-terms-of-service), paid ones included. Others need a business plan |
+
+For Biostox on your own, use the keys you have: Finnhub and Polygon together
+show the most. When other people sign in to your installation, use IEX, or a
+plan whose terms let you show prices to them.
 
 | Setting | Default | Helm | Meaning |
 | --- | --- | --- | --- |
+| `Iex:Enabled` | `false` | `config.marketData.iex.enabled` | Daily prices from IEX's files. Unused while Polygon has a key |
 | `Finnhub:ApiKey`, `Polygon:ApiKey` | | Secret keys `finnhub-api-key`, `polygon-api-key` | |
 | `Finnhub:RequestsPerMinute` | `60` | `config.marketData.finnhub.requestsPerMinute` | What the worker sends at most, spaced evenly. The default is the free plan's limit. `0` turns the spacing off |
 | `Polygon:RequestsPerMinute` | `5` | `config.marketData.polygon.requestsPerMinute` | The same for Polygon |
 | `Markets:Issuers` | none | `config.markets.issuers` | Public companies to add to the bundled directory, or bundled ones to replace (same symbol). Each has a `Symbol` as the providers know it, an `Exchange`, a `Name`, an `IdentitySourceUrl` (where you checked it) and `Aliases` (at least one) |
 
-Each key works on its own. With either, the worker caches in the database:
+The worker keeps the prices in the database, and the API reads only those.
+Without a provider there are no prices, and a missing key never stops startup.
+When you take a provider away, the worker deletes its prices at its next start.
+Run one worker replica: each process paces its own requests.
 
-- a **quote** for every company about every 15 minutes, from Finnhub. While
-  the U.S. market is closed the last quote stays, and nothing is asked;
-- **daily closes** for the last six months once a day, from Polygon (or from
-  Finnhub without Polygon), one request per company.
+**IEX.** The IEX exchange gives away a file with everything that happened on it
+each day. It is out the next morning and stays for five trading days.
+
+- The price is the day's last trade on IEX, one of the U.S. exchanges. It can
+  differ from the official close, and a company that didn't trade there that
+  day gets no price for it.
+- A file has 4 to 10 GB. The worker reads it as it arrives and stores only the
+  prices, which takes a few minutes of one CPU and a good connection. The first
+  start reads five files. A file that fails three times is left out.
+- Older prices come from the SEC's
+  [files of failed deliveries](https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data),
+  once `Ingestion:Sources:Sec:UserAgent` says who you are. They have the
+  closing price of a company only for some days, and end two to six weeks ago.
+- Neither is adjusted for stock splits. When a price is four times the one
+  before it or more, Biostox takes that for a reverse split and drops the
+  older prices.
+
+**Finnhub and Polygon.** With a key, the worker asks for the companies that a
+record names or someone follows:
+
+- a **quote** about every 15 minutes, from Finnhub. While the U.S. market is
+  closed the last quote stays, and nothing is asked;
+- **daily closes** for the last six months once a day, from Polygon. Without
+  Polygon they come from IEX if that is on, or else from Finnhub.
 
 Requests go one at a time, so the worker stays within `RequestsPerMinute`: 700
 companies at 50 a minute take 14 minutes, and a lower limit makes quotes come
@@ -216,12 +245,7 @@ as it says, at most 30 seconds, and asks again, three times in all. Two
 installations with the same key share its limit: give each its part in
 `RequestsPerMinute`.
 A request that fails or returns nothing changes nothing: the last good price
-stays, with its date. With only Polygon the lens shows each company's last
-close instead of a quote; with only Finnhub on a plan without daily candles
-it shows quotes without charts. The API's Markets endpoints read only that
-cache; without a key they return no prices at all, and a key that isn't set
-never stops startup. Run one worker replica: each process paces its own
-requests.
+stays, with its date.
 
 **Adding companies.** The bundled directory lists the 28 identities reviewed
 with the collection and the pharmaceutical, biotech, diagnostics and research
@@ -255,12 +279,7 @@ stay intact. Removing the whole entry leaves the stored company and its links.
 }
 ```
 
-**Display licences.** The providers license their data. Free plans are
-generally for personal use, and showing prices to the other users of your
-installation, or publicly, may need the provider's display or
-redistribution licence (and exchange agreements). Check each provider's terms
-before you turn market data on for others; see
-[self-hosting](self-hosting.md#market-data-providers).
+Terms change: read your provider's before you show its prices to anyone else.
 
 ## Database
 
@@ -285,7 +304,7 @@ The worker serves `/health/live` and `/health/ready` on port 8080 and starts aft
 | Work | When |
 | --- | --- |
 | The [live sources](#ingestion) | `Ingestion:Enabled` (the default) |
-| [Market data](#market-data) | A Finnhub or Polygon key |
+| [Market data](#market-data) | `Iex:Enabled`, or a Finnhub or Polygon key |
 | Company figures from the SEC | `Ingestion:Sources:Sec:UserAgent` |
 | Charges to deliver, deleted accounts and deleted Teams | Always |
 

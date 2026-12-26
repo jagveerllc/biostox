@@ -51,6 +51,14 @@
               >
               <span>{{ quote.provider }} · {{ asOf(quote.asOf) }}</span>
             </div>
+          } @else if (lastClose(); as close) {
+            <div class="quote" data-testid="company-quote">
+              <strong
+                >{{ price(close.close, issuer.currency) }}
+                <small>{{ issuer.currency }}</small></strong
+              >
+              <span>Close · {{ tradingDay(close.date) }}</span>
+            </div>
           }
         </header>
 
@@ -85,6 +93,7 @@
               [currency]="issuer.currency"
             />
             <p class="note">Daily closes · {{ detail().value?.barsProvider }}</p>
+            <app-iex-credit [providers]="[detail().value?.barsProvider]" />
             @if (showEvents()) {
               <p class="note">
                 Gold markers show source dates from the company timeline. Timing alone cannot

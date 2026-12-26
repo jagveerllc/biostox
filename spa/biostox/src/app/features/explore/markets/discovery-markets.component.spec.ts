@@ -225,7 +225,8 @@ describe('Discovery markets', () => {
         .flush(detail('TEST', closes, 'Polygon'));
       http
         .expectOne('/api/workspaces/acme/markets/OTHER?range=6M')
-        .flush(detail('OTHER', closes.slice(-2), 'Polygon'));
+        .flush(detail('OTHER', closes.slice(-2), 'IEX and SEC'));
+      expect(element.querySelector('app-iex-credit p')).toBeNull();
       fixture.detectChanges();
 
       const test = card(element, 'TEST');
@@ -240,12 +241,15 @@ describe('Discovery markets', () => {
       expect(test.querySelector('.chart-caption')?.textContent).toContain('+25.00%');
       expect(test.textContent).toContain('of 9 linked');
 
-      // Polygon without a quote: the last close is the price, attributed and dated.
+      // Without a quote the last close is the price, attributed and dated.
       const other = card(element, 'OTHER');
       expect(other.querySelector('.quote-price')?.textContent).toContain('$125.00');
       expect(other.textContent).toContain('Last close');
       expect(other.querySelector('.card-source')?.textContent).toContain(
-        'Prices from Polygon, as of the close on Nov 24, 2026'
+        'Prices from IEX and SEC, as of the close on Nov 24, 2026'
+      );
+      expect(element.querySelector('app-iex-credit')?.textContent).toContain(
+        'Data provided for free by IEX.'
       );
       expect(other.textContent).not.toContain('linked');
     });

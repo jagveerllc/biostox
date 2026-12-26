@@ -52,11 +52,12 @@ public class ConfigEndpointTests
     }
 
     [Theory]
-    [InlineData("Finnhub:ApiKey")]
-    [InlineData("Polygon:ApiKey")]
-    public async Task EitherMarketDataKey_TurnsPricesOn(string key)
+    [InlineData("Finnhub:ApiKey", "market-key")]
+    [InlineData("Polygon:ApiKey", "market-key")]
+    [InlineData("Iex:Enabled", "true")]
+    public async Task EachMarketDataProvider_TurnsPricesOn(string setting, string value)
     {
-        var config = await ReadAsync(new() { [key] = "market-key" });
+        var config = await ReadAsync(new() { [setting] = value });
 
         config.GetProperty("settings").GetProperty("marketData").GetBoolean().Should().BeTrue();
     }

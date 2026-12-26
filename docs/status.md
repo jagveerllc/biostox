@@ -109,11 +109,12 @@ treatment works.
 - **Markets**: the public companies the records name, each with its
   records. A treemap shows the leading listings and Compare puts two
   to five companies side by side. **Following** filters companies using
-  your personal follows in this workspace. The worker checks Finnhub for
-  quotes every 15 minutes while the U.S. market is open and refreshes six
-  months of daily closes once a day from Polygon or a supported Finnhub plan.
-  With Polygon alone, the lens displays the latest close. Charts cover one,
-  three or six months.
+  your personal follows in this workspace. Prices depend on the provider an
+  operator chose: a day-old price from the IEX exchange, which anyone may see,
+  or, with an own key, quotes from Finnhub every 15 minutes while the U.S.
+  market is open and six months of daily closes from Polygon
+  ([market data](configuration.md#market-data)). Charts cover one, three or six
+  months.
   Operators can add verified companies
   ([configuration](configuration.md#market-data)).
 - **Company pages** (`/w/{slug}/c/{symbol}`) show the listing, available prices,
@@ -178,7 +179,9 @@ treatment works.
 - Replay uses today's records and cannot recreate earlier database
   snapshots. Metric responses include up to 1,000 groups in Network
   and 5,000 elsewhere. Above that limit the app reports partial coverage.
-- Markets has no prices without a market data key, and no intraday chart.
+- Markets has no prices without a market data provider, and no intraday chart.
+  Prices from IEX are its last trades, not official closes, and aren't adjusted
+  for stock splits.
 - Lens placements come from whole words in titles (and a study's registered
   conditions, keywords and interventions) and from reviewed passages. They are
   topic matches, not claims about mechanism or efficacy.

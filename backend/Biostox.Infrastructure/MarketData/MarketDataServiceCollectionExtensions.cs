@@ -1,5 +1,6 @@
 using Biostox.Application.Markets;
 using Biostox.Infrastructure.Finnhub;
+using Biostox.Infrastructure.Iex;
 using Biostox.Infrastructure.Polygon;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -16,10 +17,9 @@ public static class MarketDataServiceCollectionExtensions
     internal const int MaxResponseBytes = 8 * 1024 * 1024;
 
     /// <summary>
-    /// Markets: the Finnhub (quotes) and Polygon (daily closes) clients, each paced to its
-    /// <c>RequestsPerMinute</c>; <c>Markets:Issuers</c>; the Markets read side; and, when <paramref name="runsWorker"/>
-    /// and either API key is set, the worker that caches quotes and closes. Both keys are optional: without them
-    /// nothing calls a provider and the Markets lens shows companies without prices.
+    /// Markets: the Finnhub (quotes) and Polygon (daily closes) clients, each paced to its <c>RequestsPerMinute</c>;
+    /// <c>Markets:Issuers</c>; the Markets read side; and, when <paramref name="runsWorker"/>, the worker that caches the
+    /// prices. Every provider is optional: without one nothing is asked and the Markets lens shows companies without prices.
     /// </summary>
     public static IServiceCollection AddBiostoxMarketData(this IServiceCollection services, IConfiguration configuration, bool runsWorker)
     {
@@ -32,6 +32,11 @@ public static class MarketDataServiceCollectionExtensions
             .Bind(configuration.GetSection(PolygonOptions.SectionName))
             .Validate(o => IsHttpUrl(o.BaseUrl), "Polygon:BaseUrl must be an absolute http(s) URL.")
             .Validate(o => o.RequestsPerMinute >= 0, "Polygon:RequestsPerMinute must be 0 (no limit) or more.")
+            .ValidateOnStart();
+
+        services.AddOptions<IexOptions>()
+            .Bind(configuration.GetSection(IexOptions.SectionName))
+            .Validate(o => IsHttpUrl(o.BaseUrl), "Iex:BaseUrl must be an absolute http(s) URL.")
             .ValidateOnStart();
 
         // One pacer per provider for the whole process: every request to a provider shares its budget.
@@ -55,12 +60,19 @@ public static class MarketDataServiceCollectionExtensions
         services.AddScoped<IMarketReader, MarketReader>();
         services.AddScoped<IConfiguredIssuers, ConfiguredIssuers>();
         services.AddScoped<MarketDataSync>();
-
-        var configured = !string.IsNullOrWhiteSpace(configuration[$"{FinnhubOptions.SectionName}:{nameof(FinnhubOptions.ApiKey)}"]) ||
-                         !string.IsNullOrWhiteSpace(configuration[$"{PolygonOptions.SectionName}:{nameof(PolygonOptions.ApiKey)}"]);
-        if (runsWorker && configured)
+        if (runsWorker)
             services.AddHostedService<MarketDataWorker>();
         return services;
+    }
+
+    /// <summary>
+    /// The worker that reads IEX's and the SEC's price files. Apart from <see cref="AddBiostoxMarketData"/>, because it fetches
+    /// the SEC's through ingestion's client, which a process that only migrates the database doesn't have.
+    /// </summary>
+    public static IServiceCollection AddFilePrices(this IServiceCollection services)
+    {
+        services.AddHttpClient<IexClient>();
+        return services.AddScoped<FilePrices>().AddHostedService<FilePricesWorker>();
     }
 
     private static void Configure(HttpClient client)

@@ -24,8 +24,11 @@ public static class StartupTasks
 
         var finnhub = app.Services.GetRequiredService<IOptions<FinnhubOptions>>().Value;
         var polygon = app.Services.GetRequiredService<IOptions<PolygonOptions>>().Value;
-        if (!finnhub.IsConfigured && !polygon.IsConfigured)
-            app.Logger.LogWarning("Market data is disabled (Finnhub:ApiKey and Polygon:ApiKey are not set); companies show without prices");
+        var market = app.Services.GetRequiredService<MarketDataSettings>();
+        if (!market.Configured)
+            app.Logger.LogWarning("Market data is disabled (Iex:Enabled, Finnhub:ApiKey and Polygon:ApiKey are not set); companies show without prices");
+        else if (market.FromFiles)
+            app.Logger.LogInformation("Daily prices come from IEX's files, a day old");
         else if (!finnhub.IsConfigured)
             app.Logger.LogWarning("Finnhub:ApiKey is not set; companies show their last daily close from Polygon instead of a quote");
         else if (!polygon.IsConfigured)

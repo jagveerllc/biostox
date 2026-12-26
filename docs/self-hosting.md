@@ -227,42 +227,33 @@ in-cluster model servers.
 
 ## Market data providers
 
-Biostox can read two market data providers, both called by the worker:
-**Finnhub** (`finnhub-api-key`, quotes) and **Polygon** (`polygon-api-key`,
-daily closes for the charts). Both offer free API keys: sign up at
-[finnhub.io](https://finnhub.io/register) and
-[polygon.io](https://polygon.io/dashboard/signup). Put the keys in the Secret,
-or in `.env` (`Finnhub__ApiKey`, `Polygon__ApiKey`) with Compose.
+Prices in the Markets lens and on company pages are optional. Which provider
+fits depends on who uses your installation:
 
-Explore's Markets lens shows the publicly listed companies linked to
-developments. By default the worker refreshes Finnhub quotes every 15
-minutes while the U.S. market is open, and daily closes once a day. With
-Polygon alone the price is the latest close. With Finnhub alone, charts depend
-on access to daily candles.
-The API serves the last successful values with the provider and time of
-the price. Page views never contact the providers. Without either key
-there are no prices. SEC filings and financials have a [separate setting](configuration.md#ingestion).
-The worker asks only for companies linked to a record or followed by someone,
-not for every company in the bundled directory. To add companies, see
-[`Markets:Issuers`](configuration.md#market-data).
+- **Other people sign in to it**: turn on `config.marketData.iex.enabled`
+  (`Iex__Enabled=true` with Compose). It shows a daily price from the IEX
+  exchange, one day old. It is free, needs no key, and IEX lets you show it to
+  anyone.
+- **Only you use it**: your own [Finnhub](https://finnhub.io/register) key
+  (`finnhub-api-key`) adds the current price and the day's change, and a
+  [Polygon](https://polygon.io/dashboard/signup) key (`polygon-api-key`), now
+  called Massive, adds six months of daily closes at once. Put them in the
+  Secret, or in `.env` (`Finnhub__ApiKey`, `Polygon__ApiKey`) with Compose.
 
-Before you show provider data to other people:
+[Market data](configuration.md#market-data) compares them and has the settings.
+Before you turn one on:
 
-- **Terms of use.** Free tiers are generally for personal, non-commercial
-  use, and redistributing market data to the users of your installation can
-  require a commercial plan or exchange agreements. Read each provider's
-  terms and pick a plan that covers how you use the data.
-- **Display licence.** Showing prices publicly, or to anyone but yourself,
-  may need the provider's display licence; the lens names the provider next
-  to every price.
-- **Rate limits.** Check both providers' current terms and set
-  `config.marketData.finnhub.requestsPerMinute` and
-  `config.marketData.polygon.requestsPerMinute` to fit your plans. A
-  refresh can involve every linked or followed company. Installations with
-  the same key share its limit. See
-  [configuration.md](configuration.md#market-data).
-- **Network policy.** The worker reaches `finnhub.io` and `api.polygon.io`
-  over HTTPS; `networkPolicy.allowExternalEgress` (the default) allows that.
+- **Terms of use.** Finnhub's personal plans and Polygon's individual plans are
+  for your own use, also when you pay for them. Showing their prices to anyone
+  else needs a plan or an agreement that says so.
+- **Downloads.** IEX's file for one day has 4 to 10 GB. The worker doesn't
+  store it, but your provider may charge for the traffic.
+- **Rate limits.** Set `config.marketData.finnhub.requestsPerMinute` and
+  `config.marketData.polygon.requestsPerMinute` to fit your plans. Installations
+  with the same key share its limit.
+- **Network policy.** The worker reaches `marketdata.iex.io`, `www.sec.gov`,
+  `finnhub.io` and `api.polygon.io` over HTTPS;
+  `networkPolicy.allowExternalEgress` (the default) allows that.
 
 Biostox shows what the providers return and is not a source of investment
 advice.

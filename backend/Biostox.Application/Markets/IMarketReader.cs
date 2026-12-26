@@ -28,7 +28,7 @@ public sealed record MarketBarView(DateOnly Date, decimal Close);
 /// </summary>
 public sealed record MarketDetailView(MarketIssuerView Issuer, MarketQuoteView? Quote, IReadOnlyList<MarketBarView>? Bars, string? BarsProvider);
 
-/// <summary>Stored daily closes and the provider of the latest one.</summary>
+/// <summary>Stored daily closes and who they came from (<c>IEX and SEC</c>), the provider of the latest one first.</summary>
 public sealed record MarketHistory(string? Provider, IReadOnlyList<MarketBarView> Bars);
 
 /// <summary>The issuers and what the market-data worker cached for them. Reads only; no provider is called.</summary>

@@ -89,7 +89,7 @@ services.AddBiostoxAssistant(config, role.ServesApi());
 services.AddBiostoxCompanyFacts(config, role.RunsWorker());
 services.AddBiostoxMcp(instance);
 if (role.RunsWorker())
-    services.AddAccountsWorker<WorkspacesDbContext>().AddDigests<WorkspacesDbContext, DigestWriter>()
+    services.AddFilePrices().AddAccountsWorker<WorkspacesDbContext>().AddDigests<WorkspacesDbContext, DigestWriter>()
         .AddChannelWorker<WorkspacesDbContext>().AddHostedService<BriefingWorker>();
 
 var app = builder.Build();
@@ -108,8 +108,7 @@ if (role.ServesApi())
     app.MapConfig("Biostox", instance, provider => new
     {
         ai = new { models = provider.GetRequiredService<AiModels>().Offered },
-        marketData = provider.GetRequiredService<IOptions<FinnhubOptions>>().Value.IsConfigured
-                     || provider.GetRequiredService<IOptions<PolygonOptions>>().Value.IsConfigured
+        marketData = provider.GetRequiredService<MarketDataSettings>().Configured
     });
     if (instance.Enabled("mcp")) app.MapMcpEndpoints();
 

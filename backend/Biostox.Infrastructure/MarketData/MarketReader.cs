@@ -39,14 +39,14 @@ public sealed class MarketReader(IntelligenceDbContext db) : IMarketReader
 
     public async Task<MarketHistory> HistoryAsync(string symbol, int months, CancellationToken cancellationToken)
     {
-        var latest = await db.MarketBars.AsNoTracking().Where(b => b.Symbol == symbol).OrderByDescending(b => b.Date)
-            .Select(b => new { b.Date, b.Provider }).FirstOrDefaultAsync(cancellationToken);
+        var latest = await db.MarketBars.Where(b => b.Symbol == symbol).MaxAsync(b => (DateOnly?)b.Date, cancellationToken);
         if (latest is null)
             return new MarketHistory(null, []);
-        var from = latest.Date.AddMonths(-months);
+        var from = latest.Value.AddMonths(-months);
         var bars = await db.MarketBars.AsNoTracking().Where(b => b.Symbol == symbol && b.Date >= from).OrderBy(b => b.Date)
-            .Select(b => new MarketBarView(b.Date, b.Close)).ToListAsync(cancellationToken);
-        return new MarketHistory(latest.Provider, bars);
+            .ToListAsync(cancellationToken);
+        var providers = bars.AsEnumerable().Reverse().Select(b => b.Provider).Distinct();
+        return new MarketHistory(string.Join(" and ", providers), bars.Select(b => new MarketBarView(b.Date, b.Close)).ToList());
     }
 
     public async Task<CompanyRecords> CompanyRecordsAsync(string symbol, int maxStudies, int maxChanges, CancellationToken cancellationToken)

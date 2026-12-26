@@ -1,6 +1,7 @@
 using System.Net;
 using System.Net.Http.Json;
 using System.Text.Json;
+using Biostox.Infrastructure.MarketData;
 using Biostox.Infrastructure.Workspaces;
 using Biostox.Tests.TestSupport;
 using FluentAssertions;
@@ -66,7 +67,7 @@ public class PostgresApiTests
         (await client.GetAsync("/api/config")).StatusCode.Should().Be(HttpStatusCode.NotFound);
         worker.Services.GetServices<IHostedService>().Select(service => service.GetType())
             .Where(type => type.FullName!.StartsWith("Biostox.", StringComparison.Ordinal))
-            .Should().Equal([typeof(BriefingWorker)], "the shared package's worker follows Accounts");
+            .Should().Equal([typeof(MarketDataWorker), typeof(FilePricesWorker), typeof(BriefingWorker)], "the shared package's worker follows Accounts");
     }
 
     private static BiostoxApiFactory Factory(TemporaryDatabase database, Dictionary<string, string?>? settings = null) =>

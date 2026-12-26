@@ -665,16 +665,19 @@ three files; `--refresh-sec` records the SEC listings again. SEC asks
 automated clients to name themselves in their User-Agent: the script sends a
 generic one unless you pass `--user-agent` with your name and address.
 
-With [Finnhub](https://finnhub.io/) or [Polygon](https://polygon.io/) keys,
-`features.marketData` is on and the worker caches quotes (Finnhub, every 15
-minutes while the U.S. market is open) and daily closes (Polygon, or Finnhub
-without it, once a day) for the companies linked to a record or followed by
-someone (with SEC filings on, that is nearly every company in the directory). The
-lens attributes every price and chart to its provider with the time it was
-current. That data is licensed by those providers: free plans are generally
-for personal use, and showing prices to other people can need a commercial
-plan or a display licence. See
-[self-hosting](self-hosting.md#market-data-providers).
+Prices are off until you choose a provider. With
+[IEX](https://www.iex.io/legal/hist-data-terms) the worker reads each day's last
+trade there from IEX's historical files, a day old, and fills the months before
+with closing prices from the SEC's
+[files of failed deliveries](https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data)
+(U.S. government data), for every company in the directory. IEX lets anyone pass
+its historical data on with a credit, which Biostox shows under the prices. With
+[Finnhub](https://finnhub.io/) or [Polygon](https://polygon.io/) keys it caches
+quotes (Finnhub, every 15 minutes while the U.S. market is open) and daily
+closes (Polygon, once a day) for the companies linked to a record or followed by
+someone. Those are licensed to you: personal plans don't let you show them to
+other people. The lens attributes every price and chart to its provider with
+the time it was current. See [Market data](configuration.md#market-data).
 
 ## Programs and organization identities
 
