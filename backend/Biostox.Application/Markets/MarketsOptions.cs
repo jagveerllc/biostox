@@ -1,5 +1,6 @@
 using Biostox.Application.Explore;
 using Biostox.Domain.Intelligence;
+using Biostox.Domain.Markets;
 using Microsoft.Extensions.Options;
 
 namespace Biostox.Application.Markets;
@@ -68,8 +69,19 @@ public sealed class MarketsOptionsValidator : IValidateOptions<MarketsOptions>
         Uri.TryCreate(value, UriKind.Absolute, out var uri) && (uri.Scheme == Uri.UriSchemeHttp || uri.Scheme == Uri.UriSchemeHttps);
 }
 
-/// <summary>Market data is on when either provider has a key (<c>features.marketData</c>).</summary>
-public sealed class MarketDataSettings(IOptions<FinnhubOptions> finnhub, IOptions<PolygonOptions> polygon)
+/// <summary>Which providers are in use. With any of them market data is on (<c>settings.marketData</c>).</summary>
+public sealed class MarketDataSettings(IOptions<FinnhubOptions> finnhub, IOptions<PolygonOptions> polygon, IOptions<IexOptions> iex)
 {
-    public bool Configured => finnhub.Value.IsConfigured || polygon.Value.IsConfigured;
+    public bool Configured => finnhub.Value.IsConfigured || polygon.Value.IsConfigured || iex.Value.Enabled;
+
+    /// <summary>The daily prices come from IEX's files, and older ones from the SEC's, not from a provider with a key.</summary>
+    public bool FromFiles => iex.Value.Enabled && !polygon.Value.IsConfigured;
+
+    /// <summary>The providers whose quotes may stay stored.</summary>
+    public IReadOnlyList<string> Quotes => finnhub.Value.IsConfigured ? [MarketProviders.Finnhub] : [];
+
+    /// <summary>The providers whose daily prices may stay stored.</summary>
+    public IReadOnlyList<string> Closes => FromFiles
+        ? [MarketProviders.Iex, MarketProviders.Sec]
+        : [.. Quotes, .. polygon.Value.IsConfigured ? [MarketProviders.Polygon] : Array.Empty<string>()];
 }

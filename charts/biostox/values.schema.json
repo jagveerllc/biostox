@@ -179,8 +179,18 @@
         "marketData": {
           "type": "object",
           "additionalProperties": false,
-          "description": "Polygon (daily closes) and Finnhub (quotes) settings, used by the worker. API keys go in secrets (polygon-api-key, finnhub-api-key).",
+          "description": "Polygon (daily closes), Finnhub (quotes) and IEX (day-old prices) settings, used by the worker. API keys go in secrets (polygon-api-key, finnhub-api-key).",
           "properties": {
+            "iex": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "enabled": {
+                  "type": "boolean",
+                  "description": "Iex:Enabled: day-old prices from IEX's free files, 4 to 10 GB a trading day. Unused while Polygon has a key."
+                }
+              }
+            },
             "polygon": {
               "type": "object",
               "additionalProperties": false,

@@ -7,7 +7,7 @@
 
 {{- define "biostox.own.env" -}}
 {{- $c := .root.Values.config }}
-{{- range $name, $section := dict "Assistant" $c.assistant "Catalogs" $c.catalogs "Finnhub" $c.marketData.finnhub "Ingestion" (omit $c.ingestion "feeds") "Polygon" $c.marketData.polygon "Tools" $c.tools }}
+{{- range $name, $section := dict "Assistant" $c.assistant "Catalogs" $c.catalogs "Finnhub" $c.marketData.finnhub "Iex" $c.marketData.iex "Ingestion" (omit $c.ingestion "feeds") "Polygon" $c.marketData.polygon "Tools" $c.tools }}
 {{- include "biostox.setting" (dict "name" $name "value" $section) }}
 {{- end }}
 {{- end }}

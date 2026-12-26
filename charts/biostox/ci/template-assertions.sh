@@ -35,6 +35,8 @@ for provider in Polygon Finnhub; do
   expect_has "$provider's key is optional" "$(setting "${provider}__ApiKey")" "key: ${provider,,}-api-key" "optional: true"
   expect_has "...and in the chart's Secret when you set it" "$(doc Secret "t-$app" <<<"$(rendered "${sources[@]}")")" "${provider,,}-api-key:"
 done
+expect_has "IEX's files are off unless you ask for them" "$(setting Iex__Enabled)" 'value: "false"'
+expect_has "...and then the worker reads them" "$(setting Iex__Enabled --set config.marketData.iex.enabled=true)" 'value: "true"'
 expect_has "requests to a provider can be limited" "$(setting Polygon__RequestsPerMinute "${sources[@]}")" 'value: "300"'
 expect_has "...or not, with 0" "$(setting Finnhub__RequestsPerMinute "${sources[@]}")" 'value: "0"'
 expect_refused "...but not less" "/config/marketData/polygon/requestsPerMinute" --set config.marketData.polygon.requestsPerMinute=-1

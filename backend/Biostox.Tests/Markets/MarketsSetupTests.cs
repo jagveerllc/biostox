@@ -82,19 +82,29 @@ public sealed class MarketsSetupTests
     }
 
     [Theory]
-    [InlineData(true, "Finnhub:ApiKey", true)]
-    [InlineData(true, "Polygon:ApiKey", true)]
-    [InlineData(true, null, false)]
-    [InlineData(false, "Finnhub:ApiKey", false)]
-    public void TheWorker_RunsOnlyInWorkerRoles_WithAKey(bool runsWorker, string? key, bool registered)
+    [InlineData(true)]
+    [InlineData(false)]
+    public void TheWorker_IsInWorkerRolesOnly(bool runsWorker)
     {
-        var settings = new Dictionary<string, string?>();
+        // Without a provider it still deletes the prices of one that was in use before.
+        var services = new ServiceCollection().AddBiostoxMarketData(new ConfigurationBuilder().Build(), runsWorker);
+
+        services.Where(d => d.ServiceType == typeof(IHostedService)).Select(d => d.ImplementationType)
+            .Should().Equal(runsWorker ? [typeof(MarketDataWorker)] : []);
+    }
+
+    [Theory]
+    [InlineData(null, true)]
+    [InlineData("Finnhub:ApiKey", true)]
+    [InlineData("Polygon:ApiKey", false)]
+    public void IexsFiles_AreRead_UnlessPolygonHasAKey(string? key, bool read)
+    {
+        var settings = new Dictionary<string, string?> { ["Iex:Enabled"] = "true" };
         if (key is not null)
             settings[key] = "not-a-real-key";
-        var services = new ServiceCollection()
-            .AddBiostoxMarketData(new ConfigurationBuilder().AddInMemoryCollection(settings).Build(), runsWorker);
+        using var provider = new ServiceCollection()
+            .AddBiostoxMarketData(new ConfigurationBuilder().AddInMemoryCollection(settings).Build(), runsWorker: true).BuildServiceProvider();
 
-        services.Any(d => d.ServiceType == typeof(IHostedService) && d.ImplementationType == typeof(MarketDataWorker))
-            .Should().Be(registered);
+        provider.GetRequiredService<MarketDataSettings>().FromFiles.Should().Be(read);
     }
 }

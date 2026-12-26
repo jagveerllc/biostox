@@ -21,11 +21,12 @@ import { MarketPriceChartComponent } from './market-price-chart.component';
 import { CompanyFactsApi } from './company-facts.api';
 import { CompanyFactsComponent } from './company-facts.component';
 import { LandscapeComponent } from '../subject/landscape.component';
+import { IexCreditComponent } from './iex-credit.component';
 import { MarketsApi } from './markets.api';
 import { FdaDateRowComponent } from './fda-date-row.component';
 import { milestone, soonestFirst, stageGroups } from './pipeline-text';
 import { StudyRowComponent } from './study-row.component';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
+import { RegionNumberPipe, formatDate } from '@jagveer/platform/i18n';
 import { LoadErrorComponent } from '@jagveer/platform/ui';
 import { isNotFound } from '@jagveer/platform/http';
 
@@ -50,6 +51,7 @@ export const STAGE_SHOWN = 8;
     FollowButtonComponent,
     MarketPriceChartComponent,
     CompanyFactsComponent,
+    IexCreditComponent,
   ],
   templateUrl: './company.page.html',
   styleUrls: ['../entity-page.css', './company.page.css'],
@@ -81,6 +83,8 @@ export class CompanyPage {
   readonly pipelineLoad = keyedLoad(this.request, (r) => this.api.pipeline(r.slug, r.symbol));
 
   readonly issuer = computed(() => this.detail().value?.issuer ?? null);
+  /** The price when no provider gives a quote. */
+  readonly lastClose = computed(() => this.detail().value?.bars?.at(-1) ?? null);
   readonly pipeline = computed(() => this.pipelineLoad().value);
   readonly status = computed(() => {
     const [detail, pipeline] = [this.detail().status, this.pipelineLoad().status];
@@ -120,6 +124,7 @@ export class CompanyPage {
   readonly price = formatPrice;
   readonly percent = formatPercent;
   readonly asOf = formatAsOf;
+  readonly tradingDay = formatDate;
 
   constructor() {
     const title = inject(PageTitle);

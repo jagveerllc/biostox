@@ -22,10 +22,10 @@ public sealed class MarketDataSync(IntelligenceDbContext db, IFinnhubClient finn
     /// <summary>A quote stored less than this long ago is fresh, so a restarted worker doesn't fetch it again.</summary>
     public static readonly TimeSpan QuoteFreshFor = QuoteInterval - TimeSpan.FromMinutes(1);
 
-    /// <summary>How far back daily closes go: six months for the 6M chart, and a week more so it starts full.</summary>
     public const int HistoryMonths = 6;
 
-    private const int HistoryExtraDays = 7;
+    /// <summary>The first day whose close is kept: six months back for the 6M chart, and a week more so it starts full.</summary>
+    public static DateOnly HistoryFrom(DateOnly today) => today.AddMonths(-HistoryMonths).AddDays(-7);
 
     /// <summary>
     /// Fetches a quote for each issuer in use whose stored quote isn't fresh. While the US market is closed the last
@@ -82,7 +82,7 @@ public sealed class MarketDataSync(IntelligenceDbContext db, IFinnhubClient finn
 
         var now = clock.GetUtcNow();
         var today = DateOnly.FromDateTime(now.UtcDateTime);
-        var from = today.AddMonths(-HistoryMonths).AddDays(-HistoryExtraDays);
+        var from = HistoryFrom(today);
         var symbols = await InUse().OrderBy(i => i.Symbol).Select(i => i.Symbol).ToListAsync(cancellationToken);
         var latest = await db.MarketBars.AsNoTracking().Where(b => b.Provider == provider)
             .GroupBy(b => b.Symbol).Select(g => new { g.Key, Date = g.Max(b => b.Date) })
@@ -112,6 +112,13 @@ public sealed class MarketDataSync(IntelligenceDbContext db, IFinnhubClient finn
         }
         return new MarketSyncPass(refreshed, failed, fresh);
     }
+
+    /// <summary>
+    /// Deletes the prices of providers that are no longer in use, whose terms may not let an installation keep or show them.
+    /// </summary>
+    public async Task<int> ForgetUnusedAsync(MarketDataSettings settings, CancellationToken cancellationToken) =>
+        await db.MarketQuotes.Where(q => !settings.Quotes.Contains(q.Provider)).ExecuteDeleteAsync(cancellationToken) +
+        await db.MarketBars.Where(b => !settings.Closes.Contains(b.Provider)).ExecuteDeleteAsync(cancellationToken);
 
     /// <summary>
     /// The issuers whose prices someone can see: linked to a stored development, or followed. The bundled directory

@@ -1,6 +1,20 @@
 namespace Biostox.Application.Markets;
 
 /// <summary>
+/// The <c>Iex</c> configuration section: day-old prices from the files that the IEX exchange gives away, for
+/// installations that show prices to other people. Off by default, and unused while Polygon has a key.
+/// </summary>
+public sealed class IexOptions
+{
+    public const string SectionName = "Iex";
+
+    /// <summary>Reads one file each trading day, of 4 to 10 GB.</summary>
+    public bool Enabled { get; set; }
+
+    public string BaseUrl { get; set; } = "https://marketdata.iex.io";
+}
+
+/// <summary>
 /// The <c>Finnhub</c> configuration section: quotes, and daily closes when Polygon isn't configured. Optional.
 /// Without <see cref="ApiKey"/> the worker fetches no quotes.
 /// </summary>

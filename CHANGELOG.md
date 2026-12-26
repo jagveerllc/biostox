@@ -3,6 +3,16 @@
 What changed in each release, for the people who use Biostox, for agents and for self-hosters. A release's section
 here is its release notes. Releases before 0.3.1 have their notes on GitHub only.
 
+## Unreleased
+
+- **Prices that you may show to other people.** With `Iex:Enabled` (`config.marketData.iex.enabled`), Markets and the company pages show each
+  company's last price on the IEX exchange, a day old, with a chart. It is free and needs no key; the worker downloads 4 to 10 GB each trading
+  day. With the SEC source on, the charts start with older closing prices from the SEC
+  ([Market data](docs/configuration.md#market-data)).
+- A company's page shows the last close when there is no current price.
+- For self-hosters: Finnhub's personal plans and Polygon's individual plans are for your own use only, and the guides now say so. When you
+  take a provider's key away, the worker deletes its prices.
+
 ## 0.31.1 (2026-12-26)
 
 - The notice says who the authors are.

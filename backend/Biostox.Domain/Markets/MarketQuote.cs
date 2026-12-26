@@ -6,6 +6,12 @@ public static class MarketProviders
     public const string Finnhub = "Finnhub";
     public const string Polygon = "Polygon";
 
+    /// <summary>The last trade of a day on the IEX exchange, from its free historical files.</summary>
+    public const string Iex = "IEX";
+
+    /// <summary>A closing price in the SEC's files of failed deliveries.</summary>
+    public const string Sec = "SEC";
+
     public const int MaxNameLength = 40;
 }
 

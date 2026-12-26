@@ -16,6 +16,7 @@ import { APP_CONFIG } from '@/core/config';
 import type { ExploreCompanyCount } from '@/core/intelligence/explore.types';
 import { keyedLoad, keyedRequest } from '@/core/intelligence/keyed-load';
 import { formatAsOf, formatPercent, formatPrice } from './market-format';
+import { IexCreditComponent } from './iex-credit.component';
 import { MarketMapComponent } from './market-map.component';
 import { MarketPeersComponent } from './market-peers.component';
 import { MarketCardComponent } from './market-card.component';
@@ -39,7 +40,7 @@ export interface MarketRow {
   following: boolean;
   quote: MarketQuote | null;
   history: MarketHistory | null;
-  /** The latest close, shown as the price when there is no quote (Polygon without Finnhub). */
+  /** The latest close, shown as the price when there is no quote (Polygon or IEX without Finnhub). */
   lastClose: MarketBar | null;
   currency: string | null;
 }
@@ -61,6 +62,7 @@ const LOADING: MarketHistory = { status: 'loading', bars: [], provider: null, cu
   imports: [
     RegionNumberPipe,
     RouterLink,
+    IexCreditComponent,
     MarketCardComponent,
     MarketMapComponent,
     MarketPeersComponent,
@@ -129,6 +131,7 @@ export class DiscoveryMarketsComponent {
       };
     });
   });
+  readonly closeProviders = computed(() => this.rows().map((row) => row.history?.provider));
   /** Keep the comparison scale stable when searching or switching to a watchlist. */
   readonly maxMatches = computed(() =>
     this.companies().reduce((max, company) => Math.max(max, company.count), 0)

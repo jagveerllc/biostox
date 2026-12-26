@@ -47,7 +47,7 @@ Journeys, sources, saved views and metrics.
 
 | Lens | Places records on |
 |---|---|
-| Markets | The public companies the records name, with their records (and their prices, when the server has a market data key) |
+| Markets | The public companies the records name, with their records (and their prices, when the server has a market data provider) |
 | Globe | A map, from the source's own coordinates or the awardee's city |
 | Network | The subjects records share (conditions, interventions, organizations), and which records share them |
 | Body | The brain, eyes, heart, lungs, breast, liver, pancreas, kidneys, bowel, bladder, uterus and ovaries, prostate, blood, bones and joints, and skin |

@@ -213,6 +213,7 @@ describe('Company page', () => {
 
     expect(element.querySelector('[data-testid="company-quote"]')?.textContent).toContain('-0.55%');
     expect(element.querySelector('app-market-price-chart')).not.toBeNull();
+    expect(element.querySelector('app-iex-credit p')).toBeNull();
     expect(element.querySelector('.event-marker')?.textContent).toContain('New report');
     expect(element.querySelector('.facts summary')?.textContent).toContain('2M USD');
     expect(element.querySelector('.facts a')?.getAttribute('href')).toBe(
@@ -232,6 +233,32 @@ describe('Company page', () => {
     await detect();
     expect(pipeline.querySelectorAll('.studies li')).toHaveLength(STAGE_SHOWN + 2);
     expect(more.textContent?.trim()).toBe('Show fewer');
+  });
+
+  it('shows the last close without a quote, and IEX’s credit under its prices', async () => {
+    const { http, element, detect } = await render('ABBV', true);
+    http.expectOne(`${base}/fundamentals`).flush({ symbol: 'ABBV', facts: [], events: [] });
+    http.expectOne(`${base}?range=6M`).flush(
+      testMarketDetail({
+        bars: [
+          { date: '2026-11-02', close: 226 },
+          { date: '2026-11-24', close: 229 },
+        ],
+        barsProvider: 'IEX and SEC',
+      })
+    );
+    http.expectOne(`${base}/pipeline`).flush(testPipeline());
+    await detect();
+    const quote = element.querySelector('[data-testid="company-quote"]')!;
+    expect(quote.textContent).toContain('$229.00');
+    expect(quote.textContent).toContain('Close · Nov 24, 2026');
+    expect(quote.textContent).not.toContain('1D');
+    expect(element.querySelector('.chart')?.textContent).toContain('Daily closes · IEX and SEC');
+    const credit = element.querySelector('app-iex-credit')!;
+    expect(credit.textContent?.replace(/\s+/g, ' ')).toContain(
+      'Data provided for free by IEX. By accessing or using IEX Historical Data, you agree to the IEX Historical Data Terms of Use.'
+    );
+    expect(credit.querySelector('a')?.href).toBe('https://www.iex.io/legal/hist-data-terms');
   });
 
   it('says when a company has no studies yet', async () => {

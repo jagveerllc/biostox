@@ -40,22 +40,27 @@ public sealed class SourceClient(OutboundHttp http, TimeProvider clock)
     /// with no results that way). <paramref name="userAgent"/> replaces <see cref="UserAgent"/> for a source that asks
     /// clients to name their operator (SEC).
     /// </summary>
-    public Task<string> GetAsync(string sourceKey, string label, string url, string accept, CancellationToken cancellationToken,
+    public async Task<string> GetAsync(string sourceKey, string label, string url, string accept, CancellationToken cancellationToken,
         SourceLimits? limits = null, bool notFoundIsAnswer = false, string? userAgent = null) =>
-        SendAsync(sourceKey, label, new OutboundRequest(url), limits ?? Limits, accept, notFoundIsAnswer, userAgent, cancellationToken);
+        (await SendAsync(sourceKey, label, new OutboundRequest(url), limits ?? Limits, accept, notFoundIsAnswer, userAgent, cancellationToken)).Text;
 
-    public Task<string> PostJsonAsync(string sourceKey, string label, string url, string json, CancellationToken cancellationToken) =>
-        SendAsync(sourceKey, label, new OutboundRequest(url, HttpMethod.Post) { Content = new StringContent(json, Encoding.UTF8, "application/json") },
-            Limits, "application/json", notFoundIsAnswer: false, userAgent: null, cancellationToken);
+    /// <summary>The same for a file that isn't text.</summary>
+    public async Task<byte[]> GetBytesAsync(string sourceKey, string label, string url, string accept, CancellationToken cancellationToken,
+        SourceLimits? limits = null, string? userAgent = null) =>
+        (await SendAsync(sourceKey, label, new OutboundRequest(url), limits ?? Limits, accept, notFoundIsAnswer: false, userAgent, cancellationToken)).Body;
 
-    private async Task<string> SendAsync(string sourceKey, string label, OutboundRequest request, SourceLimits limits, string accept,
+    public async Task<string> PostJsonAsync(string sourceKey, string label, string url, string json, CancellationToken cancellationToken) =>
+        (await SendAsync(sourceKey, label, new OutboundRequest(url, HttpMethod.Post) { Content = new StringContent(json, Encoding.UTF8, "application/json") },
+            Limits, "application/json", notFoundIsAnswer: false, userAgent: null, cancellationToken)).Text;
+
+    private async Task<OutboundResponse> SendAsync(string sourceKey, string label, OutboundRequest request, SourceLimits limits, string accept,
         bool notFoundIsAnswer, string? userAgent, CancellationToken cancellationToken)
     {
         for (var attempt = 0; ; attempt++)
         {
             var response = await SendOnceAsync(sourceKey, label, request, limits, accept, userAgent, cancellationToken);
             if (response.IsSuccess || notFoundIsAnswer && response.Status == HttpStatusCode.NotFound)
-                return response.Text;
+                return response;
             if ((int)response.Status < 500 || request.Content is not null || response.RetryAfter is not null || attempt == Retries.Count)
                 throw new SourceFetchException($"http-{(int)response.Status}", $"{label} answered HTTP {(int)response.Status}.", response.RetryAfter);
             await Task.Delay(Retries[attempt], clock, cancellationToken);
