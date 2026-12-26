@@ -41,7 +41,7 @@ timeout: 2700s
 steps:
   # The checks of the source files come before anything writes to the checkout.
   - id: scripts
-    name: gcr.io/cloud-builders/docker:20.10.24@sha256:0141d23845dcca94e67dad1edc3dab4feed7f880e55d10e5acf93545c5889fb0
+    name: gcr.io/cloud-builders/docker:29@sha256:d495d41c3986504a473c0dc0cc39c01139f62451b2b3112b6ff31fe11ae499d5
     entrypoint: bash
     args:
       - -c
@@ -118,14 +118,14 @@ steps:
 
   - id: chart
     waitFor: [scripts]
-    name: gcr.io/cloud-builders/docker:20.10.24@sha256:0141d23845dcca94e67dad1edc3dab4feed7f880e55d10e5acf93545c5889fb0
+    name: gcr.io/cloud-builders/docker:29@sha256:d495d41c3986504a473c0dc0cc39c01139f62451b2b3112b6ff31fe11ae499d5
     entrypoint: bash
     args: ["-c", ". cloudbuild/lib.sh && cb_check chart cb_charts"]
 
   # Loaded into the build's Docker as the compose file's biostox-<component>:local.
   - id: images
     waitFor: [scripts]
-    name: gcr.io/cloud-builders/docker:20.10.24@sha256:0141d23845dcca94e67dad1edc3dab4feed7f880e55d10e5acf93545c5889fb0
+    name: gcr.io/cloud-builders/docker:29@sha256:d495d41c3986504a473c0dc0cc39c01139f62451b2b3112b6ff31fe11ae499d5
     entrypoint: bash
     args: ["-c", ". cloudbuild/lib.sh && cb_check images cb_build_images load"]
 
@@ -133,7 +133,7 @@ steps:
   # Accounts is in the web app's packages, which the frontend step installed.
   - id: stack
     waitFor: [images, frontend]
-    name: gcr.io/cloud-builders/docker:20.10.24@sha256:0141d23845dcca94e67dad1edc3dab4feed7f880e55d10e5acf93545c5889fb0
+    name: gcr.io/cloud-builders/docker:29@sha256:d495d41c3986504a473c0dc0cc39c01139f62451b2b3112b6ff31fe11ae499d5
     entrypoint: bash
     env:
       - COMPOSE_PROJECT_NAME=biostox-e2e
@@ -167,7 +167,7 @@ steps:
   # Test results and screenshots, whatever the checks found.
   - id: reports
     waitFor: [backend, frontend, data, chart, stack]
-    name: gcr.io/cloud-builders/docker:20.10.24@sha256:0141d23845dcca94e67dad1edc3dab4feed7f880e55d10e5acf93545c5889fb0
+    name: gcr.io/cloud-builders/docker:29@sha256:d495d41c3986504a473c0dc0cc39c01139f62451b2b3112b6ff31fe11ae499d5
     entrypoint: bash
     args:
       - -c
@@ -177,6 +177,6 @@ steps:
         cb_upload_reports test/e2e/test-results
 
   - id: ci-verified
-    name: gcr.io/cloud-builders/docker:20.10.24@sha256:0141d23845dcca94e67dad1edc3dab4feed7f880e55d10e5acf93545c5889fb0
+    name: gcr.io/cloud-builders/docker:29@sha256:d495d41c3986504a473c0dc0cc39c01139f62451b2b3112b6ff31fe11ae499d5
     entrypoint: bash
     args: ["-c", ". cloudbuild/lib.sh && cb_verify_ci lint secrets backend frontend stubs data chart images stack e2e-lint e2e-app e2e-visual"]

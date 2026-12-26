@@ -1227,6 +1227,12 @@
                 "type": "string"
               }
             },
+            "imgSrc": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
             "scriptSrc": {
               "type": "array",
               "items": {

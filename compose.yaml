@@ -55,8 +55,8 @@ services:
     volumes:
       - postgres-data:/var/lib/postgresql/data
     ports:
-      # Published for `dotnet run` during development. Localhost only.
-      - "${BIND_ADDRESS:-127.0.0.1}:${POSTGRES_PORT:-5432}:5432"
+      # Published for `dotnet run` during development: on this computer only, also when BIND_ADDRESS shares the app.
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
     healthcheck:
       test: ["CMD", "pg_isready", "-U", "biostox", "-d", "biostox"]
       interval: 5s
@@ -111,7 +111,7 @@ services:
       backend:
         condition: service_healthy
 
-  # Web app. Proxies /api/ and /health/ to the backend.
+  # Web app. Proxies /api/ and /mcp to the backend.
   frontend:
     image: biostox-frontend:local
     build:
@@ -123,9 +123,10 @@ services:
     restart: unless-stopped
     environment:
       API_UPSTREAM: http://backend:8080
-      # What the browser may call besides the app: sign-in and the account center.
       CSP_IMG_SRC: ${CSP_IMG_SRC:-}
-      CSP_CONNECT_SRC: ${ACCOUNTS_ISSUER:-}/
+      # What the browser may call besides the app: sign-in, which is everything below the issuer's address (also if that
+      # has no slash at its end). Nothing while it isn't set.
+      CSP_CONNECT_SRC: ${ACCOUNTS_ISSUER:+${ACCOUNTS_ISSUER}/ ${ACCOUNTS_ISSUER}}
     ports:
       - "${BIND_ADDRESS:-127.0.0.1}:${HTTP_PORT:-8080}:8080"
     depends_on:

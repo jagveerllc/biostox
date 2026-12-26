@@ -8,7 +8,3 @@ regexes = [
   '''^(organization-)?0123456789abcdef(0123456789abcdef(-signing)?)?$''',
   '''^placeholder-signing-secret-0123456789$''',
 ]
-
-[[allowlists]]
-description = "The name of a browser storage entry"
-regexes = ['''^xygnal\.campaign\.v\d''']

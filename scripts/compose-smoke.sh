@@ -7,8 +7,9 @@ set -euo pipefail
 
 base=${1:-http://localhost:18140}
 
-curl -fsS "$base/health/ready" >/dev/null
-echo "ok    /health/ready"
+status=$(curl -s -o /dev/null -w '%{http_code}' "$base/health/ready")
+[[ $status == 404 ]] || { echo "FAIL  /health/ready answered $status, not 404: it is for whoever runs the app" >&2; exit 1; }
+echo "ok    the API's own checks aren't public"
 
 config=$(curl -fsS "$base/api/config")
 if ! jq -e '.signIn.authority != null and .account.account != null and .customization.instance.id == "biostox"' <<<"$config" >/dev/null; then

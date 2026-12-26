@@ -5,6 +5,9 @@
 # (see NGINX_ENVSUBST_FILTER in the Dockerfile); every other $name below is an
 # nginx variable.
 
+# What the access log says of a request (requests, in the servers below).
+include /etc/nginx/snippets/request-log.conf;
+
 # API_UPSTREAM reduced to scheme://host[:port]. Any path is dropped, because a
 # proxy_pass URL built from a variable replaces the request URI. Empty means
 # the /api/ proxy is disabled and those paths return 404.
@@ -32,14 +35,6 @@ map "" $biostox_csp {
     default "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self'; script-src 'self' ${CSP_SCRIPT_SRC}; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: ${CSP_IMG_SRC}; connect-src 'self' ${CSP_CONNECT_SRC}; frame-src 'self' ${CSP_FRAME_SRC}; worker-src 'self' blob:; manifest-src 'self'";
 }
 
-# Private feed addresses and unsubscribe links work without signing in, so whoever reads one in a log could use it.
-# Requests to them, and requests that name one as their referrer, aren't logged.
-map "$request_uri $http_referer" $biostox_access_log {
-    "~*^/(api/feeds/|api/digest/unsubscribe|unsubscribe)" 0;
-    "~* https?://[^/]+/unsubscribe"                      0;
-    default                                              1;
-}
-
 server {
     listen 8080;
     server_name _;
@@ -47,8 +42,8 @@ server {
     index index.html;
 
     server_tokens off;
+    access_log /var/log/nginx/access.log requests;
     absolute_redirect off;
-    access_log /var/log/nginx/access.log main if=$biostox_access_log;
 
     # Access tokens carry the workspaces claim (one product's entitlements for
     # up to 50 workspaces), which can make the Authorization header about
@@ -80,6 +75,11 @@ server {
     location ^~ /api/ {
         include /etc/nginx/snippets/api-proxy.conf;
     }
+    # A private feed's address works without signing in.
+    location ^~ /api/feeds/ {
+        include /etc/nginx/snippets/secret-path.conf;
+        include /etc/nginx/snippets/api-proxy.conf;
+    }
     # The MCP server and its OAuth protected-resource metadata (RFC 9728), both
     # in the backend (docs/agents.md). Answers pass through unbuffered
     # (api-proxy.conf); the backend refuses MCP requests over 1 MiB.
@@ -89,9 +89,9 @@ server {
     location ^~ /.well-known/oauth-protected-resource {
         include /etc/nginx/snippets/api-proxy.conf;
     }
+    # The API's own checks say which of its parts work: whoever runs the app asks the container or the pod itself.
     location ^~ /health/ {
-        access_log off;
-        include /etc/nginx/snippets/api-proxy.conf;
+        return 404;
     }
 
     include /etc/nginx/snippets/app-files.conf;
