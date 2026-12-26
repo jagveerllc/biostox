@@ -2,7 +2,7 @@ import { TestBed } from '@angular/core/testing';
 import { HttpTestingController } from '@angular/common/http/testing';
 import { provideRouter, Router } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
-import { StubAuthProvider } from '@jagveer/platform/testing';
+import { StubAuthProvider } from '@jagveerllc/platform/testing';
 import { WorkspaceService } from '@/core/workspaces/workspace.service';
 import { provideBiostox, testTeam } from '@/core/workspaces/workspace.testing';
 import {

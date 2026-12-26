@@ -1,4 +1,4 @@
-import { formatDate, formatNumber } from '@jagveer/platform/i18n';
+import { formatDate, formatNumber } from '@jagveerllc/platform/i18n';
 
 const CENTS = { minimumFractionDigits: 2, maximumFractionDigits: 2 };
 

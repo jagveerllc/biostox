@@ -9,8 +9,8 @@ import {
 } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, type Params, RouterLink } from '@angular/router';
-import { RegionNumberPipe, formatNumber } from '@jagveer/platform/i18n';
-import { LoadErrorComponent } from '@jagveer/platform/ui';
+import { RegionNumberPipe, formatNumber } from '@jagveerllc/platform/i18n';
+import { LoadErrorComponent } from '@jagveerllc/platform/ui';
 import { APP_CONFIG } from '@/core/config';
 import { ExploreApi } from '@/core/intelligence/explore.api';
 import {

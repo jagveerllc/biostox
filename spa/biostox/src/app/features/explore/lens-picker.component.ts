@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, input, output } from '@angular/core';
 import type { DiscoveryLensId } from '@/core/intelligence/explore.types';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
 
 /** Line icons for the lens switcher. The active label and count remain real text. */
 export const LENS_PATHS: Record<DiscoveryLensId, string> = {

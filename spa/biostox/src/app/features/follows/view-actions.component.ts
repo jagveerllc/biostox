@@ -7,7 +7,7 @@ import {
   linkedSignal,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { AuthService } from '@jagveer/platform/auth';
+import { AuthService } from '@jagveerllc/platform/auth';
 import { FollowService } from '@/core/follows/follow.service';
 import type { SavedViewQuery } from '@/core/follows/follows.types';
 import type { DiscoveryStructure } from '@/core/intelligence/explore.types';

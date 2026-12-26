@@ -10,7 +10,7 @@ import type {
   NameSuggestionsPage,
   SuggestionStatus,
 } from './catalog.types';
-import { inlineErrors } from '@jagveer/platform/http';
+import { inlineErrors } from '@jagveerllc/platform/http';
 
 /**
  * Catalog curation (`/api/curation/...`): whether the signed-in person curates (`catalogCurator` in

@@ -1,8 +1,8 @@
 import { Component, computed, inject, input, linkedSignal, signal, untracked } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { DeviceDrafts } from '@jagveer/platform/auth';
-import { formatRelativeDate } from '@jagveer/platform/i18n';
-import { ConfirmService, LoadErrorComponent } from '@jagveer/platform/ui';
+import { DeviceDrafts } from '@jagveerllc/platform/auth';
+import { formatRelativeDate } from '@jagveerllc/platform/i18n';
+import { ConfirmService, LoadErrorComponent } from '@jagveerllc/platform/ui';
 import { type Observable, tap } from 'rxjs';
 import { keyedLoad, keyedRequest } from '@/core/intelligence/keyed-load';
 import { NotesApi, type RecordCard, type RecordNote } from '@/core/notes/notes.api';

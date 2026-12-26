@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, computed, input, signal } from '@angular/core';
 import { type RegulatoryCalendar, shortDetail } from './company-facts.api';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
 
 @Component({
   selector: 'app-regulatory-calendar',

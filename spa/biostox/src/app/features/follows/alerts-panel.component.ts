@@ -6,7 +6,7 @@ import { WorkspaceService } from '@/core/workspaces/workspace.service';
 import { AlertFeedCreatedComponent } from './alert-feed-created.component';
 import { AlertFeedListComponent } from './alert-feed-list.component';
 import { alertFeedState } from './alert-feed-state';
-import { LoadErrorComponent } from '@jagveer/platform/ui';
+import { LoadErrorComponent } from '@jagveerllc/platform/ui';
 
 const TEXTS = {
   new: {

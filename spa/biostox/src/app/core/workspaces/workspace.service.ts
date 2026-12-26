@@ -1,6 +1,6 @@
 import { Injectable, computed, inject } from '@angular/core';
-import { AuthService } from '@jagveer/platform/auth';
-import { Workspaces } from '@jagveer/platform/shell';
+import { AuthService } from '@jagveerllc/platform/auth';
+import { Workspaces } from '@jagveerllc/platform/shell';
 import { APP_CONFIG } from '@/core/config';
 
 /** The person's workspaces, and what Biostox asks about the current one. */

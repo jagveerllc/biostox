@@ -11,8 +11,8 @@ import {
   viewChild,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
-import { LoadErrorComponent } from '@jagveer/platform/ui';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
+import { LoadErrorComponent } from '@jagveerllc/platform/ui';
 import { ExploreApi } from '@/core/intelligence/explore.api';
 import { ExploreState } from '@/core/intelligence/explore.state';
 import { type ExploreQueryResult, NO_FILTERS } from '@/core/intelligence/explore.types';

@@ -9,7 +9,7 @@ import {
   TabDirective,
   TabListDirective,
   ToastService,
-} from '@jagveer/platform/ui';
+} from '@jagveerllc/platform/ui';
 import { CurationHeaderComponent } from './curation-header.component';
 
 /**

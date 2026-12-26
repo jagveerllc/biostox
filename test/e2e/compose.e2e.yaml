@@ -70,7 +70,7 @@ services:
       FEATURES: agents,ai
       LIMITS: '{"members": null}'
     volumes:
-      - ./spa/biostox/node_modules/@jagveer/platform/test-accounts:/accounts:ro
+      - ./spa/biostox/node_modules/@jagveerllc/platform/test-accounts:/accounts:ro
     ports:
       - "127.0.0.1:${ACCOUNTS_PORT:-18142}:8080"
     healthcheck: &healthcheck

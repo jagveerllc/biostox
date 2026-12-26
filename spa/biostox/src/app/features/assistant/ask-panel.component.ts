@@ -17,9 +17,9 @@ import {
   convertToParamMap,
 } from '@angular/router';
 import { filter } from 'rxjs';
-import { Assistant, Conversations, TurnDetails } from '@jagveer/platform/assistant';
-import { AiModelChoice } from '@jagveer/platform/shell';
-import { DialogFocusDirective } from '@jagveer/platform/ui';
+import { Assistant, Conversations, TurnDetails } from '@jagveerllc/platform/assistant';
+import { AiModelChoice } from '@jagveerllc/platform/shell';
+import { DialogFocusDirective } from '@jagveerllc/platform/ui';
 import { APP_CONFIG } from '@/core/config';
 import { AskStore, type AskTurn } from '@/core/assistant/assistant.store';
 import { MAX_QUESTION, type AssistantContext } from '@/core/assistant/assistant.types';

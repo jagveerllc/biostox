@@ -1,6 +1,6 @@
 import type { HttpResponse } from '@angular/common/http';
 import { ChangeDetectionStrategy, Component, input, signal } from '@angular/core';
-import { attachmentName, saveBlob } from '@jagveer/platform/ui';
+import { attachmentName, saveBlob } from '@jagveerllc/platform/ui';
 import type { Observable } from 'rxjs';
 
 /** Downloads a file from the API under the name that the API gives it. The error interceptor shows a failure. */

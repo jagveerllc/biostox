@@ -2,7 +2,7 @@ import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
-import type { WorkspaceRole } from '@jagveer/platform/shell';
+import type { WorkspaceRole } from '@jagveerllc/platform/shell';
 import { provideBiostox, testTeam } from '@/core/workspaces/workspace.testing';
 import { testFollow } from '@/core/follows/follows.testing';
 import { FollowSetupComponent, namesIn } from './follow-setup.component';

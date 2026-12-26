@@ -2,7 +2,7 @@ import { Component, computed, effect, input, signal } from '@angular/core';
 import { formatPercent, formatPrice } from './market-format';
 import type { CompanyEvent } from './company-facts.api';
 import type { MarketBar } from './markets.api';
-import { formatDate, formatNumber } from '@jagveer/platform/i18n';
+import { formatDate, formatNumber } from '@jagveerllc/platform/i18n';
 
 export type MarketPeriod = 1 | 3 | 6;
 

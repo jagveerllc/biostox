@@ -15,7 +15,7 @@ import { FollowsApi } from '@/core/follows/follows.api';
 import type { SavedView } from '@/core/follows/follows.types';
 import { ExploreApi } from '@/core/intelligence/explore.api';
 import { keyedLoad, keyedRequest } from '@/core/intelligence/keyed-load';
-import { ToastService, ConfirmService, LoadErrorComponent } from '@jagveer/platform/ui';
+import { ToastService, ConfirmService, LoadErrorComponent } from '@jagveerllc/platform/ui';
 import { WorkspaceService } from '@/core/workspaces/workspace.service';
 import { AlertFeedCreatedComponent } from './alert-feed-created.component';
 import { AlertFeedListComponent } from './alert-feed-list.component';
@@ -23,7 +23,7 @@ import { alertFeedState } from './alert-feed-state';
 import { FollowButtonComponent } from './follow-button.component';
 import { SaveViewDialogComponent } from './save-view-dialog.component';
 import { describeView, viewQueryParams } from './saved-view-url';
-import { formatRelativeDate } from '@jagveer/platform/i18n';
+import { formatRelativeDate } from '@jagveerllc/platform/i18n';
 
 /**
  * Saved views (`/w/:slug/views`): the workspace's named Explore views. Everyone opens and follows

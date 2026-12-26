@@ -23,8 +23,8 @@ import { MarketsApi, recordOf, usualStudies } from '../explore/markets/markets.a
 import { milestone, soonestFirst } from '../explore/markets/pipeline-text';
 import { FollowSetupComponent } from '../follows/follow-setup.component';
 import { viewQueryParams } from '../follows/saved-view-url';
-import { RegionNumberPipe, formatDate } from '@jagveer/platform/i18n';
-import { LoadErrorComponent } from '@jagveer/platform/ui';
+import { RegionNumberPipe, formatDate } from '@jagveerllc/platform/i18n';
+import { LoadErrorComponent } from '@jagveerllc/platform/ui';
 
 /** How many dates the next 90 days show. */
 const DUE_SHOWN = 5;

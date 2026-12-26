@@ -7,7 +7,7 @@ import {
   output,
   signal,
 } from '@angular/core';
-import { ConfirmService, CopyField } from '@jagveer/platform/ui';
+import { ConfirmService, CopyField } from '@jagveerllc/platform/ui';
 import { APP_CONFIG } from '@/core/config';
 import type { DiscoveryStructure } from '@/core/intelligence/explore.types';
 import { describeView, savedViewQuery } from '../../follows/saved-view-url';

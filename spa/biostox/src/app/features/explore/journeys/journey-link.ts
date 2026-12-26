@@ -1,6 +1,6 @@
 import { Injectable, computed, inject, linkedSignal } from '@angular/core';
 import { convertToParamMap, type Params } from '@angular/router';
-import { AuthService } from '@jagveer/platform/auth';
+import { AuthService } from '@jagveerllc/platform/auth';
 import { DEFAULT_LENS, NO_FILTERS } from '@/core/intelligence/explore.types';
 import { type ExploreUrlState, exploreQueryParams, readExploreUrl } from '../explore-url';
 import type { Journey, JourneyStop } from './journey';

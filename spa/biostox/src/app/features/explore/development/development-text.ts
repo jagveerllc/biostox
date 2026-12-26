@@ -1,5 +1,5 @@
 import type { DevelopmentKind } from '@/core/intelligence/explore.types';
-import { formatDate, formatNumber, region } from '@jagveer/platform/i18n';
+import { formatDate, formatNumber, region } from '@jagveerllc/platform/i18n';
 
 const KIND_LABELS: Readonly<Record<string, string>> = {
   ClinicalStudy: 'Clinical study',

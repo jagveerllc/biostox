@@ -1,7 +1,7 @@
 import { Component, computed, inject, input, output, signal } from '@angular/core';
 import { ExploreApi } from '@/core/intelligence/explore.api';
 import { keyedLoad, keyedRequest } from '@/core/intelligence/keyed-load';
-import { DialogFocusDirective, LoadErrorComponent } from '@jagveer/platform/ui';
+import { DialogFocusDirective, LoadErrorComponent } from '@jagveerllc/platform/ui';
 import {
   type SourceHealth,
   relativeTime,
@@ -11,7 +11,7 @@ import {
   sourceUnit,
 } from '../freshness';
 import { safeUrl } from '../development/development-text';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
 
 /**
  * The Sources drawer: every source Explore's records come from, its last update, counts, schedule,

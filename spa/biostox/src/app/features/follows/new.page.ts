@@ -11,8 +11,8 @@ import { changeParts, kindLabel, withoutCaveats } from '../explore/development/d
 import { AlertsPanelComponent } from './alerts-panel.component';
 import { BriefingPanelComponent } from './briefing-panel.component';
 import { followLink } from './saved-view-url';
-import { RegionNumberPipe, formatDate, formatNumber } from '@jagveer/platform/i18n';
-import { LoadErrorComponent } from '@jagveer/platform/ui';
+import { RegionNumberPipe, formatDate, formatNumber } from '@jagveerllc/platform/i18n';
+import { LoadErrorComponent } from '@jagveerllc/platform/ui';
 
 /** How many New entries a page holds. */
 export const NEW_PAGE = 50;

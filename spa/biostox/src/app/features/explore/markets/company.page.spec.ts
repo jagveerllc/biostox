@@ -4,7 +4,7 @@ import { Title } from '@angular/platform-browser';
 import { TitleStrategy, provideRouter } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
 import { provideTestFollows } from '@/core/follows/follows.testing';
-import { PageTitle } from '@jagveer/platform/shell';
+import { PageTitle } from '@jagveerllc/platform/shell';
 import { CompanyPage, STAGE_SHOWN } from './company.page';
 import { testFdaDate, testMarketDetail, testPipeline, testStudy } from './markets.testing';
 import { provideBiostox } from '@/core/workspaces/workspace.testing';

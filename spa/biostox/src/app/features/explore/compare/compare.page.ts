@@ -1,8 +1,8 @@
 import { Component, computed, effect, inject, signal } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
-import { isNotFound } from '@jagveer/platform/http';
-import { LoadErrorComponent } from '@jagveer/platform/ui';
+import { isNotFound } from '@jagveerllc/platform/http';
+import { LoadErrorComponent } from '@jagveerllc/platform/ui';
 import { catchError, forkJoin, map, of, throwError } from 'rxjs';
 import { APP_CONFIG } from '@/core/config';
 import { ExploreApi } from '@/core/intelligence/explore.api';

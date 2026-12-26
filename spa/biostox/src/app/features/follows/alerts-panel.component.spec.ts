@@ -2,8 +2,8 @@ import { HttpTestingController } from '@angular/common/http/testing';
 import { TestBed } from '@angular/core/testing';
 import type { AlertFeed } from '@/core/follows/alerts.types';
 import { AlertsPanelComponent } from './alerts-panel.component';
-import { ConfirmService } from '@jagveer/platform/ui';
-import { StubAuthProvider } from '@jagveer/platform/testing';
+import { ConfirmService } from '@jagveerllc/platform/ui';
+import { StubAuthProvider } from '@jagveerllc/platform/testing';
 import { openWorkspace, provideBiostox, testTeam } from '@/core/workspaces/workspace.testing';
 
 function feed(overrides: Partial<AlertFeed> = {}): AlertFeed {

@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
 import { ExploreState } from '@/core/intelligence/explore.state';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
 
 /** Under the Globe lens: the open area's places to filter by, else what the dots show. */
 @Component({

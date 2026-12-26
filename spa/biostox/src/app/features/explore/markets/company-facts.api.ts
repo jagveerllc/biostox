@@ -1,7 +1,7 @@
 import { HttpClient } from '@angular/common/http';
 import { Injectable, inject } from '@angular/core';
-import { inlineErrors } from '@jagveer/platform/http';
-import { formatNumber } from '@jagveer/platform/i18n';
+import { inlineErrors } from '@jagveerllc/platform/http';
+import { formatNumber } from '@jagveerllc/platform/i18n';
 import type { DevelopmentKind, RegulatoryEvent } from '@/core/intelligence/explore.types';
 
 export const METRICS = {

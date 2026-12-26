@@ -1,5 +1,5 @@
 import { computed, inject, Injectable, linkedSignal, signal } from '@angular/core';
-import { formatNumber } from '@jagveer/platform/i18n';
+import { formatNumber } from '@jagveerllc/platform/i18n';
 import { ExploreApi } from '@/core/intelligence/explore.api';
 import type { MetricFrame, MetricSample } from '@/core/intelligence/explore-metrics.types';
 import { ExploreState } from '@/core/intelligence/explore.state';

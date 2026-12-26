@@ -28,8 +28,8 @@ import {
 import { FdaDateRowComponent } from './fda-date-row.component';
 import { milestone } from './pipeline-text';
 import { StudyRowComponent } from './study-row.component';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
-import { LoadErrorComponent } from '@jagveer/platform/ui';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
+import { LoadErrorComponent } from '@jagveerllc/platform/ui';
 
 /** The windows Calendar offers, in days; 90 is the default and stays out of the URL. */
 export const CALENDAR_WINDOWS = [

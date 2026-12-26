@@ -2,7 +2,7 @@ import { Component, OnInit, inject, input, output, signal } from '@angular/core'
 import { FormsModule } from '@angular/forms';
 import { CatalogService } from '@/core/catalogs/catalog.service';
 import type { CatalogDefinition } from '@/core/catalogs/catalog.types';
-import { Dialog, ToastService } from '@jagveer/platform/ui';
+import { Dialog, ToastService } from '@jagveerllc/platform/ui';
 import { WorkspaceService } from '@/core/workspaces/workspace.service';
 
 /** An https address on a named host; the server checks it too and never fetches it. */

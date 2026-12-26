@@ -9,7 +9,7 @@ import {
 import { ExploreState } from '@/core/intelligence/explore.state';
 import type { ExploreCard } from '@/core/intelligence/explore.types';
 import { kindLabel, withoutCaveats } from './development/development-text';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
 
 /** Explore's result cards with Show more, under the results heading. */
 @Component({

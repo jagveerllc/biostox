@@ -13,15 +13,15 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { CatalogService } from '@/core/catalogs/catalog.service';
 import { CurationService } from '@/core/catalogs/curation.service';
 import { slugLabel, type CatalogItem, type CatalogQuery } from '@/core/catalogs/catalog.types';
-import { ToastService, LoadErrorComponent } from '@jagveer/platform/ui';
+import { ToastService, LoadErrorComponent } from '@jagveerllc/platform/ui';
 import { WorkspaceService } from '@/core/workspaces/workspace.service';
 import { CatalogFiltersComponent } from './catalog-filters.component';
 import { CatalogGridComponent } from './catalog-grid.component';
 import { CatalogItemCardComponent } from './catalog-item-card.component';
 import { CatalogItemDetailComponent } from './catalog-item-detail.component';
 import { SuggestToolDialogComponent } from './suggest-tool-dialog';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
-import { isNotFound } from '@jagveer/platform/http';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
+import { isNotFound } from '@jagveerllc/platform/http';
 import { keyedLoad, keyedRequest } from '@/core/intelligence/keyed-load';
 
 const TAG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;

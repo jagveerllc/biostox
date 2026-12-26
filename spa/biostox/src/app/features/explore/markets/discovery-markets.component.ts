@@ -22,7 +22,7 @@ import { MarketPeersComponent } from './market-peers.component';
 import { MarketCardComponent } from './market-card.component';
 import type { MarketPeriod } from './market-price-chart.component';
 import { type MarketBar, type MarketQuote, MarketsApi } from './markets.api';
-import { RegionNumberPipe, formatDate } from '@jagveer/platform/i18n';
+import { RegionNumberPipe, formatDate } from '@jagveerllc/platform/i18n';
 
 /** A company's daily closes as loaded for its card. */
 export interface MarketHistory {

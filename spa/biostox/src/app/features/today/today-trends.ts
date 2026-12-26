@@ -8,7 +8,7 @@ import { WorkspaceService } from '@/core/workspaces/workspace.service';
 import { formatDay } from '../explore/development/development-text';
 import { days, measure, metricText } from '../explore/explore-metrics';
 import { compactUsd } from '../explore/funding/usd';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
 
 @Component({
   selector: 'app-today-trends',

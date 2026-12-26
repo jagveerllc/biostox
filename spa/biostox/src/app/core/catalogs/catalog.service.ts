@@ -1,7 +1,7 @@
 import { HttpClient, HttpErrorResponse, HttpParams } from '@angular/common/http';
 import { Injectable, computed, inject, linkedSignal, signal } from '@angular/core';
 import { type Observable, catchError, firstValueFrom, map, throwError } from 'rxjs';
-import { inlineErrors } from '@jagveer/platform/http';
+import { inlineErrors } from '@jagveerllc/platform/http';
 import { type Loaded, pagedLoad } from '../intelligence/keyed-load';
 import type {
   CatalogItem,

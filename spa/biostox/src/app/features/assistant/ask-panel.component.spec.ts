@@ -1,7 +1,7 @@
 import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 import { Observable, Subject, of, throwError } from 'rxjs';
-import type { Page } from '@jagveer/platform/lists';
+import type { Page } from '@jagveerllc/platform/lists';
 import { AssistantApi } from '@/core/assistant/assistant.api';
 import { AskStore } from '@/core/assistant/assistant.store';
 import type {
@@ -12,7 +12,7 @@ import type {
   AssistantThreadDetail,
   AssistantTurnStarted,
 } from '@/core/assistant/assistant.types';
-import { type AiModel, AiModelChoice } from '@jagveer/platform/shell';
+import { type AiModel, AiModelChoice } from '@jagveerllc/platform/shell';
 import { provideBiostox, testModel, testTeam } from '@/core/workspaces/workspace.testing';
 import { ExploreState } from '@/core/intelligence/explore.state';
 import { AskPanelComponent } from './ask-panel.component';

@@ -1,8 +1,8 @@
 import { Component, computed, inject, signal } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
-import { formatRelativeDate } from '@jagveer/platform/i18n';
-import { LoadErrorComponent } from '@jagveer/platform/ui';
+import { formatRelativeDate } from '@jagveerllc/platform/i18n';
+import { LoadErrorComponent } from '@jagveerllc/platform/ui';
 import { keyedRequest, pagedLoad } from '@/core/intelligence/keyed-load';
 import { type NotedRecord, NotesApi } from '@/core/notes/notes.api';
 import { WorkspaceService } from '@/core/workspaces/workspace.service';

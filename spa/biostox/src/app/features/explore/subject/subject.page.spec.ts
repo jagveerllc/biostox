@@ -3,7 +3,7 @@ import { TestBed } from '@angular/core/testing';
 import { Title } from '@angular/platform-browser';
 import { TitleStrategy, provideRouter } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
-import { PageTitle } from '@jagveer/platform/shell';
+import { PageTitle } from '@jagveerllc/platform/shell';
 import { provideTestFollows } from '@/core/follows/follows.testing';
 import { testCard, testFunding, testQueryResult } from '@/core/intelligence/explore.testing';
 import type { Landscape, SubjectPageData } from '@/core/intelligence/explore.types';

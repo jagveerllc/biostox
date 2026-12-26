@@ -8,7 +8,7 @@ import {
   signal,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { ConfirmService } from '@jagveer/platform/ui';
+import { ConfirmService } from '@jagveerllc/platform/ui';
 import { APP_CONFIG } from '@/core/config';
 import type { DiscoveryStructure } from '@/core/intelligence/explore.types';
 import type { ExploreUrlState } from '../explore-url';

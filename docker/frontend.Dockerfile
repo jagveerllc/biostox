@@ -20,9 +20,7 @@ FROM --platform=$BUILDPLATFORM node:22-alpine@sha256:83d923b3c7447fd998cbada9d91
 WORKDIR /src
 
 COPY spa/biostox/package.json spa/biostox/package-lock.json spa/biostox/.npmrc ./
-# The npmrc secret is the login for the private registry of the shared packages (cloudbuild/packages.py).
 RUN --mount=type=cache,target=/root/.npm \
-    --mount=type=secret,id=npmrc,target=/root/.npmrc \
     npm ci --ignore-scripts --no-audit --no-fund
 
 COPY spa/biostox/ ./

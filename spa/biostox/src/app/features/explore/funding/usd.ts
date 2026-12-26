@@ -1,4 +1,4 @@
-import { formatNumber } from '@jagveer/platform/i18n';
+import { formatNumber } from '@jagveerllc/platform/i18n';
 
 /** Dollars as $1.2M. */
 export const compactUsd = (value: number): string =>

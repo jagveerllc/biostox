@@ -1,6 +1,6 @@
 import { Component, computed, inject, input, linkedSignal } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
 import { ExploreApi } from '@/core/intelligence/explore.api';
 import { NO_FILTERS, type StudyFilter } from '@/core/intelligence/explore.types';
 import { keyedRequest, pagedLoad } from '@/core/intelligence/keyed-load';

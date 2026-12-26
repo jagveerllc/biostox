@@ -26,8 +26,8 @@ import {
   GlobeView,
   validGlobeSites,
 } from './globe.types';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
-import { reducedMotion } from '@jagveer/platform/ui';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
+import { reducedMotion } from '@jagveerllc/platform/ui';
 
 export type { GlobeSite } from './globe.types';
 

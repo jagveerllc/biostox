@@ -4,7 +4,7 @@ import {
   type StudyFilter,
   type StudyFilterGroup,
 } from '@/core/intelligence/explore.types';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
 
 const GROUPS: readonly { id: StudyFilterGroup; label: string }[] = [
   { id: 'Phase', label: 'Phase' },

@@ -5,7 +5,7 @@ import { provideRouter } from '@angular/router';
 import { type Observable, Subject, of, throwError } from 'rxjs';
 import { CurationService } from '@/core/catalogs/curation.service';
 import type { CatalogSuggestion, CatalogSuggestionsPage } from '@/core/catalogs/catalog.types';
-import { ToastService } from '@jagveer/platform/ui';
+import { ToastService } from '@jagveerllc/platform/ui';
 import { WorkspaceService } from '@/core/workspaces/workspace.service';
 import { CurationPageComponent } from './curation.page';
 

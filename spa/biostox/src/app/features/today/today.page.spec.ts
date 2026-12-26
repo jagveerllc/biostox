@@ -3,7 +3,7 @@ import { HttpTestingController } from '@angular/common/http/testing';
 import { provideRouter, Router } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
 import { routes } from '../../app.routes';
-import { StubAuthProvider } from '@jagveer/platform/testing';
+import { StubAuthProvider } from '@jagveerllc/platform/testing';
 import { FollowService } from '@/core/follows/follow.service';
 import type { Follow } from '@/core/follows/follows.types';
 import type { NotedRecords } from '@/core/notes/notes.api';

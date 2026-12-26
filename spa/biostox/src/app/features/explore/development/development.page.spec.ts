@@ -7,7 +7,7 @@ import { NEVER } from 'rxjs';
 import { testDevelopment, testTaxonomy } from '@/core/intelligence/explore.testing';
 import { provideTestFollows } from '@/core/follows/follows.testing';
 import { NotesApi } from '@/core/notes/notes.api';
-import { PageTitle } from '@jagveer/platform/shell';
+import { PageTitle } from '@jagveerllc/platform/shell';
 import { DevelopmentPage } from './development.page';
 import { provideBiostox, testModel } from '@/core/workspaces/workspace.testing';
 

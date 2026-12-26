@@ -1,6 +1,6 @@
 import { Injectable, computed, inject, signal } from '@angular/core';
-import { formatNumber } from '@jagveer/platform/i18n';
-import { type PaletteGroup, type PaletteSource, rankBy } from '@jagveer/platform/palette';
+import { formatNumber } from '@jagveerllc/platform/i18n';
+import { type PaletteGroup, type PaletteSource, rankBy } from '@jagveerllc/platform/palette';
 import { forkJoin } from 'rxjs';
 import { CatalogService } from '@/core/catalogs/catalog.service';
 import type { CatalogPage } from '@/core/catalogs/catalog.types';

@@ -1,6 +1,6 @@
 import { Component, computed, inject } from '@angular/core';
-import { CommandPalette, PaletteButton } from '@jagveer/platform/palette';
-import { AppShell, type NavItem, type UserMenuItem } from '@jagveer/platform/shell';
+import { CommandPalette, PaletteButton } from '@jagveerllc/platform/palette';
+import { AppShell, type NavItem, type UserMenuItem } from '@jagveerllc/platform/shell';
 import { CurationService } from '@/core/catalogs/curation.service';
 import { FollowService } from '@/core/follows/follow.service';
 import { WorkspaceService } from '@/core/workspaces/workspace.service';

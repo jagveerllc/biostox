@@ -5,7 +5,7 @@ import { map } from 'rxjs';
 import { APP_CONFIG } from '@/core/config';
 import { keyedLoad, keyedRequest } from '@/core/intelligence/keyed-load';
 import { DEVELOPMENT_KINDS } from '@/core/intelligence/explore.types';
-import { PageTitle } from '@jagveer/platform/shell';
+import { PageTitle } from '@jagveerllc/platform/shell';
 import { WorkspaceService } from '@/core/workspaces/workspace.service';
 import { AskLauncherComponent } from '../../assistant/ask-launcher.component';
 import { FollowButtonComponent } from '../../follows/follow-button.component';
@@ -26,9 +26,9 @@ import { MarketsApi } from './markets.api';
 import { FdaDateRowComponent } from './fda-date-row.component';
 import { milestone, soonestFirst, stageGroups } from './pipeline-text';
 import { StudyRowComponent } from './study-row.component';
-import { RegionNumberPipe, formatDate } from '@jagveer/platform/i18n';
-import { LoadErrorComponent } from '@jagveer/platform/ui';
-import { isNotFound } from '@jagveer/platform/http';
+import { RegionNumberPipe, formatDate } from '@jagveerllc/platform/i18n';
+import { LoadErrorComponent } from '@jagveerllc/platform/ui';
+import { isNotFound } from '@jagveerllc/platform/http';
 
 /** The studies a stage shows before "Show all". */
 export const STAGE_SHOWN = 8;

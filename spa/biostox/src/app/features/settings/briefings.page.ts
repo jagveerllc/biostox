@@ -1,6 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { ChannelCard, type ChannelEvent } from '@jagveer/platform/channels';
+import { ChannelCard, type ChannelEvent } from '@jagveerllc/platform/channels';
 import { WorkspaceService } from '@/core/workspaces/workspace.service';
 
 /**

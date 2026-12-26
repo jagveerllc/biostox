@@ -7,7 +7,7 @@ import {
   inject,
   viewChild,
 } from '@angular/core';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
 import { FollowService } from '@/core/follows/follow.service';
 import { ExploreState } from '@/core/intelligence/explore.state';
 import { type DiscoveryLensId, LENSES } from '@/core/intelligence/explore.types';

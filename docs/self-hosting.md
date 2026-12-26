@@ -299,11 +299,9 @@ The Job has a service account of its own (`database.migrationJob.serviceAccount.
 its **Accounts** section and set `POSTGRES_PASSWORD` before the first start. Set `APP_SIGNING_SECRET` to a private random
 value of at least 32 characters. Generate it once with `openssl rand -hex 32` and keep it across restarts.
 
-With registry access set up, prepare the packages and start the stack.
+Then start the stack.
 
 ```sh
-python3 -I cloudbuild/packages.py
-export NPMRC="$HOME/.npmrc"
 docker compose up -d --build --wait
 ```
 

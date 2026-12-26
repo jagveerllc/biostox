@@ -1,5 +1,5 @@
 import { Component, input, output } from '@angular/core';
-import { CopyField } from '@jagveer/platform/ui';
+import { CopyField } from '@jagveerllc/platform/ui';
 
 /** A feed's address, the one time it is shown: to copy into a feed reader, with what having it allows. */
 @Component({

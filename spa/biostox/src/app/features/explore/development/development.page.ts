@@ -5,12 +5,12 @@ import { map } from 'rxjs';
 import { ExploreApi } from '@/core/intelligence/explore.api';
 import { keyedLoad, keyedRequest } from '@/core/intelligence/keyed-load';
 import { WorkspaceService } from '@/core/workspaces/workspace.service';
-import { PageTitle } from '@jagveer/platform/shell';
+import { PageTitle } from '@jagveerllc/platform/shell';
 import { AskLauncherComponent } from '../../assistant/ask-launcher.component';
 import { RecordNotesComponent } from '../../notes/record-notes.component';
 import { DevelopmentDetailComponent } from './development-detail.component';
-import { LoadErrorComponent } from '@jagveer/platform/ui';
-import { isNotFound } from '@jagveer/platform/http';
+import { LoadErrorComponent } from '@jagveerllc/platform/ui';
+import { isNotFound } from '@jagveerllc/platform/http';
 
 /**
  * A development's own page, `/w/:slug/d/:id`: the same content as Explore's aside, with links into

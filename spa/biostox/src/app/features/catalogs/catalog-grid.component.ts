@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, input, output } from '@angular/core';
 import type { CatalogSummary } from '@/core/catalogs/catalog.types';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
 
 const ICONS: Record<string, string> = {
   'ml-models': 'M8 4h8l4 8-4 8H8l-4-8 4-8Zm0 0 4 8 4-8M4 12h16M8 20l4-8 4 8',

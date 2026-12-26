@@ -1,7 +1,7 @@
 import { Component, computed, inject, input, linkedSignal, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { formatDate } from '@jagveer/platform/i18n';
-import { LoadErrorComponent, ToastService } from '@jagveer/platform/ui';
+import { formatDate } from '@jagveerllc/platform/i18n';
+import { LoadErrorComponent, ToastService } from '@jagveerllc/platform/ui';
 import { type Briefing, BriefingsApi } from '@/core/follows/briefings.api';
 import { FollowService } from '@/core/follows/follow.service';
 import { keyedLoad, keyedRequest } from '@/core/intelligence/keyed-load';

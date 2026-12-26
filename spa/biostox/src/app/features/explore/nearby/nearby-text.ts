@@ -1,4 +1,4 @@
-import { formatNumber } from '@jagveer/platform/i18n';
+import { formatNumber } from '@jagveerllc/platform/i18n';
 import type { NearbyTrials } from '@/core/intelligence/explore.types';
 
 /** `50 km (31 mi)`. */

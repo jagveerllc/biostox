@@ -1,6 +1,6 @@
 import type { Routes } from '@angular/router';
-import { authGuard } from '@jagveer/platform/auth';
-import { settingsPages, workspaceSettingsPages } from '@jagveer/platform/settings';
+import { authGuard } from '@jagveerllc/platform/auth';
+import { settingsPages, workspaceSettingsPages } from '@jagveerllc/platform/settings';
 import {
   type RoutePolicy,
   WorkspaceHomePage,
@@ -9,7 +9,7 @@ import {
   signInRoutes,
   workspaceGuard,
   workspaceHomeGuard,
-} from '@jagveer/platform/shell';
+} from '@jagveerllc/platform/shell';
 import { curatorGuard } from '@/core/catalogs/curator.guard';
 import { exploreEntryGuard, resumeExplore } from '@/features/explore/explore-entry';
 import { MainLayout } from '@/layouts/main-layout';

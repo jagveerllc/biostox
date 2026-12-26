@@ -10,7 +10,7 @@ import type {
   CatalogSummary,
   CatalogTagCount,
 } from '@/core/catalogs/catalog.types';
-import { ToastService } from '@jagveer/platform/ui';
+import { ToastService } from '@jagveerllc/platform/ui';
 import { WorkspaceService } from '@/core/workspaces/workspace.service';
 import { CatalogsPageComponent } from './catalogs.page';
 import { of, throwError, Subject } from 'rxjs';

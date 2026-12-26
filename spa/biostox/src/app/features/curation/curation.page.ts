@@ -19,7 +19,7 @@ import {
   TabDirective,
   TabListDirective,
   ToastService,
-} from '@jagveer/platform/ui';
+} from '@jagveerllc/platform/ui';
 import { WorkspaceService } from '@/core/workspaces/workspace.service';
 import { CurationHeaderComponent } from './curation-header.component';
 

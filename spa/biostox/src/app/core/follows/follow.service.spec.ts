@@ -2,7 +2,7 @@ import { HttpTestingController } from '@angular/common/http/testing';
 import { effect } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { Router, provideRouter } from '@angular/router';
-import { StubAuthProvider } from '@jagveer/platform/testing';
+import { StubAuthProvider } from '@jagveerllc/platform/testing';
 import { WorkspaceService } from '../workspaces/workspace.service';
 import { FollowService } from './follow.service';
 import { FollowsApi } from './follows.api';

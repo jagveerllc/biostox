@@ -7,7 +7,7 @@ namespace Biostox.Application.Workspaces;
 /// <summary>The caller's workspaces: Personal first, then Teams by name.</summary>
 public sealed record ListWorkspaces(string Sub) : IRequest<IReadOnlyList<WorkspaceView>>;
 
-/// <summary>What <c>Workspaces</c> of <c>@jagveer/platform</c> reads.</summary>
+/// <summary>What <c>Workspaces</c> of <c>@jagveerllc/platform</c> reads.</summary>
 public sealed record WorkspaceView(
     Guid Id, string ExternalId, string Slug, string Name, WorkspaceKind Kind, WorkspaceRole Role, PlanView Entitlements);
 

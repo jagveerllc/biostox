@@ -1,6 +1,6 @@
 import { Injectable, computed, inject, signal } from '@angular/core';
-import type { AssistantSource, AssistantTurn } from '@jagveer/platform/assistant';
-import { pagedList } from '@jagveer/platform/lists';
+import type { AssistantSource, AssistantTurn } from '@jagveerllc/platform/assistant';
+import { pagedList } from '@jagveerllc/platform/lists';
 import { type Subscription, firstValueFrom } from 'rxjs';
 import { AssistantApi } from './assistant.api';
 import type {

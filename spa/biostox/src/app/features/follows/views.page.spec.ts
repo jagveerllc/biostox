@@ -8,8 +8,8 @@ import { provideTestFollows, testSavedView } from '@/core/follows/follows.testin
 import type { SavedView } from '@/core/follows/follows.types';
 import { testTaxonomy } from '@/core/intelligence/explore.testing';
 import { SavedViewsPage } from './views.page';
-import { ConfirmService } from '@jagveer/platform/ui';
-import { StubAuthProvider } from '@jagveer/platform/testing';
+import { ConfirmService } from '@jagveerllc/platform/ui';
+import { StubAuthProvider } from '@jagveerllc/platform/testing';
 import { openWorkspace, provideBiostox, testTeam } from '@/core/workspaces/workspace.testing';
 
 const theirs = testSavedView({

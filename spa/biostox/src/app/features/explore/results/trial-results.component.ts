@@ -1,5 +1,5 @@
 import { Component, computed, input, linkedSignal } from '@angular/core';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
 import { type PostedResults, pValueLabel, valuesLabel } from './trial-results';
 
 /** The rows of an outcome shown before "Show all". Most have one. */

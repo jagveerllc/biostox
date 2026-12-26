@@ -9,7 +9,7 @@ import { provideTestFollows, testFollow, testNewItem } from '@/core/follows/foll
 import type { Follow, NewChange, NewResult } from '@/core/follows/follows.types';
 import { testTaxonomy } from '@/core/intelligence/explore.testing';
 import { NewPage } from './new.page';
-import { StubAuthProvider } from '@jagveer/platform/testing';
+import { StubAuthProvider } from '@jagveerllc/platform/testing';
 import { openWorkspace, provideBiostox, testTeam } from '@/core/workspaces/workspace.testing';
 
 const heart = testFollow();

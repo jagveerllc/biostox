@@ -13,7 +13,7 @@ import {
   untracked,
   viewChild,
 } from '@angular/core';
-import { reducedMotion } from '@jagveer/platform/ui';
+import { reducedMotion } from '@jagveerllc/platform/ui';
 import { ExploreState } from '@/core/intelligence/explore.state';
 import { ExploreMetrics } from '../explore-metrics';
 import { metricColor, type SceneOverlay } from '../scene-overlay';

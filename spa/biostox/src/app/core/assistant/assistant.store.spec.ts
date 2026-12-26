@@ -1,6 +1,6 @@
 import { TestBed } from '@angular/core/testing';
 import { Observable, Subject, of, throwError } from 'rxjs';
-import type { Page } from '@jagveer/platform/lists';
+import type { Page } from '@jagveerllc/platform/lists';
 import { AssistantApi } from './assistant.api';
 import { AskStore } from './assistant.store';
 import type {

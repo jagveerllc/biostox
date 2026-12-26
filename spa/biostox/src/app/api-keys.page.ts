@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { type ApiKeyPermission, ApiKeysPage } from '@jagveer/platform/accounts';
+import { type ApiKeyPermission, ApiKeysPage } from '@jagveerllc/platform/accounts';
 
 /** The person's API keys for one workspace, and the other members' for those who manage it. */
 @Component({

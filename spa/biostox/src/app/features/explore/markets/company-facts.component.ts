@@ -3,7 +3,7 @@ import { ChangeDetectionStrategy, Component, computed, input, signal } from '@an
 import { RouterLink } from '@angular/router';
 import { kindLabel } from '../development/development-text';
 import { type CompanyFacts, METRICS, displayAmount, displayPeriod } from './company-facts.api';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
 
 @Component({
   selector: 'app-company-facts',

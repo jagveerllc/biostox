@@ -1,4 +1,4 @@
-// What people do in Accounts, through its stand-in's test API (README.md in @jagveer/platform's test-accounts).
+// What people do in Accounts, through its stand-in's test API (README.md in @jagveerllc/platform's test-accounts).
 import { ACCOUNTS } from './env.ts';
 
 export type Role = 'viewer' | 'member' | 'admin' | 'owner';

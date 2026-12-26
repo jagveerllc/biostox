@@ -13,7 +13,7 @@ import {
   type SubjectKind,
 } from '@/core/intelligence/explore.types';
 import { ExploreMetrics } from '../explore-metrics';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
 
 const palette: Record<SubjectKind, string> = {
   Organization: 'var(--color-data-1)',

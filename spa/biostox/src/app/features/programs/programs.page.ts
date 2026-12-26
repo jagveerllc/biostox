@@ -4,15 +4,15 @@ import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { map } from 'rxjs';
 import { FollowService } from '@/core/follows/follow.service';
 import { keyedLoad, keyedRequest } from '@/core/intelligence/keyed-load';
-import { PageTitle } from '@jagveer/platform/shell';
+import { PageTitle } from '@jagveerllc/platform/shell';
 import { WorkspaceService } from '@/core/workspaces/workspace.service';
 import { FollowButtonComponent } from '../follows/follow-button.component';
 import { formatDay, safeUrl } from '../explore/development/development-text';
 import { phasesLabel } from '../explore/markets/pipeline-text';
 import type { OrganizationIdentity } from '@/core/intelligence/explore.types';
 import { ProgramsApi } from './programs.api';
-import { LoadErrorComponent } from '@jagveer/platform/ui';
-import { isNotFound } from '@jagveer/platform/http';
+import { LoadErrorComponent } from '@jagveerllc/platform/ui';
+import { isNotFound } from '@jagveerllc/platform/http';
 
 @Component({
   selector: 'app-programs-page',

@@ -1,7 +1,7 @@
 import { HttpClient } from '@angular/common/http';
 import { Injectable, inject } from '@angular/core';
 import type { Observable } from 'rxjs';
-import { inlineErrors } from '@jagveer/platform/http';
+import { inlineErrors } from '@jagveerllc/platform/http';
 import type { DevelopmentKind, StudyFilter } from '@/core/intelligence/explore.types';
 
 /** A quote the worker cached. `asOf` is when the provider says the price was current. */

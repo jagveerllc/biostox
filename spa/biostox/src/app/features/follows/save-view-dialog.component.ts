@@ -4,8 +4,8 @@ import { FormsModule } from '@angular/forms';
 import type { DiscoveryStructure } from '@/core/intelligence/explore.types';
 import { FollowsApi } from '@/core/follows/follows.api';
 import type { SavedView, SavedViewQuery } from '@/core/follows/follows.types';
-import { Dialog, ToastService } from '@jagveer/platform/ui';
-import { errorMessage } from '@jagveer/platform/http';
+import { Dialog, ToastService } from '@jagveerllc/platform/ui';
+import { errorMessage } from '@jagveerllc/platform/http';
 import { describeView } from './saved-view-url';
 
 const MAX_NAME = 120;

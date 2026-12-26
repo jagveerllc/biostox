@@ -3,7 +3,7 @@ import { TestBed } from '@angular/core/testing';
 import { testSavedView } from '@/core/follows/follows.testing';
 import type { SavedView } from '@/core/follows/follows.types';
 import { testTaxonomy } from '@/core/intelligence/explore.testing';
-import { ToastService } from '@jagveer/platform/ui';
+import { ToastService } from '@jagveerllc/platform/ui';
 import { SaveViewDialogComponent } from './save-view-dialog.component';
 import { provideBiostox } from '@/core/workspaces/workspace.testing';
 

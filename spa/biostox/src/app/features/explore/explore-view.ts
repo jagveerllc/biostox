@@ -17,9 +17,9 @@ import {
   Router,
   Scroll,
 } from '@angular/router';
-import { ToastService } from '@jagveer/platform/ui';
+import { ToastService } from '@jagveerllc/platform/ui';
 import { skip } from 'rxjs';
-import { isNotFound } from '@jagveer/platform/http';
+import { isNotFound } from '@jagveerllc/platform/http';
 import { rejectedFilter } from '@/core/intelligence/explore.api';
 import { ExploreState } from '@/core/intelligence/explore.state';
 import {

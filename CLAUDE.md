@@ -33,8 +33,7 @@ docker/, charts/biostox/, cloudbuild/    images, the Helm chart (ci/ has its che
 
 ## Commands
 
-From the repository root. `python3 -I cloudbuild/packages.py` first: it logs npm in to the private registry of the
-shared packages for an hour and fills `backend/vendor/`.
+From the repository root:
 
 ```bash
 ./test.sh                                      # every unit test suite
@@ -72,7 +71,6 @@ make -C ../accounts/dev up DEV_APP=biostox     # develop on the host (CONTRIBUTI
 - **Shared code** is in the shared packages' repository: design, Angular and .NET packages, and the originals of the build
   scripts, lint rules and image digests that are copied here (a copy says so: never edit it). What two apps need is built
   there. Its `CLAUDE.md` and `docs/standards.md` say what belongs there and how to upgrade.
-  `python3 -I cloudbuild/packages.py` gets the packages this checkout locks, for an hour.
 - **No hosted values here**: project IDs, domains, prices, plan IDs, secrets. `.env` and
   `config/appsettings.extra.json` are never committed. Only the README's links to the running app, TRADEMARKS.md, NOTICE
   and `Links:Source` name the company or its addresses.

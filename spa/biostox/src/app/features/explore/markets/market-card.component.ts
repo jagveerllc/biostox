@@ -11,7 +11,7 @@ import { APP_CONFIG } from '@/core/config';
 import { formatAsOf, formatChange, formatPercent, formatPrice } from './market-format';
 import { MarketPriceChartComponent, type MarketPeriod } from './market-price-chart.component';
 import type { MarketRow } from './discovery-markets.component';
-import { RegionNumberPipe, formatDate } from '@jagveer/platform/i18n';
+import { RegionNumberPipe, formatDate } from '@jagveerllc/platform/i18n';
 
 /**
  * One company in the Markets lens: its identity, the developments in the results that name it and, with market data,

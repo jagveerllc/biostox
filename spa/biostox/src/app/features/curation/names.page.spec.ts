@@ -6,7 +6,7 @@ import { of, throwError } from 'rxjs';
 import { CurationService } from '@/core/catalogs/curation.service';
 import type { NameSuggestion, SuggestionStatus } from '@/core/catalogs/catalog.types';
 import { WorkspaceService } from '@/core/workspaces/workspace.service';
-import { ToastService } from '@jagveer/platform/ui';
+import { ToastService } from '@jagveerllc/platform/ui';
 import { CurationNamesPageComponent } from './names.page';
 
 const suggestion = (id: string, status: SuggestionStatus = 'pending'): NameSuggestion => ({

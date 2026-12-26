@@ -1,5 +1,5 @@
-import { platformConfigToken } from '@jagveer/platform/config';
-import type { AiModel } from '@jagveer/platform/shell';
+import { platformConfigToken } from '@jagveerllc/platform/config';
+import type { AiModel } from '@jagveerllc/platform/shell';
 
 /** What only Biostox adds to `GET /api/config`. */
 export interface Settings {

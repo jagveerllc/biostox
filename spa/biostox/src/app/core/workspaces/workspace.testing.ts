@@ -5,13 +5,13 @@ import {
   provideEnvironmentInitializer,
 } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
-import { type AiModel, type Workspace, Workspaces } from '@jagveer/platform/shell';
+import { type AiModel, type Workspace, Workspaces } from '@jagveerllc/platform/shell';
 import {
   type TestAppOptions,
   type TestSettings,
   provideTestApp,
   testWorkspace,
-} from '@jagveer/platform/testing';
+} from '@jagveerllc/platform/testing';
 import type { Settings } from '../config';
 import { WorkspaceService } from './workspace.service';
 

@@ -1,10 +1,10 @@
 import { HttpTestingController } from '@angular/common/http/testing';
 import { TestBed } from '@angular/core/testing';
-import { StubAuthProvider } from '@jagveer/platform/testing';
+import { StubAuthProvider } from '@jagveerllc/platform/testing';
 import type { Briefing } from '@/core/follows/briefings.api';
 import { provideTestFollows } from '@/core/follows/follows.testing';
 import { provideBiostox, testTeam } from '@/core/workspaces/workspace.testing';
-import type { Workspace } from '@jagveer/platform/shell';
+import type { Workspace } from '@jagveerllc/platform/shell';
 import { BriefingPanelComponent } from './briefing-panel.component';
 
 const NEXT = '2026-12-23T10:00:00Z';

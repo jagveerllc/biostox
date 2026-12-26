@@ -21,7 +21,7 @@ import {
   switchMap,
   tap,
 } from 'rxjs';
-import { AuthService } from '@jagveer/platform/auth';
+import { AuthService } from '@jagveerllc/platform/auth';
 import type { LoadStatus } from '../intelligence/keyed-load';
 import { WorkspaceService } from '../workspaces/workspace.service';
 import { FollowsApi } from './follows.api';

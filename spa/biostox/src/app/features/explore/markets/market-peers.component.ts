@@ -16,7 +16,7 @@ import type { MarketRow } from './discovery-markets.component';
 import { formatPercent } from './market-format';
 import { MarketsApi } from './markets.api';
 import { milestone, stageLabel } from './pipeline-text';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
 
 const colors = [
   'var(--color-data-1)',

@@ -1,8 +1,8 @@
 import { Component, DestroyRef, inject, input, output, signal } from '@angular/core';
 import { AlertsApi } from '@/core/follows/alerts.api';
 import type { AlertFeed } from '@/core/follows/alerts.types';
-import { ToastService, ConfirmService } from '@jagveer/platform/ui';
-import { formatRelativeDate } from '@jagveer/platform/i18n';
+import { ToastService, ConfirmService } from '@jagveerllc/platform/ui';
+import { formatRelativeDate } from '@jagveerllc/platform/i18n';
 
 /**
  * The caller's feeds, each by what it lists and the first characters of its address, with when it was made and

@@ -3,7 +3,7 @@ import { TestBed } from '@angular/core/testing';
 import { provideRouter, Router, TitleStrategy } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
 import { provideTestFollows } from '@/core/follows/follows.testing';
-import { PageTitle } from '@jagveer/platform/shell';
+import { PageTitle } from '@jagveerllc/platform/shell';
 import { ProgramsPage } from './programs.page';
 import type { ProgramSummary } from './programs.api';
 import { openWorkspace, provideBiostox, testTeam } from '@/core/workspaces/workspace.testing';

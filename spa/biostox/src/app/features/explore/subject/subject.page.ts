@@ -1,10 +1,10 @@
 import { Component, computed, effect, inject, linkedSignal, signal } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, RouterLink } from '@angular/router';
-import { isNotFound } from '@jagveer/platform/http';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
-import { PageTitle } from '@jagveer/platform/shell';
-import { LoadErrorComponent } from '@jagveer/platform/ui';
+import { isNotFound } from '@jagveerllc/platform/http';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
+import { PageTitle } from '@jagveerllc/platform/shell';
+import { LoadErrorComponent } from '@jagveerllc/platform/ui';
 import { map } from 'rxjs';
 import { APP_CONFIG } from '@/core/config';
 import { ExploreApi } from '@/core/intelligence/explore.api';

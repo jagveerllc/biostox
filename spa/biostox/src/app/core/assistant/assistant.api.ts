@@ -1,8 +1,8 @@
 import { HttpClient } from '@angular/common/http';
 import { Injectable, inject } from '@angular/core';
 import { Observable } from 'rxjs';
-import { EventStreams, inlineErrors } from '@jagveer/platform/http';
-import type { Page } from '@jagveer/platform/lists';
+import { EventStreams, inlineErrors } from '@jagveerllc/platform/http';
+import type { Page } from '@jagveerllc/platform/lists';
 import type {
   AssistantContext,
   AssistantEvent,

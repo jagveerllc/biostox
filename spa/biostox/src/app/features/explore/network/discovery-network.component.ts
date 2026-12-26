@@ -18,7 +18,7 @@ import {
   type SubjectKind,
 } from '@/core/intelligence/explore.types';
 import { RouterLink } from '@angular/router';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
 
 /** How long typing in the subject search waits before it asks the server. */
 export const SUBJECT_SEARCH_DEBOUNCE_MS = 250;

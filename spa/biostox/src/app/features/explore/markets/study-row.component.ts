@@ -3,7 +3,7 @@ import { RouterLink } from '@angular/router';
 import { changeValue } from '../development/development-text';
 import type { PipelineStudy } from './markets.api';
 import { phasesLabel } from './pipeline-text';
-import { RegionNumberPipe } from '@jagveer/platform/i18n';
+import { RegionNumberPipe } from '@jagveerllc/platform/i18n';
 
 /**
  * One clinical study in a list (a company's page, Calendar): its title linking to its page, its status, phases, sponsor,

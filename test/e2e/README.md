@@ -3,7 +3,7 @@
 Scenarios that drive the real stack (nginx, the API, the worker and PostgreSQL) in headless browsers with
 `@playwright/test`. Everything outside Biostox is a stand-in, so a run needs no account and reaches no public service:
 
-- **Accounts** is `@jagveer/platform/test-accounts`, which signs people in and answers the service API. The scenarios
+- **Accounts** is `@jagveerllc/platform/test-accounts`, which signs people in and answers the service API. The scenarios
   make people, teams, roles and plans in it (`lib/accounts.ts`).
 - **Sources, market data and AI** are `test/stub-sources`, `stub-markets.mjs` and `test/stub-model`. The worker
   ingests from the stubs at startup exactly as it would from the real services.
@@ -17,7 +17,6 @@ they're taken.
 
 ```bash
 # 1. The tools, once: the shared packages (Accounts' stand-in is one of them), the test packages and Chromium.
-python3 -I cloudbuild/packages.py && export NPMRC="$HOME/.npmrc"
 (cd spa/biostox && npm ci)
 (cd test/e2e && npm ci && npx playwright install chromium)
 

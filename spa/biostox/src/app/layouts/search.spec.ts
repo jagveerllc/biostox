@@ -1,6 +1,6 @@
 import { HttpTestingController } from '@angular/common/http/testing';
 import { TestBed } from '@angular/core/testing';
-import type { PaletteGroup } from '@jagveer/platform/palette';
+import type { PaletteGroup } from '@jagveerllc/platform/palette';
 import { WorkspaceService } from '@/core/workspaces/workspace.service';
 import { provideBiostox, testTeam } from '@/core/workspaces/workspace.testing';
 import { Search } from './search';

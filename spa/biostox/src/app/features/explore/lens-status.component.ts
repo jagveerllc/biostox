@@ -1,5 +1,5 @@
 import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
-import { formatNumber } from '@jagveer/platform/i18n';
+import { formatNumber } from '@jagveerllc/platform/i18n';
 import { ExploreState } from '@/core/intelligence/explore.state';
 import { type ExploreSince, LENSES } from '@/core/intelligence/explore.types';
 import { type Quarter, quarterLabel, readQuarter } from '@/core/intelligence/quarter';
