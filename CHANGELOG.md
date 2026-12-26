@@ -3,6 +3,12 @@
 What changed in each release, for the people who use Biostox, for agents and for self-hosters. A release's section
 here is its release notes. Releases before 0.3.1 have their notes on GitHub only.
 
+## Unreleased
+
+- **Source code** in the footer leads to the source of exactly the release that runs. If you host Biostox with changed code, set
+  `Links:source` to yours ([settings](docs/shared-settings.md)).
+- [TRADEMARKS.md](TRADEMARKS.md) says how the names and logos may be used.
+
 ## 0.31.1 (2026-12-26)
 
 - The notice says who the authors are.
@@ -338,7 +344,7 @@ without Accounts is gone.
 - Removed: Biostox's own email digest, with the SMTP settings (`Email:*`, `config.email`, `secrets.smtpPassword`), its
   signing secret, the subscriptions and the unsubscribe page. Private feeds are unchanged.
 - Removed: `compose.oidc.yaml`, `compose.release.yaml` and the Keycloak demo. Accounts' development stack runs the two
-  together ([README](README.md#quick-start)).
+  together ([README](README.md#run-it-on-your-computer)).
 - Removed: reading claims without `limits`, `unlimited` or a revision, and upgrade steps from before 0.4. Upgrade
   Accounts first.
 - The seven lenses with a 3D model work alike: labels are on, **Orbit**, **Isolate selected** and **Focus selected** are
