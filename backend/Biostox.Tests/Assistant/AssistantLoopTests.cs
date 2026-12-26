@@ -442,6 +442,18 @@ public sealed partial class AssistantLoopTests
     }
 
     [Fact]
+    public async Task A_provider_that_counts_far_too_many_tokens_doesnt_empty_the_results()
+    {
+        var (loop, model, tools, _) = Loop(new AssistantLimits(6, 8, int.MaxValue));
+        tools.Search((HeartId, HeartTitle, string.Join('\n', Enumerable.Repeat("Registry record.", 1000))));
+        model.Usage = new AiUsage(100_000_000, 0, 10);
+        model.Tool("search_developments").Answer("One study [1].", (HeartId, HeartTitle));
+
+        (await loop.RunAsync(Question(), default)).Citations.Should().ContainSingle();
+        model.Requests.Last().Prompt.Should().Contain(HeartTitle);
+    }
+
+    [Fact]
     public async Task Without_room_for_more_reading_the_next_call_is_final()
     {
         var (loop, model, tools, _) = Loop(new AssistantLimits(6, 8, 8_000));
@@ -490,6 +502,7 @@ public sealed partial class AssistantLoopTests
     [Theory]
     [InlineData("short text", 100, "short text", false)]
     [InlineData("line one\nline two\nline three", 20, "line one\nline two\n…", true)]
+    [InlineData("no room", 0, "…", true)]
     public void Results_are_cut_at_a_line(string text, int max, string expected, bool cut)
     {
         AssistantLoop.Fit(text, max).Should().Be((expected, cut));

@@ -1,5 +1,6 @@
 using System.Runtime.CompilerServices;
 using System.Security.Claims;
+using System.Text.Json.Serialization;
 using Biostox.Application.Assistant;
 using Biostox.Domain.Assistant;
 using Jagveer.Platform.Contracts;
@@ -33,6 +34,7 @@ public static class AssistantEndpoints
     }
 
     /// <param name="Model">An offered model's id (<c>ai.models</c> in <c>/api/config</c>); null is the default.</param>
+    [JsonUnmappedMemberHandling(JsonUnmappedMemberHandling.Disallow)]
     public sealed record AssistantTurnRequest(string? Question, AssistantContext? Context, Guid? ThreadId, string? Model = null);
 
     private static async Task<IResult> StartTurn(string slug, AssistantTurnRequest request, ClaimsPrincipal user, IMediator mediator, CancellationToken ct)

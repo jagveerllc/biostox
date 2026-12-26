@@ -66,7 +66,7 @@ public sealed class BriefingTests
         (await ada.PutAsJsonAsync("/api/workspaces/acme/channel", Channel(Weekdays, Mondays))).StatusCode.Should().Be(HttpStatusCode.OK);
         (await SayAsync(vera, "Hello")).StatusCode.Should().Be(HttpStatusCode.Forbidden);
         (await SayAsync(bob, new string('x', 501))).StatusCode.Should().Be(HttpStatusCode.BadRequest);
-        (await SayAsync(bob, "  The first one is ours. ")).StatusCode.Should().Be(HttpStatusCode.OK);
+        (await SayAsync(bob, "  The first one\u0000 is ours.\u0007 ")).StatusCode.Should().Be(HttpStatusCode.OK);
         var waiting = await vera.GetFromJsonAsync<JsonElement>("/api/workspaces/acme/briefing");
         waiting.GetProperty("nextAt").GetDateTimeOffset().Should().BeAfter(DateTimeOffset.UtcNow.AddMinutes(-5));
         waiting.GetProperty("comment").ToString().Should().Be("""{"text":"The first one is ours.","by":"Bob"}""");

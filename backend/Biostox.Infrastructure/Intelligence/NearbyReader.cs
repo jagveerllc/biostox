@@ -57,9 +57,10 @@ internal sealed class NearbyReader(IntelligenceDbContext db) : INearbyReader
         return rows.Select(r => new StudyPlace(r.Key, r.Label)).ToList();
     }
 
-    public Task<string> LabelAsync(string placeKey, CancellationToken cancellationToken) =>
-        db.DevelopmentPlaces.Where(p => p.PlaceKey == placeKey).GroupBy(p => p.Label).OrderByDescending(g => g.Count()).ThenBy(g => g.Key)
-            .Select(g => g.Key).FirstAsync(cancellationToken);
+    // A source may have dropped the place since it was chosen. Then its position has to do.
+    public async Task<string> LabelAsync(string placeKey, CancellationToken cancellationToken) =>
+        await db.DevelopmentPlaces.Where(p => p.PlaceKey == placeKey).GroupBy(p => p.Label).OrderByDescending(g => g.Count()).ThenBy(g => g.Key)
+            .Select(g => g.Key).FirstOrDefaultAsync(cancellationToken) ?? placeKey;
 
     private static string WithoutAccents(string text) =>
         string.Concat(text.Normalize(NormalizationForm.FormD).Where(c => CharUnicodeInfo.GetUnicodeCategory(c) != UnicodeCategory.NonSpacingMark));
