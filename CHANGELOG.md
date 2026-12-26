@@ -3,7 +3,7 @@
 What changed in each release, for the people who use Biostox, for agents and for self-hosters. A release's section
 here is its release notes.
 
-## 0.32.1 (2026-12-26)
+## 0.32.1 (2026-12-27)
 
 - The keys for Finnhub and Polygon go only to those two, also when an answer leads to another site.
 - A price with an impossible time, or without a number, no longer keeps the other companies from getting theirs.
