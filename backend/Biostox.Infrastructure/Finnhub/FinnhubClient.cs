@@ -3,6 +3,8 @@ using Biostox.Infrastructure.MarketData;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 using System.Text.Json;
+using Jagveer.Platform.Runtime.Outbound;
+using static Biostox.Infrastructure.MarketData.ProviderRequests;
 
 namespace Biostox.Infrastructure.Finnhub;
 
@@ -13,23 +15,18 @@ namespace Biostox.Infrastructure.Finnhub;
 /// </summary>
 public class FinnhubClient : IFinnhubClient
 {
-    private readonly HttpClient _httpClient;
+    private readonly OutboundHttp _http;
     private readonly FinnhubOptions _options;
     private readonly RequestPacer _pacer;
     private readonly ILogger<FinnhubClient> _logger;
 
-    private static readonly JsonSerializerOptions JsonOptions = new()
-    {
-        PropertyNameCaseInsensitive = true
-    };
-
     public FinnhubClient(
-        HttpClient httpClient,
+        OutboundHttp http,
         IOptions<FinnhubOptions> options,
         RequestPacer pacer,
         ILogger<FinnhubClient> logger)
     {
-        _httpClient = httpClient;
+        _http = http;
         _options = options.Value;
         _pacer = pacer;
         _logger = logger;
@@ -44,28 +41,23 @@ public class FinnhubClient : IFinnhubClient
 
         try
         {
-            var url = $"{_options.BaseUrl}/quote?symbol={Uri.EscapeDataString(symbol)}";
-            using var response = await SendAsync(url, cancellationToken);
-            response.EnsureSuccessStatusCode();
-
-            var json = await response.Content.ReadAsStringAsync(cancellationToken);
-            using var doc = JsonDocument.Parse(json);
+            using var doc = await AskAsync($"quote?symbol={Uri.EscapeDataString(symbol)}", cancellationToken);
             var root = doc.RootElement;
 
             // Finnhub returns all zeros when symbol not found
-            var c = GetDecimal(root, "c");
-            if (c == 0 && GetDecimal(root, "pc") == 0)
+            var c = Decimal(root, "c");
+            if (c == 0 && Decimal(root, "pc") == 0)
                 return null;
 
             return new FinnhubQuote(
                 CurrentPrice: c,
-                Change: GetDecimal(root, "d"),
-                ChangePercent: GetDecimal(root, "dp"),
-                High: GetDecimal(root, "h"),
-                Low: GetDecimal(root, "l"),
-                Open: GetDecimal(root, "o"),
-                PreviousClose: GetDecimal(root, "pc"),
-                Timestamp: GetLong(root, "t"));
+                Change: Decimal(root, "d"),
+                ChangePercent: Decimal(root, "dp"),
+                High: Decimal(root, "h"),
+                Low: Decimal(root, "l"),
+                Open: Decimal(root, "o"),
+                PreviousClose: Decimal(root, "pc"),
+                Timestamp: Whole(root, "t"));
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
@@ -85,12 +77,8 @@ public class FinnhubClient : IFinnhubClient
 
         try
         {
-            var url = $"{_options.BaseUrl}/stock/candle?symbol={Uri.EscapeDataString(symbol)}&resolution={Uri.EscapeDataString(resolution)}&from={from}&to={to}";
-            using var response = await SendAsync(url, cancellationToken);
-            response.EnsureSuccessStatusCode();
-
-            var json = await response.Content.ReadAsStringAsync(cancellationToken);
-            using var doc = JsonDocument.Parse(json);
+            using var doc = await AskAsync(
+                $"stock/candle?symbol={Uri.EscapeDataString(symbol)}&resolution={Uri.EscapeDataString(resolution)}&from={from}&to={to}", cancellationToken);
             var root = doc.RootElement;
 
             var status = GetString(root, "s") ?? "";
@@ -98,12 +86,12 @@ public class FinnhubClient : IFinnhubClient
                 return null;
 
             return new FinnhubCandleData(
-                Close: GetDecimalArray(root, "c"),
-                High: GetDecimalArray(root, "h"),
-                Low: GetDecimalArray(root, "l"),
-                Open: GetDecimalArray(root, "o"),
-                Timestamps: GetLongArray(root, "t"),
-                Volume: GetLongArray(root, "v"),
+                Close: Column(root, "c", Decimal),
+                High: Column(root, "h", Decimal),
+                Low: Column(root, "l", Decimal),
+                Open: Column(root, "o", Decimal),
+                Timestamps: Column(root, "t", Whole),
+                Volume: Column(root, "v", Whole),
                 Status: status);
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
@@ -117,45 +105,14 @@ public class FinnhubClient : IFinnhubClient
         }
     }
 
-    // =========================================================================
-    // HTTP and JSON helpers
-    // =========================================================================
-
-    // A timeout (HttpClient.Timeout) is a cancellation the caller didn't ask for: each method logs it and returns
-    // no data, like any other failure. Only the caller's own cancellation propagates.
-    private Task<HttpResponseMessage> SendAsync(string url, CancellationToken cancellationToken) => _pacer.SendAsync(async () =>
-    {
-        using var request = new HttpRequestMessage(HttpMethod.Get, url);
-        request.Headers.TryAddWithoutValidation("X-Finnhub-Token", _options.ApiKey);
-        return await _httpClient.SendAsync(request, cancellationToken);
-    }, cancellationToken);
+    // Only the caller's own cancellation propagates. Whatever else goes wrong, a timeout included, each method logs and returns no data.
+    private Task<JsonDocument> AskAsync(string path, CancellationToken cancellationToken) =>
+        GetAsync(_http, _pacer, $"{_options.BaseUrl.TrimEnd('/')}/{path}", new("X-Finnhub-Token", _options.ApiKey), cancellationToken);
 
     private static string? GetString(JsonElement el, string prop)
         => el.TryGetProperty(prop, out var v) && v.ValueKind == JsonValueKind.String ? v.GetString() : null;
 
-    private static decimal GetDecimal(JsonElement el, string prop)
-    {
-        if (!el.TryGetProperty(prop, out var v)) return 0;
-        return v.ValueKind == JsonValueKind.Number ? v.GetDecimal() : 0;
-    }
-
-    private static long GetLong(JsonElement el, string prop)
-    {
-        if (!el.TryGetProperty(prop, out var v)) return 0;
-        return v.ValueKind == JsonValueKind.Number ? v.GetInt64() : 0;
-    }
-
-    private static IReadOnlyList<decimal> GetDecimalArray(JsonElement el, string prop)
-    {
-        if (!el.TryGetProperty(prop, out var v) || v.ValueKind != JsonValueKind.Array)
-            return Array.Empty<decimal>();
-        return v.EnumerateArray().Select(x => x.GetDecimal()).ToList();
-    }
-
-    private static IReadOnlyList<long> GetLongArray(JsonElement el, string prop)
-    {
-        if (!el.TryGetProperty(prop, out var v) || v.ValueKind != JsonValueKind.Array)
-            return Array.Empty<long>();
-        return v.EnumerateArray().Select(x => x.GetInt64()).ToList();
-    }
+    // Every column has one value for each day, so an unusable one stays in its place, as 0.
+    private static List<T> Column<T>(JsonElement el, string prop, Func<JsonElement, T> read) =>
+        el.TryGetProperty(prop, out var v) && v.ValueKind == JsonValueKind.Array ? v.EnumerateArray().Select(read).ToList() : [];
 }

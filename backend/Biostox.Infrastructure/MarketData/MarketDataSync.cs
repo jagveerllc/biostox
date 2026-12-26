@@ -57,7 +57,7 @@ public sealed class MarketDataSync(IntelligenceDbContext db, IFinnhubClient finn
             }
 
             var now = clock.GetUtcNow();
-            var asOf = quote.Timestamp > 0 ? DateTimeOffset.FromUnixTimeSeconds(quote.Timestamp) : now;
+            var asOf = At(quote.Timestamp, now) ?? now;
             if (existing is null)
                 db.MarketQuotes.Add(new MarketQuote(issuer.Symbol, quote.CurrentPrice, quote.Change, quote.ChangePercent, currency, asOf,
                     MarketProviders.Finnhub, now));
@@ -100,7 +100,7 @@ public sealed class MarketDataSync(IntelligenceDbContext db, IFinnhubClient finn
             var candles = provider == MarketProviders.Polygon
                 ? await polygon.GetCandlesAsync(symbol, "D", fromSeconds, now.ToUnixTimeSeconds(), cancellationToken)
                 : await finnhub.GetCandlesAsync(symbol, "D", fromSeconds, now.ToUnixTimeSeconds(), cancellationToken);
-            var bars = Bars(symbol, candles, provider, from);
+            var bars = Bars(symbol, candles, provider, from, now);
             if (bars.Count == 0)
             {
                 failed++;
@@ -130,18 +130,23 @@ public sealed class MarketDataSync(IntelligenceDbContext db, IFinnhubClient finn
             db.DevelopmentIssuers.Any(d => d.Symbol == i.Symbol) ||
             db.Follows.Any(f => f.TargetKind == FollowKind.Company && f.TargetId == i.Symbol));
 
-    private static List<MarketBar> Bars(string symbol, FinnhubCandleData? candles, string provider, DateOnly from)
+    private static List<MarketBar> Bars(string symbol, FinnhubCandleData? candles, string provider, DateOnly from, DateTimeOffset now)
     {
         if (candles is null || candles.Timestamps.Count != candles.Close.Count)
             return [];
         return candles.Timestamps.Zip(candles.Close)
-            .Where(p => p.Second > 0)
-            .Select(p => (Date: DateOnly.FromDateTime(DateTimeOffset.FromUnixTimeSeconds(p.First).UtcDateTime), Close: p.Second))
+            .Select(p => (At: At(p.First, now), Close: p.Second))
+            .Where(p => p.At is not null && p.Close > 0)
+            .Select(p => (Date: DateOnly.FromDateTime(p.At!.Value.UtcDateTime), p.Close))
             .Where(p => p.Date >= from)
             .GroupBy(p => p.Date).Select(g => g.Last())
             .Select(p => new MarketBar(symbol, p.Date, p.Close, provider))
             .ToList();
     }
+
+    /// <summary>When a price is from. Null for a time that no price can have: none, or one that is still to come.</summary>
+    private static DateTimeOffset? At(long seconds, DateTimeOffset now) =>
+        seconds > 0 && seconds <= now.AddDays(1).ToUnixTimeSeconds() ? DateTimeOffset.FromUnixTimeSeconds(seconds) : null;
 
     private Task ReplaceBarsAsync(string symbol, IReadOnlyList<MarketBar> bars, CancellationToken cancellationToken) =>
         db.Database.CreateExecutionStrategy().ExecuteAsync(async () =>

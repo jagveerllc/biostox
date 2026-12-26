@@ -3,6 +3,8 @@ using Biostox.Infrastructure.MarketData;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 using System.Text.Json;
+using Jagveer.Platform.Runtime.Outbound;
+using static Biostox.Infrastructure.MarketData.ProviderRequests;
 
 namespace Biostox.Infrastructure.Polygon;
 
@@ -12,18 +14,18 @@ namespace Biostox.Infrastructure.Polygon;
 /// </summary>
 public class PolygonClient : IPolygonClient
 {
-    private readonly HttpClient _httpClient;
+    private readonly OutboundHttp _http;
     private readonly PolygonOptions _options;
     private readonly RequestPacer _pacer;
     private readonly ILogger<PolygonClient> _logger;
 
     public PolygonClient(
-        HttpClient httpClient,
+        OutboundHttp http,
         IOptions<PolygonOptions> options,
         RequestPacer pacer,
         ILogger<PolygonClient> logger)
     {
-        _httpClient = httpClient;
+        _http = http;
         _options = options.Value;
         _pacer = pacer;
         _logger = logger;
@@ -46,24 +48,12 @@ public class PolygonClient : IPolygonClient
             var fromMs = from * 1000;
             var toMs = to * 1000;
 
-            var url = $"{_options.BaseUrl}/v2/aggs/ticker/{Uri.EscapeDataString(symbol)}" +
+            var url = $"{_options.BaseUrl.TrimEnd('/')}/v2/aggs/ticker/{Uri.EscapeDataString(symbol)}" +
                       $"/range/{multiplier}/{timespan}/{fromMs}/{toMs}" +
                       "?adjusted=true&sort=asc&limit=5000";
 
-            using var response = await _pacer.SendAsync(async () =>
-            {
-                using var request = new HttpRequestMessage(HttpMethod.Get, url);
-                request.Headers.Authorization = new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer", _options.ApiKey);
-                return await _httpClient.SendAsync(request, cancellationToken);
-            }, cancellationToken);
-            response.EnsureSuccessStatusCode();
-
-            var json = await response.Content.ReadAsStringAsync(cancellationToken);
-            using var doc = JsonDocument.Parse(json);
-            var root = doc.RootElement;
-
-            var resultsCount = root.TryGetProperty("resultsCount", out var rc) ? rc.GetInt32() : 0;
-            if (resultsCount == 0 || !root.TryGetProperty("results", out var results))
+            using var doc = await GetAsync(_http, _pacer, url, new("Authorization", $"Bearer {_options.ApiKey}"), cancellationToken);
+            if (!doc.RootElement.TryGetProperty("results", out var results) || results.ValueKind != JsonValueKind.Array)
                 return null;
 
             var closes = new List<decimal>();
@@ -73,16 +63,18 @@ public class PolygonClient : IPolygonClient
             var timestamps = new List<long>();
             var volumes = new List<long>();
 
-            foreach (var bar in results.EnumerateArray())
+            foreach (var bar in results.EnumerateArray().Where(bar => bar.ValueKind == JsonValueKind.Object))
             {
-                closes.Add(bar.TryGetProperty("c", out var c) ? c.GetDecimal() : 0);
-                highs.Add(bar.TryGetProperty("h", out var h) ? h.GetDecimal() : 0);
-                lows.Add(bar.TryGetProperty("l", out var l) ? l.GetDecimal() : 0);
-                opens.Add(bar.TryGetProperty("o", out var o) ? o.GetDecimal() : 0);
+                closes.Add(Decimal(bar, "c"));
+                highs.Add(Decimal(bar, "h"));
+                lows.Add(Decimal(bar, "l"));
+                opens.Add(Decimal(bar, "o"));
                 // Convert Polygon millisecond timestamps to seconds
-                timestamps.Add(bar.TryGetProperty("t", out var t) ? t.GetInt64() / 1000 : 0);
-                volumes.Add(bar.TryGetProperty("v", out var v) ? (long)v.GetDouble() : 0);
+                timestamps.Add(Whole(bar, "t") / 1000);
+                volumes.Add(Whole(bar, "v"));
             }
+            if (closes.Count == 0)
+                return null;
 
             return new FinnhubCandleData(
                 Close: closes,
@@ -93,7 +85,7 @@ public class PolygonClient : IPolygonClient
                 Volume: volumes,
                 Status: "ok");
         }
-        // A timeout (HttpClient.Timeout) is logged like any other failure; only the caller's cancellation propagates.
+        // A timeout is logged like any other failure; only the caller's cancellation propagates.
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
             throw;

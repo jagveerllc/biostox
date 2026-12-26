@@ -59,7 +59,7 @@ services.AddEndpointsApiExplorer().AddSwaggerGen();
 services.AddBiostoxDatabase(config);
 services.AddBiostoxExplore();
 services.AddBiostoxCatalogs(config);
-services.AddBiostoxMarketData(config, role.RunsWorker());
+services.AddOutbound(config).AddBiostoxMarketData(config, role.RunsWorker());
 if (await builder.MigrateOnlyAsync(BiostoxDatabase.ImportAsync)) return;
 
 services
@@ -68,7 +68,6 @@ services
     .AddHandlers(typeof(ListWorkspaces).Assembly)
     .AddAccounts<WorkspacesDbContext>(config, "biostox")
     .AddPurchases(config, part => part == StartAssistantTurn.Part)
-    .AddOutbound(config)
     .AddAppSecret(config)
     .AddChannels<WorkspacesDbContext>()
     .AddRateLimits(config);

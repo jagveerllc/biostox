@@ -1,5 +1,6 @@
 using System.Net;
 using Biostox.Application.Markets;
+using Jagveer.Platform.Runtime.Outbound;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 
@@ -44,16 +45,15 @@ public sealed class RequestPacer
     /// <see cref="MaxAttempts"/> times: a company that was refused shouldn't wait for the next pass.
     /// <paramref name="send"/> makes a new request each time.
     /// </summary>
-    public async Task<HttpResponseMessage> SendAsync(Func<Task<HttpResponseMessage>> send, CancellationToken cancellationToken)
+    public async Task<OutboundResponse> SendAsync(Func<Task<OutboundResponse>> send, CancellationToken cancellationToken)
     {
         for (var attempt = 1; ; attempt++)
         {
             await WaitAsync(cancellationToken);
             var response = await send();
             Heed(response);
-            if (response.StatusCode != HttpStatusCode.TooManyRequests || attempt == MaxAttempts)
+            if (response.Status != HttpStatusCode.TooManyRequests || attempt == MaxAttempts)
                 return response;
-            response.Dispose();
         }
     }
 
@@ -61,12 +61,12 @@ public sealed class RequestPacer
     /// After a 429, nobody asks again for as long as the provider says, at most <see cref="MaxPause"/>: others may use the
     /// same key, and asking on would only be refused too.
     /// </summary>
-    private void Heed(HttpResponseMessage response)
+    private void Heed(OutboundResponse response)
     {
-        if (response.StatusCode != HttpStatusCode.TooManyRequests)
+        if (response.Status != HttpStatusCode.TooManyRequests)
             return;
 
-        var wait = response.Headers.RetryAfter?.Delta is { } asked && asked < MaxPause ? asked : MaxPause;
+        var wait = response.RetryAfter is { } asked && asked < MaxPause ? asked : MaxPause;
         lock (_lock)
         {
             var until = _time.GetUtcNow() + wait;
