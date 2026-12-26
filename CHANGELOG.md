@@ -1,7 +1,7 @@
 # Changelog
 
 What changed in each release, for the people who use Biostox, for agents and for self-hosters. A release's section
-here is its release notes. Releases before 0.3.1 have their notes on GitHub only.
+here is its release notes.
 
 ## Unreleased
 
