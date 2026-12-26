@@ -21,6 +21,7 @@ x-e2e-environment: &e2e-environment
   Outbound__AllowedHosts__0: stub-sources
   Outbound__AllowedHosts__1: stub-sec
   Outbound__AllowedHosts__2: stub-pubmed
+  Outbound__AllowedHosts__3: stub-markets
   Finnhub__ApiKey: e2e-stub-key
   Finnhub__BaseUrl: http://stub-markets:8080/finnhub
   Finnhub__RequestsPerMinute: "0"

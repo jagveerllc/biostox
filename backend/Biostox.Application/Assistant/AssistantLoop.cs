@@ -80,6 +80,9 @@ public sealed class AssistantLoop(IAssistantModel model, IAssistantTools tools, 
 
     private const int CharsPerToken = 4;
 
+    /// <summary>No text has fewer. A provider that counts more has counted something else too, and the results must stay readable.</summary>
+    private const double MinCharsPerToken = 0.5;
+
     /// <summary>The records an unfinished turn lists.</summary>
     private const int MaxFound = 10;
 
@@ -137,7 +140,7 @@ public sealed class AssistantLoop(IAssistantModel model, IAssistantTools tools, 
             if (reply.Usage is { Input: > 0 } counted)
             {
                 estimate = counted.Input;
-                charsPerToken = Math.Min(CharsPerToken, (double)characters / estimate);
+                charsPerToken = Math.Clamp((double)characters / estimate, MinCharsPerToken, CharsPerToken);
             }
             promptTokens += estimate;
 
@@ -248,6 +251,8 @@ public sealed class AssistantLoop(IAssistantModel model, IAssistantTools tools, 
     {
         if (text.Length <= maxChars)
             return (text, false);
+        if (maxChars <= 0)
+            return ("…", true);
         var end = text.LastIndexOf('\n', maxChars - 1);
         if (end < maxChars / 2)
         {

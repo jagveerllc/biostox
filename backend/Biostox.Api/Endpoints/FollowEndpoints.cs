@@ -87,6 +87,7 @@ public sealed record FollowNamesRequest(IReadOnlyList<string>? Names = null, boo
 [JsonUnmappedMemberHandling(JsonUnmappedMemberHandling.Disallow)]
 public sealed record NewReviewRequest(string? Id = null, string? Kind = null, DateTimeOffset? UpTo = null);
 
+[JsonUnmappedMemberHandling(JsonUnmappedMemberHandling.Disallow)]
 public sealed record NewSeenRequest(DateTimeOffset? UpTo = null);
 
 [JsonUnmappedMemberHandling(JsonUnmappedMemberHandling.Disallow)]

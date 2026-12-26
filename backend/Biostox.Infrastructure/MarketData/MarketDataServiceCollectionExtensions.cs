@@ -2,35 +2,31 @@ using Biostox.Application.Markets;
 using Biostox.Infrastructure.Finnhub;
 using Biostox.Infrastructure.Iex;
 using Biostox.Infrastructure.Polygon;
+using Jagveer.Platform.Runtime.Outbound;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
-using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 
 namespace Biostox.Infrastructure.MarketData;
 
 public static class MarketDataServiceCollectionExtensions
 {
-    // Both clients buffer the whole response (the default ResponseContentRead), so the timeout covers the body
-    // too, and the buffer size caps it.
-    private static readonly TimeSpan RequestTimeout = TimeSpan.FromSeconds(15);
-    internal const int MaxResponseBytes = 8 * 1024 * 1024;
-
     /// <summary>
     /// Markets: the Finnhub (quotes) and Polygon (daily closes) clients, each paced to its <c>RequestsPerMinute</c>;
     /// <c>Markets:Issuers</c>; the Markets read side; and, when <paramref name="runsWorker"/>, the worker that caches the
     /// prices. Every provider is optional: without one nothing is asked and the Markets lens shows companies without prices.
+    /// The clients ask through <see cref="OutboundHttp"/>, which is added apart.
     /// </summary>
     public static IServiceCollection AddBiostoxMarketData(this IServiceCollection services, IConfiguration configuration, bool runsWorker)
     {
         services.AddOptions<FinnhubOptions>()
             .Bind(configuration.GetSection(FinnhubOptions.SectionName))
-            .Validate(o => IsHttpUrl(o.BaseUrl), "Finnhub:BaseUrl must be an absolute http(s) URL.")
+            .Validate<IOptions<OutboundOptions>>((o, outbound) => MayGetKeys(o.BaseUrl, outbound.Value), "Finnhub:BaseUrl must be an https:// URL, or an http:// one of a host in Outbound:AllowedHosts.")
             .Validate(o => o.RequestsPerMinute >= 0, "Finnhub:RequestsPerMinute must be 0 (no limit) or more.")
             .ValidateOnStart();
         services.AddOptions<PolygonOptions>()
             .Bind(configuration.GetSection(PolygonOptions.SectionName))
-            .Validate(o => IsHttpUrl(o.BaseUrl), "Polygon:BaseUrl must be an absolute http(s) URL.")
+            .Validate<IOptions<OutboundOptions>>((o, outbound) => MayGetKeys(o.BaseUrl, outbound.Value), "Polygon:BaseUrl must be an https:// URL, or an http:// one of a host in Outbound:AllowedHosts.")
             .Validate(o => o.RequestsPerMinute >= 0, "Polygon:RequestsPerMinute must be 0 (no limit) or more.")
             .ValidateOnStart();
 
@@ -41,18 +37,8 @@ public static class MarketDataServiceCollectionExtensions
 
         // One pacer per provider for the whole process: every request to a provider shares its budget.
         services.AddSingleton<MarketDataPacers>();
-        services.AddHttpClient<IFinnhubClient, FinnhubClient>((http, sp) => new FinnhubClient(
-                http,
-                sp.GetRequiredService<IOptions<FinnhubOptions>>(),
-                sp.GetRequiredService<MarketDataPacers>().Finnhub,
-                sp.GetRequiredService<ILogger<FinnhubClient>>()))
-            .ConfigureHttpClient(Configure);
-        services.AddHttpClient<IPolygonClient, PolygonClient>((http, sp) => new PolygonClient(
-                http,
-                sp.GetRequiredService<IOptions<PolygonOptions>>(),
-                sp.GetRequiredService<MarketDataPacers>().Polygon,
-                sp.GetRequiredService<ILogger<PolygonClient>>()))
-            .ConfigureHttpClient(Configure);
+        services.AddTransient<IFinnhubClient>(sp => ActivatorUtilities.CreateInstance<FinnhubClient>(sp, sp.GetRequiredService<MarketDataPacers>().Finnhub));
+        services.AddTransient<IPolygonClient>(sp => ActivatorUtilities.CreateInstance<PolygonClient>(sp, sp.GetRequiredService<MarketDataPacers>().Polygon));
 
         services.AddOptions<MarketsOptions>().Bind(configuration.GetSection(MarketsOptions.SectionName)).ValidateOnStart();
         services.AddSingleton<IValidateOptions<MarketsOptions>, MarketsOptionsValidator>();
@@ -75,11 +61,10 @@ public static class MarketDataServiceCollectionExtensions
         return services.AddScoped<FilePrices>().AddHostedService<FilePricesWorker>();
     }
 
-    private static void Configure(HttpClient client)
-    {
-        client.Timeout = RequestTimeout;
-        client.MaxResponseContentBufferSize = MaxResponseBytes;
-    }
+    // Every request has the key in it.
+    private static bool MayGetKeys(string? value, OutboundOptions outbound) =>
+        IsHttpUrl(value) && new Uri(value!) is var uri &&
+        (uri.Scheme == Uri.UriSchemeHttps || outbound.AllowedHosts?.Contains(uri.IdnHost, StringComparer.OrdinalIgnoreCase) == true);
 
     private static bool IsHttpUrl(string? value) =>
         Uri.TryCreate(value, UriKind.Absolute, out var uri) &&

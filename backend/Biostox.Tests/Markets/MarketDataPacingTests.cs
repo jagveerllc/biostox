@@ -6,8 +6,10 @@ using Biostox.Application.Markets;
 using Biostox.Infrastructure.Finnhub;
 using Biostox.Infrastructure.MarketData;
 using Biostox.Infrastructure.Polygon;
+using Biostox.Tests.Ingestion;
 using Biostox.Tests.TestSupport;
 using FluentAssertions;
+using Jagveer.Platform.Runtime.Outbound;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
@@ -48,29 +50,32 @@ public class MarketDataPacingTests
     }
 
     [Theory]
-    [InlineData(null, 30)]
-    [InlineData(5, 5)]
-    [InlineData(600, 30)]
-    public async Task ARefusedRequest_IsSentAgain_WhenTheProviderSays(int? retryAfter, int expected)
+    [InlineData(null, false, 30)]
+    [InlineData(5, false, 5)]
+    [InlineData(600, false, 30)]
+    [InlineData(5, true, 5)]
+    [InlineData(-5, true, 0)]
+    public async Task ARefusedRequest_IsSentAgain_WhenTheProviderSays(int? retryAfter, bool asDate, int expected)
     {
-        foreach (var requestsPerMinute in new[] { 0, 60 })
+        foreach (var requestsPerMinute in new[] { 0, 6000 })
         {
             var clock = new SkippingClock();
             var pacer = new RequestPacer(requestsPerMinute, clock);
             var answers = new Queue<HttpStatusCode>([HttpStatusCode.TooManyRequests, HttpStatusCode.OK]);
             var asked = new List<DateTimeOffset>();
 
-            using var response = await pacer.SendAsync(() =>
+            var response = await pacer.SendAsync(() =>
             {
                 asked.Add(clock.GetUtcNow());
                 var answer = new HttpResponseMessage(answers.Dequeue());
+                answer.Headers.Date = clock.GetUtcNow();
                 if (retryAfter is { } seconds)
-                    answer.Headers.RetryAfter = new RetryConditionHeaderValue(TimeSpan.FromSeconds(seconds));
-                return Task.FromResult(answer);
+                    answer.Headers.RetryAfter = asDate ? new(clock.GetUtcNow().AddSeconds(seconds)) : new RetryConditionHeaderValue(TimeSpan.FromSeconds(seconds));
+                return Task.FromResult(new OutboundResponse(answer.StatusCode, new Uri("https://provider.example/"), [], answer.Headers, answer.Content.Headers));
             }, CancellationToken.None);
 
-            response.StatusCode.Should().Be(HttpStatusCode.OK);
-            (asked[1] - asked[0]).Should().Be(TimeSpan.FromSeconds(expected));
+            response.Status.Should().Be(HttpStatusCode.OK);
+            (asked[1] - asked[0]).Should().BeCloseTo(TimeSpan.FromSeconds(expected), pacer.Interval);
         }
     }
 
@@ -82,7 +87,7 @@ public class MarketDataPacingTests
         refusing.Requests.Should().HaveCount(RequestPacer.MaxAttempts);
 
         refusing = new FakeHttpMessageHandler(_ => new HttpResponseMessage(HttpStatusCode.TooManyRequests));
-        (await new PolygonClient(new HttpClient(refusing), Options.Create(new PolygonOptions { ApiKey = "p" }),
+        (await new PolygonClient(Recorded.Http(refusing), Options.Create(new PolygonOptions { ApiKey = "p" }),
             new RequestPacer(0, new SkippingClock()), NullLogger<PolygonClient>.Instance).GetCandlesAsync("MRNA", "D", 1, 2)).Should().BeNull();
         refusing.Requests.Should().HaveCount(RequestPacer.MaxAttempts);
 
@@ -93,7 +98,7 @@ public class MarketDataPacingTests
         RequestPacer.LevelOf(new HttpRequestException(null, null, HttpStatusCode.TooManyRequests)).Should().Be(LogLevel.Debug);
         RequestPacer.LevelOf(new HttpRequestException(null, null, HttpStatusCode.BadGateway)).Should().Be(LogLevel.Warning);
 
-        static FinnhubClient Finnhub(HttpMessageHandler handler) => new(new HttpClient(handler),
+        static FinnhubClient Finnhub(HttpMessageHandler handler) => new(Recorded.Http(handler),
             Options.Create(new FinnhubOptions { ApiKey = "f" }), new RequestPacer(0, new SkippingClock()), NullLogger<FinnhubClient>.Instance);
     }
 
@@ -153,7 +158,7 @@ public class MarketDataPacingTests
     {
         var handler = FakeHttpMessageHandler.Json(HttpStatusCode.OK, "{}");
         using var services = Services(new Dictionary<string, string?> { ["Finnhub:ApiKey"] = "f" },
-            s => s.AddHttpClient(nameof(IFinnhubClient)).ConfigurePrimaryHttpMessageHandler(() => handler));
+            s => s.AddHttpClient(OutboundHttp.ClientName).ConfigurePrimaryHttpMessageHandler(() => handler));
 
         services.GetRequiredService<IFinnhubClient>().Should().NotBeSameAs(services.GetRequiredService<IFinnhubClient>());
         var pacer = services.GetRequiredService<MarketDataPacers>().Finnhub;
@@ -169,7 +174,7 @@ public class MarketDataPacingTests
         var handler = new FakeHttpMessageHandler(_ => throw new TaskCanceledException(
             "The request was canceled due to the configured HttpClient.Timeout of 15 seconds elapsing.",
             new TimeoutException()));
-        var client = new FinnhubClient(new HttpClient(handler), Options.Create(new FinnhubOptions { ApiKey = "f" }),
+        var client = new FinnhubClient(Recorded.Http(handler), Options.Create(new FinnhubOptions { ApiKey = "f" }),
             new RequestPacer(0), NullLogger<FinnhubClient>.Instance);
 
         (await client.GetQuoteAsync("MRNA")).Should().BeNull();
@@ -180,7 +185,7 @@ public class MarketDataPacingTests
     public async Task PolygonClient_TimeoutIsLoggedAndReturnsNoData()
     {
         var handler = new FakeHttpMessageHandler(_ => throw new TaskCanceledException("timed out", new TimeoutException()));
-        var client = new PolygonClient(new HttpClient(handler), Options.Create(new PolygonOptions { ApiKey = "p" }),
+        var client = new PolygonClient(Recorded.Http(handler), Options.Create(new PolygonOptions { ApiKey = "p" }),
             new RequestPacer(0), NullLogger<PolygonClient>.Instance);
 
         (await client.GetCandlesAsync("MRNA", "D", 1, 2)).Should().BeNull();
@@ -190,7 +195,7 @@ public class MarketDataPacingTests
     public async Task FinnhubClient_CallerCancellationStillPropagates()
     {
         using var stopping = new CancellationTokenSource(TimeSpan.FromMilliseconds(200));
-        var client = new FinnhubClient(new HttpClient(new HangingHandler()),
+        var client = new FinnhubClient(Recorded.Http(new HangingHandler()),
             Options.Create(new FinnhubOptions { ApiKey = "f" }), new RequestPacer(0), NullLogger<FinnhubClient>.Instance);
 
         var act = () => client.GetQuoteAsync("MRNA", stopping.Token);
@@ -200,9 +205,11 @@ public class MarketDataPacingTests
 
     private static ServiceProvider Services(Dictionary<string, string?> settings, Action<IServiceCollection>? configure = null)
     {
+        var configuration = new ConfigurationBuilder().AddInMemoryCollection(settings).Build();
         var services = new ServiceCollection()
             .AddLogging()
-            .AddBiostoxMarketData(new ConfigurationBuilder().AddInMemoryCollection(settings).Build(), runsWorker: false);
+            .AddOutbound(configuration)
+            .AddBiostoxMarketData(configuration, runsWorker: false);
         configure?.Invoke(services);
         return services.BuildServiceProvider();
     }

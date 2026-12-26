@@ -1,3 +1,4 @@
+using Biostox.Application.Common;
 using Biostox.Application.Workspaces;
 using Biostox.Domain.Workspaces;
 using MediatR;
@@ -43,7 +44,7 @@ public sealed class BriefingHandlers(WorkspaceAccess access, IWorkspaceStore peo
     {
         var caller = await access.RequireAsync(request.Sub, request.Slug, WorkspacePermission.EditContent, cancellationToken);
         var briefing = await briefings.GetAsync(caller.Workspace.Id, cancellationToken);
-        briefing.Say(caller.User.Id, request.Text);
+        briefing.Say(caller.User.Id, UntrustedText.Clean(request.Text ?? ""));
         var view = await ViewAsync(briefing, cancellationToken);
         if (view is { NextAt: null, Comment: not null })
             throw new RuleException(409, "This workspace posts no briefings, so there is none to comment on.");

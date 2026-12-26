@@ -330,6 +330,7 @@ public sealed class FollowsApiTests
         // However old the marker, New looks back at most a year.
         var marker = await OkAsync(await alice.PostAsJsonAsync($"{w}/new/seen", new { upTo = "2025-06-01T00:00:00+02:00" }));
         marker.GetProperty("seenUpTo").GetDateTimeOffset().Should().Be(DateTimeOffset.Parse("2025-05-31T22:00:00Z"));
+        (await alice.PostAsJsonAsync($"{w}/new/seen", new { until = "2026-06-01T00:00:00Z" })).StatusCode.Should().Be(HttpStatusCode.BadRequest, "it has no such field");
         (await OkAsync(await alice.GetAsync($"{w}/new/count"))).GetProperty("count").GetInt32().Should().Be(count);
 
         var response = await alice.GetAsync($"{w}/new?limit=5");

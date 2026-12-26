@@ -71,6 +71,28 @@ public sealed class MarketDataSyncTests
     }
 
     [PostgresFact]
+    public async Task ATimeThatNoPriceCanHave_CostsNoOtherCompanyItsPrices()
+    {
+        await using var world = await ExploreWorld.CreateAsync();
+        var (finnhub, polygon) = (new FakeFinnhub(), new FakePolygon());
+        await using (var db = world.Context())
+            foreach (var symbol in await db.Issuers.Select(i => i.Symbol).ToListAsync())
+                finnhub.Quotes[symbol] = new FinnhubQuote(10m, 1m, 1m, 11m, 9m, 10m, 9m, symbol == "ABBV" ? QuoteTime.ToUnixTimeSeconds() : long.MaxValue);
+        var today = world.Today;
+        var good = Candles.Daily((today.AddDays(-2), 160m), (today.AddDays(-1), 161m), (today.AddDays(-1), 162m));
+        polygon.Candles["ABBV"] = good with { Timestamps = [long.MinValue, good.Timestamps[1], long.MaxValue] };
+
+        var n = await InUseAsync(world);
+        (await PassAsync(world, finnhub, polygon, s => s.RefreshQuotesAsync(default))).Should().Be(new MarketSyncPass(n, 0, 0));
+        (await PassAsync(world, finnhub, polygon, s => s.RefreshHistoryAsync(skipFresh: false, default))).Should().Be(new MarketSyncPass(1, n - 1, 0));
+
+        (await QuoteAsync(world, "ABBV")).AsOf.Should().Be(QuoteTime);
+        await using var stored = world.Context();
+        (await stored.MarketQuotes.Where(q => q.Symbol != "ABBV").Select(q => q.AsOf).Distinct().ToListAsync()).Should().Equal(world.Clock.GetUtcNow());
+        (await BarsAsync(world, "ABBV")).Should().ContainSingle().Which.Should().BeEquivalentTo(new { Date = today.AddDays(-1), Close = 161m });
+    }
+
+    [PostgresFact]
     public async Task Quotes_NeedFinnhub_AndListingsOutsideTheUsHaveNoCurrency()
     {
         await using var world = await ExploreWorld.CreateAsync();

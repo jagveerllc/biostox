@@ -220,6 +220,7 @@ public sealed partial class AssistantApiTests
         await using var w = await WorldAsync(new() { ["Ai:Models:0:Id"] = "scripted-large" });
 
         var response = await w.H.Bob.PostAsJsonAsync($"/api/workspaces/{Team}/assistant/turns", new { question = "Hi", model = "unknown-model" });
+        (await w.H.Bob.PostAsJsonAsync($"/api/workspaces/{Team}/assistant/turns", new { question = "Hi", models = "scripted" })).StatusCode.Should().Be(HttpStatusCode.BadRequest);
         response.StatusCode.Should().Be(HttpStatusCode.BadRequest);
         var problem = await response.Content.ReadFromJsonAsync<JsonElement>();
         problem.GetProperty("type").GetString().Should().Be("invalid-request");

@@ -237,6 +237,7 @@ record names or someone follows:
 - **daily closes** for the last six months once a day, from Polygon. Without
   Polygon they come from IEX if that is on, or else from Finnhub.
 
+A key goes only to its provider, over https, and no redirect takes it anywhere else.
 Requests go one at a time, so the worker stays within `RequestsPerMinute`: 700
 companies at 50 a minute take 14 minutes, and a lower limit makes quotes come
 less often.

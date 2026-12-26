@@ -3,6 +3,14 @@
 What changed in each release, for the people who use Biostox, for agents and for self-hosters. A release's section
 here is its release notes.
 
+## 0.32.1 (2026-12-26)
+
+- The keys for Finnhub and Polygon go only to those two, also when an answer leads to another site.
+- A price with an impossible time, or without a number, no longer keeps the other companies from getting theirs.
+- Ask no longer stops with an error when the model's provider counts far more tokens than the text has.
+- Studies near a place still open when no study runs at that place any more.
+- A question to Ask, and marking New as seen, answer 400 to a field that they don't have, as the other requests do.
+
 ## 0.32.0 (2026-12-26)
 
 - **Prices that you may show to other people.** With `Iex:Enabled` (`config.marketData.iex.enabled`), Markets and the company pages show each

@@ -69,6 +69,7 @@ public sealed class NearbyTrialsTests
         (await FindAsync("Boston")).Should().BeEmpty("no study runs there");
         (await nearby.PlacesAsync("cambridge", 1, default)).Should().Equal(new StudyPlace("42.3751,-71.1056", Cambridge.Label));
         (await nearby.LabelAsync("52.2000,0.1167", default)).Should().Be(CambridgeUk.Label);
+        (await nearby.LabelAsync("1.0000,2.0000", default)).Should().Be("1.0000,2.0000", "no study runs there any more");
     }
 
     private static DraftPlace Site(string label, double latitude, double longitude) =>
