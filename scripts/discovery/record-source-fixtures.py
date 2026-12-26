@@ -26,7 +26,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / 'backend/Biostox.Tests/Ingestion/Recorded'
-AGENT = 'Biostox-Ingestion/1.0 (+https://github.com/jzingh98/biostox)'
+AGENT = 'Biostox-Ingestion/1.0 (+https://github.com/jagveerllc/biostox)'
 
 CTGOV = 'https://clinicaltrials.gov/api/v2/studies'
 CTGOV_FIELDS = ['NCTId', 'BriefTitle', 'OverallStatus', 'WhyStopped', 'Phase', 'StudyType', 'LeadSponsorName', 'LeadSponsorClass',

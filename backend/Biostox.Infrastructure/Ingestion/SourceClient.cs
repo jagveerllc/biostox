@@ -18,7 +18,7 @@ public sealed record SourceLimits(int MaxBytes, TimeSpan Timeout);
 /// </summary>
 public sealed class SourceClient(OutboundHttp http, TimeProvider clock)
 {
-    public const string UserAgent = "Biostox-Ingestion/1.0 (+https://github.com/jzingh98/biostox)";
+    public const string UserAgent = "Biostox-Ingestion/1.0 (+https://github.com/jagveerllc/biostox)";
 
     public static readonly SourceLimits Limits = new(8 * 1024 * 1024, TimeSpan.FromSeconds(60));
 

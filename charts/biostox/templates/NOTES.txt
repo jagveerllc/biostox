@@ -4,4 +4,4 @@ AI: {{ .Values.config.ai.provider }}
 {{- $s := .Values.secrets }}
 Market data: {{ if $s.existingSecret }}finnhub-api-key and polygon-api-key from Secret {{ $s.existingSecret }}, if present{{ else if and $s.finnhubApiKey $s.polygonApiKey }}Finnhub and Polygon{{ else if $s.finnhubApiKey }}Finnhub only (quotes; charts only if your Finnhub plan has daily candles: add polygonApiKey){{ else if $s.polygonApiKey }}Polygon only (daily closes, no live quotes: add finnhubApiKey){{ else }}off (no Finnhub or Polygon API keys){{ end }}
 
-Documentation: https://github.com/jzingh98/biostox/tree/main/docs
+Documentation: https://github.com/jagveerllc/biostox/tree/main/docs
