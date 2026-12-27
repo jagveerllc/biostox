@@ -14,8 +14,8 @@ public sealed record FiledClose(string Symbol, DateOnly Date, decimal Close);
 /// </summary>
 internal static class FailedDeliveries
 {
-    /// <summary>A file has 4 MB.</summary>
-    private const int MaxCharacters = 64 * 1024 * 1024;
+    /// <summary>The longest file to read, unpacked. The SEC's have 3 MB.</summary>
+    internal const int MaxBytes = 32 * 1024 * 1024;
 
     /// <summary>The first and last day of each file from <paramref name="from"/> to <paramref name="today"/>: half a month.</summary>
     public static IEnumerable<(DateOnly First, DateOnly Last)> Files(DateOnly from, DateOnly today)
@@ -41,14 +41,14 @@ internal static class FailedDeliveries
         using var archive = new ZipArchive(new MemoryStream(zip), ZipArchiveMode.Read);
         if (archive.Entries is not [var entry])
             throw new InvalidDataException("The archive should have one file.");
+        // What comes out of an entry is never longer than the length it states.
+        if (entry.Length > MaxBytes)
+            throw new InvalidDataException("The file is too long.");
         using var reader = new StreamReader(entry.Open(), Encoding.Latin1);
         var rows = new List<(string Symbol, DateOnly Settled, decimal Close)>();
         var days = new SortedSet<DateOnly>();
-        var characters = 0;
         while (reader.ReadLine() is { } line)
         {
-            if ((characters += line.Length) > MaxCharacters)
-                throw new InvalidDataException("The file is too long.");
             // SETTLEMENT DATE|CUSIP|SYMBOL|QUANTITY (FAILS)|DESCRIPTION|PRICE, and a price of "." is none.
             var fields = line.Split('|');
             if (fields.Length != 6 || !DateOnly.TryParseExact(fields[0], "yyyyMMdd", CultureInfo.InvariantCulture, DateTimeStyles.None, out var settled))

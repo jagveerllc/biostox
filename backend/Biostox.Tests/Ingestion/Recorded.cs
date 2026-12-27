@@ -30,7 +30,10 @@ internal static class Recorded
 
     /// <summary>The way out of the server, answered by <paramref name="handler"/>.</summary>
     public static OutboundHttp Http(HttpMessageHandler handler) =>
-        new(new OneClient(handler), Microsoft.Extensions.Options.Options.Create(new OutboundOptions()));
+        new(Clients(handler), Microsoft.Extensions.Options.Options.Create(new OutboundOptions()));
+
+    /// <summary>For what asks for the client of <see cref="OutboundHttp"/> itself.</summary>
+    public static IHttpClientFactory Clients(HttpMessageHandler handler) => new OneClient(handler);
 
     private sealed class OneClient(HttpMessageHandler handler) : IHttpClientFactory
     {

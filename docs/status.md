@@ -138,7 +138,7 @@ treatment works.
   follow and watch. Company pages and New link to it; agents and Ask use
   `upcoming_readouts`.
 - **Catalogs** (`/w/{slug}/catalogs`): 143 models, software, instruments,
-  companies and datasets in six catalogs (the 108-entry reviewed directory
+  companies and datasets in six catalogs (the 107-entry reviewed directory
   and 36 tools from Bio.Dev), with licence notes and sources, plus the
   bio.tools registry's open-source software and databases, refreshed weekly
   without AI; searched and paged by the server. **Suggest a tool** sends a tool to the instance's

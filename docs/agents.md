@@ -241,9 +241,8 @@ context.
   workspace a day by default. The hourly and daily counts are kept in the
   database, so they hold across API replicas. "One at a time" is strict within
   an API process and checked in the database across replicas, where two
-  questions sent at the same moment to two replicas can both start.
-  `Assistant:MaxConcurrentRuns` (questions answered at once) is per API
-  process.
+  questions sent at the same moment to two replicas can both start. Each API
+  process answers 4 questions at once, and a few more wait their turn.
 - **History.** Your conversations in a workspace are listed in the
   panel; only you see them. Each question and its answer is deleted after 30
   days. A follow-up question sees up to three earlier answers of its

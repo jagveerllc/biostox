@@ -157,12 +157,12 @@ public sealed class FilePricesTests
         Func<HttpRequestMessage, HttpResponseMessage>? sec = null, string contact = Contact)
     {
         await using var db = world.Context();
-        var http = new HttpClient(new FakeHttpMessageHandler(request =>
+        var iex = Recorded.Clients(new FakeHttpMessageHandler(request =>
             files.FirstOrDefault(f => request.RequestUri!.ToString() ==
                 $"https://marketdata.iex.io/equities/pcaps/{f.Key:yyyy}/{f.Key:MM}/{f.Key:yyyyMMdd}_IEXTP1_TOPS1.6.pcap.gz").Value?.Response()
             ?? Recorded.Status(HttpStatusCode.NotFound)));
         var (sources, _) = Recorded.Client(sec ?? (_ => Recorded.Status(HttpStatusCode.NotFound)));
-        return await run(new FilePrices(db, new IexClient(http, Options.Create(new IexOptions { Enabled = true })), sources,
+        return await run(new FilePrices(db, new IexClient(iex, Options.Create(new IexOptions { Enabled = true })), sources,
             Recorded.Options(o => o.Sources.Sec.UserAgent = contact), world.Clock));
     }
 

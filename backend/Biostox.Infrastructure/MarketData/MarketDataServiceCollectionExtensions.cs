@@ -21,18 +21,18 @@ public static class MarketDataServiceCollectionExtensions
     {
         services.AddOptions<FinnhubOptions>()
             .Bind(configuration.GetSection(FinnhubOptions.SectionName))
-            .Validate<IOptions<OutboundOptions>>((o, outbound) => MayGetKeys(o.BaseUrl, outbound.Value), "Finnhub:BaseUrl must be an https:// URL, or an http:// one of a host in Outbound:AllowedHosts.")
+            .Validate<IOptions<OutboundOptions>>((o, outbound) => MayAsk(o.BaseUrl, outbound.Value), "Finnhub:BaseUrl must be an https:// URL, or an http:// one of a host in Outbound:AllowedHosts.")
             .Validate(o => o.RequestsPerMinute >= 0, "Finnhub:RequestsPerMinute must be 0 (no limit) or more.")
             .ValidateOnStart();
         services.AddOptions<PolygonOptions>()
             .Bind(configuration.GetSection(PolygonOptions.SectionName))
-            .Validate<IOptions<OutboundOptions>>((o, outbound) => MayGetKeys(o.BaseUrl, outbound.Value), "Polygon:BaseUrl must be an https:// URL, or an http:// one of a host in Outbound:AllowedHosts.")
+            .Validate<IOptions<OutboundOptions>>((o, outbound) => MayAsk(o.BaseUrl, outbound.Value), "Polygon:BaseUrl must be an https:// URL, or an http:// one of a host in Outbound:AllowedHosts.")
             .Validate(o => o.RequestsPerMinute >= 0, "Polygon:RequestsPerMinute must be 0 (no limit) or more.")
             .ValidateOnStart();
 
         services.AddOptions<IexOptions>()
             .Bind(configuration.GetSection(IexOptions.SectionName))
-            .Validate(o => IsHttpUrl(o.BaseUrl), "Iex:BaseUrl must be an absolute http(s) URL.")
+            .Validate<IOptions<OutboundOptions>>((o, outbound) => MayAsk(o.BaseUrl, outbound.Value), "Iex:BaseUrl must be an https:// URL, or an http:// one of a host in Outbound:AllowedHosts.")
             .ValidateOnStart();
 
         // One pacer per provider for the whole process: every request to a provider shares its budget.
@@ -55,18 +55,12 @@ public static class MarketDataServiceCollectionExtensions
     /// The worker that reads IEX's and the SEC's price files. Apart from <see cref="AddBiostoxMarketData"/>, because it fetches
     /// the SEC's through ingestion's client, which a process that only migrates the database doesn't have.
     /// </summary>
-    public static IServiceCollection AddFilePrices(this IServiceCollection services)
-    {
-        services.AddHttpClient<IexClient>();
-        return services.AddScoped<FilePrices>().AddHostedService<FilePricesWorker>();
-    }
+    public static IServiceCollection AddFilePrices(this IServiceCollection services) =>
+        services.AddScoped<IexClient>().AddScoped<FilePrices>().AddHostedService<FilePricesWorker>();
 
-    // Every request has the key in it.
-    private static bool MayGetKeys(string? value, OutboundOptions outbound) =>
-        IsHttpUrl(value) && new Uri(value!) is var uri &&
-        (uri.Scheme == Uri.UriSchemeHttps || outbound.AllowedHosts?.Contains(uri.IdnHost, StringComparer.OrdinalIgnoreCase) == true);
-
-    private static bool IsHttpUrl(string? value) =>
+    // Requests have the key in them, and nobody on the way may change the prices.
+    private static bool MayAsk(string? value, OutboundOptions outbound) =>
         Uri.TryCreate(value, UriKind.Absolute, out var uri) &&
-        (uri.Scheme == Uri.UriSchemeHttp || uri.Scheme == Uri.UriSchemeHttps);
+        (uri.Scheme == Uri.UriSchemeHttps ||
+         uri.Scheme == Uri.UriSchemeHttp && outbound.AllowedHosts?.Contains(uri.IdnHost, StringComparer.OrdinalIgnoreCase) == true);
 }

@@ -6,10 +6,15 @@ namespace Biostox.Infrastructure.Iex;
 /// <summary>
 /// Reads the last trades out of a TOPS 1.6 capture: a pcapng file of UDP packets, each an IEX-TP segment with messages. All
 /// numbers are little-endian but those of Ethernet and IP. Anything that isn't a trade or the market's close is passed over.
+/// However long a file is, no more of it is kept than one block and a price for each symbol asked for.
 /// </summary>
 internal static class TopsFile
 {
+    /// <summary>The longest file to read, unpacked. IEX's have 20 to 50 GB.</summary>
+    internal const long MaxBytes = 200L << 30;
+
     private const int BufferSize = 1 << 20;
+    private const int SymbolLength = 8;
 
     private const uint SectionHeader = 0x0A0D0D0A;
     private const uint ByteOrder = 0x1A2B3C4D;
@@ -21,11 +26,15 @@ internal static class TopsFile
     private const byte EndOfRegularHours = (byte)'M';
     private const byte ExtendedHours = 0x40;
 
-    public static async Task<IReadOnlyDictionary<string, decimal>> LastTradesAsync(Stream file, CancellationToken cancellationToken)
+    /// <summary>The last trade of each of <paramref name="symbols"/> that has one.</summary>
+    public static async Task<IReadOnlyDictionary<string, decimal>> LastTradesAsync(Stream file, IReadOnlySet<string> symbols, CancellationToken cancellationToken,
+        long maxBytes = MaxBytes)
     {
         var buffer = new byte[BufferSize];
-        var trades = new Trades();
+        var keys = symbols.Where(s => s.Length <= SymbolLength && Ascii.IsValid(s)).ToDictionary(Key);
+        var trades = new Trades(keys.Keys);
         int start = 0, end = 0;
+        var length = 0L;
         while (true)
         {
             start += ReadBlocks(buffer.AsSpan(start, end - start), trades);
@@ -35,10 +44,12 @@ internal static class TopsFile
             if (read == 0)
                 break;
             end += read;
+            if ((length += read) > maxBytes)
+                throw new InvalidDataException("The file is too long.");
         }
         if (end > 0 || !trades.Closed)
             throw new InvalidDataException("The file ends before the market closed.");
-        return trades.Last.ToDictionary(t => Symbol(t.Key), t => t.Value / 10_000m, StringComparer.Ordinal);
+        return trades.Last.Where(t => t.Value > 0).ToDictionary(t => keys[t.Key], t => t.Value / 10_000m, StringComparer.Ordinal);
     }
 
     /// <summary>Reads the whole blocks in <paramref name="data"/> and says how many bytes they had.</summary>
@@ -83,25 +94,25 @@ internal static class TopsFile
         }
     }
 
-    /// <summary>Eight characters, padded with spaces.</summary>
-    private static string Symbol(ulong key)
-    {
-        Span<byte> bytes = stackalloc byte[8];
-        BinaryPrimitives.WriteUInt64LittleEndian(bytes, key);
-        return Encoding.ASCII.GetString(bytes).TrimEnd();
-    }
+    /// <summary>A symbol as a message has it: eight characters, padded with spaces.</summary>
+    private static ulong Key(string symbol) => BinaryPrimitives.ReadUInt64LittleEndian(Encoding.ASCII.GetBytes(symbol.PadRight(SymbolLength)));
 
-    private sealed class Trades
+    private sealed class Trades(IEnumerable<ulong> symbols)
     {
-        /// <summary>The price of each symbol's latest trade, in hundredths of a cent.</summary>
-        public Dictionary<ulong, long> Last { get; } = [];
+        /// <summary>The price of each symbol's latest trade, in hundredths of a cent. 0 before there is one.</summary>
+        public Dictionary<ulong, long> Last { get; } = symbols.ToDictionary(s => s, _ => 0L);
 
         public bool Closed { get; private set; }
 
         public void Read(ReadOnlySpan<byte> message)
         {
             if (message[0] == TradeReport && (message[1] & ExtendedHours) == 0)
-                Last[BinaryPrimitives.ReadUInt64LittleEndian(message[10..])] = BinaryPrimitives.ReadInt64LittleEndian(message[22..]);
+            {
+                var symbol = BinaryPrimitives.ReadUInt64LittleEndian(message[10..]);
+                var price = BinaryPrimitives.ReadInt64LittleEndian(message[22..]);
+                if (Last.ContainsKey(symbol))
+                    Last[symbol] = price;
+            }
             else if (message[0] == SystemEvent && message[1] == EndOfRegularHours)
                 Closed = true;
         }

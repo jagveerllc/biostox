@@ -74,11 +74,11 @@ server {
     # Backend routes, mirroring the Ingress/HTTPRoute split in Kubernetes.
     location ^~ /api/ {
         include /etc/nginx/snippets/api-proxy.conf;
-    }
-    # A private feed's address works without signing in.
-    location ^~ /api/feeds/ {
-        include /etc/nginx/snippets/secret-path.conf;
-        include /etc/nginx/snippets/api-proxy.conf;
+        # A private feed's address works without signing in, in upper or lower case.
+        location ~* ^/api/feeds/ {
+            include /etc/nginx/snippets/secret-path.conf;
+            include /etc/nginx/snippets/api-proxy.conf;
+        }
     }
     # The MCP server and its OAuth protected-resource metadata (RFC 9728), both
     # in the backend (docs/agents.md). Answers pass through unbuffered

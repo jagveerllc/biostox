@@ -1,10 +1,10 @@
-// SQL against the stack's PostgreSQL. The stack is found from APP itself: the compose project of the container that
-// publishes APP's port (else COMPOSE_PROJECT_NAME), and that project's postgres service, so neither COMPOSE_FILE nor
+// SQL against the stack's PostgreSQL, and its web server's log. The stack is found from APP itself: the compose project of the container that
+// publishes APP's port (else COMPOSE_PROJECT_NAME), and that project's services, so neither COMPOSE_FILE nor
 // COMPOSE_PROJECT_NAME has to be exported.
 import { execFileSync } from 'node:child_process';
 import { APP } from './env.ts';
 
-let postgresContainer: string | undefined;
+const containers = new Map<string, string>();
 
 function docker(args: string[]): string {
   return execFileSync('docker', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
@@ -27,8 +27,9 @@ export function composeProject(): string {
   return project;
 }
 
-function postgres(): string {
-  if (postgresContainer) return postgresContainer;
+function container(service: string): string {
+  const known = containers.get(service);
+  if (known) return known;
   const project = composeProject();
   const name = firstLine(
     docker([
@@ -36,18 +37,24 @@ function postgres(): string {
       '--filter',
       `label=com.docker.compose.project=${project}`,
       '--filter',
-      'label=com.docker.compose.service=postgres',
+      `label=com.docker.compose.service=${service}`,
       '--format',
       '{{.Names}}',
     ])
   );
-  if (!name) throw new Error(`The compose project ${project} has no running postgres service.`);
-  return (postgresContainer = name);
+  if (!name) throw new Error(`The compose project ${project} has no running ${service} service.`);
+  containers.set(service, name);
+  return name;
+}
+
+/** What nginx logged in the last two minutes. */
+export function webServerLog(): string {
+  return docker(['logs', '--since', '2m', container('frontend')]);
 }
 
 /** Runs one statement as the app's database user and returns psql's unaligned output. */
 export function sql(statement: string): string {
-  return docker(['exec', '-i', postgres(), 'psql', '-U', 'biostox', '-d', 'biostox', '-v', 'ON_ERROR_STOP=1', '-At', '-c', statement]);
+  return docker(['exec', '-i', container('postgres'), 'psql', '-U', 'biostox', '-d', 'biostox', '-v', 'ON_ERROR_STOP=1', '-At', '-c', statement]);
 }
 
 /**

@@ -43,6 +43,27 @@ public sealed class TopsFileTests
         await Refused(new IexCapture().Packet([(byte)'T', 0]).Close().Bytes, "*shorter than it says*");
     }
 
+    [Fact]
+    public async Task OnlyTheSymbolsAskedFor_AreKept_WhateverElseAMessageSays()
+    {
+        var file = new IexCapture().Trade("ABBV", 100m).Trade("AAPL", 300m).Trade("ABBV\0", 1m).Trade("ABB", 2m).Trade("\u007fABBV", 3m)
+            .Trade("LLY", 0m).Trade("MRNA", -1m).Close();
+
+        (await TopsFile.LastTradesAsync(new MemoryStream(file.Bytes), new HashSet<string> { "ABBV", "LLY", "MRNA", "LONGSYMBOL", "ÄBBV" }, default))
+            .Should().BeEquivalentTo(new Dictionary<string, decimal> { ["ABBV"] = 100m });
+    }
+
+    [Fact]
+    public async Task AFileThatGoesOnAndOn_IsRefused()
+    {
+        var file = new IexCapture().Trade("ABBV", 100m).Close().Bytes;
+        var read = () => TopsFile.LastTradesAsync(new MemoryStream(file), Symbols, default, maxBytes: file.Length - 1);
+        await read.Should().ThrowAsync<InvalidDataException>().WithMessage("*too long*");
+        (await TopsFile.LastTradesAsync(new MemoryStream(file), Symbols, default, maxBytes: file.Length)).Should().HaveCount(1);
+    }
+
+    private static readonly HashSet<string> Symbols = ["ABBV", "LLY", "MRNA"];
+
     private static async Task Refused(byte[] file, string message)
     {
         var read = () => ReadAsync(file);
@@ -50,5 +71,5 @@ public sealed class TopsFileTests
     }
 
     private static Task<IReadOnlyDictionary<string, decimal>> ReadAsync(byte[] file) =>
-        TopsFile.LastTradesAsync(new MemoryStream(file), default);
+        TopsFile.LastTradesAsync(new MemoryStream(file), Symbols, default);
 }

@@ -506,8 +506,9 @@ frontend:
 # Traffic
 # -----------------------------------------------------------------------------
 
-# Routes /api to the backend and everything else to the frontend. /health
-# stays internal (probes reach the pods directly).
+# Routes /api, /mcp and /.well-known/oauth-protected-resource to the backend
+# and everything else to the frontend. /health stays internal (probes reach
+# the pods directly).
 ingress:
   enabled: false
   className: ""

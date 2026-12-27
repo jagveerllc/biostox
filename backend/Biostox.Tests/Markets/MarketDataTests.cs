@@ -28,7 +28,9 @@ public class MarketDataTests
     [InlineData("Finnhub:BaseUrl", "not a url")]
     [InlineData("Finnhub:BaseUrl", "http://finnhub.example/api")]
     [InlineData("Polygon:BaseUrl", "http://polygon.example")]
-    public async Task ABaseUrlThatAKeyCantBeSentTo_FailsStartup(string setting, string url)
+    [InlineData("Iex:BaseUrl", "http://iex.example")]
+    [InlineData("Iex:BaseUrl", "ftp://markets.internal")]
+    public async Task ABaseUrlWithoutHttps_FailsStartup(string setting, string url)
     {
         await using var factory = new BiostoxApiFactory(new Dictionary<string, string?> { [setting] = url, ["Outbound:AllowedHosts:0"] = "markets.internal" });
 

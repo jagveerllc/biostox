@@ -40,10 +40,9 @@ public sealed class FilePrices(IntelligenceDbContext db, IexClient iex, SourceCl
     /// <summary>Stores the last trade of each company on <paramref name="day"/>, and says for how many. None: IEX has no file for it.</summary>
     public async Task<int> AddDayAsync(DateOnly day, CancellationToken cancellationToken)
     {
-        if (await iex.LastTradesAsync(day, cancellationToken) is not { } prices)
+        if (await iex.LastTradesAsync(day, await SymbolsAsync(cancellationToken), cancellationToken) is not { } prices)
             return 0;
-        var bars = (await SymbolsAsync(cancellationToken)).Where(s => prices.GetValueOrDefault(s) > 0)
-            .Select(s => new MarketBar(s, day, prices[s], MarketProviders.Iex)).ToList();
+        var bars = prices.Select(p => new MarketBar(p.Key, day, p.Value, MarketProviders.Iex)).ToList();
         if (bars.Count == 0)
             throw new InvalidDataException("None of the companies is in the file.");
         await StoreAsync(bars, () => db.MarketBars.Where(b => b.Date == day).ExecuteDeleteAsync(cancellationToken), cancellationToken);

@@ -8,7 +8,7 @@
 // without signing in, until it is revoked or its view is deleted. Briefings go to a channel that the team's Owner connects.
 // Notes on a record are the team's too: Members write and assign, a Viewer reads.
 import { expect, test, type Locator, type Page } from '@playwright/test';
-import { sql } from '../../lib/db.ts';
+import { sql, webServerLog } from '../../lib/db.ts';
 import { ensurePerson, newTeam, removeMember, type Team } from '../../lib/accounts.ts';
 import { Api } from '../../lib/api.ts';
 import { APP, FIRST_RESULTS_MS, OUT, RUN, STUB_SOURCES } from '../../lib/env.ts';
@@ -170,6 +170,13 @@ test('a private feed of New lists what arrived for a follow in the last 30 days,
   expect(feed.text).toContain(STUDY.title);
   expect(feed.text).toContain(`${APP}/w/${team}/d/${STUDY.id}`);
   expect((await readFeed(address, { 'If-None-Match': feed.etag! })).status).toBe(304);
+
+  // The address is a secret, however it is written: the web server logs other requests, never this one.
+  expect((await readFeed(address.replace('/api/feeds/', '/api/Feeds/'))).status).toBe(200);
+  expect((await fetch(`${APP}/log-probe-${RUN}?code=hidden`)).status).toBe(200);
+  const log = webServerLog();
+  expect(log).toContain(`GET /log-probe-${RUN}?... HTTP/1.1`);
+  expect(log).not.toContain(address.split('/').at(-1)!);
 
   await alerts.getByRole('button', { name: 'Done' }).click();
   await expect(alerts.getByRole('button', { name: 'Make a feed of New' })).toBeVisible();

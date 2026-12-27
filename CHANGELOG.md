@@ -3,6 +3,13 @@
 What changed in each release, for the people who use Biostox, for agents and for self-hosters. A release's section
 here is its release notes.
 
+## 0.32.2 (2026-12-27)
+
+- For self-hosters:
+  - The worker reads IEX's price files from public addresses and over https only, keeps no more of a file than the prices of the
+    companies in the directory, and stops at one that is far too long. The same goes for the SEC's archives.
+  - The web server's log leaves out a private feed's address in whatever case it is written.
+
 ## 0.32.1 (2026-12-27)
 
 - The keys for Finnhub and Polygon go only to those two, also when an answer leads to another site.
