@@ -19,6 +19,7 @@ here is its release notes.
     `networkPolicy.ingressFrom`.
   - `frontend.csp.imgSrc` in the chart lists other sites whose pictures the app may show.
   - The settings page says what a chart makes up by itself, and what that means for Argo CD.
+  - Only a token that says it is an access token signs anyone in (`typ` is `Bearer` or `at+jwt`), as Keycloak's do.
 
 ## 0.32.0 (2026-12-26)
 
