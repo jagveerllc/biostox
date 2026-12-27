@@ -48,8 +48,12 @@ public static partial class OpenFdaLabels
                         break;
                     var before = wanted.Count;
                     foreach (var result in answer.Results.EnumerateArray())
-                        if (Read(result) is { } label)
-                            wanted.RemoveAll(w => w.IsTheirs(result) && Add(w.Approvals, label));
+                    {
+                        // One label that can't be read never fails the page: its approvals go without it.
+                        Label? label = null;
+                        if (SourceJson.TryRead(() => (label = Read(result)) is not null))
+                            wanted.RemoveAll(w => SourceJson.TryRead(() => w.IsTheirs(result)) && Add(w.Approvals, label!));
+                    }
                     // Many labels of one application can push another's off the page: ask again for those still missing.
                     if (answer.Total <= PageSize || wanted.Count == before)
                         break;

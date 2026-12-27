@@ -3,6 +3,7 @@ using System.Text.Json.Serialization;
 using Biostox.Application.Explore;
 using Biostox.Application.Follows;
 using Biostox.Domain.Intelligence;
+using Jagveer.Platform.Runtime.RateLimits;
 using MediatR;
 
 namespace Biostox.Api.Endpoints;
@@ -14,16 +15,16 @@ public static class ExploreEndpoints
     {
         var explore = workspace.MapGroup("/explore").WithTags("Explore");
         explore.MapPost("/query", Query).WithName("QueryExplore").Produces<ExploreResult>().AllowKeys(ApiKeyRules.Read);
-        explore.MapPost("/export", Export).WithName("ExportExplore").Produces(StatusCodes.Status200OK, contentType: "text/csv");
+        explore.MapPost("/export", Export).WithName("ExportExplore").Produces(StatusCodes.Status200OK, contentType: "text/csv").LimitDownloads();
         explore.MapPost("/readouts", Readouts).WithName("GetReadouts").Produces<ReadoutsResult>().AllowKeys(ApiKeyRules.Read);
         explore.MapPost("/subjects", Subjects).WithName("QueryExploreSubjects").Produces<ExploreSubjectsResult>().AllowKeys(ApiKeyRules.Read);
         explore.MapGet("/subjects/{id}", Subject).WithName("GetExploreSubject").Produces<SubjectPage>().AllowKeys(ApiKeyRules.Read);
         explore.MapPost("/landscape", GetLandscape).WithName("QueryLandscape").Produces<Landscape>().AllowKeys(ApiKeyRules.Read);
         explore.MapPost("/funding", GetFunding).WithName("QueryFunding").Produces<Funding>().AllowKeys(ApiKeyRules.Read);
-        explore.MapPost("/funding/export", ExportFunding).WithName("ExportFunding").Produces(StatusCodes.Status200OK, contentType: "text/csv");
+        explore.MapPost("/funding/export", ExportFunding).WithName("ExportFunding").Produces(StatusCodes.Status200OK, contentType: "text/csv").LimitDownloads();
         explore.MapPost("/quarter", GetQuarter).WithName("QueryQuarter").Produces<QuarterReview>().AllowKeys(ApiKeyRules.Read);
-        explore.MapPost("/quarter/export", ExportQuarter).WithName("ExportQuarter").Produces(StatusCodes.Status200OK, contentType: "text/csv");
-        explore.MapPost("/landscape/export", ExportLandscape).WithName("ExportLandscape").Produces(StatusCodes.Status200OK, contentType: "text/csv");
+        explore.MapPost("/quarter/export", ExportQuarter).WithName("ExportQuarter").Produces(StatusCodes.Status200OK, contentType: "text/csv").LimitDownloads();
+        explore.MapPost("/landscape/export", ExportLandscape).WithName("ExportLandscape").Produces(StatusCodes.Status200OK, contentType: "text/csv").LimitDownloads();
         explore.MapPost("/nearby", Nearby).WithName("QueryNearbyTrials").Produces<NearbyTrials>().AllowKeys(ApiKeyRules.Read);
         explore.MapGet("/nearby/places", StudyPlaces).WithName("SearchStudyPlaces").Produces<IReadOnlyList<StudyPlace>>().AllowKeys(ApiKeyRules.Read);
         explore.MapPost("/places", Places).WithName("QueryExplorePlaces").Produces<ExplorePlacesResult>().AllowKeys(ApiKeyRules.Read);
@@ -33,6 +34,9 @@ public static class ExploreEndpoints
         explore.MapPost("/metrics", Metrics).WithName("QueryExploreMetrics").Produces<MetricSeries>().AllowKeys(ApiKeyRules.Read);
         explore.MapGet("/sources", Sources).WithName("GetExploreSources").Produces<IReadOnlyList<ExploreSourceStatus>>().AllowKeys(ApiKeyRules.Read);
     }
+
+    /// <summary>A file has up to 5,000 rows, which take far longer to read than a page. All of them share one count.</summary>
+    private static void LimitDownloads(this RouteHandlerBuilder download) => download.Limit("downloads", perMinute: 20, atOnce: 2);
 
     private static async Task<IResult> Query(string slug, ExploreQueryRequest request, ClaimsPrincipal user, IMediator mediator, CancellationToken ct) =>
         Results.Ok(await mediator.Send(new QueryExplore(user.Sub(), slug, request, request.Cursor, request.Limit, request.Lens, request.Sort), ct));

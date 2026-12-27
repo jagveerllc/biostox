@@ -3,6 +3,14 @@
 What changed in each release, for the people who use Biostox, for agents and for self-hosters. A release's section
 here is its release notes.
 
+## 0.32.4 (2026-12-27)
+
+- One company filing or drug label that can't be read in time no longer keeps the FDA dates and approvals of the others from
+  being updated.
+- When the SEC asks for a pause, the companies' figures wait a day at most.
+- Explore's CSV downloads are limited to 20 a minute for each person, two at a time.
+- For self-hosters: the chart's comment on the Ingress leads to what a proxy in front has to allow for Ask.
+
 ## 0.32.3 (2026-12-27)
 
 - **Connecting Gemini starts on its new page**, Customize → Connectors. The Connect page and the guide have the steps, and the

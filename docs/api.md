@@ -14,6 +14,7 @@ curl --fail -H "Authorization: Bearer $BIOSTOX_API_KEY" https://biostox.example.
 - Requests and answers are JSON. A request with a member that the route doesn't know is refused.
 - A list has its `items`, and `nextCursor` while there is more: send it as `cursor` for the next page. `limit` is how many you want, 50
   unless you say and at most 100, or what the route says.
+- The CSV files of Explore are for people. Each of them can download 20 a minute, two at a time, and more answer 429 `rate-limited`.
 
 ## Explore
 

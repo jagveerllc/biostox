@@ -104,6 +104,7 @@ public sealed class CompanyFactsTests
     [InlineData(System.Net.HttpStatusCode.TooManyRequests, null, 1, 5)]
     [InlineData(System.Net.HttpStatusCode.Forbidden, null, 1, 5)]
     [InlineData(System.Net.HttpStatusCode.ServiceUnavailable, 12, 1, 12)]
+    [InlineData(System.Net.HttpStatusCode.ServiceUnavailable, 100 * 24 * 60, 1, 24 * 60)]
     public async Task AServerThatIsDownOrRefuses_StopsTheRun(System.Net.HttpStatusCode status, int? retryAfter, int filers, int waitMinutes)
     {
         await using var world = await ExploreWorld.CreateAsync();

@@ -107,6 +107,13 @@ public sealed class ExploreApiTests
             .StatusCode.Should().Be(HttpStatusCode.BadRequest);
         (await client.PostAsJsonAsync($"/api/workspaces/{slug}/explore/export", new { since = "all", limit = 10 }))
             .StatusCode.Should().Be(HttpStatusCode.BadRequest, "an export has no paging");
+
+        var next = HttpStatusCode.OK;
+        for (var asked = 3; asked < 20; asked++)
+            next = (await client.PostAsJsonAsync($"/api/workspaces/{slug}/explore/quarter/export", new { since = "2026q3" })).StatusCode;
+        next.Should().Be(HttpStatusCode.OK, "a person has 20 downloads a minute");
+        foreach (var file in new[] { "export", "landscape/export", "funding/export", "quarter/export" })
+            (await client.PostAsJsonAsync($"/api/workspaces/{slug}/explore/{file}", new { })).StatusCode.Should().Be(HttpStatusCode.TooManyRequests);
     }
 
     /// <summary>Readouts over the bundled collection: active studies soonest first, the follows filter, and bad requests.</summary>

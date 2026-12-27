@@ -512,8 +512,9 @@ frontend:
 ingress:
   enabled: false
   className: ""
-  # e.g. cert-manager.io/cluster-issuer. Biostox needs no special proxy
-  # settings: requests are small JSON.
+  # e.g. cert-manager.io/cluster-issuer. Ask streams its answers, and access
+  # tokens can be long: docs/self-hosting.md ("Routing") says what a proxy has
+  # to allow.
   annotations: {}
   # Host names, e.g. [biostox.example.com]. Empty matches any host.
   hosts: []

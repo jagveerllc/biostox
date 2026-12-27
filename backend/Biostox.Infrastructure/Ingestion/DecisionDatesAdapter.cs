@@ -64,7 +64,11 @@ public sealed partial class DecisionDatesAdapter(SourceClient http, IOptions<Ing
                     unread++;
                     continue;
                 }
-                foreach (var mention in DecisionDateText.Find(DecisionDateText.Plain(html), hit.Filed, drugs))
+                // One document that can't be read never fails the page.
+                IReadOnlyList<DecisionDateText.Mention> mentions = [];
+                if (!SourceJson.TryRead(() => (mentions = DecisionDateText.Find(DecisionDateText.Plain(html), hit.Filed, drugs)) is not null))
+                    unread++;
+                foreach (var mention in mentions)
                 {
                     if (Merge(dates, company.Key, mention, hit.Filed) is { } decision)
                         drafts.Add(Draft(hit, decision, mention));

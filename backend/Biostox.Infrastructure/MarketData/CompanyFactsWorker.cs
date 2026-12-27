@@ -1,6 +1,7 @@
 using System.Text.Json;
 using Biostox.Application.Ingestion;
 using Biostox.Application.Markets;
+using Biostox.Domain.Intelligence;
 using Biostox.Domain.Markets;
 using Biostox.Infrastructure.Ingestion;
 using Biostox.Infrastructure.Intelligence;
@@ -102,7 +103,7 @@ public sealed class CompanyFactsWorker(IServiceScopeFactory scopes, SourceClient
                     logger.LogWarning("SEC Company Facts for {Cik} could not be refreshed ({Code})", cik, ex.Code);
                 // Only a definitive miss or an unusable extract should wait the full refresh interval.
                 if (ex.RetryAfter is { } delay)
-                    return delay > Pause ? delay : Pause;
+                    return delay < Pause ? Pause : delay > SourceState.MaxRetryAfter ? SourceState.MaxRetryAfter : delay;
                 if (ex.Code is not ("http-404" or "invalid-response" or "refused"))
                 {
                     failed++;

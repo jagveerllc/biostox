@@ -114,6 +114,17 @@ public class FdaDatesTests
     }
 
     [Fact]
+    public async Task A_document_that_takes_too_long_to_read_is_skipped_and_the_others_are_read()
+    {
+        var (page, _) = await ReadAsync(new World(), Week,
+            new Filing("2026-12-17", string.Concat(Enumerable.Repeat("<!--", 1_000_000))),
+            new Filing("2026-12-18", "The PDUFA date for veltorimab is March 15, 2027.", "000002"));
+
+        page.Should().BeEquivalentTo(new { Done = true, Skipped = 1 });
+        page.Drafts.Should().ContainSingle().Which.Id.Should().Be("fda-decision-0001000001-2027-03-15");
+    }
+
+    [Fact]
     public async Task A_first_run_starts_eleven_months_back_and_goes_on_week_by_week()
     {
         var (page, handler) = await ReadAsync(new World(), SourceCursor.Start);
