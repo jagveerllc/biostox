@@ -9,6 +9,8 @@ here is its release notes.
   being updated.
 - When the SEC asks for a pause, the companies' figures wait a day at most.
 - Explore's CSV downloads are limited to 20 a minute for each person, two at a time.
+- With the keyboard, **Cancel** and **Send report** can be reached in the bug report.
+- An address such as `/..//example.com` in an answer of Ask is text, no link.
 - For self-hosters: the chart's comment on the Ingress leads to what a proxy in front has to allow for Ask.
 
 ## 0.32.3 (2026-12-27)
