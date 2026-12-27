@@ -3,6 +3,11 @@
 What changed in each release, for the people who use Biostox, for agents and for self-hosters. A release's section
 here is its release notes.
 
+## 0.32.3 (2026-12-27)
+
+- **Connecting Gemini starts on its new page**, Customize → Connectors. The Connect page and the guide have the steps, and the
+  button opens that page.
+
 ## 0.32.2 (2026-12-27)
 
 - For self-hosters:
