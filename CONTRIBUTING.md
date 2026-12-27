@@ -70,9 +70,12 @@ charts/biostox/ci/template-assertions.sh
 4. Update the docs (`docs/configuration.md` for new settings, `docs/api.md` for routes and problems; a new Helm
    value or secret needs `values.yaml`, `values.schema.json` and, if it can
    make pods fail to start, a check in `ci/template-assertions.sh`).
-5. Open a pull request describing what changed and why. CI runs on `main`
-   only (see [Continuous integration](#continuous-integration)), so run the
-   checks that cover your change before you open it.
+5. Open a pull request describing what changed and why. GitHub runs the
+   tests of the server and the web app on it
+   ([`pull-request.yml`](.github/workflows/pull-request.yml)), without any
+   secret. The other checks run after the merge
+   ([Continuous integration](#continuous-integration)), so run those that
+   cover your change before you open it.
 
 Style: the backend follows the existing Clean Architecture layout and .NET
 conventions; the frontend uses the repository's ESLint and Prettier settings
