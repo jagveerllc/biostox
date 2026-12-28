@@ -1,3 +1,4 @@
+using Jagveer.Platform.Runtime.Measurement;
 using System.Security.Claims;
 using System.Text.Json.Serialization;
 using Biostox.Application.Explore;
@@ -14,7 +15,7 @@ public static class ExploreEndpoints
     public static void MapExploreEndpoints(this RouteGroupBuilder workspace)
     {
         var explore = workspace.MapGroup("/explore").WithTags("Explore");
-        explore.MapPost("/query", Query).WithName("QueryExplore").Produces<ExploreResult>().AllowKeys(ApiKeyRules.Read);
+        explore.MapPost("/query", Query).MeasureOnSuccess("research_used", (_, arguments) => arguments.OfType<ExploreQueryRequest>().Any(IsSearch)).WithName("QueryExplore").Produces<ExploreResult>().AllowKeys(ApiKeyRules.Read);
         explore.MapPost("/export", Export).WithName("ExportExplore").Produces(StatusCodes.Status200OK, contentType: "text/csv").LimitDownloads();
         explore.MapPost("/readouts", Readouts).WithName("GetReadouts").Produces<ReadoutsResult>().AllowKeys(ApiKeyRules.Read);
         explore.MapPost("/subjects", Subjects).WithName("QueryExploreSubjects").Produces<ExploreSubjectsResult>().AllowKeys(ApiKeyRules.Read);
@@ -34,6 +35,14 @@ public static class ExploreEndpoints
         explore.MapPost("/metrics", Metrics).WithName("QueryExploreMetrics").Produces<MetricSeries>().AllowKeys(ApiKeyRules.Read);
         explore.MapGet("/sources", Sources).WithName("GetExploreSources").Produces<IReadOnlyList<ExploreSourceStatus>>().AllowKeys(ApiKeyRules.Read);
     }
+
+    /// <summary>
+    /// Someone narrowed Explore's results down. Not what a page asks for when it opens (it takes fewer), and not the next page of results.
+    /// </summary>
+    private static bool IsSearch(ExploreQueryRequest query) =>
+        query is { Cursor: null, Limit: >= QueryExplore.DefaultLimit } &&
+        ((query.Q ?? query.Structure ?? query.Company ?? query.Subject ?? query.Place ?? query.With) is { Length: > 0 } ||
+         query.Domains is [_, ..] || query.Kinds is [_, ..] || query.Study is [_, ..]);
 
     /// <summary>A file has up to 5,000 rows, which take far longer to read than a page. All of them share one count.</summary>
     private static void LimitDownloads(this RouteHandlerBuilder download) => download.Limit("downloads", perMinute: 20, atOnce: 2);

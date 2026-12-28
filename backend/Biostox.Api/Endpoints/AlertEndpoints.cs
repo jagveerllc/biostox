@@ -6,6 +6,7 @@ using System.Text.Json.Serialization;
 using System.Xml;
 using Biostox.Application.Follows;
 using Jagveer.Platform.Runtime.Accounts;
+using Jagveer.Platform.Runtime.Measurement;
 using Jagveer.Platform.Runtime.RateLimits;
 using MediatR;
 
@@ -27,7 +28,7 @@ public static class AlertEndpoints
     {
         var feeds = workspace.MapGroup("/feeds").WithTags("Alerts");
         feeds.MapGet("", ListFeeds).WithName("ListAlertFeeds").Produces<IReadOnlyList<AlertFeedView>>();
-        feeds.MapPost("", CreateFeed).WithName("CreateAlertFeed").Produces<CreatedAlertFeed>(StatusCodes.Status201Created);
+        feeds.MapPost("", CreateFeed).MeasureOnSuccess("alert_configured").WithName("CreateAlertFeed").Produces<CreatedAlertFeed>(StatusCodes.Status201Created);
         feeds.MapDelete("/{id:guid}", RevokeFeed).WithName("RevokeAlertFeed").Produces<AlertFeedRevoked>();
     }
 

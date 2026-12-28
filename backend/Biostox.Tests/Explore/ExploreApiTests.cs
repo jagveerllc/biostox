@@ -535,6 +535,33 @@ public sealed class ExploreApiTests
         reader.VerifyNoOtherCalls();
     }
 
+    /// <summary>For a person who accepted analytics on the installation's website: a search, not a page that opens or goes on.</summary>
+    [PostgresFact]
+    public async Task ASearch_IsCounted_AndWhatAPageAsksForIsNot()
+    {
+        const string stream = "G-ABC1234567";
+        var google = new FakeHttpMessageHandler(_ => new(HttpStatusCode.NoContent));
+        await using var database = TemporaryDatabase.Create();
+        await using var factory = new BiostoxApiFactory(new()
+        {
+            ["Analytics:Enabled"] = "true", ["Analytics:Website"] = "https://example.com", ["Analytics:MeasurementId"] = stream, ["Analytics:ApiSecret"] = "a_secret-of-the-stream"
+        }, services => services.AddHttpClient("analytics").ConfigurePrimaryHttpMessageHandler(() => google), database);
+        using var client = factory.SignedIn();
+        client.BaseAddress = new Uri(TestAccounts.PublicUrl);
+        client.DefaultRequestHeaders.Add("Sec-Fetch-Site", "same-origin");
+        var end = DateTimeOffset.UtcNow.AddMinutes(10).ToUnixTimeSeconds();
+        client.DefaultRequestHeaders.Add("Cookie", $"__Host-jv-consent=v1.yes.{end}; __Host-jv-ga=v1.{stream}.1234.5678.999.{end}");
+
+        await ReadAsync(await client.GetAsync("/api/workspaces"));
+        await ReadAsync(await client.PostAsJsonAsync("/api/workspaces/ada/explore/query", new { }));
+        await ReadAsync(await client.PostAsJsonAsync("/api/workspaces/ada/explore/query", new { q = "gene therapy", limit = 5 }));
+        await ReadAsync(await client.PostAsJsonAsync("/api/workspaces/ada/explore/query", new { q = "gene therapy" }));
+
+        for (var i = 0; i < 200 && google.RequestBodies.Count == 0; i++) await Task.Delay(10);
+        await Task.Delay(100);
+        google.RequestBodies.Should().ContainSingle().Which.Should().Contain("research_used").And.NotContain("gene");
+    }
+
     [Fact]
     public async Task AWorkspaceWhosePlanLeavesBiostoxOut_OpensNothing()
     {

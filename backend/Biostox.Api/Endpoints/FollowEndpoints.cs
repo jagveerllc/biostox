@@ -1,3 +1,4 @@
+using Jagveer.Platform.Runtime.Measurement;
 using System.Security.Claims;
 using System.Text.Json.Serialization;
 using Biostox.Application.Explore;
@@ -28,7 +29,7 @@ public static class FollowEndpoints
 
         var views = workspace.MapGroup("/views").WithTags("Saved views");
         views.MapGet("", ListViews).WithName("ListSavedViews").Produces<IReadOnlyList<SavedViewView>>().AllowKeys(ApiKeyRules.Read);
-        views.MapPost("", CreateView).WithName("CreateSavedView").Produces<SavedViewView>(StatusCodes.Status201Created);
+        views.MapPost("", CreateView).MeasureOnSuccess("watchlist_created").WithName("CreateSavedView").Produces<SavedViewView>(StatusCodes.Status201Created);
         views.MapPut("/{id:guid}", UpdateView).WithName("UpdateSavedView").Produces<SavedViewView>();
         views.MapDelete("/{id:guid}", DeleteView).WithName("DeleteSavedView").Produces<SavedViewRemoved>();
     }
