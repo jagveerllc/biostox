@@ -216,7 +216,7 @@ public sealed class AssistantRunner(
             try
             {
                 await runner.Store.SaveWithinQuotaAsync(run, starting: false,
-                    () => StartAssistantTurnHandler.RequireBelowDailyCapAsync(runner.Store, runner.Options, workspace.Id, runner.Clock.GetUtcNow(), cancellationToken),
+                    () => StartAssistantTurnHandler.RequireBelowDailyCapAsync(runner.Store, runner.Options, workspace, runner.Clock.GetUtcNow(), cancellationToken),
                     cancellationToken);
             }
             catch (AssistantConflictException) when (run.IsFinished)

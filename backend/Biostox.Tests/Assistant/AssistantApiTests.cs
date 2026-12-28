@@ -434,6 +434,23 @@ public sealed partial class AssistantApiTests
     }
 
     [PostgresFact]
+    public async Task Where_usage_is_unlimited_neither_the_hour_nor_the_day_is_capped()
+    {
+        await using var w = await WorldAsync(new()
+        {
+            ["Assistant:RequestsPerHour"] = "1", ["Assistant:MaxModelCallsPerWorkspacePerDay"] = "1"
+        });
+        var bob = await w.H.Factory.SignInAsync("Bob", ClaimWorkspace.Team("member") with { Revision = 2, UnlimitedUsage = true });
+        foreach (var question in new[] { "First?", "Second?", "Third?" })
+        {
+            w.Model.Answer("Fine.");
+            (await FinishedAsync(bob, (await AskAsync(bob, question)).RunId)).GetProperty("status").GetString().Should().Be("Succeeded");
+        }
+        w.Meter.Committed.Should().HaveCount(3, "it is still counted");
+        w.Meter.Balanced();
+    }
+
+    [PostgresFact]
     public async Task The_workspace_daily_cap_stops_a_turn_and_then_refuses_with_402()
     {
         await using var w = await WorldAsync(new() { ["Assistant:MaxModelCallsPerWorkspacePerDay"] = "1" });

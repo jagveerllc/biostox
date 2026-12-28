@@ -9,6 +9,7 @@ using Jagveer.Platform.Contracts;
 using Jagveer.Platform.Runtime;
 using Jagveer.Platform.Runtime.Accounts;
 using Jagveer.Platform.Runtime.Ai;
+using Jagveer.Platform.Runtime.Workspaces;
 using MediatR;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
@@ -24,7 +25,8 @@ namespace Biostox.Application.Assistant;
 /// <item><b>Gates.</b> AI off or <c>Features:assistant=false</c>: 404 <c>feature-disabled</c>. A plan without <c>ai</c>: 402
 /// <c>feature-not-included</c>. The workspace's daily model calls: 402 <c>limit-reached</c>.</item>
 /// <item><b>Limits.</b> <c>Assistant:RequestsPerHour</c> per person, one running turn per person, and this process's
-/// queue: 429 <c>rate-limited</c> with <c>Retry-After</c>.</item>
+/// queue: 429 <c>rate-limited</c> with <c>Retry-After</c>. Neither the hour nor the day is capped in a workspace of who
+/// runs the installation (<see cref="WorkspaceEntitlements.UsageUnlimited"/>).</item>
 /// <item><b>Model.</b> <see cref="Model"/> is one of the offered models (<see cref="AiModels"/>, public in
 /// <c>/api/config</c>), else 400; null is <c>Ai:Model</c>. The run keeps it, and each call's <c>ai_tokens</c> count
 /// times its usage multiplier.</item>
@@ -110,8 +112,8 @@ public sealed class StartAssistantTurnHandler(
             store.Add(run);
             await store.SaveWithinQuotaAsync(run, starting: true, async () =>
             {
-                await RequireBelowDailyCapAsync(store, options.Value, workspace.Id, now, cancellationToken);
-                if (await store.CountStartedSinceAsync(user.Id, now.AddHours(-1), cancellationToken) >= options.Value.RequestsPerHour)
+                await RequireBelowDailyCapAsync(store, options.Value, workspace, now, cancellationToken);
+                if (!caller.Plan.UsageUnlimited && await store.CountStartedSinceAsync(user.Id, now.AddHours(-1), cancellationToken) >= options.Value.RequestsPerHour)
                     throw new AssistantRateLimitedException(
                         $"You've asked {options.Value.RequestsPerHour} questions in the last hour, the most this server allows. Try again later.", 600);
                 if (await store.HasRunningAsync(user.Id, now - AssistantOptions.StaleAfter, cancellationToken))
@@ -131,11 +133,12 @@ public sealed class StartAssistantTurnHandler(
     public const string StillRunning = "Your last question is still being answered. Wait for it, or stop it.";
 
     /// <summary>402 <c>limit-reached</c> when the workspace's assistant has used today's model calls.</summary>
-    public static async Task RequireBelowDailyCapAsync(IAssistantStore store, AssistantOptions options, Guid workspaceId, DateTimeOffset now,
+    public static async Task RequireBelowDailyCapAsync(IAssistantStore store, AssistantOptions options, Workspace workspace, DateTimeOffset now,
         CancellationToken cancellationToken)
     {
         if (options.MaxModelCallsPerWorkspacePerDay is > 0 and var cap &&
-            await store.ModelCallsSinceAsync(workspaceId, Today(now), cancellationToken) >= cap)
+            !WorkspaceEntitlements.Read(workspace.Plan, now).UsageUnlimited &&
+            await store.ModelCallsSinceAsync(workspace.Id, Today(now), cancellationToken) >= cap)
             throw new AssistantDailyLimitException(cap);
     }
 

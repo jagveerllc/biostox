@@ -1,5 +1,6 @@
 using System.Text.Json;
 using Biostox.Domain.Workspaces;
+using Jagveer.Platform.Contracts.Accounts;
 
 namespace Biostox.Tests.TestSupport;
 
@@ -18,6 +19,9 @@ public sealed record ClaimWorkspace(string Id, string Slug, string Name, string 
 
     /// <summary>The <c>members</c> limit; null is unlimited.</summary>
     public int? Members { get; init; }
+
+    /// <summary>It belongs to who runs the installation.</summary>
+    public bool UnlimitedUsage { get; init; }
 
     public static ClaimWorkspace Personal(string name) =>
         new("ws_" + name.ToLowerInvariant(), name.ToLowerInvariant(), name, "personal", "owner") { Tier = "free" };
@@ -45,7 +49,7 @@ public sealed record ClaimWorkspace(string Id, string Slug, string Name, string 
                     tier = w.Tier,
                     features = w.Features,
                     limits = w.Members is { } members ? new Dictionary<string, int> { ["members"] = members } : [],
-                    unlimited = w.Members is null ? new[] { "members" } : []
+                    unlimited = new[] { w.Members is null ? "members" : null, w.UnlimitedUsage ? ProductClaim.Usage : null }.OfType<string>()
                 }
             }
         }));

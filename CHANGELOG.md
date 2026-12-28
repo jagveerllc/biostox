@@ -3,6 +3,12 @@
 What changed in each release, for the people who use Biostox, for agents and for self-hosters. A release's section
 here is its release notes.
 
+## 0.33.0 (2026-12-28)
+
+- **Ask has no hourly or daily cap in a workspace without limits.** These are the workspaces of the people whom Accounts 0.34.0 names in
+  `Operator:Unlimited`. Everybody else keeps 30 questions an hour and the workspace's model calls a day.
+- Profile pictures load faster: the server keeps them in memory for ten minutes.
+
 ## 0.32.4 (2026-12-27)
 
 - One company filing or drug label that can't be read in time no longer keeps the FDA dates and approvals of the others from
