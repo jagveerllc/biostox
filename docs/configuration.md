@@ -6,7 +6,7 @@ description: "Every Biostox setting, its default and its Helm value."
 [Shared settings](shared-settings.md) has what every app reads the same way: the app's address, Accounts, the name and look,
 links, menus, proxies and request limits. This page has the rest. A setting is an environment variable with `__` in place of
 `:`, for example `Ai__Provider`, and an entry of a list has a number: `Catalogs__Curators__0`. Compose passes everything in
-`.env` to the API and the worker. With Helm, set the value in the third column. The API and the worker need the same settings.
+`.env` to the API and the worker. With Helm, set the value in the third column. The API and worker share most settings.
 
 Everything here but `App:SigningSecret` is optional, and all but the live sources is off by default. Something that is off never stops the
 server. A wrong value does, and so does a provider without its key: the message names the setting.
@@ -14,6 +14,9 @@ server. A wrong value does, and so does a provider without its key: the message 
 `config/appsettings.extra.json` next to the API is read last, as JSON (`{"Ingestion": {"Feeds": {...}}}`), so what it sets
 wins. The chart writes `config.extraAppSettings`, feeds and issuers there. Lists from two places are merged entry by entry:
 keep a whole list in one place.
+
+[Google Analytics](shared-settings.md#google-analytics) is optional and off by default. Set `Analytics:*` only
+on the API. The [self-hosting guide](self-hosting.md#google-analytics) lists the events.
 
 - [The app](#the-app)
 - [Ingestion](#ingestion)

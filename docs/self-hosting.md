@@ -15,6 +15,7 @@ list every setting.
 - [Routing](#routing)
 - [AI providers](#ai-providers)
 - [Market data providers](#market-data-providers)
+- [Google Analytics](#google-analytics)
 - [Backups](#backups)
 - [Upgrades and migrations](#upgrades-and-migrations)
 - [Running with Docker Compose](#running-with-docker-compose)
@@ -257,6 +258,20 @@ Before you turn one on:
 
 Biostox shows what the providers return and is not a source of investment
 advice.
+
+## Google Analytics
+
+Google Analytics 4 (GA4) is **off by default**. To count the actions below, use your own web stream and
+[configure the API and website consent flow](shared-settings.md#google-analytics). The API counts successful actions by
+signed-in visitors who opted in. The first eligible action also sends `activation`.
+
+Search terms, filters and the contents of saved views stay out of the events.
+
+| Event | When Biostox counts it |
+| --- | --- |
+| `research_used` | Explore returns the first page of a search with a query or filter and at least the default page size |
+| `watchlist_created` | Someone creates a saved view |
+| `alert_configured` | Someone creates a private alert feed |
 
 ## Backups
 

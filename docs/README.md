@@ -30,7 +30,7 @@ and release notes for available features.
 | Page | What it covers |
 |---|---|
 | [self-hosting.md](self-hosting.md) | Installs with Helm: Accounts, database, secrets, exposing the app, AI, market data, backups, upgrades; and docker compose |
-| [shared-settings.md](shared-settings.md) | The settings every app has: Accounts, the name and look, links, menus, proxies and limits |
+| [shared-settings.md](shared-settings.md) | Accounts, the name and look, links, menus, [optional Google Analytics](shared-settings.md#google-analytics), proxies and limits |
 | [configuration.md](configuration.md) | Biostox's own settings: sources, Ask and AI, market data, the database |
 
 [Start with Compose](self-hosting.md#running-with-docker-compose)
