@@ -3,11 +3,11 @@
 What changed in each release, for the people who use Biostox, for agents and for self-hosters. A release's section
 here is its release notes.
 
-## Unreleased
+## 0.35.0 (2026-12-29)
 
 - Use the shared 0.1.7 backend, worker and browser packages together. The
   [optional Support integration](docs/self-hosting.md#operator-cutover) for bug reports is off by default.
-- [Delegate curation to Administrator](docs/configuration.md#delegating-curation) to review suggested tools, catalog visibility
+- [Delegate curation to Administration](docs/configuration.md#delegating-curation) to review suggested tools, catalog visibility
   and proposed name matches in one private console. Apply migrations before enabling it. Local curation remains the default.
 
 ## 0.34.0 (2026-12-29)

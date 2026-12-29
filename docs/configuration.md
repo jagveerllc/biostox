@@ -108,8 +108,8 @@ Ingestion itself never needs AI.
 | Setting | Default | Helm | Meaning |
 | --- | --- | --- | --- |
 | `Catalogs:Curators` | none | `config.catalogs.curators` | The subjects (`sub`) in Accounts of the people who [review suggested tools](catalogs.md#suggest-a-tool-and-curation) and [names](sources.md#suggested-matches) and can hide entries, for the whole server. At most 100 |
-| `Administration:Enabled` | `false` | `config.administration.enabled` | Delegate all catalog and name review to Administrator |
-| `Administration:Subjects` | empty | `config.administration.subjects` | Up to 100 distinct Accounts subjects allowed to curate through Administrator |
+| `Administration:Enabled` | `false` | `config.administration.enabled` | Delegate all catalog and name review to Administration |
+| `Administration:Subjects` | empty | `config.administration.subjects` | Up to 100 distinct Accounts subjects allowed to curate through Administration |
 | `Administration:SigningKey` | absent | `config.administration.existingSecret` | The chart reads `administration-signing-key` from this Secret on API pods only |
 
 ### Delegating curation
@@ -118,7 +118,7 @@ Delegation moves tool review, name matching and catalog visibility controls toge
 Biostox. The same database retains prior decisions and the existing importer preserves hidden entries.
 
 1. Apply database migrations and have each curator sign in once to Biostox so their local account exists. Obtain their
-   exact Accounts subject from the same issuer used by Administrator.
+   exact Accounts subject from the same issuer used by Administration.
 2. Give Administration a private HTTPS route to the API. Keep `/internal/` out of public proxies. Allow network traffic
    only between the operator backend and provider. Generate a separate 32 to 64 byte random key per instance. Store
    the same Base64 text in each service’s secret store. Do not put keys in Helm values.
