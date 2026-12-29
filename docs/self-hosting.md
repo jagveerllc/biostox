@@ -281,25 +281,12 @@ Before you turn one on:
 Biostox shows what the providers return and is not a source of investment
 advice.
 
-## Operator cutover
+## Reports
 
-Upgrade the API, worker and browser together. Two more variables, set on the backend and the worker, are off by default:
-
-- `AdministrationSupport__SendCopies=true` sends reviewers a copy of what was reported, and the picture, browser logs and
-  page of a bug report. Without it they get the title and ID of an item, and only the text of a bug report.
-- `AdministrationSupport__AllowPrivateHttp=true` accepts an `http` origin. Use it only inside a cluster whose network
-  policy admits nobody but the apps.
-
-Accounts handles bug reports by default. To route them to Administration, first create a private Support
-queue with this installation's instance ID and **no item kinds**. Test the operator response path and keep
-an independent support contact available. Pause intake and drain the old mailbox before switching.
-
-Set `AdministrationSupport__Enabled=true` and `AdministrationSupport__Origin` on both backend and worker.
-Use a private origin without a trailing slash. Set `AdministrationSupport__ServiceKey` from a dedicated
-Secret containing 32–64 random bytes in single-line Base64. Leave `AdministrationSupport__ItemKinds` unset.
-For Helm, merge these environment variables into each workload's `extraEnv` by name. Keep credentials out of
-frontend configuration. Send a synthetic bug, check what reaches the queue
-and confirm that retrying a failed submission creates one case. An outage must never send it to both systems.
+What people write in **Report a bug** goes to Accounts, unless you
+[send it to Administration's Support](shared-settings.md#reports) instead. Biostox has nothing else to report, so leave
+`AdministrationSupport__ItemKinds` unset. Set the rest on the `backend` and the `worker`. Reviewing suggested tools and
+hiding catalog entries in Administration is a [separate setting](configuration.md#delegating-curation).
 
 ## Google Analytics
 

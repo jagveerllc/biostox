@@ -186,7 +186,7 @@ saved at once.
 Choose **Report a bug** in the account menu and say what went wrong. Leave out passwords and private data. A picture of
 the page and the browser's logs go along where the dialog shows them, and you can leave either out. A 3D view appears in the
 picture as you see it. The dialog also
-says where the answer comes: to your email address, or in [Support](self-hosting.md#operator-cutover).
+says where the answer comes: to your email address, or in [Support](self-hosting.md#reports).
 If the menu has no reporting option, use the installation's support contact.
 
 ## Links

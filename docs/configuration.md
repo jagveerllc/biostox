@@ -114,8 +114,9 @@ Ingestion itself never needs AI.
 
 ### Delegating curation
 
-Delegation moves tool review, name matching and catalog visibility controls together. Members still submit suggestions in
-Biostox. The same database retains prior decisions and the existing importer preserves hidden entries.
+Administration is a separate service for the people who run an installation. It isn't published yet, and Biostox works
+without it. Delegation moves tool review, name matching and catalog visibility controls there together. Members still submit
+suggestions in Biostox. The same database retains prior decisions and the existing importer preserves hidden entries.
 
 1. Apply database migrations and have each curator sign in once to Biostox so their local account exists. Obtain their
    exact Accounts subject from the same issuer used by Administration.
