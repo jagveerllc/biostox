@@ -29,6 +29,7 @@
     },
     {
       "scope": "biostox.views",
+      "warning": "share-views",
       "label": "Save views",
       "feature": "agents"
     }
