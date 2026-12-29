@@ -9,5 +9,8 @@
   ],
   "meters": [
     "biostox.ai_tokens"
-  ]
+  ],
+  "meterUnits": {
+    "biostox.ai_tokens": "token"
+  }
 }
