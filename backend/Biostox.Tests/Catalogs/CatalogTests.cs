@@ -241,7 +241,7 @@ public sealed class CatalogTests
     private static CatalogAccess Access(bool curator)
     {
         var curators = new Mock<ICatalogCurators>();
-        curators.Setup(c => c.IsCurator(It.IsAny<string?>())).Returns(curator);
+        curators.Setup(c => c.IsCurator(It.IsAny<string?>(), It.IsAny<string?>())).Returns(curator);
         var people = new InMemoryPeople();
         return new CatalogAccess(new WorkspaceAccess(people, null!, TimeProvider.System), curators.Object, people);
     }

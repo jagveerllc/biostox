@@ -24,7 +24,7 @@ public sealed class ListCatalogSuggestionsHandler(CatalogAccess access, ICatalog
 {
     public async Task<CatalogSuggestionsPage> Handle(ListCatalogSuggestions request, CancellationToken cancellationToken)
     {
-        await access.RequireCuratorAsync(request.Sub, cancellationToken);
+        await access.RequireCuratorAsync(request.Sub, "suggestions.read", cancellationToken);
         var page = await suggestions.PageAsync(request.Status, request.Cursor, request.Limit, cancellationToken);
         return new CatalogSuggestionsPage(page.Items, page.NextCursor);
     }
@@ -65,7 +65,7 @@ public sealed class ApproveCatalogSuggestionHandler(CatalogAccess access, ICatal
 {
     public async Task<CatalogItemView> Handle(ApproveCatalogSuggestion request, CancellationToken cancellationToken)
     {
-        var curator = await access.RequireCuratorAsync(request.Sub, cancellationToken);
+        var curator = await access.RequireCuratorAsync(request.Sub, "suggestions.approve", cancellationToken);
         var approval = new CatalogApproval(request.CatalogId, request.Tags.Select(CatalogTags.Current).Distinct(StringComparer.Ordinal).ToList(), Blank(request.Name) ?? "", Blank(request.Description) ?? "",
             Blank(request.Organization), Blank(request.License));
         return await suggestions.ApproveAsync(request.Id, approval, curator.Id, clock.GetUtcNow(), cancellationToken)
@@ -92,7 +92,7 @@ public sealed class RejectCatalogSuggestionHandler(CatalogAccess access, ICatalo
 {
     public async Task<CatalogSuggestionView> Handle(RejectCatalogSuggestion request, CancellationToken cancellationToken)
     {
-        var curator = await access.RequireCuratorAsync(request.Sub, cancellationToken);
+        var curator = await access.RequireCuratorAsync(request.Sub, "suggestions.reject", cancellationToken);
         var note = string.IsNullOrWhiteSpace(request.Note) ? null : request.Note.Trim();
         return await suggestions.RejectAsync(request.Id, note, curator.Id, clock.GetUtcNow(), cancellationToken)
             ?? throw new RuleException(404, "Suggestion not found.");
@@ -111,7 +111,7 @@ public sealed class SetCatalogItemHiddenHandler(CatalogAccess access, ICatalogSt
 {
     public async Task<CatalogItemView> Handle(SetCatalogItemHidden request, CancellationToken cancellationToken)
     {
-        await access.RequireCuratorAsync(request.Sub, cancellationToken);
+        await access.RequireCuratorAsync(request.Sub, request.Hidden ? "catalog.hide" : "catalog.restore", cancellationToken);
         var item = CatalogItemIds.IsValid(request.Id) ? await store.SetHiddenAsync(request.Id, request.Hidden, cancellationToken) : null;
         return item ?? throw new RuleException(404, "Catalog entry not found.");
     }
@@ -133,7 +133,7 @@ public sealed class ListHiddenCatalogItemsHandler(CatalogAccess access, ICatalog
 {
     public async Task<IReadOnlyList<CatalogItemView>> Handle(ListHiddenCatalogItems request, CancellationToken cancellationToken)
     {
-        await access.RequireCuratorAsync(request.Sub, cancellationToken);
+        await access.RequireCuratorAsync(request.Sub, "catalog.read", cancellationToken);
         return await store.HiddenAsync(ListHiddenCatalogItems.MaxItems, cancellationToken);
     }
 }

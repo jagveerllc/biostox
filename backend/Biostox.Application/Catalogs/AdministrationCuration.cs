@@ -32,12 +32,12 @@ public sealed class AdministrationOptionsValidator : IValidateOptions<Administra
 
 public sealed class CurationAccess(IOptions<AdministrationOptions> options, IDeletedAccounts deleted, CatalogAccess access)
 {
-    public async Task Require(string subject, CancellationToken ct)
+    public async Task Require(string subject, string capability, CancellationToken ct)
     {
         if (!options.Value.Enabled || !options.Value.Subjects.Contains(subject, StringComparer.Ordinal)
             || await deleted.ContainsAsync(subject, ct))
             throw new RuleException(403, "This curator is unavailable.");
-        await access.RequireCuratorAsync(subject, ct);
+        await access.RequireCuratorAsync(subject, capability, ct);
     }
 }
 
@@ -68,7 +68,7 @@ public sealed class CurationPageHandler(CurationAccess access, ICurationStore st
 {
     public async Task<ListPage<CurationItem>> Handle(CurationPage request, CancellationToken ct)
     {
-        await access.Require(request.Subject, ct);
+        await access.Require(request.Subject, request.Resource + ".read", ct);
         return await store.ListAsync(request, ct);
     }
 }
@@ -98,7 +98,7 @@ public sealed class ApplyCurationHandler(CurationAccess access, ICurationStore s
 {
     public async Task<string> Handle(ApplyCuration request, CancellationToken ct)
     {
-        await access.Require(request.Subject, ct);
+        await access.Require(request.Subject, request.Resource + "." + request.Action, ct);
         return await store.ApplyAsync(request, () => Apply(request, ct), ct);
     }
 

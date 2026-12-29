@@ -30,7 +30,7 @@ public sealed class CatalogsOptionsValidator : IValidateOptions<CatalogsOptions>
 /// <summary>Whether a signed-in subject curates Catalogs (instance-wide, not per workspace).</summary>
 public interface ICatalogCurators
 {
-    bool IsCurator(string? sub);
+    bool IsCurator(string? sub, string? capability = null);
 }
 
 /// <summary>
@@ -43,9 +43,9 @@ public sealed class CatalogAccess(WorkspaceAccess workspaces, ICatalogCurators c
     public Task<WorkspaceCaller> RequireWorkspaceAsync(string sub, string slug, CancellationToken cancellationToken) =>
         workspaces.RequireAsync(sub, slug, cancellationToken);
 
-    public async Task<User> RequireCuratorAsync(string sub, CancellationToken cancellationToken)
+    public async Task<User> RequireCuratorAsync(string sub, string capability, CancellationToken cancellationToken)
     {
-        if (!curators.IsCurator(sub))
+        if (!curators.IsCurator(sub, capability))
             throw new RuleException(404, "Not found.");
         return await people.UserAsync(sub, cancellationToken) ?? throw new RuleException(404, "Not found.");
     }

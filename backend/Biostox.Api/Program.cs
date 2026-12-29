@@ -91,6 +91,10 @@ services.AddBiostoxFollows();
 services.AddOptions<AdministrationOptions>().Bind(config.GetSection("Administration")).ValidateOnStart();
 services.AddSingleton<IValidateOptions<AdministrationOptions>, AdministrationOptionsValidator>();
 services.AddScoped<ICurationStore, CurationStore>().AddScoped<CurationAccess>();
+services.AddOptions<CatalogsOptions>().PostConfigure<IOptions<AdministrationOptions>>((catalogs, administration) =>
+{
+    if (administration.Value.Enabled) catalogs.Curators = [];
+});
 services.AddHttpContextAccessor();
 services.AddScoped<CatalogAccess>().AddScoped<ICatalogCurators>(provider =>
 {

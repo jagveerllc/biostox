@@ -4,14 +4,19 @@ using System.Security.Cryptography;
 using System.Text.Json;
 using Biostox.Api.Endpoints;
 using Biostox.Application.Catalogs;
+using Biostox.Application.Explore.Names;
 using Biostox.Domain.Intelligence;
 using Biostox.Infrastructure.Intelligence;
 using Biostox.Tests.TestSupport;
 using Jagveer.Platform.Contracts;
 using Jagveer.Platform.Contracts.Problems;
+using MediatR;
+using Microsoft.AspNetCore.Builder;
+using Microsoft.AspNetCore.Hosting;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.AspNetCore.Routing;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Options;
 using Microsoft.IdentityModel.JsonWebTokens;
 using Microsoft.IdentityModel.Tokens;
 using Xunit;
@@ -86,16 +91,18 @@ public sealed class AdministrationCurationTests
     public async Task Delegation_removes_local_curation_preserving_submissions_validation_and_replay()
     {
         await using var database = TemporaryDatabase.Create();
-        await using var factory = new BiostoxApiFactory(Settings(), database: database);
+        var probe = new CapabilityProbe();
+        await using var factory = new BiostoxApiFactory(Settings(), services => services.AddSingleton<IStartupFilter>(probe), database);
         var curator = await factory.SignInAsync("Ada");
         // No bare subject grants operator privileges through other handlers or service scopes.
         await using (var local = factory.Services.CreateAsyncScope())
         {
             var curators = local.ServiceProvider.GetRequiredService<ICatalogCurators>();
+            Assert.Empty(local.ServiceProvider.GetRequiredService<IOptions<CatalogsOptions>>().Value.Curators);
             Assert.False(curators.IsCurator("user|ada"));
             Assert.False(curators.IsCurator("user|bob"));
             var access = local.ServiceProvider.GetRequiredService<CatalogAccess>();
-            await Assert.ThrowsAsync<RuleException>(() => access.RequireCuratorAsync("user|ada", CancellationToken.None));
+            await Assert.ThrowsAsync<RuleException>(() => access.RequireCuratorAsync("user|ada", "catalog.hide", CancellationToken.None));
         }
         Assert.DoesNotContain(factory.Services.GetRequiredService<EndpointDataSource>().Endpoints.OfType<RouteEndpoint>(),
             e => e.RoutePattern.RawText?.StartsWith("/api/curation", StringComparison.Ordinal) == true);
@@ -118,6 +125,8 @@ public sealed class AdministrationCurationTests
         var bytes = await manifest.Content.ReadAsByteArrayAsync();
         Assert.Equal(AdministrationEndpoints.Manifest("biostox"), bytes);
         digest = Convert.ToHexStringLower(SHA256.HashData(bytes));
+        await List(client, "catalog");
+        Assert.Equal(["manifest", "catalog.read"], probe.Checked);
         Assert.Equal(HttpStatusCode.Forbidden, (await client.SendAsync(Request("resources/catalog", "catalog.read", pin:"old"))).StatusCode);
         Assert.Equal(HttpStatusCode.Forbidden, (await client.SendAsync(Request("resources/catalog", "matches.read"))).StatusCode);
 
@@ -171,5 +180,51 @@ public sealed class AdministrationCurationTests
         (await client.SendAsync(Edit("matches", approved, "reject", Guid.NewGuid()))).EnsureSuccessStatusCode();
         Assert.Single((await List(client, "matches", "?q=rejected")).Items);
         Assert.Equal(6, await db.CurationReceipts.CountAsync());
+    }
+
+    // Dispatch commands inside the original signed HTTP scope, after endpoint authorization.
+    // A valid read grant must not authorize a nested provider change or a legacy mutator.
+    private sealed class CapabilityProbe : IStartupFilter
+    {
+        public List<string> Checked { get; } = [];
+
+        public Action<IApplicationBuilder> Configure(Action<IApplicationBuilder> next) => app =>
+        {
+            app.Use((context, run) =>
+            {
+                var capability = context.Request.Path.Value switch
+                {
+                    Root + "manifest" => "manifest",
+                    Root + "resources/catalog" => "catalog.read",
+                    _ => null
+                };
+                if (capability != null && !Checked.Contains(capability))
+                    context.Response.OnStarting(async () =>
+                    {
+                        if (context.Response.StatusCode != 200) return;
+                        const string sub = "user|ada";
+                        var curators = context.RequestServices.GetRequiredService<ICatalogCurators>();
+                        Assert.True(curators.IsCurator(sub, capability));
+                        Assert.False(curators.IsCurator(sub));
+                        var sender = context.RequestServices.GetRequiredService<ISender>();
+                        foreach (var command in new object[]
+                        {
+                            new ApplyCuration(sub, "catalog", "hide", "samtools", "1", "test", Guid.NewGuid(), null),
+                            new SetCatalogItemHidden(sub, "samtools", true),
+                            new SetCatalogItemHidden(sub, "samtools", false),
+                            new RejectCatalogSuggestion(sub, Guid.NewGuid()),
+                            new DecideSubjectName(sub, Guid.NewGuid(), true),
+                            new CurationPage(sub, "suggestions", null, null)
+                        })
+                        {
+                            var error = await Assert.ThrowsAsync<RuleException>(() => sender.Send(command));
+                            Assert.Equal("Not found.", error.Message);
+                        }
+                        Checked.Add(capability);
+                    });
+                return run(context);
+            });
+            next(app);
+        };
     }
 }

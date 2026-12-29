@@ -16,14 +16,14 @@ internal static class AdministrationEndpoints
 {
     private const int MaxBody = 32 * 1024;
     private sealed record Permission(string Capability);
-    private sealed record Actor(string Subject, string? Request, string? Body);
+    private sealed record Actor(string Subject, string Capability, string? Request, string? Body);
     // The shared domain handlers may run inside a signed provider request. A local command
     // carrying the same subject, including a call from another in-process entry point, cannot.
     internal sealed class DelegatedCurators(IHttpContextAccessor http, AdministrationOptions options) : ICatalogCurators
     {
-        public bool IsCurator(string? sub) =>
-            !string.IsNullOrEmpty(sub) && http.HttpContext?.Features.Get<Actor>()?.Subject == sub &&
-            options.Subjects.Contains(sub, StringComparer.Ordinal);
+        public bool IsCurator(string? sub, string? capability = null) =>
+            !string.IsNullOrEmpty(sub) && http.HttpContext?.Features.Get<Actor>() is { } actor &&
+            actor.Subject == sub && actor.Capability == capability && options.Subjects.Contains(sub, StringComparer.Ordinal);
     }
 
     private sealed record Change(string ItemId, string Revision, string Reason, Guid RequestId,
@@ -78,7 +78,7 @@ internal static class AdministrationEndpoints
         var group = app.MapGroup("/internal/administration/v1").ExcludeFromDescription();
         group.MapGet("/manifest", async (HttpContext context, CurationAccess access, CancellationToken ct) =>
         {
-            await access.Require(context.Features.GetRequiredFeature<Actor>().Subject, ct);
+            await access.Require(context.Features.GetRequiredFeature<Actor>().Subject, "manifest", ct);
             return Results.Bytes(manifest, "application/json");
         }).WithMetadata(new Permission("manifest"));
         foreach (var resource in Tools())
@@ -128,7 +128,7 @@ internal static class AdministrationEndpoints
                     throw new RuleException(403, "Curation request denied.");
                 token.TryGetPayloadValue<string>("request_id", out var id);
                 token.TryGetPayloadValue<string>("body_sha256", out var body);
-                context.Features.Set(new Actor(token.Subject, id, body));
+                context.Features.Set(new Actor(token.Subject, permission.Capability, id, body));
                 headers.Remove("Authorization");
             }
             await next(context);

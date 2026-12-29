@@ -40,7 +40,7 @@ public sealed class ListSubjectNameSuggestionsHandler(CatalogAccess access, ISub
 {
     public async Task<ListPage<SubjectNameSuggestionView>> Handle(ListSubjectNameSuggestions request, CancellationToken cancellationToken)
     {
-        await access.RequireCuratorAsync(request.Sub, cancellationToken);
+        await access.RequireCuratorAsync(request.Sub, "matches.read", cancellationToken);
         return await suggestions.PageAsync(request.Status, request.Cursor, request.Limit, cancellationToken);
     }
 }
@@ -61,7 +61,7 @@ public sealed class DecideSubjectNameHandler(CatalogAccess access, ISubjectNameS
 {
     public async Task<SubjectNameSuggestionView> Handle(DecideSubjectName request, CancellationToken cancellationToken)
     {
-        var curator = await access.RequireCuratorAsync(request.Sub, cancellationToken);
+        var curator = await access.RequireCuratorAsync(request.Sub, request.Approve ? "matches.approve" : "matches.reject", cancellationToken);
         return await suggestions.DecideAsync(request.Id, request.Approve, curator.Id, clock.GetUtcNow(), cancellationToken)
             ?? throw new RuleException(404, "Suggestion not found.");
     }
