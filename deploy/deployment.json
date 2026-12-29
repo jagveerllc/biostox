@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "biostox",
+  "topology": "standard",
+  "worker": true,
+  "resource": "assistant",
+  "defaults": {
+    "assistant": true
+  },
+  "requiredServices": [
+    "api",
+    "web",
+    "database"
+  ],
+  "capabilities": {
+    "connectors": {
+      "requires": [],
+      "services": [
+        "accounts"
+      ]
+    },
+    "assistant": {
+      "requires": [],
+      "services": [
+        "model"
+      ]
+    },
+    "apiKeys": {
+      "requires": [],
+      "services": []
+    },
+    "mcp": {
+      "requires": [],
+      "services": []
+    }
+  }
+}
