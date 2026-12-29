@@ -114,7 +114,7 @@ Ingestion itself never needs AI.
 
 ### Delegating curation
 
-Administration is a separate service for the people who run an installation. It isn't published yet, and Biostox works
+[Administration](https://github.com/jagveerllc/administration) is a separate service for the people who run an installation. Biostox works
 without it. Delegation moves tool review, name matching and catalog visibility controls there together. Members still submit
 suggestions in Biostox. The same database retains prior decisions and the existing importer preserves hidden entries.
 
