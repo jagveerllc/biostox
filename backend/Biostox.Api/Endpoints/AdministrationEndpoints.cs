@@ -30,11 +30,14 @@ internal static class AdministrationEndpoints
         Dictionary<string, string>? Values = null);
     private sealed record Column(string Key, string Label);
     private sealed record Field(string Key, string Label, string Type, bool Required, int MaxLength);
-    private sealed record Operation(string Id, string Label, string Description, Field[]? Fields = null)
+    private sealed record Operation(string Id, string Label, string Description, Field[]? Fields = null, string? Kind = null)
     {
         public bool RequiresReason => true;
     }
-    private sealed record Resource(string Id, string Label, string Description, Column[] Columns, Operation[] Actions);
+    private sealed record View(string Id, string Label);
+    // The views (tabs) and the kind of an action only arrange what the console shows. They grant nothing.
+    private sealed record Resource(string Id, string Label, string Description, Column[] Columns, Operation[] Actions, View[] Views);
+    private static readonly View[] Decisions = [new("waiting", "Waiting"), new("decided", "Decided")];
 
     private static readonly JsonSerializerOptions Wire = new(JsonSerializerDefaults.Web)
     {
@@ -46,25 +49,26 @@ internal static class AdministrationEndpoints
 
     private static Resource[] Tools() =>
     [
-        new("suggestions", "Tool suggestions", "Review submissions without identifying the person or workspace. Search by title or status.",
+        new("suggestions", "Tool suggestions", "Review submissions without identifying the person or workspace. Search by title.",
             [new("name", "Tool"), new("status", "Status"), new("catalogId", "Catalog"), new("website", "Website"),
              new("description", "Description"), new("received", "Received"), new("note", "Review note"), new("item", "Published entry")],
             [new("approve", "Edit and approve", "Publish the reviewed entry. Choose ml-models, open-source-software, commercial-software, instruments, companies or datasets. Open-source software requires a licence.",
                 [new("name", "Tool name", "text", true, 200), new("catalogId", "Catalog ID", "text", true, 60),
                  new("description", "Description", "textarea", true, 2000),
                  new("tags", "Tags, separated by commas", "text", true, 340),
-                 new("organization", "Organization", "text", false, 200), new("license", "Licence", "text", false, 1200)]),
-             new("reject", "Reject", "Decline this suggestion and retain the reason as the review note.")]),
-        new("catalog", "Catalog visibility", "Hidden entries appear first. Search for a name, entry ID, hidden or visible.",
+                 new("organization", "Organization", "text", false, 200), new("license", "Licence", "text", false, 1200)], "approve"),
+             new("reject", "Reject", "Decline this suggestion and retain the reason as the review note.", Kind: "reject")], Decisions),
+        new("catalog", "Catalog visibility", "Hide an entry from the catalogs of every workspace, or show it again. Search by name or entry ID.",
             [new("name", "Tool"), new("visibility", "Visibility"), new("origin", "Source"), new("website", "Website"),
              new("organization", "Organization"), new("description", "Description"), new("license", "Licence")],
-            [new("hide", "Hide", "Remove this entry from workspace catalogs."),
-             new("restore", "Restore", "Show this entry in workspace catalogs again.")]),
-        new("matches", "Name matches", "Review suggested drug and condition names. Search by original name or decision status.",
+            [new("hide", "Hide", "Remove this entry from workspace catalogs.", Kind: "remove"),
+             new("restore", "Restore", "Show this entry in workspace catalogs again.")],
+            [new("visible", "In the catalogs"), new("hidden", "Hidden")]),
+        new("matches", "Name matches", "Review suggested drug and condition names. Search by original name.",
             [new("name", "Source name"), new("subject", "Proposed match"), new("status", "Decision"), new("kind", "Type"),
              new("reason", "Suggested rationale"), new("model", "Model")],
-            [new("approve", "Approve match", "Use this match on the next update."),
-             new("reject", "Reject match", "Exclude this match on the next update.")])
+            [new("approve", "Approve match", "Use this match on the next update.", Kind: "approve"),
+             new("reject", "Reject match", "Exclude this match on the next update.", Kind: "reject")], Decisions)
     ];
 
     internal static byte[] Manifest(string instanceId) =>
@@ -84,10 +88,10 @@ internal static class AdministrationEndpoints
         foreach (var resource in Tools())
         {
             var route = "/resources/" + resource.Id;
-            group.MapGet(route, async (HttpContext context, string? q, string? cursor, ISender sender, CancellationToken ct) =>
+            group.MapGet(route, async (HttpContext context, string? q, string? cursor, string? view, ISender sender, CancellationToken ct) =>
             {
                 var actor = context.Features.GetRequiredFeature<Actor>();
-                var page = await sender.Send(new CurationPage(actor.Subject, resource.Id, q, cursor), ct);
+                var page = await sender.Send(new CurationPage(actor.Subject, resource.Id, q, cursor, view), ct);
                 return Results.Json(page, JsonSerializerOptions.Web);
             }).WithMetadata(new Permission(resource.Id + ".read"));
             foreach (var action in resource.Actions)

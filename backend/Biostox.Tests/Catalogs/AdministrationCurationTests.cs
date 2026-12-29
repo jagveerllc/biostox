@@ -137,7 +137,7 @@ public sealed class AdministrationCurationTests
             {
                 name, url = $"https://{name}.example.test", catalogId = "datasets", description = "Example description."
             })).EnsureSuccessStatusCode();
-        var pending = await List(client, "suggestions", "?q=pending");
+        var pending = await List(client, "suggestions", "?view=waiting");
         Assert.Equal(2, pending.Items.Count);
         Assert.DoesNotContain("user|bob", JsonSerializer.Serialize(pending));
         var row = pending.Items[0];
@@ -154,7 +154,10 @@ public sealed class AdministrationCurationTests
         Assert.Equal(await results[0].Content.ReadAsStringAsync(), await results[1].Content.ReadAsStringAsync());
         Assert.Equal(HttpStatusCode.Conflict, (await client.SendAsync(Edit("suggestions", row, "approve", id, valid, "Altered"))).StatusCode);
         (await client.SendAsync(Edit("suggestions", pending.Items[1], "reject", Guid.NewGuid()))).EnsureSuccessStatusCode();
-        Assert.Empty((await List(client, "suggestions", "?q=pending")).Items);
+        Assert.Empty((await List(client, "suggestions", "?view=waiting")).Items);
+        Assert.Equal(2, (await List(client, "suggestions", "?view=decided")).Items.Count);
+        Assert.Equal(HttpStatusCode.BadRequest,
+            (await client.SendAsync(Request("resources/suggestions?view=hidden", "suggestions.read"))).StatusCode);
 
         var first = await List(client, "catalog");
         var second = await List(client, "catalog", "?cursor=" + Uri.EscapeDataString(first.NextCursor!));
@@ -165,7 +168,8 @@ public sealed class AdministrationCurationTests
         Assert.Equal(HttpStatusCode.NotFound, (await member.GetAsync(root + "/items/first-tool")).StatusCode);
         await using var scope = factory.Services.CreateAsyncScope();
         await scope.ServiceProvider.GetRequiredService<ICatalogSeedImporter>().ImportAsync();
-        var hidden = Assert.Single((await List(client, "catalog", "?q=hidden")).Items);
+        var hidden = Assert.Single((await List(client, "catalog", "?view=hidden")).Items);
+        Assert.Empty((await List(client, "catalog", "?view=visible&q=first-tool")).Items);
         (await client.SendAsync(Edit("catalog", hidden, "restore", Guid.NewGuid()))).EnsureSuccessStatusCode();
         Assert.Equal(HttpStatusCode.Conflict, (await client.SendAsync(Edit("catalog", tool, "hide", Guid.NewGuid()))).StatusCode);
         (await member.GetAsync(root + "/items/first-tool")).EnsureSuccessStatusCode();
@@ -176,7 +180,7 @@ public sealed class AdministrationCurationTests
         await db.SaveChangesAsync();
         var match = Assert.Single((await List(client, "matches")).Items);
         (await client.SendAsync(Edit("matches", match, "approve", Guid.NewGuid()))).EnsureSuccessStatusCode();
-        var approved = Assert.Single((await List(client, "matches", "?q=approved")).Items);
+        var approved = Assert.Single((await List(client, "matches", "?view=decided&q=approved")).Items);
         (await client.SendAsync(Edit("matches", approved, "reject", Guid.NewGuid()))).EnsureSuccessStatusCode();
         Assert.Single((await List(client, "matches", "?q=rejected")).Items);
         Assert.Equal(6, await db.CurationReceipts.CountAsync());

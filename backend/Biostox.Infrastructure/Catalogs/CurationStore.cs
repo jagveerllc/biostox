@@ -61,6 +61,11 @@ public sealed class CurationStore(IntelligenceDbContext db) : ICurationStore
         var q = request.Query?.Trim().ToLowerInvariant();
         if (!string.IsNullOrEmpty(q))
             rows = rows.Where(r => r.Name.ToLower().Contains(q) || r.Id == q || r.Status == q);
+        if (request.View is { } view)
+        {
+            var tier = view is "waiting" or "hidden" ? 0 : 1;
+            rows = rows.Where(r => r.Tier == tier);
+        }
         // Limit the complete JSON page even for long tool descriptions and URLs.
         var page = await Order.PageAsync(rows, request.Cursor, 10, ct);
         return page.Select(r => new CurationItem(r.Id, r.Revision,

@@ -3,6 +3,12 @@
 What changed in each release, for the people who use Biostox, for agents and for self-hosters. A release's section
 here is its release notes.
 
+## 0.36.0 (2026-12-29)
+
+- In [Administration](docs/configuration.md#delegating-curation), what waits for a decision and what was decided are under a tab each, as are the
+  entries in the catalogs and the hidden ones. **Hide** is apart from the other actions. This needs Administration 0.2.0: update it first, then
+  pin the new manifest.
+
 ## 0.35.0 (2026-12-29)
 
 - Use the shared 0.1.7 backend, worker and browser packages together. The

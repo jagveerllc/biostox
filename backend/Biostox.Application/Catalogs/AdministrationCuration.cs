@@ -42,7 +42,7 @@ public sealed class CurationAccess(IOptions<AdministrationOptions> options, IDel
 }
 
 public sealed record CurationItem(string Id, string Revision, Dictionary<string, string> Values, string[] Actions);
-public sealed record CurationPage(string Subject, string Resource, string? Query, string? Cursor) : IRequest<ListPage<CurationItem>>;
+public sealed record CurationPage(string Subject, string Resource, string? Query, string? Cursor, string? View = null) : IRequest<ListPage<CurationItem>>;
 public sealed record ApplyCuration(string Subject, string Resource, string Action, string ItemId, string Revision,
     string Reason, Guid RequestId, Dictionary<string, string>? Values) : IRequest<string>;
 
@@ -61,6 +61,8 @@ public sealed class CurationPageValidator : AbstractValidator<CurationPage>
         RuleFor(r => r.Resource).Must(r => r is "suggestions" or "catalog" or "matches");
         RuleFor(r => r.Query).MaximumLength(100).Must(q => q == null || !q.Any(char.IsControl));
         RuleFor(r => r.Cursor).MaximumLength(512);
+        RuleFor(r => r.View).Must((r, view) => view == null ||
+            (r.Resource == "catalog" ? view is "visible" or "hidden" : view is "waiting" or "decided"));
     }
 }
 
