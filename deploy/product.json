@@ -12,5 +12,25 @@
   ],
   "meterUnits": {
     "biostox.ai_tokens": "token"
-  }
+  },
+  "connectorScopes": [
+    {
+      "scope": "biostox.read",
+      "label": "Read research, follows and saved views",
+      "detail": "Includes your personal updates and review history in this workspace.",
+      "viewers": true,
+      "feature": "agents"
+    },
+    {
+      "scope": "biostox.follow",
+      "label": "Manage your follows and mark updates reviewed",
+      "viewers": true,
+      "feature": "agents"
+    },
+    {
+      "scope": "biostox.views",
+      "label": "Save views",
+      "feature": "agents"
+    }
+  ]
 }
