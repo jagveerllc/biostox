@@ -499,7 +499,7 @@ Words in quotes are searched as they are: `"keytruda"` finds only records that w
 With `Ingestion:Ai:SuggestNames` ([configuration](configuration.md#ai-enrichment)) an AI model looks at names that at least
 three records use and nothing above explains, such as "SBRT" or "Breast Cancer Metastatic". It gets the names alone, as
 untrusted data, and answers with better known ones. When Biostox has one of those, the pair waits under **Names** in
-**Curation** (`/curation/names`) with the model's reason, for the same [curators](catalogs.md#suggest-a-tool-and-curation)
+the **Name matches** queue in [Administrator](configuration.md#delegating-curation) or local **Curation** (`/curation/names`) with the model's reason, for the same [curators](catalogs.md#suggest-a-tool-and-curation)
 who review tools. **Same** joins the two within the hour, and **Not the same** keeps them apart. Either can be changed
 later. A model never joins names by itself, each name is asked about once, and nothing more is asked while 100 pairs wait.
 

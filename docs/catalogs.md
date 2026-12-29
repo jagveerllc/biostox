@@ -232,7 +232,13 @@ their workspaces (`429 suggestion-limit` after that). Suggestions are text:
 they are shown as typed, never as HTML, and the website is stored and shown
 as a link. Biostox never fetches it.
 
-**Curators** review suggestions for the whole instance. They are the people
+**Curators** review suggestions for the whole instance. With [delegated curation](configuration.md#delegating-curation),
+open Administrator and select the Biostox instance. Tool suggestions, Catalog visibility and Name matches
+show plain text. Search by name, identifier or status. Pending suggestions and hidden entries come first. A suggested
+tool’s URL stays fixed. Edit the other fields before approval and separate tags with commas. Include a plain-text
+licence for open-source software. Administrator requires a reason for every change.
+
+In local mode curators are the people
 listed in `Catalogs:Curators` (their subjects in Accounts, see
 [configuration](configuration.md#catalogs)). A curator sees **Curation** in
 the user menu (`/curation`), where they:
@@ -295,6 +301,9 @@ progress and errors are in the worker's log (bio.tools isn't one of Explore's
 sources).
 
 ## Access
+
+The `/api/curation` routes below are available only in local mode. When delegation is enabled,
+the local curation pages and detail controls are unavailable to everyone, including delegated curators.
 
 | Route | Who | |
 |---|---|---|

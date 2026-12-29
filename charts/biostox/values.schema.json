@@ -266,6 +266,20 @@
             }
           }
         },
+        "administration": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["enabled", "existingSecret", "subjects"],
+          "properties": {
+            "enabled": { "type": "boolean" },
+            "existingSecret": {
+              "type": "string",
+              "maxLength": 253,
+              "pattern": "^$|^[a-z0-9]([a-z0-9.-]*[a-z0-9])?$"
+            },
+            "subjects": { "$ref": "#/properties/config/properties/catalogs/properties/curators" }
+          }
+        },
         "catalogs": {
           "type": "object",
           "additionalProperties": false,

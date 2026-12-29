@@ -34,6 +34,7 @@ public sealed class IntelligenceDbContext(DbContextOptions<IntelligenceDbContext
     public DbSet<SourceState> SourceStates => Set<SourceState>();
     public DbSet<IngestionAiUsage> IngestionAiUsage => Set<IngestionAiUsage>();
     public DbSet<EnrichmentAttempt> EnrichmentAttempts => Set<EnrichmentAttempt>();
+    public DbSet<CurationReceipt> CurationReceipts => Set<CurationReceipt>();
     public DbSet<CatalogEntry> CatalogItems => Set<CatalogEntry>();
     public DbSet<CatalogEntryMembership> CatalogMemberships => Set<CatalogEntryMembership>();
     public DbSet<CatalogSuggestion> CatalogSuggestions => Set<CatalogSuggestion>();
@@ -46,6 +47,7 @@ public sealed class IntelligenceDbContext(DbContextOptions<IntelligenceDbContext
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
+        modelBuilder.Entity<CurationReceipt>().Property(c => c.Id).ValueGeneratedNever();
         modelBuilder.HasPostgresExtension("pg_trgm");
         modelBuilder.Entity<PublicationNotice>(b =>
         {

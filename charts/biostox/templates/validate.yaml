@@ -1,5 +1,16 @@
 {{- /* Renders nothing: it stops an install whose values contradict each other. */}}
 {{- include "biostox.validate" . }}
+{{- $admin := .Values.config.administration }}
+{{- if and $admin.enabled (not $admin.subjects) }}{{ fail "config.administration.subjects must include at least one curator" }}{{ end }}
+{{- if and $admin.enabled (not $admin.existingSecret) }}{{ fail "config.administration.existingSecret must provide administration-signing-key" }}{{ end }}
+{{- range $component := list .Values.backend .Values.worker .Values.frontend }}
+{{- range $component.extraEnv }}
+{{- if regexMatch "^administration($|:|__)" (lower .name) }}{{ fail "Use config.administration for delegation" }}{{ end }}
+{{- end }}
+{{- end }}
+{{- range $key, $_ := .Values.config.extraAppSettings }}
+{{- if regexMatch "^administration($|:|__)" (lower $key) }}{{ fail "Use config.administration for delegation" }}{{ end }}
+{{- end }}
 {{- if and .Values.config.ingestion.enabled (not .Values.worker.enabled) }}{{ fail "config.ingestion.enabled needs worker.enabled: the worker runs ingestion (or set config.ingestion.enabled=false)" }}{{ end }}
 {{- if and .Values.config.ingestion.ai.enabled (eq .Values.config.ai.provider "none") }}{{ fail "config.ingestion.ai.enabled requires config.ai.provider" }}{{ end }}
 {{- if and .Values.config.ingestion.ai.suggestNames (eq .Values.config.ai.provider "none") }}{{ fail "config.ingestion.ai.suggestNames requires config.ai.provider" }}{{ end }}

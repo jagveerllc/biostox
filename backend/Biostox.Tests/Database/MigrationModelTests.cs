@@ -69,7 +69,7 @@ public class MigrationModelTests
                 "public.IngestionAiUsage", "public.EnrichmentAttempts",
                 "public.Follows", "public.FeedMarkers", "public.FeedReviews", "public.SavedViews", "public.AlertFeeds",
                 "public.RecordCards", "public.RecordNotes",
-                "public.CatalogItems", "public.CatalogMemberships", "public.CatalogSuggestions",
+                "public.CatalogItems", "public.CatalogMemberships", "public.CatalogSuggestions", "public.CurationReceipts",
                 "public.AssistantThreads", "public.AssistantRuns");
     }
 

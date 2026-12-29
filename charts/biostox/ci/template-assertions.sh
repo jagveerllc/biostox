@@ -5,6 +5,22 @@
 
 sources=(-f "$ci/sources-values.yaml")
 
+echo "# Private curation"
+expect_lacks "local mode has no delegation settings" "$(rendered)" Administration__ administration-signing-key
+delegated=(--set config.administration.enabled=true)
+expect_refused "delegation requires curators" "config.administration.subjects" "${delegated[@]}"
+delegated+=(--set 'config.administration.subjects={curator}')
+expect_refused "delegation requires its own Secret" "config.administration.existingSecret" "${delegated[@]}"
+delegated+=(--set config.administration.existingSecret=curation-key)
+expect_has "the API receives curator access" "$(deployment backend "${delegated[@]}")" \
+  'name: Administration__Enabled' 'name: Administration__Subjects__0' 'name: Administration__SigningKey' \
+  'name: curation-key' 'key: administration-signing-key'
+expect_lacks "the worker has no delegation settings" "$(deployment worker "${delegated[@]}")" Administration__ administration-signing-key
+expect_lacks "provider routes stay private" "$(rendered "${delegated[@]}")" /internal/administration
+expect_refused "arbitrary settings cannot turn delegation off" "Use config.administration" --set config.extraAppSettings.Administration.Enabled=false
+expect_refused "extra variables cannot override delegation" "Use config.administration" --set 'backend.extraEnv[0].name=Administration__Enabled' --set-string 'backend.extraEnv[0].value=true'
+expect_has "support settings are independent" "$(deployment backend --set 'backend.extraEnv[0].name=AdministrationSupport__Enabled' --set-string 'backend.extraEnv[0].value=true')" AdministrationSupport__Enabled
+
 echo "# The worker and its sources"
 
 expect_has "there is one worker at a time" "$(deployment worker)" "type: Recreate"

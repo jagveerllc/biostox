@@ -144,6 +144,13 @@ config:
   markets:
     issuers: []
 
+  # Delegate curation to a private Administration instance. Its Secret must
+  # contain administration-signing-key. See docs/configuration.md.
+  administration:
+    enabled: false
+    existingSecret: ""
+    subjects: []
+
   catalogs:
     # OIDC subjects (sub claims) of the people who review suggested tools and
     # names, and hide Catalogs entries (docs/catalogs.md).

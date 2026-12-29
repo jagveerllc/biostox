@@ -45,8 +45,10 @@ public sealed class CatalogSuggestionStore(IntelligenceDbContext db) : ICatalogS
     public Task<CatalogItemView?> ApproveAsync(Guid id, CatalogApproval approval, Guid reviewer, DateTimeOffset now, CancellationToken cancellationToken) =>
         db.Database.CreateExecutionStrategy().ExecuteAsync(async () =>
         {
-            db.ChangeTracker.Clear();
-            await using var transaction = await db.Database.BeginTransactionAsync(cancellationToken);
+            // A delegated action already owns a transaction that also records the replay receipt.
+            if (db.Database.CurrentTransaction == null) db.ChangeTracker.Clear();
+            await using var transaction = db.Database.CurrentTransaction == null
+                ? await db.Database.BeginTransactionAsync(cancellationToken) : null;
             await CatalogRows.LockAsync(db, cancellationToken);
             var suggestion = await LockedAsync(id, cancellationToken);
             if (suggestion is null)
@@ -67,15 +69,17 @@ public sealed class CatalogSuggestionStore(IntelligenceDbContext db) : ICatalogS
             db.CatalogItems.Add(entry);
             suggestion.Approve(reviewer, itemId, now);
             await db.SaveChangesAsync(cancellationToken);
-            await transaction.CommitAsync(cancellationToken);
+            if (transaction != null) await transaction.CommitAsync(cancellationToken);
             return CatalogRows.View(entry, curator: true);
         });
 
     public Task<CatalogSuggestionView?> RejectAsync(Guid id, string? note, Guid reviewer, DateTimeOffset now, CancellationToken cancellationToken) =>
         db.Database.CreateExecutionStrategy().ExecuteAsync(async () =>
         {
-            db.ChangeTracker.Clear();
-            await using var transaction = await db.Database.BeginTransactionAsync(cancellationToken);
+            // A delegated action already owns a transaction that also records the replay receipt.
+            if (db.Database.CurrentTransaction == null) db.ChangeTracker.Clear();
+            await using var transaction = db.Database.CurrentTransaction == null
+                ? await db.Database.BeginTransactionAsync(cancellationToken) : null;
             var suggestion = await LockedAsync(id, cancellationToken);
             if (suggestion is null)
                 return null;
@@ -83,7 +87,7 @@ public sealed class CatalogSuggestionStore(IntelligenceDbContext db) : ICatalogS
                 throw new SuggestionReviewedException(suggestion.Status);
             suggestion.Reject(reviewer, note, now);
             await db.SaveChangesAsync(cancellationToken);
-            await transaction.CommitAsync(cancellationToken);
+            if (transaction != null) await transaction.CommitAsync(cancellationToken);
             return View(suggestion);
         });
 

@@ -34,6 +34,13 @@ using Jagveer.Platform.Runtime.Settings;
 using MediatR;
 using Microsoft.Extensions.Options;
 
+if (args is ["--administration-manifest", var id])
+{
+    if (!InstanceNames.IsValid(id, "biostox")) throw new ArgumentException("Invalid instance ID.");
+    await Console.OpenStandardOutput().WriteAsync(AdministrationEndpoints.Manifest(id));
+    return;
+}
+
 if (args is ["--healthcheck" or "--wait-for-api", ..])
 {
     Environment.ExitCode = await ContainerProbe.RunAsync(args);
@@ -81,7 +88,16 @@ services.AddBiostoxWorkspaces();
 services.AddPrograms();
 services.AddBiostoxIngestion(config, role.RunsWorker());
 services.AddBiostoxFollows();
-services.AddScoped<CatalogAccess>().AddSingleton<ICatalogCurators, CatalogCurators>();
+services.AddOptions<AdministrationOptions>().Bind(config.GetSection("Administration")).ValidateOnStart();
+services.AddSingleton<IValidateOptions<AdministrationOptions>, AdministrationOptionsValidator>();
+services.AddScoped<ICurationStore, CurationStore>().AddScoped<CurationAccess>();
+services.AddScoped<CatalogAccess>().AddSingleton<ICatalogCurators>(provider =>
+{
+    var admin = provider.GetRequiredService<IOptions<AdministrationOptions>>().Value;
+    return new CatalogCurators(admin.Enabled
+        ? Options.Create(new CatalogsOptions { Curators = [.. admin.Subjects] })
+        : provider.GetRequiredService<IOptions<CatalogsOptions>>());
+});
 services.AddBiostoxTools(config);
 services.AddAi(config);
 services.AddBiostoxAssistant(config, role.ServesApi());
@@ -101,6 +117,8 @@ app.MapHealth();
 if (role.ServesApi())
 {
     if (app.Environment.IsDevelopment()) app.UseSwagger().UseSwaggerUI();
+    var delegated = app.Services.GetRequiredService<IOptions<AdministrationOptions>>().Value.Enabled;
+    if (delegated) app.UseAdministration(instance.Instance.Id);
     app.UseAccounts();
     app.Use(AgentCallers.RequireAsync);
     app.MapConnections();
@@ -115,8 +133,8 @@ if (role.ServesApi())
     app.MapApiKeys();
     app.MapSettings();
     var api = app.MapGroup("/api").RequireAuthorization();
-    api.MapPeopleEndpoints();
-    api.MapCurationEndpoints();
+    api.MapPeopleEndpoints(delegated);
+    if (!delegated) api.MapCurationEndpoints();
 
     var workspace = api.MapGroup("/workspaces/{slug}");
     workspace.MapExploreEndpoints();

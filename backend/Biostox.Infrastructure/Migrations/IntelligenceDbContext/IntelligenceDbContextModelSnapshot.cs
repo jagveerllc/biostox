@@ -1376,6 +1376,24 @@ namespace Biostox.Infrastructure.Migrations.Intelligence
                     b.ToTable("RecordNotes", (string)null);
                 });
 
+            modelBuilder.Entity("Biostox.Infrastructure.Intelligence.CurationReceipt", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .HasColumnType("uuid");
+
+                    b.Property<string>("Fingerprint")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<string>("Revision")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("CurationReceipts");
+                });
+
             modelBuilder.Entity("Biostox.Domain.Assistant.AssistantRun", b =>
                 {
                     b.HasOne("Biostox.Domain.Assistant.AssistantThread", null)

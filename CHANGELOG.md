@@ -3,6 +3,11 @@
 What changed in each release, for the people who use Biostox, for agents and for self-hosters. A release's section
 here is its release notes.
 
+## Unreleased
+
+- [Delegate curation to Administrator](docs/configuration.md#delegating-curation) to review suggested tools, catalog visibility
+  and proposed name matches in one private console. Apply migrations before enabling it. Local curation remains the default.
+
 ## 0.34.0 (2026-12-29)
 
 - **An installation with a website of its own can count a few actions with Google Analytics**, for people who accepted it there. It is off

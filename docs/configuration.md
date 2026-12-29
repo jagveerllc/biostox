@@ -108,6 +108,50 @@ Ingestion itself never needs AI.
 | Setting | Default | Helm | Meaning |
 | --- | --- | --- | --- |
 | `Catalogs:Curators` | none | `config.catalogs.curators` | The subjects (`sub`) in Accounts of the people who [review suggested tools](catalogs.md#suggest-a-tool-and-curation) and [names](sources.md#suggested-matches) and can hide entries, for the whole server. At most 100 |
+| `Administration:Enabled` | `false` | `config.administration.enabled` | Delegate all catalog and name review to Administrator |
+| `Administration:Subjects` | empty | `config.administration.subjects` | Up to 100 distinct Accounts subjects allowed to curate through Administrator |
+| `Administration:SigningKey` | absent | `config.administration.existingSecret` | The chart reads `administration-signing-key` from this Secret on API pods only |
+
+### Delegating curation
+
+Delegation moves tool review, name matching and catalog visibility controls together. Members still submit suggestions in
+Biostox. The same database retains prior decisions and the existing importer preserves hidden entries.
+
+1. Apply database migrations and have each curator sign in once to Biostox so their local account exists. Obtain their
+   exact Accounts subject from the same issuer used by Administrator.
+2. Give Administration a private HTTPS route to the API. Keep `/internal/` out of public proxies. Allow network traffic
+   only between the operator backend and provider. Generate a separate 32 to 64 byte random key per instance. Store
+   the same Base64 text in each service’s secret store. Do not put keys in Helm values.
+3. Export the release’s manifest for the exact instance ID. Substitute the ID in both commands. Review the labels,
+   actions and fields before recording the file’s SHA-256 digest in the Administration registration.
+
+   ```sh
+   dotnet Biostox.Api.dll --administration-manifest biostox > manifest.json
+   dotnet Administration.Api.dll inspect biostox manifest.json
+   ```
+
+4. Register scope-limited permissions. Include the matching read permission with every write.
+
+   | Resource | Read | Changes |
+   | --- | --- | --- |
+   | Suggested tools | `suggestions.read` | `suggestions.approve`, `suggestions.reject` |
+   | Catalog entries | `catalog.read` | `catalog.hide`, `catalog.restore` |
+   | Proposed name matches | `matches.read` | `matches.approve`, `matches.reject` |
+
+5. Set the following in the Biostox chart using your own subjects and Secret name. To avoid overlap, clear
+   `Catalogs:Curators` on every replica before enabling delegation. Restart all replicas after changes to grants or keys.
+
+   ```yaml
+   config:
+     administration:
+       enabled: true
+       existingSecret: biostox-curation
+       subjects: [your-curator-subject]
+   ```
+
+In delegated mode clients receive `catalogCurator: false`. No local curation routes are registered, including during an
+Administration outage. Verify a read, a change and a denied change before enabling additional curators. To roll back,
+review the local curator list, disable delegation, and restart all API replicas. Keep the receipt table for replays.
 
 ## Agents and MCP
 
