@@ -26,13 +26,17 @@ export class CurationService {
 
   readonly isCurator = this.curator.asReadonly();
 
-  /** Reads the flag once per session; a failure counts as not a curator and is retried next time. */
-  ensureLoaded(): Promise<boolean> {
+  /** Check existing grants again when entering curation after an operator cutover. */
+  ensureLoaded(recheck = false): Promise<boolean> {
+    if (recheck && this.curator()) {
+      this.curator.set(false);
+      this.loaded = null;
+    }
     this.loaded ??= firstValueFrom(
       this.http.get<{ catalogCurator: boolean }>('/api/me', inlineErrors())
     ).then(
       (me) => {
-        this.curator.set(me.catalogCurator);
+        this.curator.set(me.catalogCurator === true);
         return this.curator();
       },
       () => {

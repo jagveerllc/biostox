@@ -56,4 +56,15 @@ describe('CurationService', () => {
     http.expectOne('/api/curation/items/hidden').flush([]);
     expect(await listHidden).toEqual([]);
   });
+
+  it('drops the cached privilege before rechecking a former curator', async () => {
+    const initial = service.ensureLoaded();
+    http.expectOne('/api/me').flush({ catalogCurator: true });
+    expect(await initial).toBe(true);
+    const recheck = service.ensureLoaded(true);
+    expect(service.isCurator()).toBe(false);
+    http.expectOne('/api/me').flush({ catalogCurator: false });
+    expect(await recheck).toBe(false);
+    expect(service.isCurator()).toBe(false);
+  });
 });

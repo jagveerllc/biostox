@@ -8,6 +8,7 @@ using Biostox.Domain.Intelligence;
 using Biostox.Infrastructure.Intelligence;
 using Biostox.Tests.TestSupport;
 using Jagveer.Platform.Contracts;
+using Jagveer.Platform.Contracts.Problems;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.AspNetCore.Routing;
 using Microsoft.Extensions.DependencyInjection;
@@ -87,6 +88,15 @@ public sealed class AdministrationCurationTests
         await using var database = TemporaryDatabase.Create();
         await using var factory = new BiostoxApiFactory(Settings(), database: database);
         var curator = await factory.SignInAsync("Ada");
+        // No bare subject grants operator privileges through other handlers or service scopes.
+        await using (var local = factory.Services.CreateAsyncScope())
+        {
+            var curators = local.ServiceProvider.GetRequiredService<ICatalogCurators>();
+            Assert.False(curators.IsCurator("user|ada"));
+            Assert.False(curators.IsCurator("user|bob"));
+            var access = local.ServiceProvider.GetRequiredService<CatalogAccess>();
+            await Assert.ThrowsAsync<RuleException>(() => access.RequireCuratorAsync("user|ada", CancellationToken.None));
+        }
         Assert.DoesNotContain(factory.Services.GetRequiredService<EndpointDataSource>().Endpoints.OfType<RouteEndpoint>(),
             e => e.RoutePattern.RawText?.StartsWith("/api/curation", StringComparison.Ordinal) == true);
         var member = await factory.SignInAsync("Bob");

@@ -6,5 +6,5 @@ import { CurationService } from './curation.service';
 export const curatorGuard: CanActivateFn = async () => {
   const curation = inject(CurationService);
   const router = inject(Router);
-  return (await curation.ensureLoaded()) || router.parseUrl('/');
+  return (await curation.ensureLoaded(true)) || router.parseUrl('/');
 };

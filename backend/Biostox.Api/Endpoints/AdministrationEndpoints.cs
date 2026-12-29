@@ -17,6 +17,15 @@ internal static class AdministrationEndpoints
     private const int MaxBody = 32 * 1024;
     private sealed record Permission(string Capability);
     private sealed record Actor(string Subject, string? Request, string? Body);
+    // The shared domain handlers may run inside a signed provider request. A local command
+    // carrying the same subject, including a call from another in-process entry point, cannot.
+    internal sealed class DelegatedCurators(IHttpContextAccessor http, AdministrationOptions options) : ICatalogCurators
+    {
+        public bool IsCurator(string? sub) =>
+            !string.IsNullOrEmpty(sub) && http.HttpContext?.Features.Get<Actor>()?.Subject == sub &&
+            options.Subjects.Contains(sub, StringComparer.Ordinal);
+    }
+
     private sealed record Change(string ItemId, string Revision, string Reason, Guid RequestId,
         Dictionary<string, string>? Values = null);
     private sealed record Column(string Key, string Label);

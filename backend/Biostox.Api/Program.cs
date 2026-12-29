@@ -91,12 +91,13 @@ services.AddBiostoxFollows();
 services.AddOptions<AdministrationOptions>().Bind(config.GetSection("Administration")).ValidateOnStart();
 services.AddSingleton<IValidateOptions<AdministrationOptions>, AdministrationOptionsValidator>();
 services.AddScoped<ICurationStore, CurationStore>().AddScoped<CurationAccess>();
-services.AddScoped<CatalogAccess>().AddSingleton<ICatalogCurators>(provider =>
+services.AddHttpContextAccessor();
+services.AddScoped<CatalogAccess>().AddScoped<ICatalogCurators>(provider =>
 {
     var admin = provider.GetRequiredService<IOptions<AdministrationOptions>>().Value;
-    return new CatalogCurators(admin.Enabled
-        ? Options.Create(new CatalogsOptions { Curators = [.. admin.Subjects] })
-        : provider.GetRequiredService<IOptions<CatalogsOptions>>());
+    return admin.Enabled
+        ? new AdministrationEndpoints.DelegatedCurators(provider.GetRequiredService<IHttpContextAccessor>(), admin)
+        : new CatalogCurators(provider.GetRequiredService<IOptions<CatalogsOptions>>());
 });
 services.AddBiostoxTools(config);
 services.AddAi(config);
