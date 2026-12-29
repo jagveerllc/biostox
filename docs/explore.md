@@ -192,7 +192,9 @@ Back and Forward step through those changes. Model controls, layout, replay
 position and the Markets list's search, sort order and Following toggle stay
 local. Selecting a company as an Explore filter includes it in the link.
 **Download CSV**, under the results heading, saves the records the list holds
-(up to 5,000) for a spreadsheet.
+(up to 5,000) for a spreadsheet. Across Explore, each person can download
+up to 20 CSV files per minute, with two downloads running at once. If you
+reach the limit, wait for a download to finish or try again in a minute.
 
 ## Open a record
 

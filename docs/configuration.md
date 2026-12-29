@@ -128,7 +128,10 @@ Ingestion itself never needs AI.
 | `Assistant:RequestsPerHour` | `30` | `requestsPerHour` | 1 to 10000 questions a person may ask in an hour, one at a time |
 | `Assistant:MaxModelCallsPerWorkspacePerDay` | `500` | `maxModelCallsPerWorkspacePerDay` | Model calls of a workspace per UTC day. `0` is no limit |
 
-Fixed limits: a question is at most 2,000 characters. Its answer takes at most 6 tool steps, 8 model calls (repairs of
+When a workspace's [operator grant](workspaces.md#usage) includes unlimited `usage`, the hourly and daily limits above do
+not apply. The one-question-at-a-time rule, queue size and limits on each answer still apply.
+
+A question is at most 2,000 characters. Its answer takes at most 6 tool steps, 8 model calls (repairs of
 unusable replies included) and 40,000 prompt tokens over all the calls. A model call may write 32,768 tokens, its thinking
 included, and a turn ends within 90 seconds of the question. One API process answers 4 questions at once, and three times as
 many can wait. A question and its answer are kept for 30 days, and a conversation until 30 days after its last question. A turn

@@ -238,7 +238,8 @@ context.
   ([configuration.md](configuration.md#offering-more-than-one-model)).
 - **Limits.** At most 6 tool steps and 8 model calls per question, 90 seconds,
   one question at a time per person, 30 an hour, and 500 model calls per
-  workspace a day by default. The hourly and daily counts are kept in the
+  workspace a day by default. The [operator grant](workspaces.md#usage)
+  can lift the hourly and daily limits. The hourly and daily counts are kept in the
   database, so they hold across API replicas. "One at a time" is strict within
   an API process and checked in the database across replicas, where two
   questions sent at the same moment to two replicas can both start. Each API

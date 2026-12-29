@@ -42,7 +42,7 @@ flowchart LR
 
 ## Run it on your computer
 
-You need Docker with Compose v2, Make and Node.js 22.22.3 or newer (22.x). Biostox runs next to
+You need Docker with Compose v2, Make and Node.js 22.22.3+ (22.x) or 24.15+ (24.x). Biostox runs next to
 [Accounts](https://github.com/jagveerllc/accounts), which signs people in and keeps their teams and plans, so its
 repository starts both:
 
@@ -62,7 +62,7 @@ stand-in here. Set `GEMINI_API_KEY` before `make up` for real ones.
 ## Read on
 
 - [All guides](docs/README.md), and [what is covered and what isn't](docs/status.md).
-- [Self-hosting](docs/self-hosting.md) with Helm, and [every setting](docs/configuration.md).
+- [Self-hosting](docs/self-hosting.md) with Helm, [Biostox settings](docs/configuration.md) and [shared settings](docs/shared-settings.md).
 - [Changelog](CHANGELOG.md): what changed in each release. [Upgrades](docs/self-hosting.md#upgrades-and-migrations) says how to take one.
 - [Contributing](CONTRIBUTING.md): the development setup, the tests and how to send a change.
 - [Security](SECURITY.md): how to report a vulnerability in private. Fixes go into the latest release.

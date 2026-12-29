@@ -19,6 +19,7 @@ list every setting.
 - [Backups](#backups)
 - [Upgrades and migrations](#upgrades-and-migrations)
 - [Running with Docker Compose](#running-with-docker-compose)
+- [External profile images](#external-profile-images)
 
 ## What runs
 
@@ -29,9 +30,23 @@ list every setting.
 | Frontend | `biostox-frontend` | nginx with the web app, port 8080 |
 | PostgreSQL | your own, or the chart's `postgres:17-alpine` | Holds everything |
 
-Build both images from the repository root with `docker/<component>.Dockerfile` and push them under one tag to a
-registry your cluster can read, or use the published ones if you have access to them (`linux/amd64`, under
-`<registry>/images/biostox-<component>`). Run both at the same version.
+Run all components at the same version. If you have access to the published images, you can use them directly.
+To build your own, run the following from the repository root. The Dockerfiles install their dependencies.
+Replace the example registry and `X.Y.Z` with a registry your cluster can read and the version you are building.
+
+```bash
+(
+  set -e
+  prefix=registry.example.com/team/images
+  version=X.Y.Z
+  for component in backend frontend
+  do
+    image="$prefix/biostox-$component:$version"
+    docker build -f "docker/$component.Dockerfile" --build-arg VERSION="$version" -t "$image" .
+    docker push "$image"
+  done
+)
+```
 
 ## Prepare Accounts
 
@@ -98,8 +113,12 @@ networkPolicy:
   enabled: true
 ```
 
+Save the edited values as `my-values.yaml`. Use the same registry, repository prefix and tag as the images above.
+Before installing, create the namespace if needed (`kubectl create namespace biostox`), prepare the external
+database and [create the Secret](#secrets) in that namespace. The migration Job needs the password at install time.
+
 ```bash
-helm install biostox ./charts/biostox --namespace biostox --create-namespace --wait --values my-values.yaml
+helm install biostox ./charts/biostox --namespace biostox --wait --values my-values.yaml
 helm test biostox --namespace biostox
 ```
 
@@ -145,6 +164,9 @@ password on the first install and reads it back later; tools that render without
 `helm template`) can't do that, so set it there.
 
 ## Routing
+
+The web app asks search engines to leave its pages out of results with `noindex, follow`.
+Keep authentication and access checks in place even if a crawler ignores this instruction.
 
 The chart's Ingress (`ingress.enabled`) or HTTPRoute (`httpRoute.enabled`) sends `/api`, exactly `/mcp` and the prefix
 `/.well-known/oauth-protected-resource` to the API, and the rest to the frontend. Whatever is in front has to allow:
@@ -275,8 +297,8 @@ Search terms, filters and the contents of saved views stay out of the events.
 
 ## Backups
 
-Everything Biostox stores is in PostgreSQL. Back up the database; the pods are
-stateless.
+Biostox keeps its data in PostgreSQL. Back up the database and keep the current and previous
+[signing secrets](configuration.md#helm-secret-keys) safe. They are needed to decrypt briefing destinations.
 
 - **Managed databases**: enable automated backups and point-in-time recovery.
 - **Bundled PostgreSQL**: take logical dumps, for example from a CronJob or by
@@ -287,12 +309,22 @@ stateless.
     sh -c 'pg_dump -U "$POSTGRES_USER" -d "$POSTGRES_DB" --format=custom' > biostox.dump
   ```
 
-  Restore into an empty database:
+  Before restoring, record the replica counts and stop the API and worker.
 
   ```bash
   kubectl -n biostox scale deploy/biostox-backend deploy/biostox-worker --replicas=0
+  ```
+
+  Wait for those pods to terminate. Check the dump and restore into an empty database.
+
+  ```bash
   kubectl -n biostox exec -i biostox-postgresql-0 -- \
-    sh -c 'pg_restore -U "$POSTGRES_USER" -d "$POSTGRES_DB" --clean --if-exists' < biostox.dump
+    sh -c 'pg_restore -U "$POSTGRES_USER" -d "$POSTGRES_DB" --exit-on-error' < biostox.dump
+  ```
+
+  After a successful restore, return to the previous replica counts. This example assumes one of each.
+
+  ```bash
   kubectl -n biostox scale deploy/biostox-backend deploy/biostox-worker --replicas=1
   ```
 
@@ -305,8 +337,10 @@ external database a Job migrates it before the new pods start (`database.migrate
 keeps running and `kubectl -n biostox logs job/biostox-migrate` says why. With the bundled one the API migrates as it
 starts. Migrations only move forward: `helm rollback` doesn't bring the old schema back.
 
-The Job has a service account of its own (`database.migrationJob.serviceAccount.name`, by default
-`<release>-biostox-migrate`): bind it too when the database needs a cloud identity.
+By default, the chart creates a service account for the migration Job (`biostox-migrate` in this example).
+Set its name with `database.migrationJob.serviceAccount.name`. With `serviceAccount.create=false`, the Job uses
+the app's service account unless you give it a separate name. Grant the Job's account access if the database
+requires a cloud identity.
 
 ## Running with Docker Compose
 

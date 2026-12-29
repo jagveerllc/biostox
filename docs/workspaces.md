@@ -213,6 +213,11 @@ Before the first call Biostox reserves about what a question uses, and afterward
 answer counts, also a partial one and one you stopped. A question that failed is free, up to 20 a day in a workspace.
 AI that the server uses to [enrich records or match names](configuration.md#ai-enrichment) isn't charged to anyone.
 
+**Operator workspaces.** For a workspace created and still owned by someone listed in Accounts' `Operator:Unlimited`,
+the product grant can include `usage` in its `unlimited` list. Ask then skips the hourly question limit and daily
+model call cap. You still need access to Ask, and the [limits on each question](agents.md#ask-the-in-app-assistant)
+still apply. Turning off billing can give everyone unlimited included usage, but that alone leaves these AI limits in place.
+
 ## Take your work along
 
 **Export** in the [settings](#settings) (`/w/{slug}/settings/export`) gives Owners and Admins a ZIP with what the workspace keeps: records with

@@ -14,7 +14,8 @@ features are all welcome. By participating you agree to the
 
 ## Development setup
 
-Use the .NET 10 SDK, Node.js 22.22.3+ and Docker with Compose v2.
+Use the .NET 10 SDK, Node.js 22.22.3+ (22.x) or 24.15+ (24.x),
+Make and Docker with Compose v2.
 
 Biostox runs with Accounts, so development uses Accounts' development stack: with
 its checkout next to this one, everything but Biostox runs in containers and
@@ -37,7 +38,7 @@ Run these checks from the repository root.
 |---|---|
 | Every unit test suite | `./test.sh` |
 | Backend tests | `cd backend && dotnet test` |
-| Frontend lint / tests / build | `cd spa/biostox && npm run lint && npm run format:check && npm run typecheck && npm test -- --watch=false && npm run build` |
+| Frontend checks and build | `cd spa/biostox && npm ci && npm run lint && npm run format:check && npm run typecheck && npm test -- --watch=false && npm run build` |
 | Database-backed tests | `BIOSTOX_TEST_POSTGRES="Host=localhost;Port=5432;Username=biostox;Password=biostox" dotnet test backend/Biostox.slnx` (needs a user that may create databases) |
 | Add a migration | `backend/scripts/add-migration.sh <Name>` (adds it to every DbContext whose model changed) |
 | Check for missing migrations | `backend/scripts/check-migrations.sh` |
@@ -105,7 +106,8 @@ The build scripts, the image digests and the lint rules are copies of the
 shared packages' ones, which update them. Dependabot updates the npm libraries;
 the NuGet ones change by hand with each upgrade of the shared packages.
 
-There are no pull-request builds. The triggers pass the registry, the reports
+Pull requests on the public repository run [server and frontend checks on GitHub Actions](.github/workflows/pull-request.yml).
+Only pushes to `main` and release tags trigger the Cloud Build jobs above. The triggers pass the registry, the reports
 bucket and the source connection as substitutions; the configs leave them
 empty and never name them. To try a config in a Google Cloud project of your
 own, run it from the repository root with the commit it stands for:
