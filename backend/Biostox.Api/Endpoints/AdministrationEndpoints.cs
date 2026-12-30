@@ -32,12 +32,12 @@ internal static class AdministrationEndpoints
     private sealed record Field(string Key, string Label, string Type, bool Required, int MaxLength);
     private sealed record Operation(string Id, string Label, string Description, Field[]? Fields = null, string? Kind = null)
     {
-        public bool RequiresReason => true;
+        public bool RequiresReason => ApplyCuration.NeedsReason(Id);
     }
-    private sealed record View(string Id, string Label);
-    // The views (tabs) and the kind of an action only arrange what the console shows. They grant nothing.
+    private sealed record View(string Id, string Label, bool? Queue = null);
+    // The views (tabs), which of them waits for an operator, and the kind of an action only arrange what the console shows. They grant nothing.
     private sealed record Resource(string Id, string Label, string Description, Column[] Columns, Operation[] Actions, View[] Views);
-    private static readonly View[] Decisions = [new("waiting", "Waiting"), new("decided", "Decided")];
+    private static readonly View[] Decisions = [new("waiting", "Waiting", true), new("decided", "Decided")];
 
     private static readonly JsonSerializerOptions Wire = new(JsonSerializerDefaults.Web)
     {

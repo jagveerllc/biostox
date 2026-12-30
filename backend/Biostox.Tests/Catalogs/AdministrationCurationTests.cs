@@ -68,8 +68,9 @@ public sealed class AdministrationCurationTests
     }
 
     private HttpRequestMessage Edit(string resource, CurationItem item, string action, Guid requestId, object? values = null,
-        string reason = "Editorial review") => Request($"resources/{resource}/actions/{action}", resource + "." + action,
-        payload: JsonSerializer.SerializeToUtf8Bytes(new { itemId = item.Id, revision = item.Revision, reason, requestId, values }),
+        string? reason = null) => Request($"resources/{resource}/actions/{action}", resource + "." + action,
+        payload: JsonSerializer.SerializeToUtf8Bytes(new { itemId = item.Id, revision = item.Revision, requestId, values,
+            reason = reason ?? (ApplyCuration.NeedsReason(action) ? "Editorial review" : "") }),
         id: requestId);
 
     [Fact]
@@ -153,6 +154,7 @@ public sealed class AdministrationCurationTests
         Assert.All(results, result => Assert.Equal(HttpStatusCode.OK, result.StatusCode));
         Assert.Equal(await results[0].Content.ReadAsStringAsync(), await results[1].Content.ReadAsStringAsync());
         Assert.Equal(HttpStatusCode.Conflict, (await client.SendAsync(Edit("suggestions", row, "approve", id, valid, "Altered"))).StatusCode);
+        Assert.Equal(HttpStatusCode.BadRequest, (await client.SendAsync(Edit("suggestions", pending.Items[1], "reject", Guid.NewGuid(), reason: " "))).StatusCode);
         (await client.SendAsync(Edit("suggestions", pending.Items[1], "reject", Guid.NewGuid()))).EnsureSuccessStatusCode();
         Assert.Empty((await List(client, "suggestions", "?view=waiting")).Items);
         Assert.Equal(2, (await List(client, "suggestions", "?view=decided")).Items.Count);

@@ -62,7 +62,7 @@ The filters are the ones in Explore's address: `structure`, `q`, `domains`, `kin
 In [delegated mode](configuration.md#delegating-curation) the nine local curation routes are absent.
 The private provider serves the v1 manifest at `/internal/administration/v1/manifest`. Its resource lists take
 `q`, `cursor` and `view`, the ID of one of the tabs in the manifest. The provider checks the exact instance, signed capability, manifest digest and actor.
-Edits also require the signed request ID, exact body digest, a reason and current revision. A stale change
+Edits also require the signed request ID, exact body digest and current revision, and a reason to reject or hide. A stale change
 answers 409. Retry uncertain outcomes with the original request ID and body.
 
 In local mode curators review [suggested tools](catalogs.md#access) and [names](sources.md#suggested-matches) under `/api/curation`, which is

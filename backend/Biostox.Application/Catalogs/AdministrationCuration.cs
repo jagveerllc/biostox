@@ -44,7 +44,11 @@ public sealed class CurationAccess(IOptions<AdministrationOptions> options, IDel
 public sealed record CurationItem(string Id, string Revision, Dictionary<string, string> Values, string[] Actions);
 public sealed record CurationPage(string Subject, string Resource, string? Query, string? Cursor, string? View = null) : IRequest<ListPage<CurationItem>>;
 public sealed record ApplyCuration(string Subject, string Resource, string Action, string ItemId, string Revision,
-    string Reason, Guid RequestId, Dictionary<string, string>? Values) : IRequest<string>;
+    string Reason, Guid RequestId, Dictionary<string, string>? Values) : IRequest<string>
+{
+    /// <summary>What turns something down or takes it away needs a reason. Anything else may have one.</summary>
+    public static bool NeedsReason(string action) => action is "reject" or "hide";
+}
 
 public interface ICurationStore
 {
@@ -82,7 +86,8 @@ public sealed class ApplyCurationValidator : AbstractValidator<ApplyCuration>
         RuleFor(r => r.RequestId).NotEmpty();
         RuleFor(r => r.ItemId).NotEmpty().MaximumLength(128);
         RuleFor(r => r.Revision).NotEmpty().MaximumLength(128);
-        RuleFor(r => r.Reason).NotEmpty().MaximumLength(500).Must(r => r != null && SuggestionText.Paragraphs(r));
+        RuleFor(r => r.Reason).MaximumLength(500).Must(SuggestionText.Paragraphs);
+        RuleFor(r => r.Reason).NotEmpty().When(r => ApplyCuration.NeedsReason(r.Action));
         RuleFor(r => r.Values).Must((r, fields) =>
         {
             if (r.Resource != "suggestions" || r.Action != "approve") return fields == null;

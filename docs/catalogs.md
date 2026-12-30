@@ -237,7 +237,7 @@ open Administration and select the Biostox instance. Tool suggestions, Catalog v
 show plain text. What waits for a decision and what was decided are under a tab each, and so are the entries in the catalogs and the hidden
 ones. Search by name or identifier. A suggested
 tool’s URL stays fixed. Edit the other fields before approval and separate tags with commas. Include a plain-text
-licence for open-source software. Administration requires a reason for every change.
+licence for open-source software. Administration requires a reason for rejecting and hiding.
 
 In local mode curators are the people
 listed in `Catalogs:Curators` (their subjects in Accounts, see

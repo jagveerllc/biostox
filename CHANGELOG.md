@@ -3,6 +3,12 @@
 What changed in each release, for the people who use Biostox, for agents and for self-hosters. A release's section
 here is its release notes.
 
+## 0.37.0 (2026-12-30)
+
+- In [Administration](docs/configuration.md#delegating-curation), the overview counts the suggested tools and name matches that wait for a decision,
+  and a match is approved with one click. Only rejecting and hiding ask for a reason. This needs Administration 0.3.0: update it first, then pin
+  the new manifest.
+
 ## 0.36.0 (2026-12-29)
 
 - In [Administration](docs/configuration.md#delegating-curation), what waits for a decision and what was decided are under a tab each, as are the
