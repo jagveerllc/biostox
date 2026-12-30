@@ -162,7 +162,9 @@ describe('Notes on a record', () => {
     await type('#note-note-1', 'Edited further');
     const edited = { ...note, text: 'Edited' };
     expect(await saved('PUT', `${CARD}/note-1`, { notes: [edited] })).toEqual({ text: 'Edited' });
-    expect(element.querySelector<HTMLTextAreaElement>('#note-note-1')!.value).toBe('Edited further');
+    expect(element.querySelector<HTMLTextAreaElement>('#note-note-1')!.value).toBe(
+      'Edited further'
+    );
     expect(drafts.read('note.acme.ctg-1.note-1')?.value).toBe('Edited further');
 
     await type('#record-tag', 'first');
@@ -191,6 +193,44 @@ describe('Notes on a record', () => {
     drafts.write('note.acme.ctg-1.note-2', 'A fresh draft');
     button('Cancel')!.click();
     expect(drafts.read('note.acme.ctg-1.note-2')?.value).toBe('A fresh draft');
+  });
+
+  it('clears only its own draft when the writer empties or undoes the text', async () => {
+    const note = testNote({ text: 'Original' });
+    const { button, type, settle } = await openRecord({ notes: [note] });
+    const drafts = TestBed.inject(DeviceDrafts);
+    await type('#new-note', 'First tab');
+    drafts.write('note.acme.ctg-1.new', 'Second tab');
+    await type('#new-note', '');
+    expect(drafts.read('note.acme.ctg-1.new')?.value).toBe('Second tab');
+
+    button('Change')!.click();
+    await settle();
+    await type('#note-note-1', 'First edit');
+    drafts.write('note.acme.ctg-1.note-1', 'Second edit');
+    await type('#note-note-1', note.text);
+    expect(drafts.read('note.acme.ctg-1.note-1')?.value).toBe('Second edit');
+    await type('#note-note-1', 'My latest edit');
+    await type('#note-note-1', note.text);
+    expect(drafts.read('note.acme.ctg-1.note-1')).toBeNull();
+  });
+
+  it('restores an undo typed while the previous change was still saving', async () => {
+    const note = testNote({ text: 'Original' });
+    const edited = { ...note, text: 'New text' };
+    const { button, type, saved, settle } = await openRecord({ notes: [note] });
+    button('Change')!.click();
+    await settle();
+    await type('#note-note-1', edited.text);
+    button('Save')!.click();
+    await type('#note-note-1', note.text);
+    await saved('PUT', `${CARD}/note-1`, { notes: [edited] });
+
+    TestBed.resetTestingModule();
+    const next = await openRecord({ notes: [edited] });
+    next.button('Change')!.click();
+    await next.settle();
+    expect(next.element.querySelector<HTMLTextAreaElement>('#note-note-1')!.value).toBe(note.text);
   });
 
   it('keeps a note that isn’t saved on the device until it is saved or cancelled', async () => {
