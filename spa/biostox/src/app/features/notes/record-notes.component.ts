@@ -198,7 +198,7 @@ export class RecordNotesComponent {
   });
   protected readonly load = keyedLoad(this.request, (r) => this.api.card(r.slug, r.id));
   protected readonly card = linkedSignal<RecordCard | null>(() => this.load().value);
-  private readonly pending = linkedSignal({
+  protected readonly pending = linkedSignal({
     source: this.request,
     computation: (): { noteId?: string } | null => null,
   });
