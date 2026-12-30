@@ -3,6 +3,12 @@
 What changed in each release, for the people who use Biostox, for agents and for self-hosters. A release's section
 here is its release notes.
 
+## 0.37.2 (2026-12-30)
+
+- What you type into a note while an earlier save is still on its way is kept, also when another tab has a newer draft of the same note.
+- Two people who add a note to two new records at the same moment can't take a workspace over its number of records with notes.
+- The shared packages are 0.1.10.
+
 ## 0.37.1 (2026-12-30)
 
 - The account menu has one link to Accounts, **Account**. Billing and usage are in the menu of the page it opens.
