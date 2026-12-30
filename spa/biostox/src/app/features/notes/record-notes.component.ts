@@ -231,8 +231,11 @@ export class RecordNotesComponent {
 
   protected addTag(event: Event): void {
     event.preventDefault();
-    if (this.tag().trim())
-      this.change(this.api.addTag(this.slug(), this.record(), this.tag()), () => this.tag.set(''));
+    const tag = this.tag();
+    if (!tag.trim()) return;
+    this.change(this.api.addTag(this.slug(), this.record(), tag), () => {
+      if (this.tag() === tag) this.tag.set('');
+    });
   }
 
   protected removeTag(tag: string): void {
@@ -246,13 +249,16 @@ export class RecordNotesComponent {
 
   protected add(event: Event): void {
     event.preventDefault();
-    if (!this.draft().trim()) return;
+    const text = this.draft();
+    if (!text.trim()) return;
     const name = this.draftName();
     this.change(
       this.api
-        .add(this.slug(), this.record(), this.draft())
-        .pipe(tap(() => this.drafts.remove(name))),
-      () => this.draft.set('')
+        .add(this.slug(), this.record(), text)
+        .pipe(tap(() => this.discard(name, text))),
+      () => {
+        if (this.draft() === text) this.draft.set('');
+      }
     );
   }
 
@@ -267,18 +273,21 @@ export class RecordNotesComponent {
   }
 
   protected cancel(note: RecordNote): void {
-    this.drafts.remove(this.draftName(note.id));
+    this.discard(this.draftName(note.id), this.changed());
     this.editing.set(null);
   }
 
   protected save(event: Event, note: RecordNote): void {
     event.preventDefault();
     const name = this.draftName(note.id);
+    const text = this.changed();
     this.change(
       this.api
-        .edit(this.slug(), this.record(), note.id, this.changed())
-        .pipe(tap(() => this.drafts.remove(name))),
-      () => this.editing.set(null)
+        .edit(this.slug(), this.record(), note.id, text)
+        .pipe(tap(() => this.discard(name, text))),
+      () => {
+        if (this.editing() === note.id && this.changed() === text) this.editing.set(null);
+      }
     );
   }
 
@@ -308,6 +317,11 @@ export class RecordNotesComponent {
   private keep(name: string, text: string): void {
     if (text.trim()) this.drafts.write(name, text);
     else this.drafts.remove(name);
+  }
+
+  /** Another tab or a later keystroke may have replaced the draft while a save was pending. */
+  private discard(name: string, text: string): void {
+    if (this.drafts.read<string>(name)?.value === text) this.drafts.remove(name);
   }
 
   private change(call: Observable<RecordCard>, done?: () => void, failed?: () => void): void {
