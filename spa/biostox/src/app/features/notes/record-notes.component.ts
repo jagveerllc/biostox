@@ -119,7 +119,14 @@ import { WorkspaceService } from '@/core/workspaces/workspace.service';
             @if (note.canEdit || note.canRemove) {
               <span class="buttons">
                 @if (note.canEdit) {
-                  <button type="button" class="link" (click)="edit(note)">Change</button>
+                  <button
+                    type="button"
+                    class="link"
+                    [disabled]="pending()?.noteId === note.id"
+                    (click)="edit(note)"
+                  >
+                    Change
+                  </button>
                 }
                 @if (note.canRemove) {
                   <button type="button" class="link" [disabled]="busy()" (click)="remove(note)">
@@ -191,7 +198,11 @@ export class RecordNotesComponent {
   });
   protected readonly load = keyedLoad(this.request, (r) => this.api.card(r.slug, r.id));
   protected readonly card = linkedSignal<RecordCard | null>(() => this.load().value);
-  protected readonly busy = linkedSignal({ source: this.request, computation: () => false });
+  protected readonly pending = linkedSignal({
+    source: this.request,
+    computation: (): { noteId?: string } | null => null,
+  });
+  protected readonly busy = computed(() => this.pending() !== null);
   protected readonly draft = linkedSignal({
     source: this.request,
     computation: () => untracked(() => this.kept()) ?? '',
@@ -220,19 +231,22 @@ export class RecordNotesComponent {
 
   protected assign(select: HTMLSelectElement): void {
     const assignee = this.card()?.assignee?.id ?? '';
-    this.change(
-      this.api.assign(this.slug(), this.record(), select.value || null),
-      undefined,
-      () => {
+    this.change(this.api.assign(this.slug(), this.record(), select.value || null), {
+      failed: () => {
         select.value = assignee;
-      }
-    );
+      },
+    });
   }
 
   protected addTag(event: Event): void {
     event.preventDefault();
-    if (this.tag().trim())
-      this.change(this.api.addTag(this.slug(), this.record(), this.tag()), () => this.tag.set(''));
+    const tag = this.tag();
+    if (!tag.trim()) return;
+    this.change(this.api.addTag(this.slug(), this.record(), tag), {
+      done: () => {
+        if (this.tag() === tag) this.tag.set('');
+      },
+    });
   }
 
   protected removeTag(tag: string): void {
@@ -240,19 +254,22 @@ export class RecordNotesComponent {
   }
 
   protected writeDraft(text: string): void {
+    this.keep(this.draftName(), text, this.draft());
     this.draft.set(text);
-    this.keep(this.draftName(), text);
   }
 
   protected add(event: Event): void {
     event.preventDefault();
-    if (!this.draft().trim()) return;
+    const text = this.draft();
+    if (!text.trim()) return;
     const name = this.draftName();
     this.change(
-      this.api
-        .add(this.slug(), this.record(), this.draft())
-        .pipe(tap(() => this.drafts.remove(name))),
-      () => this.draft.set('')
+      this.api.add(this.slug(), this.record(), text).pipe(tap(() => this.discard(name, text))),
+      {
+        done: () => {
+          if (this.draft() === text) this.draft.set('');
+        },
+      }
     );
   }
 
@@ -262,23 +279,31 @@ export class RecordNotesComponent {
   }
 
   protected writeChange(note: RecordNote, text: string): void {
+    // Until this note's save settles, its original text may itself be an unsaved edit.
+    const unchanged = text === note.text && this.pending()?.noteId !== note.id;
+    this.keep(this.draftName(note.id), unchanged ? '' : text, this.changed());
     this.changed.set(text);
-    this.keep(this.draftName(note.id), text === note.text ? '' : text);
   }
 
   protected cancel(note: RecordNote): void {
-    this.drafts.remove(this.draftName(note.id));
+    this.discard(this.draftName(note.id), this.changed());
     this.editing.set(null);
   }
 
   protected save(event: Event, note: RecordNote): void {
     event.preventDefault();
     const name = this.draftName(note.id);
+    const text = this.changed();
     this.change(
       this.api
-        .edit(this.slug(), this.record(), note.id, this.changed())
-        .pipe(tap(() => this.drafts.remove(name))),
-      () => this.editing.set(null)
+        .edit(this.slug(), this.record(), note.id, text)
+        .pipe(tap(() => this.discard(name, text))),
+      {
+        noteId: note.id,
+        done: () => {
+          if (this.editing() === note.id && this.changed() === text) this.editing.set(null);
+        },
+      }
     );
   }
 
@@ -305,25 +330,33 @@ export class RecordNotesComponent {
     return typeof text === 'string' ? text : null;
   }
 
-  private keep(name: string, text: string): void {
+  private keep(name: string, text: string, previous: string): void {
     if (text.trim()) this.drafts.write(name, text);
-    else this.drafts.remove(name);
+    else this.discard(name, previous);
   }
 
-  private change(call: Observable<RecordCard>, done?: () => void, failed?: () => void): void {
+  /** Another tab or a later keystroke may have replaced the draft while a save was pending. */
+  private discard(name: string, text: string): void {
+    if (this.drafts.read<string>(name)?.value === text) this.drafts.remove(name);
+  }
+
+  private change(
+    call: Observable<RecordCard>,
+    { noteId, done, failed }: { noteId?: string; done?: () => void; failed?: () => void } = {}
+  ): void {
     const request = this.request();
     if (!request || this.busy()) return;
-    this.busy.set(true);
+    this.pending.set({ noteId });
     call.subscribe({
       next: (card) => {
         if (request !== this.request()) return;
-        this.busy.set(false);
+        this.pending.set(null);
         this.card.set(card);
         done?.();
       },
       error: () => {
         if (request !== this.request()) return;
-        this.busy.set(false);
+        this.pending.set(null);
         failed?.();
       },
     });

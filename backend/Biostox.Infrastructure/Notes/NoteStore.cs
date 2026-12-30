@@ -10,6 +10,7 @@ namespace Biostox.Infrastructure.Notes;
 
 public sealed class NoteStore(IntelligenceDbContext db, TimeProvider clock) : INoteStore
 {
+    private const int CardLimitLockClass = 0x4258_0013;
     private static readonly ListOrder<Noted> ChangedLast = ListOrder<Noted>.ByDescending(n => n.Card.UpdatedAt).ThenBy(n => n.Card.DevelopmentId);
 
     public async Task<RecordCard?> CardAsync(Guid workspaceId, string developmentId, CancellationToken cancellationToken)
@@ -26,9 +27,6 @@ public sealed class NoteStore(IntelligenceDbContext db, TimeProvider clock) : IN
         {
             db.ChangeTracker.Clear();
             await using var transaction = await db.Database.BeginTransactionAsync(cancellationToken);
-            var isNew = !await db.RecordCards.AnyAsync(c => c.WorkspaceId == workspaceId && c.DevelopmentId == developmentId, cancellationToken);
-            if (isNew && await db.RecordCards.CountAsync(c => c.WorkspaceId == workspaceId, cancellationToken) >= RecordCard.MaxPerWorkspace)
-                throw new RuleException(409, $"A workspace keeps notes on at most {RecordCard.MaxPerWorkspace} records.");
             // Holds the card until the end, also when two people start it at once.
             var held = await db.Database.ExecuteSqlAsync($"""
                 INSERT INTO "RecordCards" ("WorkspaceId", "DevelopmentId", "Tags", "UpdatedAt")
@@ -38,9 +36,18 @@ public sealed class NoteStore(IntelligenceDbContext db, TimeProvider clock) : IN
             if (held == 0)
                 throw new RuleException(404, "Development not found");
             var card = await Card(workspaceId, developmentId).SingleAsync(cancellationToken);
+            var wasEmpty = card.IsEmpty;
             change(card);
             if (card.IsEmpty)
                 db.Remove(card);
+            else if (wasEmpty)
+            {
+                // Only new cards compete for a slot. The count includes our own insert and, once the
+                // workspace lock is held, any other writer that just claimed the last slot.
+                await db.Database.ExecuteSqlAsync($"SELECT pg_advisory_xact_lock({CardLimitLockClass}, {workspaceId.GetHashCode()})", cancellationToken);
+                if (await db.RecordCards.CountAsync(c => c.WorkspaceId == workspaceId, cancellationToken) > RecordCard.MaxPerWorkspace)
+                    throw new RuleException(409, $"A workspace keeps notes on at most {RecordCard.MaxPerWorkspace} records.");
+            }
             await db.SaveChangesAsync(cancellationToken);
             await transaction.CommitAsync(cancellationToken);
             return card;

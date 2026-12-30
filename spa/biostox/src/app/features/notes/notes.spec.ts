@@ -3,6 +3,7 @@ import { Component } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { Router, provideRouter } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
+import { DeviceDrafts } from '@jagveerllc/platform/auth';
 import type { Workspace } from '@jagveerllc/platform/shell';
 import { ConfirmService } from '@jagveerllc/platform/ui';
 import type { NotedRecords, RecordCard } from '@/core/notes/notes.api';
@@ -141,6 +142,112 @@ describe('Notes on a record', () => {
     expect(confirm.ask).toHaveBeenCalledOnce();
     await saved('DELETE', `${CARD}/note-1`, {});
     expect(element.querySelector('article')).toBeNull();
+  });
+
+  it('keeps writing that arrived while a note, change or tag was saving', async () => {
+    const { element, button, type, saved, settle } = await openRecord();
+    const note = testNote({ text: 'First' });
+    const drafts = TestBed.inject(DeviceDrafts);
+    await type('#new-note', note.text);
+    button('Save note')!.click();
+    await type('#new-note', 'Next thought');
+    expect(await saved('POST', CARD, { notes: [note] })).toEqual({ text: 'First' });
+    expect(element.querySelector<HTMLTextAreaElement>('#new-note')!.value).toBe('Next thought');
+    expect(drafts.read('note.acme.ctg-1.new')?.value).toBe('Next thought');
+
+    button('Change')!.click();
+    await settle();
+    await type('#note-note-1', 'Edited');
+    button('Save')!.click();
+    await type('#note-note-1', 'Edited further');
+    const edited = { ...note, text: 'Edited' };
+    expect(await saved('PUT', `${CARD}/note-1`, { notes: [edited] })).toEqual({ text: 'Edited' });
+    expect(element.querySelector<HTMLTextAreaElement>('#note-note-1')!.value).toBe(
+      'Edited further'
+    );
+    expect(drafts.read('note.acme.ctg-1.note-1')?.value).toBe('Edited further');
+
+    await type('#record-tag', 'first');
+    button('Add')!.click();
+    await type('#record-tag', 'second');
+    await saved('POST', `${CARD}/tags`, { tags: ['first'], notes: [edited] });
+    expect(element.querySelector<HTMLInputElement>('#record-tag')!.value).toBe('second');
+  });
+
+  it('leaves another editor open and another tab’s draft alone after a save', async () => {
+    const first = testNote({ text: 'First' });
+    const second = testNote({ id: 'note-2', text: 'Same words' });
+    const { element, button, type, saved, settle } = await openRecord({ notes: [first, second] });
+    button('Change')!.click();
+    await settle();
+    await type('#note-note-1', second.text);
+    button('Save')!.click();
+    await settle();
+    button('Change')!.click();
+    await settle();
+    const drafts = TestBed.inject(DeviceDrafts);
+    drafts.write('note.acme.ctg-1.note-1', 'Another tab');
+    await saved('PUT', `${CARD}/note-1`, { notes: [{ ...first, text: second.text }, second] });
+    expect(element.querySelector<HTMLTextAreaElement>('#note-note-2')!.value).toBe(second.text);
+    expect(drafts.read('note.acme.ctg-1.note-1')?.value).toBe('Another tab');
+    drafts.write('note.acme.ctg-1.note-2', 'A fresh draft');
+    button('Cancel')!.click();
+    expect(drafts.read('note.acme.ctg-1.note-2')?.value).toBe('A fresh draft');
+  });
+
+  it('clears only its own draft when the writer empties or undoes the text', async () => {
+    const note = testNote({ text: 'Original' });
+    const { button, type, settle } = await openRecord({ notes: [note] });
+    const drafts = TestBed.inject(DeviceDrafts);
+    await type('#new-note', 'First tab');
+    drafts.write('note.acme.ctg-1.new', 'Second tab');
+    await type('#new-note', '');
+    expect(drafts.read('note.acme.ctg-1.new')?.value).toBe('Second tab');
+
+    button('Change')!.click();
+    await settle();
+    await type('#note-note-1', 'First edit');
+    drafts.write('note.acme.ctg-1.note-1', 'Second edit');
+    await type('#note-note-1', note.text);
+    expect(drafts.read('note.acme.ctg-1.note-1')?.value).toBe('Second edit');
+    await type('#note-note-1', 'My latest edit');
+    await type('#note-note-1', note.text);
+    expect(drafts.read('note.acme.ctg-1.note-1')).toBeNull();
+  });
+
+  it('waits for an outstanding save before reopening the same note after Cancel', async () => {
+    const note = testNote({ text: 'Original' });
+    const { element, button, type, saved, settle } = await openRecord({ notes: [note] });
+    button('Change')!.click();
+    await settle();
+    await type('#note-note-1', 'Updated');
+    button('Save')!.click();
+    await settle();
+    button('Cancel')!.click();
+    await settle();
+    expect(button('Change')!.disabled).toBe(true);
+    await saved('PUT', `${CARD}/note-1`, { notes: [{ ...note, text: 'Updated' }] });
+    button('Change')!.click();
+    await settle();
+    expect(element.querySelector<HTMLTextAreaElement>('#note-note-1')!.value).toBe('Updated');
+  });
+
+  it('restores an undo typed while the previous change was still saving', async () => {
+    const note = testNote({ text: 'Original' });
+    const edited = { ...note, text: 'New text' };
+    const { button, type, saved, settle } = await openRecord({ notes: [note] });
+    button('Change')!.click();
+    await settle();
+    await type('#note-note-1', edited.text);
+    button('Save')!.click();
+    await type('#note-note-1', note.text);
+    await saved('PUT', `${CARD}/note-1`, { notes: [edited] });
+
+    TestBed.resetTestingModule();
+    const next = await openRecord({ notes: [edited] });
+    next.button('Change')!.click();
+    await next.settle();
+    expect(next.element.querySelector<HTMLTextAreaElement>('#note-note-1')!.value).toBe(note.text);
   });
 
   it('keeps a note that isn’t saved on the device until it is saved or cancelled', async () => {

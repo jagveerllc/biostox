@@ -83,6 +83,39 @@ public sealed class NotesApiTests
     }
 
     [PostgresFact]
+    public async Task TwoNewRecordsShareTheLastSlot_AndEditsAndEmptyChangesStillWorkAtTheLimit()
+    {
+        await using var database = TemporaryDatabase.Create();
+        await using var factory = new BiostoxApiFactory(database: database);
+        var alice = await factory.SignInAsync("Alice", ClaimWorkspace.Team("owner"));
+        await ReadAsync<RecordCardView>(await alice.PostAsJsonAsync($"{Notes}/{Record}/tags", new { tag = "existing" }));
+        // One existing card and MaxPerWorkspace - 2 synthetic cards leave just one place for the first two records.
+        await database.ExecuteAsync($$"""
+            WITH records AS (
+                INSERT INTO "Developments" ("Id", "Kind", "Title", "Summary", "Url", "Publisher", "SourceKey", "NativeId",
+                    "EventDate", "FirstSeenAt", "ChangedAt", "ContentHash", "Facts", "Domains", "EvidenceText", "EvidenceKind",
+                    "EvidenceLocator", "License", "ClassificationRevision", "StructureIds", "Companies", "PlaceCount", "CellKeys", "FacetKeys", "SubjectText")
+                SELECT 'card-' || n, 'ClinicalStudy', 'Example', '', '', '', 'test', n::text,
+                    current_date, now(), now(), '', '{}', '{}', '', '', '', '', 1, '{}', '{}', 0, '{}', '{}', ''
+                FROM generate_series(1, {{RecordCard.MaxPerWorkspace}}) n
+                RETURNING "Id"
+            )
+            INSERT INTO "RecordCards" ("WorkspaceId", "DevelopmentId", "Tags", "UpdatedAt")
+            SELECT c."WorkspaceId", r."Id", ARRAY['existing'], now() FROM records r CROSS JOIN "RecordCards" c
+            WHERE r."Id" NOT IN ('card-1', 'card-2')
+            """);
+
+        var answers = await Task.WhenAll(
+            alice.PostAsJsonAsync($"{Notes}/card-1/tags", new { tag = "first" }),
+            alice.PostAsJsonAsync($"{Notes}/card-2/tags", new { tag = "second" }));
+        answers.Select(a => a.StatusCode).Should().BeEquivalentTo([HttpStatusCode.OK, HttpStatusCode.Conflict]);
+        var refused = answers[0].StatusCode == HttpStatusCode.Conflict ? "card-1" : "card-2";
+        await ReadAsync<RecordCardView>(await alice.DeleteAsync($"{Notes}/{refused}/tags?tag=absent"));
+        await ReadAsync<RecordCardView>(await alice.PostAsJsonAsync($"{Notes}/{Record}/tags", new { tag = "second" }));
+        (await database.ScalarAsync("""SELECT count(*) FROM "RecordCards" """)).Should().Be(RecordCard.MaxPerWorkspace);
+    }
+
+    [PostgresFact]
     public async Task NobodyElseSeesThem_AndWhatIsntThereIsNotFound()
     {
         await using var database = TemporaryDatabase.Create();
