@@ -215,6 +215,23 @@ describe('Notes on a record', () => {
     expect(drafts.read('note.acme.ctg-1.note-1')).toBeNull();
   });
 
+  it('waits for an outstanding save before reopening the same note after Cancel', async () => {
+    const note = testNote({ text: 'Original' });
+    const { element, button, type, saved, settle } = await openRecord({ notes: [note] });
+    button('Change')!.click();
+    await settle();
+    await type('#note-note-1', 'Updated');
+    button('Save')!.click();
+    await settle();
+    button('Cancel')!.click();
+    await settle();
+    expect(button('Change')!.disabled).toBe(true);
+    await saved('PUT', `${CARD}/note-1`, { notes: [{ ...note, text: 'Updated' }] });
+    button('Change')!.click();
+    await settle();
+    expect(element.querySelector<HTMLTextAreaElement>('#note-note-1')!.value).toBe('Updated');
+  });
+
   it('restores an undo typed while the previous change was still saving', async () => {
     const note = testNote({ text: 'Original' });
     const edited = { ...note, text: 'New text' };

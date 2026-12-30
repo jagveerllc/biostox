@@ -119,7 +119,14 @@ import { WorkspaceService } from '@/core/workspaces/workspace.service';
             @if (note.canEdit || note.canRemove) {
               <span class="buttons">
                 @if (note.canEdit) {
-                  <button type="button" class="link" (click)="edit(note)">Change</button>
+                  <button
+                    type="button"
+                    class="link"
+                    [disabled]="pending()?.noteId === note.id"
+                    (click)="edit(note)"
+                  >
+                    Change
+                  </button>
                 }
                 @if (note.canRemove) {
                   <button type="button" class="link" [disabled]="busy()" (click)="remove(note)">
