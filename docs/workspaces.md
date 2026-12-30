@@ -10,7 +10,7 @@ and, in a Team, a list of what the team follows. What you have in it is your fol
 feeds, your API keys and your questions to Ask.
 
 **Accounts** keeps the people, Teams, roles and plans of every app. Create a Team, invite someone, change a role or upgrade
-there: the workspace switcher and the account menu open the right page. Changes reach Biostox within minutes.
+there: the workspace switcher leads to a new Team, and **Account** in the account menu to the rest. Changes reach Biostox within minutes.
 
 ## Roles
 
