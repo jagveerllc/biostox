@@ -8,6 +8,8 @@ here is its release notes.
 - In [Administration](docs/configuration.md#delegating-curation), what waits for a decision and what was decided are under a tab each, as are the
   entries in the catalogs and the hidden ones. **Hide** is apart from the other actions. This needs Administration 0.2.0: update it first, then
   pin the new manifest.
+- The footer's links end with Terms, Privacy, Support, Preferences and the source code. Preferences was called Analytics preferences. The shared
+  packages are 0.1.8.
 
 ## 0.35.0 (2026-12-29)
 
