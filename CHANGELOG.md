@@ -3,6 +3,12 @@
 What changed in each release, for the people who use Biostox, for agents and for self-hosters. A release's section
 here is its release notes.
 
+## 0.37.1 (2026-12-30)
+
+- The account menu has one link to Accounts, **Account**. Billing and usage are in the menu of the page it opens.
+- What offers a larger plan leads to the page in Accounts where plans are compared. This needs Accounts 0.43.0: update it first.
+- The shared packages are 0.1.9.
+
 ## 0.37.0 (2026-12-30)
 
 - In [Administration](docs/configuration.md#delegating-curation), the overview counts the suggested tools and name matches that wait for a decision,
