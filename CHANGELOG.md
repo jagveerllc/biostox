@@ -3,6 +3,10 @@
 What changed in each release, for the people who use Biostox, for agents and for self-hosters. A release's section
 here is its release notes.
 
+## Unreleased
+
+- The web app serves the licenses of its npm dependencies at `/3rdpartylicenses.txt`. Whoever passes on its image passes them on too.
+
 ## 0.37.2 (2026-12-30)
 
 - What you type into a note while an earlier save is still on its way is kept, also when another tab has a newer draft of the same note.

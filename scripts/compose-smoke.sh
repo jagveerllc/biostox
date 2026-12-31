@@ -21,6 +21,10 @@ echo "ok    /api/config: sign-in, the account center, instance biostox"
 curl -fsS "$base/" | grep '<app-root' >/dev/null
 echo "ok    the SPA's index"
 
+curl -fsS "$base/3rdpartylicenses.txt" | grep '^License: ' >/dev/null ||
+  { echo "FAIL  /3rdpartylicenses.txt has no licenses" >&2; exit 1; }
+echo "ok    the licenses of the web app's npm dependencies"
+
 # A large workspaces claim must reach Biostox through nginx and Kestrel: the dummy bearer gets 401, a header that is too
 # large 400 or 431.
 big=$(head -c 15000 /dev/zero | tr '\0' 'a')
