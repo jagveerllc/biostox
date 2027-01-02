@@ -44,6 +44,9 @@ select {
   background: var(--color-surface-2);
   color: var(--color-fg);
 }
+select {
+  border: 1px solid var(--color-line-field);
+}
 button[aria-pressed='true'],
 .action {
   background: var(--color-accent-soft);

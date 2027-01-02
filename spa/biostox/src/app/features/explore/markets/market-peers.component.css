@@ -30,6 +30,9 @@ button {
   cursor: pointer;
   max-width: 138px;
 }
+select {
+  border-color: var(--color-line-field);
+}
 button {
   margin-left: 2px;
   padding: 6px 10px;

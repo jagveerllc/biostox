@@ -37,6 +37,10 @@ button,
 select {
   cursor: pointer;
 }
+input,
+select {
+  border-color: var(--color-line-field);
+}
 button + button {
   margin-left: 5px;
 }

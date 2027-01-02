@@ -96,6 +96,10 @@ select {
   padding: 9px 12px;
   min-height: 38px;
 }
+input,
+select {
+  border-color: var(--color-line-field);
+}
 input {
   flex: 1 0 270px;
   max-width: 480px;

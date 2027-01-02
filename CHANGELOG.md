@@ -3,9 +3,11 @@
 What changed in each release, for the people who use Biostox, for agents and for self-hosters. A release's section
 here is its release notes.
 
-## Unreleased
+## 0.37.3 (2027-01-02)
 
+- Text fields and lists have an edge that is easy to see on both themes, with at least 3:1 against what is around them (WCAG 1.4.11). So do the searches and lists of Explore, Programs and Catalogs.
 - The web app serves the licenses of its npm dependencies at `/3rdpartylicenses.txt`. Whoever passes on its image passes them on too.
+- The shared packages are 0.1.11.
 
 ## 0.37.2 (2026-12-30)
 
